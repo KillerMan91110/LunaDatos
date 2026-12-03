@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Editor de monstruos · Luna</title>
+<style>
+:root{--bg:#160f1e;--panel:#221830;--panel2:#2b2040;--line:#463659;--txt:#e8e0f2;--dim:#9b8db0;--oro:#f5d68c;--ama:#ffe46b;--nar:#ffa040;--ok:#8fe08a;--mal:#ff7b7b;--azul:#8cc8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:13px/1.4 Segoe UI,Tahoma,sans-serif;height:100vh;display:flex;flex-direction:column}
+button{background:#3a2c50;color:var(--txt);border:1px solid var(--line);border-radius:5px;padding:5px 11px;cursor:pointer;font:inherit}
+button:hover{background:#4a3866}button.pri{background:#7a5a1e;border-color:#b08a3a;color:#fff3cf}button.pri:hover{background:#946e26}
+button.peq{padding:2px 7px;font-size:12px}button:disabled{opacity:.45;cursor:default}
+input,select{background:#140e1c;color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:4px 6px;font:inherit}
+input.num{width:96px;text-align:right}input.cambio{border-color:var(--nar);background:#2a1c0e}
+header{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#1d1528;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:16px;margin:0 10px 0 0;color:var(--oro)}#estado{margin-left:auto;color:var(--dim);font-size:12px}
+main{flex:1;display:flex;min-height:0}
+#izq{width:310px;border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+#lista{overflow:auto;flex:1;padding:4px 0}
+.grupo{color:var(--nar);padding:4px 10px;cursor:pointer;user-select:none;font-weight:600;display:flex;gap:6px}.grupo span{color:var(--dim);font-weight:400}
+.grupo:hover{background:#2d2240}.grupo.sel{background:#45335e}.grupo .fl{width:12px;color:var(--dim)}
+.mon{padding:2px 10px 2px 28px;cursor:pointer;color:var(--ama);display:flex;gap:6px;white-space:nowrap;overflow:hidden}
+.mon:hover{background:#2d2240}.mon.sel{background:#45335e}.mon .lv{color:var(--dim);font-size:11px;min-width:38px}.mon .t{overflow:hidden;text-overflow:ellipsis;flex:1}
+.mon .n{color:var(--dim);font-size:11px}.mon.jefe .t{color:#ff9d6b}
+#der{flex:1;display:flex;min-width:0}
+#det{flex:1;overflow:auto;padding:12px 16px;min-width:0}
+#prev{width:clamp(330px,32%,470px);border-left:1px solid var(--line);overflow:auto;padding:12px;background:#120c19}
+@media (max-width:1250px){#der{flex-direction:column;overflow:auto}#det{overflow:visible;flex:none}#prev{width:auto;border-left:none;border-top:1px solid var(--line);overflow:visible}#izq{width:260px}}
+.tit{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}.tit h2{margin:0;font-size:18px;color:var(--oro);flex:1}
+.avisos{background:#3a2a14;border:1px solid #7a5a2a;border-radius:6px;padding:6px 10px;margin-bottom:10px;color:#ffd9a0}.avisos div::before{content:"⚠ "}
+.caja{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.caja h3{margin:0 0 8px;font-size:14px;color:var(--ama);display:flex;gap:8px;align-items:center}.caja h3 small{color:var(--dim);font-weight:400;font-size:12px}
+.rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 14px}
+.rej label{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--dim)}
+table{border-collapse:collapse;width:100%}th{color:var(--dim);font-weight:400;text-align:left;font-size:12px;padding:3px 4px;border-bottom:1px solid var(--line)}
+td{padding:3px 4px;border-bottom:1px solid #2c2140;vertical-align:middle}
+tr.vacio td{opacity:.55}
+.ico{width:32px;height:32px;border:1px solid var(--line);border-radius:4px;background:#000;display:block}
+.res{position:absolute;z-index:20;background:#1d1528;border:1px solid var(--line);border-radius:6px;max-height:280px;overflow:auto;min-width:340px}
+.res div{padding:4px 8px;cursor:pointer;display:flex;gap:6px;align-items:center}.res div:hover{background:#3a2c50}.res img{width:24px;height:24px}
+.rel{position:relative}
+.dim{color:var(--dim)}.oro{color:var(--oro)}.ok{color:var(--ok)}.mal{color:var(--mal)}.nar{color:var(--nar)}
+.barra{height:6px;background:#140e1c;border-radius:3px;overflow:hidden;min-width:60px}.barra div{height:100%;background:linear-gradient(90deg,#8a6a2a,#f5d68c)}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:flex-start;justify-content:center;z-index:50;overflow:auto;padding:30px}
+.modal>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 20px;width:760px;max-width:100%}
+.chip{display:inline-block;background:#33264a;border:1px solid var(--line);border-radius:12px;padding:1px 8px;margin:2px;cursor:pointer}
+.chip:hover{border-color:var(--oro)}
+/* vista previa: ventana Monster Details del juego */
+.md{background:linear-gradient(#262040,#1a1530);border:1px solid #5a4d80;border-radius:6px;padding:8px;font-family:Tahoma,Verdana,sans-serif;font-size:12px;color:#ddd;box-shadow:0 0 0 1px #000}
+.md .cab{color:#f0e6c8;margin:0 0 6px 4px}
+.md .cols{display:flex;gap:6px}.md .marco{background:#141022;border:1px solid #3d3460;border-radius:4px;padding:6px 8px}
+.md .st{width:46%}.md .st div{display:flex;justify-content:space-between;line-height:19px}.md .st .sep{height:12px}
+.md .dr{flex:1}.md .dr .y{color:#f0c75a;margin-bottom:4px}
+.md .its{display:flex;flex-wrap:wrap;gap:5px}.md .its div{position:relative;width:38px;height:38px;border:1px solid #5a4d80;border-radius:4px;background:#000}
+.md .its img{width:36px;height:36px}.md .its span{position:absolute;right:1px;bottom:-1px;font-size:10px;color:#fff;text-shadow:0 0 2px #000,0 0 2px #000}
+.md .its div:hover{outline:1px solid #f0c75a}
+.md .tip{color:#9a90b8;margin-top:6px;min-height:34px}
+.lp{margin-top:14px}.lp div{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px solid #241a33}
+</style></head><body>
+<header>
+ <h1>Editor de monstruos</h1>
+ <input id="buscar" placeholder="Buscar monstruo por nombre o número…" style="width:250px">
+ <input id="fnivel" class="num" placeholder="Nivel…" title="Solo monstruos de ese nivel ±5">
+ <button id="bquien" title="Qué monstruos sueltan un objeto y con qué probabilidad">¿Quién suelta…?</button>
+ <button id="brates" title="Multiplicadores globales del servidor (droprate.txt)">Global: <span id="grates"></span></button>
+ <button id="bdeshacer">Deshacer</button><button id="bhist">Historial</button>
+ <span id="estado"></span>
+</header>
+<main>
+ <div id="izq"><div id="lista"></div></div>
+ <div id="der"><div id="det"><p class="dim">Elige un monstruo de la lista, o el nombre de un mapa para cambiar los drops de todo el mapa a la vez.</p></div><div id="prev"></div></div>
+</main>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CIEN=1e8, mil=n=>Number(n).toLocaleString('es-ES');
+let L=null, sel=null, mapaSel=null, M=null, orig=null, abiertos=new Set(JSON.parse(localStorage.monAbiertos||'[]'));
+async function api(u,d){const r=await fetch(u,d?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}:{});const j=await r.json();if(j&&j.error)throw new Error(j.error);return j}
+function pct(v){ if(!v)return '0'; const p=v/1e6; return p>=1?(+p.toFixed(2)).toString():p>=0.01?(+p.toFixed(4)).toString():(+p.toFixed(6)).toString() }
+function unoDe(v){ if(!v)return '—'; const n=CIEN/v; return n<1.05?'siempre':'1 de cada '+mil(Math.round(n)) }
+function aviso(t,mal){const e=$('#estado');e.innerHTML=mal?'<span class="mal">'+esc(t)+'</span>':'<span class="ok">'+esc(t)+'</span>';clearTimeout(aviso.t);aviso.t=setTimeout(estado,8000)}
+async function estado(){try{const s=await api('/api/estado');$('#estado').innerHTML=(s.mapas>0?'<span class="ok">Servidor: '+s.mapas+' mapas abiertos</span>':'<span class="dim">Servidor parado</span>')+' · los cambios se ven al reiniciar los mapas (y el cliente para la ventana del monstruo)'}catch(e){}}
+
+async function cargar(){ L=await api('/api/lista'); const r=L.rates; $('#grates').textContent='drop ×'+r.ITEM+' · oro ×'+r.MONEY+' · exp ×'+r.EXP; lista() }
+function lista(){
+ const q=$('#buscar').value.trim().toLowerCase(), nv=parseInt($('#fnivel').value); let h='';
+ for(const g of L.grupos){
+  const ms=g.monstruos.filter(m=>(!q||m.nombre.toLowerCase().includes(q)||String(m.id).startsWith(q))&&(!nv||Math.abs(m.nivel-nv)<=5));
+  if(!ms.length)continue; const ab=abiertos.has(g.mapa)||q||nv;
+  h+=`<div class="grupo${mapaSel===g.mapa?' sel':''}" data-g="${g.mapa}"><span class="fl">${ab?'▾':'▸'}</span>${esc(g.nombre)} <span>${g.mapa?'('+g.mapa+') ':''}Lv ${g.nivel[0]}–${g.nivel[1]} · ${ms.length}</span></div>`;
+  if(ab)for(const m of ms)h+=`<div class="mon${m.jefe?' jefe':''}${sel===m.id?' sel':''}" data-m="${m.id}"><span class="lv">Lv ${m.nivel}</span><span class="t">${esc(m.nombre)}</span><span class="n">${m.n?'×'+m.n:''}</span></div>`;
+ }
+ $('#lista').innerHTML=h||'<p class="dim" style="padding:10px">Nada coincide.</p>';
+}
+$('#lista').onclick=e=>{
+ const g=e.target.closest('.grupo'), m=e.target.closest('.mon');
+ if(m)return abrir(+m.dataset.m);
+ if(g){const k=+g.dataset.g; if(e.target.classList.contains('fl')||mapaSel===k){abiertos.has(k)?abiertos.delete(k):abiertos.add(k);localStorage.monAbiertos=JSON.stringify([...abiertos]);lista()}else{abiertos.add(k);abrirMapa(k)}}
+};
+$('#buscar').oninput=lista; $('#fnivel').oninput=lista;
+
+// ---------------------------------------------------------------- un monstruo
+const CAMPOS=[['nivel','Nivel'],['exp','EXP'],['vida','Vida (HP)'],['ataque','Ataque físico'],['magia','Ataque mágico'],['defensa','Defensa física'],['defmagia','Defensa mágica'],['precision','Precisión'],['evasion','Evasión'],['critico','Crítico'],['andar','Velocidad andando'],['correr','Velocidad corriendo'],['escala','Tamaño']];
+async function abrir(id){
+ if(sucio()&&!confirm('Hay cambios sin guardar en '+M.nombre+'. ¿Descartarlos?'))return;
+ sel=id; mapaSel=null; lista(); M=await api('/api/monstruo/'+id); orig=JSON.stringify(datos()); pintar();
+}
+function datos(){ if(!M)return null; const d={id:M.id,nombre:M.nombre}; for(const [k] of CAMPOS)d[k]=M[k]; d.agresivo=M.agresivo; d.oro=M.oro; d.oro_prob=M.oro_prob; d.drops=M.drops.map(x=>({objeto:x.objeto,cantidad:x.cantidad,prob:x.prob})); return d }
+function sucio(){ return M&&orig&&JSON.stringify(datos())!==orig }
+function pintar(){
+ const r=L.rates, o=JSON.parse(orig);
+ let h=`<div class="tit"><h2>${esc(M.nombre)} <span class="dim" style="font-size:13px">#${M.id} · ${esc(M.chx)}</span></h2>
+  <button id="bdesc" ${sucio()?'':'disabled'}>Descartar</button><button class="pri" id="bguardar" ${sucio()?'':'disabled'}>Guardar</button></div>`;
+ if(M.avisos.length)h+='<div class="avisos">'+M.avisos.map(a=>'<div>'+esc(a)+'</div>').join('')+'</div>';
+ h+=`<div class="caja"><h3>Aparece en <small>(clic para ver el mapa)</small></h3>${M.mapas.length?M.mapas.map(m=>`<span class="chip" data-mapa="${m.mapa}">${esc(m.nombre)} · ×${m.n}</span>`).join(''):'<span class="dim">Ningún mapa</span>'}
+  ${M.mapas.length>1?'<div class="dim" style="margin-top:4px">Los cambios valen para todos estos mapas: es el mismo monstruo.</div>':''}</div>`;
+ h+=`<div class="caja"><h3>Estadísticas</h3><div class="rej"><label>Nombre <input data-k="nombre" value="${esc(M.nombre)}" style="width:150px" class="${M.nombre!==o.nombre?'cambio':''}"></label>`;
+ for(const [k,t] of CAMPOS)h+=`<label>${t} <input class="num${M[k]!=o[k]?' cambio':''}" data-k="${k}" value="${M[k]}"></label>`;
+ h+=`<label>Agresivo <select data-k="agresivo" class="${M.agresivo!=o.agresivo?'cambio':''}"><option value="0"${M.agresivo?'':' selected'}>No (Passive)</option><option value="1"${M.agresivo?' selected':''}>Sí, ataca solo</option></select></label></div>
+  <div class="dim" style="margin-top:6px">Precisión, evasión, crítico y defensas: el juego corta los decimales al cargarlos.</div></div>`;
+ h+=`<div class="caja"><h3>Oro</h3><div class="rej">
+  <label>Oro máximo <input class="num${M.oro!=o.oro?' cambio':''}" data-k="oro" value="${M.oro}"></label>
+  <label>Probabilidad % <input class="num${M.oro_prob!=o.oro_prob?' cambio':''}" data-p="oro_prob" value="${pct(M.oro_prob)}"></label></div>
+  <div class="dim" style="margin-top:4px">Suelta entre ${mil(Math.floor(M.oro*.5*r.MONEY))} y ${mil(Math.floor(M.oro*r.MONEY))} de oro, ${unoDe(M.oro_prob)} veces${r.MONEY!=1?' (con el ×'+r.MONEY+' global)':''}.</div></div>`;
+ const tot=M.drops.reduce((s,x)=>s+(x.objeto?x.prob:0),0);
+ h+=`<div class="caja"><h3>Drops <small>cada uno se tira por separado · ${M.drops.filter(x=>x.objeto).length}/15 usados</small></h3><table><tr><th></th><th>Objeto</th><th>Cant.</th><th>Prob. %</th><th>Frecuencia${r.ITEM!=1?' (×'+r.ITEM+')':''}</th><th></th><th></th></tr>`;
+ M.drops.forEach((x,i)=>{const od=o.drops[i], ch=od.objeto!=x.objeto, info=x.info, ef=Math.min(CIEN,x.prob*r.ITEM);
+  h+=`<tr class="${x.objeto?'':'vacio'}" data-i="${i}"><td>${x.objeto&&info&&info.icono?`<img class="ico" src="/icono/${info.icono}.png" onerror="this.style.visibility='hidden'">`:'<div class="ico"></div>'}</td>
+   <td class="rel"><input data-obj="${i}" style="width:250px" class="${ch?'cambio':''}" placeholder="vacío · escribe para buscar" value="${x.objeto?esc((info?info.nombre:'?')+' ('+x.objeto+')'):''}">${info&&info.falta?' <span class="mal">no existe</span>':''}</td>
+   <td><input class="num${x.cantidad!=od.cantidad?' cambio':''}" style="width:52px" data-cant="${i}" value="${x.objeto?x.cantidad:''}" ${x.objeto?'':'disabled'}></td>
+   <td><input class="num${x.prob!=od.prob?' cambio':''}" style="width:90px" data-prob="${i}" value="${x.objeto?pct(x.prob):''}" ${x.objeto?'':'disabled'}></td>
+   <td class="dim" style="font-size:12px">${x.objeto?unoDe(ef)+'<div class="barra"><div style="width:'+Math.max(2,Math.min(100,Math.log10(1+ef/1e4)/4*100))+'%"></div></div>':''}</td>
+   <td>${x.objeto?`<button class="peq" data-quien="${x.objeto}" title="Quién más lo suelta">?</button>`:''}</td>
+   <td>${x.objeto?`<button class="peq" data-quitar="${i}" title="Quitar">✕</button>`:''}</td></tr>`});
+ h+=`</table><div class="dim" style="margin-top:6px">El % es la probabilidad de cada objeto en cada muerte. Mínimo 0,000001 %. Media de objetos por muerte: ${(tot/CIEN*r.ITEM).toFixed(3)}.</div></div>`;
+ $('#det').innerHTML=h; preview();
+}
+function preview(){
+ const its=M.drops.filter(x=>x.objeto);
+ $('#prev').innerHTML=`<div class="dim" style="margin-bottom:6px">Vista previa (ventana del juego)</div><div class="md"><div class="cab">Monster Details</div><div class="cols">
+  <div class="marco st"><div><span>Name</span><span>${esc(M.nombre)}</span></div><div><span>Level</span><span>${M.nivel}</span></div><div><span>HP</span><span>${mil(M.vida)}</span></div>
+   <div><span>EXP</span><span>${mil(M.exp)}</span></div><div><span>Gold</span><span>${mil(M.oro)}</span></div><div><span>Aggro</span><span>${M.agresivo?'Aggressive':'Passive'}</span></div><div class="sep"></div>
+   <div><span>P.Atk</span><span>${Math.trunc(M.ataque)}</span></div><div><span>M.Atk</span><span>${Math.trunc(M.magia)}</span></div><div><span>P.Def</span><span>${Math.trunc(M.defensa)}</span></div>
+   <div><span>M.Def</span><span>${Math.trunc(M.defmagia)}</span></div><div><span>Accuracy</span><span>${Math.trunc(M.precision)}</span></div><div><span>Evasion</span><span>${Math.trunc(M.evasion)}</span></div></div>
+  <div class="marco dr"><div class="y">Item drop</div><div class="its">${its.map(x=>`<div title="${esc((x.info?x.info.nombre:'?')+' · '+pct(x.prob)+' %')}">${x.info&&x.info.icono?`<img src="/icono/${x.info.icono}.png">`:''}${x.cantidad>1?'<span>'+x.cantidad+'</span>':''}</div>`).join('')}</div>
+   <div class="tip" id="ptip">Pasa el ratón por un objeto</div></div></div></div>
+  <div class="lp">${its.slice().sort((a,b)=>b.prob-a.prob).map(x=>`<div><span>${esc(x.info?x.info.nombre:'?')}${x.cantidad>1?' ×'+x.cantidad:''}</span><span class="oro">${pct(x.prob)} %</span></div>`).join('')}</div>`;
+ $('#prev').querySelectorAll('.its div').forEach((d,i)=>d.onmouseenter=()=>{$('#ptip').innerHTML='<span class="oro">'+esc(its[i].info?its[i].info.nombre:'?')+'</span><br>'+pct(its[i].prob)+' % · '+unoDe(its[i].prob)});
+}
+function aPct(t){ const v=parseFloat(String(t).replace(',','.')); return isNaN(v)?null:Math.round(Math.min(100,Math.max(0,v))*1e6) }
+$('#det').addEventListener('change',e=>{
+ const t=e.target; if(!M)return;
+ if(t.dataset.k){const k=t.dataset.k; M[k]=k==='nombre'?t.value:(k==='agresivo'?+t.value:parseFloat(String(t.value).replace(',','.'))||0)}
+ else if(t.dataset.p){const v=aPct(t.value); if(v!==null)M[t.dataset.p]=v}
+ else if(t.dataset.cant){M.drops[+t.dataset.cant].cantidad=Math.max(1,Math.min(255,parseInt(t.value)||1))}
+ else if(t.dataset.prob){const v=aPct(t.value); if(v!==null)M.drops[+t.dataset.prob].prob=v}
+ else return; pintar();
+});
+$('#det').addEventListener('click',async e=>{
+ const t=e.target;
+ if(t.id==='bguardar')return guardar(); if(t.id==='bdesc'){M=null;return abrir(sel)}
+ if(t.dataset.mapa)return abrirMapa(+t.dataset.mapa);
+ if(t.dataset.quitar){const i=+t.dataset.quitar;M.drops[i]={objeto:0,cantidad:0,prob:0,info:null};return pintar()}
+ if(t.dataset.quien)return quien(+t.dataset.quien);
+});
+// buscador de objetos en las casillas
+let bt=null;
+$('#det').addEventListener('input',e=>{const t=e.target; if(t.dataset.obj===undefined)return; clearTimeout(bt); bt=setTimeout(()=>buscarObj(t,o=>{const i=+t.dataset.obj,x=M.drops[i];x.objeto=o.id;x.info={id:o.id,nombre:o.nombre,icono:o.icono};if(!x.cantidad)x.cantidad=1;if(!x.prob)x.prob=1e6;pintar()}),200)});
+async function buscarObj(inp,cb){
+ document.querySelectorAll('.res').forEach(r=>r.remove()); const q=inp.value.trim(); if(!q)return;
+ const r=await api('/api/buscar_objeto?q='+encodeURIComponent(q)); const d=document.createElement('div'); d.className='res';
+ d.innerHTML=r.length?r.map((o,i)=>`<div data-i="${i}"><img src="/icono/${o.icono}.png" onerror="this.style.visibility='hidden'">${esc(o.nombre)} <span class="dim">${o.id}</span></div>`).join(''):'<div class="dim">Nada</div>';
+ d.onclick=e=>{const x=e.target.closest('[data-i]'); if(x){d.remove();cb(r[+x.dataset.i])}}; inp.parentElement.appendChild(d);
+}
+document.addEventListener('click',e=>{if(!e.target.closest('.res')&&!e.target.matches('input'))document.querySelectorAll('.res').forEach(r=>r.remove())});
+async function guardar(){
+ const b=$('#bguardar'); b.disabled=true; b.textContent='Guardando…';
+ try{const e=await api('/api/guardar',datos()); aviso('✔ '+e.desc+' y compilado'); await cargar(); M=null; await abrir(sel)}
+ catch(x){alert(x.message); b.disabled=false; b.textContent='Guardar'}
+}
+
+// ---------------------------------------------------------------- un mapa
+async function abrirMapa(k){
+ if(sucio()&&!confirm('Hay cambios sin guardar en '+M.nombre+'. ¿Descartarlos?'))return;
+ M=null; orig=null; sel=null; mapaSel=k; abiertos.add(k); lista();
+ const g=L.grupos.find(x=>x.mapa===k); const ds=await Promise.all(g.monstruos.map(m=>api('/api/monstruo/'+m.id)));
+ const r=L.rates, objs={};
+ for(const m of ds)for(const x of m.drops)if(x.objeto){(objs[x.objeto]=objs[x.objeto]||{info:x.info,n:0,max:0}).n++;objs[x.objeto].max=Math.max(objs[x.objeto].max,x.prob)}
+ let h=`<div class="tit"><h2>${esc(g.nombre)} <span class="dim" style="font-size:13px">${k?'mapa '+k+' · ':''}${ds.length} monstruos · Lv ${g.nivel[0]}–${g.nivel[1]}</span></h2></div>`;
+ if(k){
+  const compart=ds.filter(m=>m.mapas.length>1);
+  h+=`<div class="caja"><h3>Cambiar todo el mapa</h3>
+   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><b class="nar">Multiplicar % de drop</b> ×<input id="mfac" class="num" value="2" style="width:60px">
+    <label class="dim"><input type="checkbox" id="moro"> también el oro</label><select id="mobj"><option value="">todos los objetos</option>${Object.entries(objs).sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>`<option value="${id}">${esc(o.info?o.info.nombre:id)} (${o.n})</option>`).join('')}</select><button class="pri" id="bmult">Aplicar</button></div>
+   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px" class="rel"><b class="nar">Poner objeto</b> en todos <input id="pobj" placeholder="busca un objeto…" style="width:220px"> cant. <input id="pcant" class="num" value="1" style="width:50px"> prob. % <input id="pprob" class="num" value="1" style="width:70px"><button class="pri" id="bponer" disabled>Poner</button></div>
+   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b class="nar">Quitar objeto</b> de todos <select id="qobj"><option value="">elige…</option>${Object.entries(objs).sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>`<option value="${id}">${esc(o.info?o.info.nombre:id)} (${o.n})</option>`).join('')}</select><button id="bquitar">Quitar</button></div>
+   ${compart.length?`<div class="avisos" style="margin:10px 0 0"><div>${compart.length} de estos monstruos también salen en otros mapas (${esc(compart.slice(0,4).map(m=>m.nombre).join(', '))}${compart.length>4?'…':''}): el cambio les afecta allí también.</div></div>`:''}
+   <div class="dim" style="margin-top:6px">"Poner" usa el primer hueco libre; si el monstruo ya lo suelta, cambia su cantidad y %. Para todo el servidor usa el botón Global de arriba.</div></div>`;
+ }
+ h+=`<div class="caja"><h3>Monstruos</h3><table><tr><th>Lv</th><th>Monstruo</th><th>HP</th><th>EXP</th><th>Oro</th><th>Drops (los 4 más probables)</th></tr>`;
+ for(const m of ds){const top=m.drops.filter(x=>x.objeto).sort((a,b)=>b.prob-a.prob).slice(0,4);
+  h+=`<tr style="cursor:pointer" data-abrir="${m.id}"><td class="dim">${m.nivel}</td><td class="oro">${esc(m.nombre)}</td><td>${mil(m.vida)}</td><td>${mil(m.exp)}</td><td>${mil(m.oro)} <span class="dim">${pct(m.oro_prob)}%</span></td>
+   <td style="display:flex;gap:4px;flex-wrap:wrap">${top.map(x=>`<span title="${esc(x.info?x.info.nombre:'')}" style="display:inline-flex;align-items:center;gap:3px">${x.info&&x.info.icono?`<img src="/icono/${x.info.icono}.png" style="width:22px;height:22px">`:''}<span class="dim" style="font-size:11px">${pct(x.prob)}%</span></span>`).join('')}</td></tr>`}
+ $('#det').innerHTML=h+'</table></div>'; $('#prev').innerHTML='';
+ $('#det').querySelectorAll('[data-abrir]').forEach(tr=>tr.onclick=()=>abrir(+tr.dataset.abrir));
+ if(!k)return;
+ let pon=null; $('#pobj').oninput=e=>{clearTimeout(bt);bt=setTimeout(()=>buscarObj(e.target,o=>{pon=o;e.target.value=o.nombre+' ('+o.id+')';$('#bponer').disabled=false}),200)};
+ const hacer=async(d,txt)=>{ if(!confirm(txt))return; try{const e=await api('/api/mapa',Object.assign({mapa:k},d)); aviso('✔ '+e.desc+(e.llenos&&e.llenos.length?' · sin hueco: '+e.llenos.join(', '):'')); await cargar(); abrirMapa(k)}catch(x){alert(x.message)} };
+ $('#bmult').onclick=()=>{const f=parseFloat($('#mfac').value.replace(',','.')); if(!(f>=0))return alert('Multiplicador no válido');
+  hacer({accion:'multiplicar',factor:f,oro:$('#moro').checked,objeto:$('#mobj').value||null},`¿Multiplicar ×${f} la probabilidad de ${$('#mobj').value?'"'+$('#mobj').selectedOptions[0].text+'"':'todos los drops'}${$('#moro').checked?' y del oro':''} en los ${ds.length} monstruos de ${g.nombre}?`)};
+ $('#bponer').onclick=()=>{const p=aPct($('#pprob').value); if(!pon||p===null)return;
+  hacer({accion:'poner',objeto:pon.id,cantidad:parseInt($('#pcant').value)||1,prob:p},`¿Poner ${pon.nombre} (${pct(p)} %) en los ${ds.length} monstruos de ${g.nombre}?`)};
+ $('#bquitar').onclick=()=>{const o=$('#qobj').value; if(!o)return; hacer({accion:'quitar',objeto:+o},`¿Quitar "${$('#qobj').selectedOptions[0].text}" de todos los monstruos de ${g.nombre}?`)};
+}
+
+// ---------------------------------------------------------------- quién suelta, global, historial
+function modal(h){const d=document.createElement('div');d.className='modal';d.innerHTML='<div>'+h+'</div>';d.onclick=e=>{if(e.target===d||e.target.dataset.cerrar!==undefined)d.remove()};document.body.appendChild(d);return d}
+async function quien(id){
+ const r=await api('/api/quien?objeto='+id); const m=modal(`<h3 class="oro" style="margin-top:0">Quién suelta el objeto ${id}</h3>`+(r.length?`<table><tr><th>Lv</th><th>Monstruo</th><th>Prob.</th><th>Mapas</th></tr>${r.map(x=>`<tr style="cursor:pointer" data-abrir="${x.id}"><td class="dim">${x.nivel}</td><td class="oro">${esc(x.nombre)}${x.cantidad>1?' ×'+x.cantidad:''}</td><td>${pct(x.prob)} %</td><td class="dim">${esc(x.mapas.join(', ')||'—')}</td></tr>`).join('')}</table>`:'<p class="dim">Ningún monstruo lo suelta.</p>')+'<p><button data-cerrar>Cerrar</button></p>');
+ m.querySelectorAll('[data-abrir]').forEach(tr=>tr.onclick=()=>{m.remove();abrir(+tr.dataset.abrir)});
+}
+$('#bquien').onclick=()=>{const m=modal(`<h3 class="oro" style="margin-top:0">¿Quién suelta…?</h3><div class="rel"><input id="qq" placeholder="nombre o número del objeto" style="width:340px"></div><p><button data-cerrar>Cerrar</button></p>`);
+ const i=m.querySelector('#qq'); i.focus(); i.oninput=()=>{clearTimeout(bt);bt=setTimeout(()=>buscarObj(i,o=>{m.remove();quien(o.id)}),200)}};
+$('#brates').onclick=()=>{const r=L.rates; const m=modal(`<h3 class="oro" style="margin-top:0">Multiplicadores globales (droprate.txt)</h3>
+ <p class="dim">Valen para todos los monstruos del servidor. 1 = normal, 2 = el doble.</p><div class="rej">
+ <label>Drop de objetos <input class="num" id="rITEM" value="${r.ITEM}"></label><label>Drop de oro <input class="num" id="rMONEY" value="${r.MONEY}"></label><label>EXP <input class="num" id="rEXP" value="${r.EXP}"></label><label>EXP en grupo <input class="num" id="rPARTYEXP" value="${r.PARTYEXP}"></label></div>
+ <p class="dim">Ojo: la herramienta GM del juego también reescribe este archivo en el servidor.</p><p><button class="pri" id="rg">Guardar</button> <button data-cerrar>Cancelar</button></p>`);
+ m.querySelector('#rg').onclick=async()=>{const d={};for(const k of ['ITEM','MONEY','EXP','PARTYEXP'])d[k]=parseFloat(m.querySelector('#r'+k).value.replace(',','.'));
+  try{const e=await api('/api/rates',d);m.remove();aviso('✔ '+e.desc);await cargar();if(sel){M=null;abrir(sel)}else if(mapaSel!==null)abrirMapa(mapaSel)}catch(x){alert(x.message)}}};
+$('#bdeshacer').onclick=async()=>{const h=await api('/api/historial'); if(!h.length)return alert('No hay nada que deshacer.');
+ if(!confirm('¿Deshacer "'+h[0].desc+'" ('+h[0].hora+')?'))return; try{const e=await api('/api/deshacer',{});aviso('↶ Deshecho: '+e.desc);await cargar();if(sel){M=null;abrir(sel)}else if(mapaSel!==null)abrirMapa(mapaSel)}catch(x){alert(x.message)}};
+$('#bhist').onclick=async()=>{const h=await api('/api/historial'); modal('<h3 class="oro" style="margin-top:0">Historial</h3>'+(h.length?'<table>'+h.map(x=>`<tr><td class="dim">${esc(x.hora)}</td><td>${esc(x.desc)}</td></tr>`).join('')+'</table>':'<p class="dim">Vacío.</p>')+'<p><button data-cerrar>Cerrar</button></p>')};
+window.onbeforeunload=()=>sucio()?'':undefined;
+cargar(); estado();
+</script></body></html>
