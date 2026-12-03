@@ -1,0 +1,6852 @@
+//인원 입장시 포탈 소환										
+Trigger, map										
+{						
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1001								
+	}									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 86								
+ 		pos_y = 50								
+ 		pos_z = 284								
+ 	}									
+										
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층입장]								
+	}
+}										
+
+//1층 입장시 공지										
+Trigger, [1층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 42								
+		range_z = 55								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+										
+										
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 1								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층3소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층강제이동]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층3단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1층2단계클리어]								
+	}									
+}										
+//1층소환 1단계										
+Trigger, [1층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 1
+										
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+										
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [1층 1소환]								
+		//alias = [입구3]								
+		groupAlias = [1층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+										
+}										
+//1층소환 2단계										
+Trigger, [1층2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 1
+										
+		elapsedSecond > 13								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [1층 2소환]								
+		//alias = [입구3]								
+		groupAlias = [1층2단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//1층소환 3단계										
+Trigger, [1층3소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 1
+										
+		elapsedSecond > 23								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [1층 3소환]								
+		//alias = [입구3]								
+		groupAlias = [1층3단계]								
+	}									
+}										
+//1층 3단계 몬스터 다이										
+Trigger, [1층3단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [1층3단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 31								
+	}									
+}										
+//1층 1단계 몬스터 다이										
+Trigger, [1층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 4								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [1층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 32								
+	}									
+}										
+//1층 2단계 몬스터 다이										
+Trigger, [1층2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 3								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [1층2단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 33								
+	}									
+}										
+//1층 클리어 공지										
+Trigger, [1층클리어공지]		
+{								
+	condition									
+	{									
+		Dungeon_switchOn = 31
+	}
+	
+	condition
+	{
+		Dungeon_switchOn = 32								
+	}
+	
+	condition
+	{
+		Dungeon_switchOn = 33								
+	}
+								
+										
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층입장]								
+	}									
+}										
+//1층에서 2층 강제 이동										
+Trigger, [2층강제이동]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 31
+	}
+	
+	condition
+	{
+		Dungeon_switchOn = 32								
+	}
+	
+	condition
+	{
+		Dungeon_switchOn = 33								
+	}
+									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층이동3초]								
+	}									
+}										
+Trigger, [2층이동3초]										
+{										
+	condition									
+	{									
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 공간이동시킵니다. 정신이 몽롱합니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 233								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 41								
+		pos_z = 117								
+	}									
+}										
+										
+//2층 입장시 공지										
+Trigger, [2층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 41								
+		range_z = 117								
+	}									
+										
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1001								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1023								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 2								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층3소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층3단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2층클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층강제이동]								
+	}									
+}										
+//2층소환 1단계										
+Trigger, [2층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 2
+										
+		elapsedSecond > 15								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [2층 1소환]								
+		//alias = [입구3]								
+		groupAlias = [2층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//2층소환 2단계										
+Trigger, [2층2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 2
+										
+		elapsedSecond > 25								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [2층 2소환]								
+		//alias = [입구3]								
+		groupAlias = [2층2단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//2층소환 3단계										
+Trigger, [2층3소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 2
+										
+		elapsedSecond > 35								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [2층 3소환]								
+		//alias = [입구3]								
+		groupAlias = [2층3단계]								
+	}									
+}										
+//2층 클리어 시 공지										
+Trigger, [2층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [2층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 34								
+	}									
+}										
+Trigger, [2층2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 9								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [2층2단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 35								
+	}									
+}										
+Trigger, [2층3단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [2층3단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 36								
+	}									
+}										
+Trigger, [2층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 34
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 35
+	}								
+	
+	condition									
+	{									
+		Dungeon_switchOn = 36
+	}								
+			
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층입장]								
+	}									
+}										
+//2층에서 3층 강제 이동										
+Trigger, [3층강제이동]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 34
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 35
+	}								
+	
+	condition									
+	{									
+		Dungeon_switchOn = 36
+	}								
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층이동3초]								
+	}									
+}										
+Trigger, [3층이동3초]										
+{										
+	condition									
+	{									
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 공간이동시킵니다. 정신이 몽롱합니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 233								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 41								
+		pos_z = 179								
+	}									
+}										
+										
+//3층 입장시 공지										
+Trigger, [3층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 41								
+		range_z = 179								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1023								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1024								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 3								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층31소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층32소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층31단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층32단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3층클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Aboss층강제이동]								
+	}									
+}										
+//3층소환 1단계										
+Trigger, [3층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 3
+										
+		elapsedSecond > 13								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [3층 1소환]								
+		//alias = [입구3]								
+		groupAlias = [3층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//3층소환 2단계										
+Trigger, [3층2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 3
+										
+		elapsedSecond > 21								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [3층 2소환]								
+		//alias = [입구3]								
+		groupAlias = [3층2단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "가고일의 이상한 괴성이 들려옵니다."								
+		target = channelPlayer								
+	}									
+}										
+//3층소환 3-1단계										
+Trigger, [3층31소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 3
+										
+		elapsedSecond > 30								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [3층 3-1소환]								
+		//alias = [입구3]								
+		groupAlias = [3층3단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//3층소환 3-2단계										
+Trigger, [3층32소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 3
+										
+		elapsedSecond > 35								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [3층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [3층3단계2]								
+	}									
+}										
+//3층 클리어 시 공지										
+Trigger, [3층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 9								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [3층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 37								
+	}									
+}										
+Trigger, [3층2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [3층2단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 38								
+	}									
+}										
+Trigger, [3층31단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [3층3단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 39								
+	}									
+}										
+Trigger, [3층32단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [3층3단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 40								
+	}									
+}										
+Trigger, [3층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 37
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 38
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 39
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 40
+	}								
+								
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A_boss입장]								
+	}									
+}										
+//3층에서 A-boss층 강제 이동										
+Trigger, [Aboss층강제이동]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 37
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 38
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 39
+	}								
+
+	condition									
+	{									
+		Dungeon_switchOn = 40
+	}										
+										
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1관문3초]								
+	}									
+}										
+Trigger, [1관문3초]										
+{										
+	condition									
+	{									
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "잘 견뎌낸 선물로 너희를 1차 관문으로 보내주마."								
+		target = channelPlayer								
+	}									
+										
+	action									
+	{									
+		actionType = playSound								
+		sound = 233								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 42								
+		pos_z = 215								
+	}									
+}										
+										
+//a-boss층 입장시 공지										
+Trigger, [A_boss입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 43								
+		range_z = 209								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1024								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1017								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일.. 침입자들을 가볍게 상대해 주거라."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 10								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [boss-4이동]								
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [A_boss스킬1]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [A_boss스킬2]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [A_boss스킬3]
+	}
+}										
+
+Trigger, [A_boss스킬1]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 1								
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프1_하]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프2_하]								
+	}
+}
+
+Trigger, [A_boss스킬2]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 2
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프2_중]								
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프3_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프4_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프5_중]								
+	}
+}
+	
+Trigger, [A_boss스킬3]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 3
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프4_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프5_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프6_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프7_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [A보스디버프8_상]								
+	}
+}
+							
+//하급 A-Boss 연출										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [A보스디버프1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 80%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81733								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프 적용										
+Trigger, [A보스디버프2_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 30%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82412								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+										
+//중급 A-Boss 연출										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [A보스디버프1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 80%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81733								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 디버프 적용										
+Trigger, [A보스디버프2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 60%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83906								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 날카로운 바람을 일으킵니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 40% 이하일때 디버프 적용										
+Trigger, [A보스디버프3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82413								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 20% 이하일때 디버프 적용										
+Trigger, [A보스디버프4_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 20%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81733								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//몬스터 라이프가 5% 이하일때 디버프 적용										
+Trigger, [A보스디버프5_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 5%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82413								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+										
+}										
+										
+//상급 A-Boss 연출										
+//몬스터 라이프가 90% 이하일때 디버프 적용										
+Trigger, [A보스디버프1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 90%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81735								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [A보스디버프2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 80%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83908								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 날카로운 바람을 일으킵니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 70% 이하일때 디버프 적용										
+Trigger, [A보스디버프3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 70%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81735								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 디버프 적용										
+Trigger, [A보스디버프4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 60%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 디버프 적용										
+Trigger, [A보스디버프5_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 50%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81735								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//몬스터 라이프가 40% 이하일때 디버프 적용										
+Trigger, [A보스디버프6_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83908								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 날카로운 바람을 일으킵니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프 적용										
+Trigger, [A보스디버프7_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 30%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 20% 이하일때 디버프 적용										
+Trigger, [A보스디버프8_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [A-Boss]								
+		life < 20%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81735								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "데스 가고일이 바라보자 모든 것들이 굳어버립니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문1소환]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [1관문2소환]								
+	}									
+}										
+//A-boss층에서 4층 이동 포탈 생성										
+Trigger, [boss-4이동]										
+{										
+	condition									
+	{									
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [A-Boss]								
+	}									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 42								
+ 		pos_y = 10								
+ 		pos_z = 236								
+ 	   }									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 42								
+ 		pos_y = 10								
+ 		pos_z = 209								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "이동포탈이 10초후에 활성화 됩니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [1관문포탈생성]								
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [1관문1소환]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [1관문2소환]
+	}
+
+									
+}										
+										
+Trigger, [1관문포탈생성]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1002								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1003								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1017								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층입장]								
+	}									
+}										
+										
+//4층 입장시 공지										
+Trigger, [4층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 43								
+		range_z = 301								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 4								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층3소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층3단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4층클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [4-5강제이동]								
+	}									
+}										
+//4층소환 1단계										
+Trigger, [4층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 4
+										
+		elapsedSecond > 15								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [4층 1소환]								
+		//alias = [입구3]								
+		groupAlias = [4층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//4층소환 2단계										
+Trigger, [4층2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 4
+										
+		elapsedSecond > 19								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [4층2소환]								
+		//alias = [입구3]								
+		groupAlias = [4층2단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//4층소환 3단계										
+Trigger, [4층3소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 4
+										
+		elapsedSecond > 25								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [4층 3소환]								
+		//alias = [입구3]								
+		groupAlias = [4층3단계]								
+	}									
+}										
+//4층 클리어 시 공지										
+Trigger, [4층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [4층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 20								
+	}									
+}										
+Trigger, [4층2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 8								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [4층2단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 21								
+	}									
+}										
+Trigger, [4층3단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 10								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [4층3단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 22								
+	}									
+}										
+Trigger, [4층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 20
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 21
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 22								
+	}	
+									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층입장]								
+	}									
+}										
+//4층에서 5층 강제 이동										
+Trigger, [4-5강제이동]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 20
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 21
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 22								
+	}	
+	action									
+	{									
+		actionType = createTrigger								
+		name = [강제이동5층]								
+	}									
+}										
+Trigger, [강제이동5층]										
+{										
+	condition									
+	{									
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 공간이동시킵니다. 정신이 몽롱합니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 233								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 42								
+		pos_z = 360								
+	}									
+}										
+										
+//5층 입장시 공지										
+Trigger, [5층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 42								
+		range_z = 360								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1017								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1025								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 5								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층2-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층2-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층3-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층3-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층1단계클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층2-1단계클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층2-2단계클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층3-1단계클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층3-2단계클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5층클리어공지]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [5-6강제이동]								
+	}									
+}										
+//5층소환 1단계										
+Trigger, [5층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 5
+										
+		elapsedSecond > 17								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [5층1소환]								
+		//alias = [입구3]								
+		groupAlias = [5층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//5층소환 2-1단계										
+Trigger, [5층2-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 5
+										
+		elapsedSecond > 21								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [5층2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [5층2단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//5층소환 2-2단계										
+Trigger, [5층2-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 5
+										
+		elapsedSecond > 29								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [5층 2-2소환]								
+		//alias = [입구3]								
+		groupAlias = [5층2단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//5층소환 3-1단계										
+Trigger, [5층3-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 5
+										
+		elapsedSecond > 34								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [5층 3-1소환]								
+		//alias = [입구3]								
+		groupAlias = [5층3단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//5층소환 3-2단계										
+Trigger, [5층3-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 5
+										
+		elapsedSecond > 25								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [5층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [5층3단계2]								
+	}									
+}										
+//5층 클리어 시 공지										
+Trigger, [5층1단계클리어공지]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [5층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 23								
+	}									
+}										
+Trigger, [5층2-1단계클리어공지]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [5층2단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 24								
+	}									
+}										
+Trigger, [5층2-2단계클리어공지]										
+{										
+	condition									
+	{									
+		checkCount = 3								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [5층2단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 25								
+	}									
+}										
+Trigger, [5층3-1단계클리어공지]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [5층3단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 26								
+	}									
+}										
+Trigger, [5층3-2단계클리어공지]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [5층3단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 27								
+	}									
+}										
+Trigger, [5층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 23
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 24
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 25								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 26
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 27
+	}
+
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층입장]								
+	}									
+}										
+//5층에서 6층 강제 이동										
+Trigger, [5-6강제이동]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 23
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 24
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 25								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 26
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 27
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [강제이동6층]								
+	}									
+}										
+Trigger, [강제이동6층]										
+{										
+	condition									
+	{									
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 공간이동시킵니다. 정신이 몽롱합니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 233								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 41								
+		pos_z = 420								
+	}									
+}										
+										
+//6층 입장시 공지										
+Trigger, [6층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 41								
+		range_z = 420								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1025								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1026								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 6								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층2-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층2-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층3-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층3-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층2-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층2-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층3-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층3-2단계클리어]								
+	}									
+//클리어 스위치 off										
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 20								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 21								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 22								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 23								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 24								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 25								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 26								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 27								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 28								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 29								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 30								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 31								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 32								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 33								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 34								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 35								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 36								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 37								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 38								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 39								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOff								
+		Dungeon_switchOff = 40								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [6층클리어공지]								
+	}									
+}										
+//6층소환 1단계										
+Trigger, [6층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 6
+										
+		elapsedSecond > 14								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층1소환]								
+		//alias = [입구3]								
+		groupAlias = [6층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//6층소환 2-1단계										
+Trigger, [6층2-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 6
+										
+		elapsedSecond > 20								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [6층2단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//6층소환 2-2단계										
+Trigger, [6층2-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 6
+										
+		elapsedSecond > 24								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층2-2소환]								
+		//alias = [입구3]								
+		groupAlias = [6층2단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//6층소환 3-1단계										
+Trigger, [6층3-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 6
+										
+		elapsedSecond > 29								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-1소환]								
+		//alias = [입구3]								
+		groupAlias = [6층3단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//6층소환 3-2단계										
+Trigger, [6층3-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 6
+										
+		elapsedSecond > 35								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [6층3단계2]								
+	}									
+}										
+//6층 클리어 시 공지 및 포탈 생성										
+Trigger, [6층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [6층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 20								
+	}									
+}										
+Trigger, [6층2-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [6층2단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 21								
+	}									
+}										
+Trigger, [6층2-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 4								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [6층2단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 22								
+	}									
+}										
+Trigger, [6층3-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 10								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [6층3단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 23								
+	}									
+}										
+Trigger, [6층3-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [6층3단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 24								
+	}									
+}										
+Trigger, [6층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 20
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 21
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 22								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 23
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 24
+	}
+
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 54								
+ 		pos_y = 10								
+ 		pos_z = 393								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초 후에 포탈이 활성화 됩니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2관문입장포탈생성]								
+	}									
+}										
+										
+Trigger, [2관문입장포탈생성]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1004								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "나에게 오고싶거든 모든 관문을 통과해보거라!!!!"								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B-boss입장]								
+	}									
+}										
+										
+//B-boss층 입장시 공지										
+Trigger, [B-boss입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 42								
+		range_z = 454								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1026								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1018								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "누구도 명부의 개를 굴복 시키지 못할것이다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 11								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [boss-7이동]								
+	}	
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B_boss스킬1]
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B_boss스킬2]
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B_boss스킬3]
+	}	
+}										
+
+Trigger, [B_boss스킬1]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 1								
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환1_하]								
+	}
+}
+
+Trigger, [B_boss스킬2]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 2
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환2_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환3_중]								
+	}
+}				
+
+Trigger, [B_boss스킬3]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 3
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [B보스소환4_상]								
+	}
+}		
+						
+//하급 B-Boss 연출										
+//몬스터 라이프가 50% 이하일때 소환										
+Trigger, [B보스소환1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 50%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//중급 B-Boss 연출										
+//몬스터 라이프가 80% 이하일때 소환										
+Trigger, [B보스소환1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 80%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 다시 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 소환										
+Trigger, [B보스소환2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 60%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [B보스소환3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 30%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//상급 B-Boss 연출										
+//몬스터 라이프가 80% 이하일때 소환										
+Trigger, [B보스소환1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 80%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 소환										
+Trigger, [B보스소환2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 50%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [B보스소환3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 40%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 소환										
+Trigger, [B보스소환4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [B-Boss]								
+		life < 15%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환1]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [6층3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [B-Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "명부의 개가 몬스터들을 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//B-boss층에서 7층 이동 포탈 생성										
+Trigger, [boss-7이동]										
+{										
+	condition									
+	{									
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [B-Boss]								
+	}									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 42								
+ 		pos_y = 10								
+ 		pos_z = 468								
+ 	   }									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 28								
+ 		pos_y = 10								
+ 		pos_z = 468								
+ 	   }
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [B-Boss소환1]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [B-Boss소환2]
+	}									
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [B-Boss소환3]
+	}									
+									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후에 포탈이 활성화 됩니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [2관문에서7층포탈생성]								
+	}
+
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [[B-Boss소환1]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [[B-Boss소환2]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [[B-Boss소환3]
+	}
+										
+}										
+										
+Trigger, [2관문에서7층포탈생성]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1006								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1007								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1017								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1018								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층입장]								
+	}									
+}										
+										
+//7층 입장시 공지										
+Trigger, [7층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 99								
+		range_z = 41								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 7								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층1-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층1-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층2-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층2-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층3소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층1-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층1-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층2-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층2-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층3단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층클리어공지]								
+	}									
+}										
+//7층소환 1-1단계										
+Trigger, [7층1-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 7
+										
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [7층1-1소환]								
+		//alias = [입구3]								
+		groupAlias = [7층1단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//7층소환 1-2단계										
+Trigger, [7층1-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 7
+										
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [7층 1-2소환]								
+		//alias = [입구3]								
+		groupAlias = [7층1단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//7층소환 2-1단계										
+Trigger, [7층2-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 7
+										
+		elapsedSecond > 14								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [7층 2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [7층2단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//7층소환 2-2단계										
+Trigger, [7층2-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 7
+										
+		elapsedSecond > 24								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [7층2-2소환]								
+		//alias = [입구3]								
+		groupAlias = [7층2단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//7층소환 3단계										
+Trigger, [7층3소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 7
+										
+		elapsedSecond > 30								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [7층3소환]								
+		//alias = [입구3]								
+		groupAlias = [7층3단계]								
+	}									
+}										
+//7층 클리어 시 공지										
+Trigger, [7층1-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [7층1단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 25								
+	}									
+}										
+Trigger, [7층1-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [7층1단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 26								
+	}									
+}										
+Trigger, [7층2-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [7층2단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 27								
+	}									
+}										
+Trigger, [7층2-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [7층2단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 28								
+	}									
+}										
+Trigger, [7층3단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 2								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [7층3단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 29								
+	}									
+}										
+Trigger, [7층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 25
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 26
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 27								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 28
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 29
+	}
+
+	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 103								
+ 		pos_y = 10								
+ 		pos_z = 47								
+ 	 }
+									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 104								
+ 		pos_y = 10								
+ 		pos_z = 36								
+ 	 }
+									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후에 포탈이 활성화 됩니다."								
+		target = channelPlayer								
+	}
+										
+	action									
+	{									
+		actionType = createTrigger								
+		name = [7층에서8층포탈생성]								
+	}									
+}										
+										
+Trigger, [7층에서8층포탈생성]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	//마을 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1008								
+	}									
+	//다음층 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1009								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1018								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1019								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "어리석은자들이여.. 조금만 더 가까이 나에게 다가오라..."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층입장]								
+	}									
+}										
+										
+//8층 입장시 공지										
+Trigger, [8층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 98								
+		range_z = 102								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 8								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층2-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층2-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층3-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층3-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층2-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층2-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층3-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층3-2단계클리어]								
+	}									
+}										
+//8층소환 1단계										
+Trigger, [8층1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 8
+										
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [8층1소환]								
+		//alias = [입구3]								
+		groupAlias = [8층1단계]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "처음과는 다른 무리의 움직임이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층클리어공지]								
+	}									
+}										
+//8층소환 2-1단계										
+Trigger, [8층2-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 8
+										
+		elapsedSecond > 8								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [8층 2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [8층2단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//8층소환 2-2단계										
+Trigger, [8층2-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 8
+										
+		elapsedSecond > 20								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [8층 2-2소환]								
+		//alias = [입구3]								
+		groupAlias = [8층2단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//8층소환 3-1단계										
+Trigger, [8층3-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 8
+										
+		elapsedSecond > 30								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [8층3-1소환]								
+		//alias = [입구3]								
+		groupAlias = [8층3단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//8층소환 3-2단계										
+Trigger, [8층3-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 8
+										
+		elapsedSecond > 45								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [8층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [8층3단계2]								
+	}									
+}										
+//8층 클리어 시 공지										
+Trigger, [8층1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 7								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [8층1단계]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 30								
+	}									
+}										
+Trigger, [8층2-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 6								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [8층2단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 31								
+	}									
+}										
+Trigger, [8층2-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 2								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [8층2단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 32								
+	}									
+}										
+Trigger, [8층3-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [8층3단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 33								
+	}									
+}										
+Trigger, [8층3-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [8층3단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 34								
+	}									
+}										
+Trigger, [8층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 30
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 31
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 32								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 33
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 34
+	}
+
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 103								
+ 		pos_y = 10								
+ 		pos_z = 108								
+ 	   }									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 103								
+ 		pos_y = 10								
+ 		pos_z = 97								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후 포탈이 활성화 됩니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [8층에서9층포탈생성]								
+	}									
+}										
+										
+Trigger, [8층에서9층포탈생성]										
+{										
+										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	//마을 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1010								
+	}									
+	//다음층 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1011								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1019								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1020								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "이제 나에게 오는 길이 멀지 않았구나. 더 견뎌내 보거라. 나에게 직접 죽는 영광을 줄테니.."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층입장]								
+	}									
+}										
+										
+//9층 입장시 공지										
+Trigger, [9층입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 97								
+		range_z = 163								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "무엇인가 무리지어 다가오는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 9								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층1-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층1-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층2-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층2-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층3-1소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층3-2소환]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층1-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층1-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층2-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층2-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층3-1단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층3-2단계클리어]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층클리어공지]								
+	}									
+}										
+//9층소환 1-1단계										
+Trigger, [9층1-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9
+										
+		elapsedSecond > 3								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 1-1소환]								
+		//alias = [입구3]								
+		groupAlias = [9층1단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//9층소환 1-2단계										
+Trigger, [9층1-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9
+										
+		elapsedSecond > 13								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 1-2소환]								
+		//alias = [입구3]								
+		groupAlias = [9층1단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//9층소환 2-1단계										
+Trigger, [9층2-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9
+										
+		elapsedSecond > 23								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [9층2단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//9층소환 2-2단계										
+Trigger, [9층2-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9	
+									
+		elapsedSecond > 31								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 2-1소환]								
+		//alias = [입구3]								
+		groupAlias = [9층2단계2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "또 다른 무리가 접근하는 것이 느껴집니다."								
+		target = channelPlayer								
+	}									
+}										
+//9층소환 3-1단계										
+Trigger, [9층3-1소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9
+										
+		elapsedSecond > 41								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-1소환]								
+		//alias = [입구3]								
+		groupAlias = [9층3단계1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "어디선가 가고일의 울음 소리가 들립니다."								
+		target = channelPlayer								
+	}									
+}										
+//9층소환 3-2단계										
+Trigger, [9층3-2소환]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 9
+										
+		elapsedSecond > 51								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [9층3단계2]								
+	}									
+}										
+//9층 클리어 시 공지										
+Trigger, [9층1-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 4								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층1단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 35								
+	}									
+}										
+Trigger, [9층1-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 1								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층1단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 36								
+	}									
+}										
+Trigger, [9층2-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 8								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층2단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 37								
+	}									
+}										
+Trigger, [9층2-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 5								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층2단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 38								
+	}									
+}										
+Trigger, [9층3-1단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 1								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층3단계1]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 39								
+	}									
+}										
+Trigger, [9층3-2단계클리어]										
+{										
+	condition									
+	{									
+		checkCount = 1								
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [9층3단계2]								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 40								
+	}									
+}										
+Trigger, [9층클리어공지]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 35
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 36
+	}
+
+	condition									
+	{									
+		Dungeon_switchOn = 37								
+	}	
+
+	condition									
+	{									
+		Dungeon_switchOn = 38
+	}
+	
+	condition									
+	{									
+		Dungeon_switchOn = 39
+	}
+										
+	condition									
+	{									
+		Dungeon_switchOn = 40
+	}
+ 
+	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 103								
+ 		pos_y = 10								
+ 		pos_z = 169								
+ 	   }									
+										
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 103								
+ 		pos_y = 10								
+ 		pos_z = 158								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후에 포탈이 활성화 됩니다.."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [9층에서3관문포탈생성]								
+	}									
+}										
+										
+Trigger, [9층에서3관문포탈생성]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	//마을 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1012								
+	}									
+	//보스방 이동									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1013								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1020								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1021								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "여기까지 용캐도 살아서 왔구나. 어서 오너라. 그대들을 기다리는 자가 있으니.."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C-boss입장]								
+	}									
+}										
+										
+//C-boss층 입장시 공지										
+Trigger, [C-boss입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 105								
+		range_z = 216								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스.. 너의 손으로 저들을 편안하게 해주거라.."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 13								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [boss-Last이동]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last입장]								
+	}										
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C_boss스킬1]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C_boss스킬2]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C_boss스킬3]								
+	}										
+}										
+						
+Trigger, [C_boss스킬1]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 1								
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환1_하]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프1_하]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프1_하]								
+	}
+}
+
+Trigger, [C_boss스킬2]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 2
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환2_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환3_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프2_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프3_중]								
+	}
+}
+
+Trigger, [C_boss스킬3]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 3
+	}
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스소환4_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프4_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [C보스디버프5_상]								
+	}		
+}										
+//하급 C-Boss 연출										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [C보스소환1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 30%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환1]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [3관문1소환]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 디버프										
+Trigger, [C보스디버프1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 60%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82412								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프										
+Trigger, [C보스디버프2_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 30%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스의 숨결에 모든사람이 겁에질려 움직이지 못합니다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//중급 C-Boss 연출										
+//몬스터 라이프가 80% 이하일때 소환										
+Trigger, [C보스소환1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 65%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 소환										
+Trigger, [C보스소환2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 45%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환2]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [3관문1소환]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [C보스소환3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 20%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [C보스디버프1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 70%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82413								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 소환										
+Trigger, [C보스디버프2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스의 숨결에 모든사람이 겁에질려 움직이지 못합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 21% 이하일때 디버프										
+Trigger, [C보스디버프3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 21%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83907								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 날카로운 바람을 일으킵니다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//상급 C-Boss 연출										
+//몬스터 라이프가 80% 이하일때 소환										
+Trigger, [C보스소환1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 80%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		groupAlias = [3관문1소환]								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 소환										
+Trigger, [C보스소환2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 50%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [C보스소환3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 40%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 소환										
+Trigger, [C보스소환4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 15%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환4]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [C-Boss소환5]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 80% 이하일때 디버프										
+Trigger, [C보스디버프1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 80%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스의 숨결에 모든사람이 겁에질려 움직이지 못합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 디버프										
+Trigger, [C보스디버프2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 50%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83908								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스가 날카로운 바람을 일으킵니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프										
+Trigger, [C보스디버프3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 디버프										
+Trigger, [C보스디버프4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 15%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "하데스의 숨결에 모든사람이 겁에질려 움직이지 못합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 디버프										
+Trigger, [C보스디버프5_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [C-Boss]								
+		life < 15%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "방의 곳곳에서 부패의 기운이 감돌기 시작합니다."								
+		target = channelPlayer								
+	}									
+}										
+//C-boss층에서 Last-boss층 이동 포탈 생성										
+Trigger, [boss-Last이동]										
+{										
+	condition									
+	{									
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [C-Boss]								
+	}									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9851								
+ 		effectAddToMap = 1								
+ 		pos_x = 105								
+ 		pos_y = 10								
+ 		pos_z = 232								
+ 	   }									
+										
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 95								
+ 		pos_y = 10								
+ 		pos_z = 223								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후에 포탈이 활성화 됩니다."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [3관문에서제사장포탈생성]								
+	}
+
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [C-Boss소환1]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [C-Boss소환2]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [C-Boss소환3]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [C-Boss소환4]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [C-Boss소환5]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [3관문1소환]
+	}								
+}										
+										
+Trigger, [3관문에서제사장포탈생성]										
+{										
+										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1014								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1015								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1021								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1022								
+	}									
+}										
+										
+//Last_Boss층 입장시 공지										
+Trigger, [Last입장]										
+{										
+	condition									
+	{									
+		objectKind = player								
+		range < 1000								
+		range_x = 188								
+		range_z = 36								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "훌륭하도다..여기까지 온 답례로 내가 직접 너희들에게 편안한 죽음을 선사해주마.."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 14								
+	}									
+	action									
+	{									
+		actionType = Dungeon_switchOn								
+		Dungeon_switchOn = 15								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스보호막반복]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Lastbosskill]								
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [Last보스스킬1]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [Last보스스킬2]
+	}	
+	action
+	{
+		actionType = createTrigger
+		name = [Last보스스킬3]
+	}	
+}
+
+Trigger, [Last보스스킬1]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 1								
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환1_하]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프1_하]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프1_하]								
+	}								
+}
+
+Trigger, [Last보스스킬2]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 2
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환2_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환3_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프1_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프2_중]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프3_중]								
+	}						
+}
+			
+Trigger, [Last보스스킬3]
+{
+	condition									
+	{									
+		Dungeon_Difficulty = 3
+	}		
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스소환4_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프1_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프2_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프3_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프4_상]								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [Last보스디버프5_상]								
+	}					
+}
+//하급 Last-Boss 연출										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [Last보스소환1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 30%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 디버프										
+Trigger, [Last보스디버프1_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 60%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83004								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프										
+Trigger, [Last보스디버프2_하]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 30%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83004								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//중급 Last-boss 연출										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [Last보스소환1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 65%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 60% 이하일때 소환										
+Trigger, [Last보스소환2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 45%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [Last보스소환3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 20%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 80% 이하일때 디버프 적용										
+Trigger, [Last보스디버프1_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 70%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 숨결이 온몸으로 스며들면 몸이 천천히 굳을것이다.."								
+		target = channelPlayer								
+	}									
+										
+}										
+//몬스터 라이프가 60% 이하일때 소환										
+Trigger, [Last보스디버프2_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83005								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 80131								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 21% 이하일때 디버프										
+Trigger, [Last보스디버프3_중]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 21%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83005								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 80131								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+										
+//상급 Last-boss 연출										
+//몬스터 라이프가 80% 이하일때 소환										
+Trigger, [Last보스소환1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 80%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환1]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 소환										
+Trigger, [Last보스소환2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 50%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환2]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 소환										
+Trigger, [Last보스소환3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환3]								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환4]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 소환										
+Trigger, [Last보스소환4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 15%								
+	}									
+	action									
+	{									
+		actionType = CameraShake								
+		cameraShakeNum = 1								
+		cameraShakeAmp = 2								
+		cameraShakeTimes = 1								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = playSound								
+		sound = 1232								
+		target = channelPlayer								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환5]								
+	}									
+	action 									
+	{									
+		actionType = Dungeon_SummonMonsterGroup								
+		target = groupAlias								
+		//conditionAlias = [9층 3-2소환]								
+		//alias = [입구3]								
+		groupAlias = [Boss소환6]								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 제사장이 몬스터를 소환합니다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 80% 이하일때 디버프										
+Trigger, [Last보스디버프1_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [Boss]								
+		life < 80%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83006								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 50% 이하일때 디버프										
+Trigger, [Last보스디버프2_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [boss]								
+		life < 50%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83006								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 80131								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 30% 이하일때 디버프										
+Trigger, [Last보스디버프3_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [boss]								
+		life < 40%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83006								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 80131								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "뜨거운 불길이 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 15% 이하일때 디버프										
+Trigger, [Last보스디버프4_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [boss]								
+		life < 15%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 81732								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "죽음의 숨결이 온몸으로 스며들면 몸이 천천히 굳을것이다.."								
+		target = channelPlayer								
+	}									
+}										
+//몬스터 라이프가 5% 이하일때 디버프										
+Trigger, [Last보스디버프5_상]										
+{										
+	condition									
+	{									
+		//objectkind = monster								
+		//MonsterKind = 725								
+		objectkind = Monster								
+		groupAlias = [boss]								
+		life < 5%								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 83006								
+	}									
+	action 									
+	{									
+		// 버프를 부여한다								
+		actionType = buff								
+		target = channelPlayer								
+		skillIndex = 82414								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "저주가 너희를 죽음의 길로 인도해줄 것이다."								
+		target = channelPlayer								
+	}									
+}										
+Trigger, [Lastbosskill]										
+{										
+	condition									
+	{									
+		event = kill								
+		victimObjectKind = monster								
+		victimMonsterGroupAlias = [Boss]								
+	}									
+ 	action									
+ 	{									
+ 		actionType = addEffect								
+ 		target = channelPlayer								
+ 		effectDescNum = 9852								
+ 		effectAddToMap = 1								
+ 		pos_x = 188								
+ 		pos_y = 10								
+ 		pos_z = 43								
+ 	   }									
+	action									
+	{									
+		actionType = putNotice								
+		text = "10초후 포탈이 활성화 됩니다"								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [던전클리어]								
+	}
+
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환1]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환2]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환3]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환4]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환5]
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [Boss소환6]
+	}									
+}										
+										
+Trigger, [던전클리어]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpon								
+		dungeon_warpon = 1016								
+	}									
+	action									
+	{									
+		actionType = dungeon_warpoff								
+		dungeon_warpoff = 1022								
+	}									
+}										
+										
+Trigger, [보스보호막반복]										
+{										
+	condition									
+	{									
+		Dungeon_switchOn = 15								
+	}									
+	condition, [보스데미지반사]									
+	{									
+		ObjectKind = monster								
+		target = groupAlias								
+		groupAlias = [Boss]								
+		//MonsterKind = 663								
+	}									
+	action									
+	{									
+		actionType = buff								
+		target = condition								
+		conditionAlias = [보스데미지반사]								
+		// Buff_List.bin의 Index			 					
+		skillIndex = 89803								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "나의 고통이 너희의 고통이 될것이다!!!!!"								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스물리방어력상승1]								
+	}									
+}										
+Trigger, [보스물리방어력상승1]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = removeBuff								
+		target = GroupAlias								
+		GroupAlias = [Boss]								
+		skillIndex = 89803								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스물리방어력상승]								
+	}									
+}										
+Trigger, [보스물리방어력상승]										
+{										
+	condition, [보스물리방어]									
+	{									
+		ObjectKind = monster								
+		target = groupAlias								
+		groupAlias = [Boss]								
+		//MonsterKind = 663								
+	}									
+	action									
+	{									
+		actionType = buff								
+		target = condition								
+		conditionAlias = [보스물리방어]								
+		// Buff_List.bin의 Index								
+		skillIndex = 89804								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "나에게 공격하는 어떤 물리공격도 통하지 않으리라..."								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스마법방어력상승1]								
+	}									
+}										
+Trigger, [보스마법방어력상승1]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = removeBuff								
+		target = GroupAlias								
+		GroupAlias = [Boss]								
+		skillIndex = 89804								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스마법방어력상승]								
+	}									
+}										
+Trigger, [보스마법방어력상승]										
+{										
+	condition, [보스마법방어]									
+	{									
+		ObjectKind = monster								
+		target = groupAlias								
+		groupAlias = [Boss]								
+		//MonsterKind = 663								
+	}									
+	action									
+	{									
+		actionType = buff								
+		target = condition								
+		conditionAlias = [보스마법방어]								
+		// Buff_List.bin의 Index								
+		skillIndex = 89805								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "마법?! 그런 것이 나에게 통하리라 생각하느냐!! "								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스데미지반사1]								
+	}									
+}										
+Trigger, [보스데미지반사1]										
+{										
+	condition									
+	{									
+		elapsedSecond > 10								
+	}									
+	action									
+	{									
+		actionType = removeBuff								
+		target = GroupAlias								
+		GroupAlias = [Boss]								
+		skillIndex = 89805								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스데미지반사]								
+	}									
+}										
+Trigger, [보스데미지반사]										
+{										
+	condition, [보스반사]									
+	{									
+		ObjectKind = monster								
+		target = groupAlias								
+		groupAlias = [Boss]								
+		//MonsterKind = 663								
+	}									
+	action									
+	{									
+		actionType = buff								
+		target = condition								
+		conditionAlias = [보스반사]								
+		// Buff_List.bin의 Index								
+		skillIndex = 89803								
+	}									
+	action									
+	{									
+		actionType = putNotice								
+		text = "나의 고통이 너희의 고통이 될것이다!!!!!"								
+		target = channelPlayer								
+	}									
+	action									
+	{									
+		actionType = createTrigger								
+		name = [보스물리방어력상승1]								
+	}									
+}

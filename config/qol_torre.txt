@@ -1,0 +1,23 @@
+# Death Tower de 21 niveles (generado por contenido\asia-torre.ps1)
+torre_max 2   # entradas por dia
+torre_jefe 1 10011   # High Priest of Death
+torre_jefe 2 10031   # High Priest of Death
+torre_jefe 3 10051   # High Priest of Death
+torre_jefe 4 10071   # High Priest of Death
+torre_jefe 5 10091   # High Priest of Death
+torre_jefe 6 10111   # High Priest of Death
+torre_jefe 7 10131   # High Priest of Death
+torre_jefe 8 10151   # High Priest of Death
+torre_jefe 9 10171   # High Priest of Death
+torre_jefe 10 10191   # High Priest of Death
+torre_jefe 11 10211   # High Priest of Death
+torre_jefe 12 10231   # High Priest of Death
+torre_jefe 13 10251   # High Priest of Death
+torre_jefe 14 10271   # High Priest of Death
+torre_jefe 15 10291   # High Priest of Death
+torre_jefe 16 10311   # High Priest of Death
+torre_jefe 17 10331   # High Priest of Death
+torre_jefe 18 10351   # High Priest of Death
+torre_jefe 19 10371   # High Priest of Death
+torre_jefe 20 10391   # High Priest of Death
+torre_jefe 21 10411   # High Priest of Death

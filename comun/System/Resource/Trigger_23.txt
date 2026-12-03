@@ -1,0 +1,48 @@
+//ÇÇ´Á´ë ¼³Á¤
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [Kytan]
+	{
+		event = kill
+		victimMonsterKind = 138
+		random < 1 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = 2475
+		target = condition
+		conditionAlias = [Kytan]
+	}*/
+	action
+	{
+		actionType = createTrigger
+		name = [Bloodwolf]
+		positionType = victimObject
+	}
+}
+Trigger, [Bloodwolf]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1227
+		positionType = savedPosition;
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		positionType = savedPosition 
+		effectAddToMap = 1		
+	}
+}

@@ -1,0 +1,102 @@
+//광포한 버스트 설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [bust]
+	{
+		event = kill
+		checkcount = 3
+		victimMonsterKind = 128
+		random < 5 (1000)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "Enraged Bust Spawned!, Coordinates: 436  x 56"
+		target = condition
+		conditionAlias = [bust]
+	}*/
+	action
+	{
+		actionType = createTrigger
+		name = [EnragedBust]
+		positionType = victimObject
+	}	
+}
+Trigger, [EnragedBust]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1224
+		pos_x = 436
+		pos_z = 56		
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		pos_x = 436
+		pos_z = 56
+		effectAddToMap = 1			
+	}
+}
+//광포한 설가타 설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [Seolkata]
+	{
+		event = kill
+		checkcount = 3
+		victimMonsterKind = 131
+		random < 5 (1000)
+	}
+	/* action
+	{
+		actionType = putNotice
+		text = "Enraged Seolkata Spawned!, Coordinates: 225  x 293"
+		target = condition
+		conditionAlias = [Seolkata]
+	}*/
+	action
+	{
+		actionType = createTrigger
+		name = [EnragedSeolkata]
+		positionType = victimObject
+	}
+}
+Trigger, [EnragedSeolkata]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1225
+		pos_x = 225
+		pos_z = 293
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		pos_x = 225
+		pos_z = 293
+		effectAddToMap = 1
+	}
+}

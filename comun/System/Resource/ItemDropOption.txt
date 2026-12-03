@@ -1,0 +1,752 @@
+// 몬스터에게서 획득되는 아이템에 랜덤으로 옵션이 붙는다									
+// 이 옵션은 아이템이 소멸될때까지 유효하다									
+// 옵션은 종류 관계없이 5개만 붙음									
+
+// 장비
+// sword, axe, dagger, bow, staff, mace, gun, two_blade, dagger, shield
+// 설정: one_hand, two_hand, all
+// 예: sword(one_hand), two_blade(all)
+
+// 방어구
+// shoes, helmet, armor, helmet, gloves				
+// 설정: robe, light_armor, heavy_armor, all
+// 예: sword(light_armor), gloves(heavy_armor)
+
+// 액세서리에 설정 가능한 타입									
+// ring, necklace, earring, belt, band, wing, glasses, mask								
+// costume_body, costume_foot, costume_hand, costume_head								
+// 설정: 없음
+// 예: necklace, earring
+
+// 전사계열 -------------------------------------------------------------------------------------------------									
+sword( all ), axe( all ), mace( all ), shoes(heavy_armor), helmet(heavy_armor), armor(heavy_armor), gloves(heavy_armor)
+{									
+	enchant								
+	{								
+		size							
+		{							
+			+1 = 30%						
+			+2 = 10%						
+			+3 = 5%						
+			+4 = 1.5%						
+			+5 = 0.3%						
+			+6 = 0.1%						
+		}							
+	}								
+	option								
+	{								
+		size							
+		{							
+			1 = 98%						
+			2 = 2%						
+		}							
+		level = 0 ~ 40							
+		{							
+			plus_strength	(	6.00%	)	=	1 ~ 4	
+			plus_intelligence	(	6.00%	)	=	1 ~ 4	
+			plus_dexterity	(	6.00%	)	=	1 ~ 4	
+			plus_wisdom	(	6.00%	)	=	1 ~ 4	
+			plus_vitality	(	6.00%	)	=	1 ~ 4	
+			plus_physic_attack	(	6.00%	)	=	1 ~ 4	
+			plus_physic_defense	(	6.00%	)	=	1 ~ 4	
+			plus_magic_attack	(	6.00%	)	=	1 ~ 4	
+			plus_magic_defense	(	6.00%	)	=	1 ~ 4	
+			plus_critical_rate	(	0.00%	)	=	1 ~ 4	
+			plus_critical_damage	(	0.00%	)	=	1 ~ 4	
+			plus_accuracy	(	6.00%	)	=	1 ~ 4	
+			plus_evade	(	6.00%	)	=	1 ~ 4	
+			plus_move_speed	(	0.00%	)	=	1 ~ 4	
+			plus_life	(	6.00%	)	=	1 ~ 40	
+			plus_mana	(	6.00%	)	=	1 ~ 40	
+			plus_recovery_life	(	6.00%	)	=	1 ~ 4	
+			plus_recovery_mana	(	6.00%	)	=	1 ~ 4	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	4.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 41 ~ 75							
+		{							
+			plus_strength	(	6.00%	)	=	1 ~ 7.5	
+			plus_intelligence	(	6.00%	)	=	1 ~ 7.5	
+			plus_dexterity	(	6.00%	)	=	1 ~ 7.5	
+			plus_wisdom	(	6.00%	)	=	1 ~ 7.5	
+			plus_vitality	(	6.00%	)	=	1 ~ 7.5	
+			plus_physic_attack	(	6.00%	)	=	1 ~ 7.5	
+			plus_physic_defense	(	6.00%	)	=	1 ~ 7.5	
+			plus_magic_attack	(	6.00%	)	=	1 ~ 7.5	
+			plus_magic_defense	(	6.00%	)	=	1 ~ 7.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.00%	)	=	1 ~ 7.5	
+			plus_evade	(	6.00%	)	=	1 ~ 7.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.00%	)	=	1 ~ 75	
+			plus_mana	(	6.00%	)	=	1 ~ 75	
+			plus_recovery_life	(	6.00%	)	=	1 ~ 7.5	
+			plus_recovery_mana	(	6.00%	)	=	1 ~ 7.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	4.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 76 ~ 105							
+		{							
+			plus_strength	(	6.00%	)	=	1 ~ 10.5	
+			plus_intelligence	(	6.00%	)	=	1 ~ 10.5	
+			plus_dexterity	(	6.00%	)	=	1 ~ 10.5	
+			plus_wisdom	(	6.00%	)	=	1 ~ 10.5	
+			plus_vitality	(	6.00%	)	=	1 ~ 10.5	
+			plus_physic_attack	(	6.00%	)	=	1 ~ 10.5	
+			plus_physic_defense	(	6.00%	)	=	1 ~ 10.5	
+			plus_magic_attack	(	6.00%	)	=	1 ~ 10.5	
+			plus_magic_defense	(	6.00%	)	=	1 ~ 10.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.00%	)	=	1 ~ 10.5	
+			plus_evade	(	6.00%	)	=	1 ~ 10.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.00%	)	=	1 ~ 105	
+			plus_mana	(	6.00%	)	=	1 ~ 105	
+			plus_recovery_life	(	6.00%	)	=	1 ~ 10.5	
+			plus_recovery_mana	(	6.00%	)	=	1 ~ 10.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	4.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+			level = 106 ~ 150						
+		{							
+			plus_strength	(	6.00%	)	=	1 ~ 15	
+			plus_intelligence	(	6.00%	)	=	1 ~ 15	
+			plus_dexterity	(	6.00%	)	=	1 ~ 15	
+			plus_wisdom	(	6.00%	)	=	1 ~ 15	
+			plus_vitality	(	6.00%	)	=	1 ~ 15	
+			plus_physic_attack	(	6.00%	)	=	1 ~ 15	
+			plus_physic_defense	(	6.00%	)	=	1 ~ 15	
+			plus_magic_attack	(	6.00%	)	=	1 ~ 15	
+			plus_magic_defense	(	6.00%	)	=	1 ~ 15	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.00%	)	=	1 ~ 15	
+			plus_evade	(	6.00%	)	=	1 ~ 15	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.00%	)	=	1 ~ 15	
+			plus_mana	(	6.00%	)	=	1 ~ 15	
+			plus_recovery_life	(	6.00%	)	=	1 ~ 15	
+			plus_recovery_mana	(	6.00%	)	=	1 ~ 15	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	4.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+	}								
+}									
+									
+// 도적계열 -------------------------------------------------------------------------------------------------									
+dagger( all ), bow( all ), shoes(light_armor), helmet(light_armor), armor(light_armor), gloves(light_armor), gun( all )									
+{									
+	enchant								
+	{								
+		size							
+		{							
+			+1 = 30%						
+			+2 = 10%						
+			+3 = 5%						
+			+4 = 1.5%						
+			+5 = 0.3%						
+			+6 = 0.1%						
+		}							
+	}								
+	option								
+	{								
+		size							
+		{							
+			1 = 98%						
+			2 = 2%						
+		}							
+		level = 0 ~ 40							
+		{							
+			plus_strength	(	7.50%	)	=	1 ~ 4	
+			plus_intelligence	(	0.00%	)	=	1 ~ 4	
+			plus_dexterity	(	7.00%	)	=	1 ~ 4	
+			plus_wisdom	(	6.50%	)	=	1 ~ 4	
+			plus_vitality	(	6.50%	)	=	1 ~ 4	
+			plus_physic_attack	(	6.50%	)	=	1 ~ 4	
+			plus_physic_defense	(	7.50%	)	=	1 ~ 4	
+			plus_magic_attack	(	0.00%	)	=	1 ~ 4	
+			plus_magic_defense	(	6.50%	)	=	1 ~ 4	
+			plus_critical_rate	(	0.00%	)	=	1 ~ 4	
+			plus_critical_damage	(	0.00%	)	=	1 ~ 4	
+			plus_accuracy	(	6.50%	)	=	1 ~ 4	
+			plus_evade	(	6.50%	)	=	1 ~ 4	
+			plus_move_speed	(	0.00%	)	=	1 ~ 4	
+			plus_life	(	6.50%	)	=	1 ~ 40	
+			plus_mana	(	6.50%	)	=	1 ~ 40	
+			plus_recovery_life	(	6.50%	)	=	1 ~ 4	
+			plus_recovery_mana	(	6.50%	)	=	1 ~ 4	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.50%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	6.50%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 41 ~ 75							
+		{							
+			plus_strength	(	7.50%	)	=	1 ~ 7.5	
+			plus_intelligence	(	0.00%	)	=	1 ~ 7.5	
+			plus_dexterity	(	7.00%	)	=	1 ~ 7.5	
+			plus_wisdom	(	6.50%	)	=	1 ~ 7.5	
+			plus_vitality	(	6.50%	)	=	1 ~ 7.5	
+			plus_physic_attack	(	6.50%	)	=	1 ~ 7.5	
+			plus_physic_defense	(	7.50%	)	=	1 ~ 7.5	
+			plus_magic_attack	(	0.00%	)	=	1 ~ 7.5	
+			plus_magic_defense	(	6.50%	)	=	1 ~ 7.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.50%	)	=	1 ~ 7.5	
+			plus_evade	(	6.50%	)	=	1 ~ 7.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.50%	)	=	1 ~ 75	
+			plus_mana	(	6.50%	)	=	1 ~ 75	
+			plus_recovery_life	(	6.50%	)	=	1 ~ 7.5	
+			plus_recovery_mana	(	6.50%	)	=	1 ~ 7.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.50%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	6.50%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 76 ~ 105							
+		{							
+			plus_strength	(	7.50%	)	=	1 ~ 10.5	
+			plus_intelligence	(	0.00%	)	=	1 ~ 10.5	
+			plus_dexterity	(	7.00%	)	=	1 ~ 10.5	
+			plus_wisdom	(	6.50%	)	=	1 ~ 10.5	
+			plus_vitality	(	6.50%	)	=	1 ~ 10.5	
+			plus_physic_attack	(	6.50%	)	=	1 ~ 10.5	
+			plus_physic_defense	(	7.50%	)	=	1 ~ 10.5	
+			plus_magic_attack	(	0.00%	)	=	1 ~ 10.5	
+			plus_magic_defense	(	6.50%	)	=	1 ~ 10.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.50%	)	=	1 ~ 10.5	
+			plus_evade	(	6.50%	)	=	1 ~ 10.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.50%	)	=	1 ~ 105	
+			plus_mana	(	6.50%	)	=	1 ~ 105	
+			plus_recovery_life	(	6.50%	)	=	1 ~ 10.5	
+			plus_recovery_mana	(	6.50%	)	=	1 ~ 10.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.50%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	6.50%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+			level = 106 ~ 150						
+		{							
+			plus_strength	(	7.50%	)	=	1 ~ 15	
+			plus_intelligence	(	0.00%	)	=	1 ~ 15	
+			plus_dexterity	(	7.00%	)	=	1 ~ 15	
+			plus_wisdom	(	6.50%	)	=	1 ~ 15	
+			plus_vitality	(	6.50%	)	=	1 ~ 15	
+			plus_physic_attack	(	6.50%	)	=	1 ~ 15	
+			plus_physic_defense	(	7.50%	)	=	1 ~ 15	
+			plus_magic_attack	(	0.00%	)	=	1 ~ 15	
+			plus_magic_defense	(	6.50%	)	=	1 ~ 15	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	6.50%	)	=	1 ~ 15	
+			plus_evade	(	6.50%	)	=	1 ~ 15	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	6.50%	)	=	1 ~ 15	
+			plus_mana	(	6.50%	)	=	1 ~ 15	
+			plus_recovery_life	(	6.50%	)	=	1 ~ 15	
+			plus_recovery_mana	(	6.50%	)	=	1 ~ 15	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	6.50%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	6.50%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+	}								
+}									
+									
+// 법사계열 -------------------------------------------------------------------------------------------------									
+staff( all ), shoes(robe), helmet(robe), armor(robe), gloves(robe)							
+{									
+	enchant								
+	{								
+		size							
+		{							
+			+1 = 30%						
+			+2 = 10%						
+			+3 = 5%						
+			+4 = 1.5%						
+			+5 = 0.3%						
+			+6 = 0.1%						
+		}							
+	}								
+	option								
+	{								
+		size							
+		{							
+			1 = 98%						
+			2 = 2%						
+		}							
+		level = 0 ~ 40							
+		{							
+			plus_strength	(	0.00%	)	=	1 ~ 4	
+			plus_intelligence	(	9.00%	)	=	1 ~ 4	
+			plus_dexterity	(	0.00%	)	=	1 ~ 4	
+			plus_wisdom	(	9.00%	)	=	1 ~ 4	
+			plus_vitality	(	8.00%	)	=	1 ~ 4	
+			plus_physic_attack	(	0.00%	)	=	1 ~ 4	
+			plus_physic_defense	(	8.00%	)	=	1 ~ 4	
+			plus_magic_attack	(	9.00%	)	=	1 ~ 4	
+			plus_magic_defense	(	8.00%	)	=	1 ~ 4	
+			plus_critical_rate	(	0.00%	)	=	1 ~ 4	
+			plus_critical_damage	(	0.00%	)	=	1 ~ 4	
+			plus_accuracy	(	0.00%	)	=	1 ~ 4	
+			plus_evade	(	0.00%	)	=	1 ~ 4	
+			plus_move_speed	(	0.00%	)	=	1 ~ 4	
+			plus_life	(	8.00%	)	=	1 ~ 40	
+			plus_mana	(	8.00%	)	=	1 ~ 40	
+			plus_recovery_life	(	8.00%	)	=	1 ~ 4	
+			plus_recovery_mana	(	8.00%	)	=	1 ~ 4	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	9.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	8.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 41 ~ 75							
+		{							
+			plus_strength	(	0.00%	)	=	1 ~ 7.5	
+			plus_intelligence	(	9.00%	)	=	1 ~ 7.5	
+			plus_dexterity	(	0.00%	)	=	1 ~ 7.5	
+			plus_wisdom	(	9.00%	)	=	1 ~ 7.5	
+			plus_vitality	(	8.00%	)	=	1 ~ 7.5	
+			plus_physic_attack	(	0.00%	)	=	1 ~ 7.5	
+			plus_physic_defense	(	8.00%	)	=	1 ~ 7.5	
+			plus_magic_attack	(	9.00%	)	=	1 ~ 7.5	
+			plus_magic_defense	(	8.00%	)	=	1 ~ 7.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	0.00%	)	=	1 ~ 7.5	
+			plus_evade	(	0.00%	)	=	1 ~ 7.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	8.00%	)	=	1 ~ 75	
+			plus_mana	(	8.00%	)	=	1 ~ 75	
+			plus_recovery_life	(	8.00%	)	=	1 ~ 7.5	
+			plus_recovery_mana	(	8.00%	)	=	1 ~ 7.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	9.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	8.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 76 ~ 105							
+		{							
+			plus_strength	(	0.00%	)	=	1 ~ 10.5	
+			plus_intelligence	(	9.00%	)	=	1 ~ 10.5	
+			plus_dexterity	(	0.00%	)	=	1 ~ 10.5	
+			plus_wisdom	(	9.00%	)	=	1 ~ 10.5	
+			plus_vitality	(	8.00%	)	=	1 ~ 10.5	
+			plus_physic_attack	(	0.00%	)	=	1 ~ 10.5	
+			plus_physic_defense	(	8.00%	)	=	1 ~ 10.5	
+			plus_magic_attack	(	9.00%	)	=	1 ~ 10.5	
+			plus_magic_defense	(	8.00%	)	=	1 ~ 10.5	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	0.00%	)	=	1 ~ 10.5	
+			plus_evade	(	0.00%	)	=	1 ~ 10.5	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	8.00%	)	=	1 ~ 105	
+			plus_mana	(	8.00%	)	=	1 ~ 105	
+			plus_recovery_life	(	8.00%	)	=	1 ~ 10.5	
+			plus_recovery_mana	(	8.00%	)	=	1 ~ 10.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	9.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	8.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+			level = 106 ~ 150						
+		{							
+			plus_strength	(	0.00%	)	=	1 ~ 15	
+			plus_intelligence	(	9.00%	)	=	1 ~ 15	
+			plus_dexterity	(	0.00%	)	=	1 ~ 15	
+			plus_wisdom	(	9.00%	)	=	1 ~ 15	
+			plus_vitality	(	8.00%	)	=	1 ~ 15	
+			plus_physic_attack	(	0.00%	)	=	1 ~ 15	
+			plus_physic_defense	(	8.00%	)	=	1 ~ 15	
+			plus_magic_attack	(	9.00%	)	=	1 ~ 15	
+			plus_magic_defense	(	8.00%	)	=	1 ~ 15	
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	0.00%	)	=	1 ~ 15	
+			plus_evade	(	0.00%	)	=	1 ~ 15	
+			plus_move_speed	(	0.00%	)	=	0 ~ 0	
+			plus_life	(	8.00%	)	=	1 ~ 15	
+			plus_mana	(	8.00%	)	=	1 ~ 15	
+			plus_recovery_life	(	8.00%	)	=	1 ~ 15	
+			plus_recovery_mana	(	8.00%	)	=	1 ~ 15	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	9.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	8.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+	}								
+}									
+									
+// 통합계열 -------------------------------------------------------------------------------------------------									
+ring, necklace, belt, earring, shield, two_blade( all ),			
+band, wing, glasses, mask														
+{									
+	enchant								
+	{								
+		size							
+		{							
+			+1 = 30%						
+			+2 = 10%						
+			+3 = 5%						
+			+4 = 1.5%						
+			+5 = 0.3%						
+			+6 = 0.1%						
+		}							
+	}								
+	option								
+	{								
+		size							
+		{							
+			1 = 98%						
+			2 = 2%						
+		}							
+		level = 0 ~ 40							
+		{							
+			plus_strength	(	6.00%	)	=	1 ~ 4	
+			plus_intelligence	(	6.00%	)	=	1 ~ 4	
+			plus_dexterity	(	6.00%	)	=	1 ~ 4	
+			plus_wisdom	(	6.00%	)	=	1 ~ 4	
+			plus_vitality	(	6.00%	)	=	1 ~ 4	
+			plus_physic_attack	(	5.00%	)	=	1 ~ 4	
+			plus_physic_defense	(	5.00%	)	=	1 ~ 4	
+			plus_magic_attack	(	5.00%	)	=	1 ~ 4	
+			plus_magic_defense	(	5.00%	)	=	1 ~ 4	
+			plus_critical_rate	(	5.00%	)	=	1 ~ 4	
+			plus_critical_damage	(	0.00%	)	=	1 ~ 4	
+			plus_accuracy	(	5.00%	)	=	1 ~ 4	
+			plus_evade	(	5.00%	)	=	1 ~ 4	
+			plus_move_speed	(	5.00%	)	=	1 ~ 4	
+			plus_life	(	5.00%	)	=	1 ~ 40	
+			plus_mana	(	5.00%	)	=	1 ~ 40	
+			plus_recovery_life	(	5.00%	)	=	1 ~ 4	
+			plus_recovery_mana	(	5.00%	)	=	1 ~ 4	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	5.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	5.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 41 ~ 75							
+		{							
+			plus_strength	(	7.00%	)	=	1 ~ 7.5	
+			plus_intelligence	(	7.00%	)	=	1 ~ 7.5	
+			plus_dexterity	(	7.00%	)	=	1 ~ 7.5	
+			plus_wisdom	(	7.00%	)	=	1 ~ 7.5	
+			plus_vitality	(	7.00%	)	=	1 ~ 7.5	
+			plus_physic_attack	(	5.00%	)	=	1 ~ 7.5	
+			plus_physic_defense	(	5.00%	)	=	1 ~ 7.5	
+			plus_magic_attack	(	5.00%	)	=	1 ~ 7.5	
+			plus_magic_defense	(	5.00%	)	=	1 ~ 7.5	
+			plus_critical_rate	(	5.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	5.00%	)	=	1 ~ 7.5	
+			plus_evade	(	5.00%	)	=	1 ~ 7.5	
+			plus_move_speed	(	2.00%	)	=	0 ~ 0	
+			plus_life	(	10.00%	)	=	1 ~ 75	
+			plus_mana	(	10.00%	)	=	1 ~ 75	
+			plus_recovery_life	(	2.00%	)	=	1 ~ 7.5	
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 7.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	3.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	1.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+									
+		level = 76 ~ 105							
+		{							
+			plus_strength	(	7.00%	)	=	1 ~ 10.5	
+			plus_intelligence	(	7.00%	)	=	1 ~ 10.5	
+			plus_dexterity	(	7.00%	)	=	1 ~ 10.5	
+			plus_wisdom	(	7.00%	)	=	1 ~ 10.5	
+			plus_vitality	(	7.00%	)	=	1 ~ 10.5	
+			plus_physic_attack	(	5.00%	)	=	1 ~ 10.5	
+			plus_physic_defense	(	5.00%	)	=	1 ~ 10.5	
+			plus_magic_attack	(	5.00%	)	=	1 ~ 10.5	
+			plus_magic_defense	(	5.00%	)	=	1 ~ 10.5	
+			plus_critical_rate	(	5.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	5.00%	)	=	1 ~ 10.5	
+			plus_evade	(	5.00%	)	=	1 ~ 10.5	
+			plus_move_speed	(	2.00%	)	=	0 ~ 0	
+			plus_life	(	10.00%	)	=	1 ~ 105	
+			plus_mana	(	10.00%	)	=	1 ~ 105	
+			plus_recovery_life	(	2.00%	)	=	1 ~ 10.5	
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 10.5	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	3.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	1.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+			level = 106 ~ 150						
+		{							
+			plus_strength	(	7.00%	)	=	1 ~ 15	
+			plus_intelligence	(	7.00%	)	=	1 ~ 15	
+			plus_dexterity	(	7.00%	)	=	1 ~ 15	
+			plus_wisdom	(	7.00%	)	=	1 ~ 15	
+			plus_vitality	(	7.00%	)	=	1 ~ 15	
+			plus_physic_attack	(	5.00%	)	=	1 ~ 15	
+			plus_physic_defense	(	5.00%	)	=	1 ~ 15	
+			plus_magic_attack	(	5.00%	)	=	1 ~ 15	
+			plus_magic_defense	(	5.00%	)	=	1 ~ 15	
+			plus_critical_rate	(	5.00%	)	=	0 ~ 0	
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0	
+			plus_accuracy	(	5.00%	)	=	1 ~ 15	
+			plus_evade	(	5.00%	)	=	1 ~ 15	
+			plus_move_speed	(	2.00%	)	=	0 ~ 0	
+			plus_life	(	10.00%	)	=	1 ~ 15	
+			plus_mana	(	10.00%	)	=	1 ~ 15	
+			plus_recovery_life	(	2.00%	)	=	1 ~ 15	
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 15	
+			percent_strength	(	0.00%	)	=	0 ~ 0	
+			percent_intelligence	(	0.00%	)	=	0 ~ 0	
+			percent_dexterity	(	0.00%	)	=	0 ~ 0	
+			percent_wisdom	(	0.00%	)	=	0 ~ 0	
+			percent_vitality	(	0.00%	)	=	0 ~ 0	
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0	
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0	
+			percent_critical_rate	(	3.00%	)	=	1% ~ 4%	
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0	
+			percent_accuracy	(	0.00%	)	=	0 ~ 0	
+			percent_evade	(	0.00%	)	=	0 ~ 0	
+			percent_move_speed	(	1.00%	)	=	1% ~ 4%	
+			percent_life	(	0.00%	)	=	0 ~ 0	
+			percent_mana	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0	
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0	
+		}							
+	}								
+}

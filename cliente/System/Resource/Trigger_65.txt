@@ -1,0 +1,4973 @@
+//timer 타이머 설정 
+Trigger, map
+{	
+	condition
+    {
+        range < 700
+        range_x = 354
+        range_z = 447	
+		target = channelPlayer		
+    }
+	action
+    {
+        actionType = TimerStart
+        timerName = [timer]
+        timerType = CountDown
+                                      //1초 = 1000 dungeon time setting 
+		timerDuration = 1200000
+		//timerDuration = 5000
+        target = channelPlayer
+    }
+	
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 1
+    }
+	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [golem_entrance]//골렘 시작점
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [patrolgroup1]//패트롤1
+	}
+	
+}	
+Trigger, map
+{	
+	condition
+    {
+        range < 800
+        range_x = 314
+        range_z = 448	
+		target = channelPlayer		
+    }
+	//골렘 쫄갱이 소환
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [golemteam]
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [patrolgroup2]//패트롤2
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [patrolgroup3]//패트롤3
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [patrolgroup4]//패트롤4
+	}
+}
+Trigger, map
+{	
+	condition
+    {
+        range < 800
+        range_x = 93
+        range_z = 393	
+		target = channelPlayer		
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [male_ele_southeast] //왼쪽아래
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [female_ele_southeast] //왼쪽아래
+	}
+	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [male_ele_northeast] //왼쪽위
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [female_ele_northeast] //왼쪽위
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [male_ele_northwest] //오른쪽위
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [female_ele_northwest] //오른쪽위
+	}
+		action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [male_ele_southwest] //오른쪽아래
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [female_ele_southwest] //오른쪽아래
+	}
+}
+Trigger, map
+{	
+	condition
+    {
+        range < 800
+        range_x = 93
+        range_z = 384	
+		target = channelPlayer		
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [ele_left] 
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [ele_right] 
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [ele_pat] 
+	}
+}
+//날개 요청 팝
+Trigger, map
+{	
+	condition
+    {
+        range < 900
+        range_x = 93
+        range_z = 278	
+		target = channelPlayer		
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [faerie_middle1] 
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [faerie_middle2] 
+	}
+	
+}
+Trigger, map
+{
+	condition
+    {
+        range < 900
+        range_x = 442
+        range_z = 215	
+		target = channelPlayer		
+    }	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [yeti_pat1]
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [yeti_pat2]
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [yetiteam1]
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [yetiteam2]
+	}
+}
+Trigger, [yetikill]
+{
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [yeti_pat1]
+    }
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [yeti_pat2]
+    }
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [yetiteam1]
+    }
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [yetiteam2]
+    }	
+}
+// 입장연출 메시지 --------------------------------------------------------------------------------
+Trigger, player
+{
+	condition
+	{
+		elapsedSecond > 2
+	}
+	// 입장 연출
+	action
+    {
+        actionType = animation
+        name = crystal_wave1.beff
+    }
+	action
+	{	
+		actionType = putNotice
+		text = "<고대 수정 제국> Episode 1: 제국의 부활"
+	}	
+	action
+    {
+		actionType = playSound
+		bgm = true
+		sound = 1368
+    }
+}
+
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [SnowOnCodition]
+	{
+		objectkind = player
+		ttbProperty = 4
+		state <> [snow],[On]
+	}
+	action
+	{
+		actionType = setState
+		state = [snow],[On]
+		
+		target = condition
+		conditionAlias = [SnowOnCodition]
+	}	
+	action
+	{
+		actionType = playWeather	
+		name = snow	
+		weatherState = On
+		weatherIntensity = 20
+		
+		target = condition
+		conditionAlias = [SnowOnCodition]
+	}
+}
+
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [SnowOffCodition]
+	{
+		objectkind = player
+		ttbProperty = 5
+		state = [snow],[On]
+	}
+	action
+	{
+		actionType = setState
+		state = [snow],[Off]
+		
+		target = condition
+		conditionAlias = [SnowOffCodition]
+	}
+	action
+	{
+		actionType = playWeather	
+		name = snow	
+		weatherState = Off
+		
+		target = condition
+		conditionAlias = [SnowOffCodition]
+	}
+}
+
+///////////////buff//////////////////
+Trigger, player
+{
+	info
+	{
+		loop = true
+	}	
+	condition, [snowoff_buff]
+    {
+        objectKind = player
+		ttbProperty = 5
+		
+		range < 1200
+        range_x = 187
+        range_z = 106
+		
+		State <> [buff],[on]
+    }
+	action
+	{		
+		actionType = putNotice
+		text = "[고도: 25000m] 공기가 희박해진다...구름보다 높고 온도가 아주 낮은 곳. 크리스탈 킹의 흔적이 보이며 그의 무서운 기운이 느껴진다."
+		target = condition
+		conditionAlias = [snowoff_buff]
+	}
+	//산소 버프 트랩1
+	action					
+	{					
+		actionType = buff
+		target = condition
+		conditionAlias = [snowoff_buff]			
+		//breath dot 출혈				
+		skillIndex = 181701
+	}	
+	//산소 버프 트랩2
+	action	
+	{					
+		actionType = buff
+		target = condition
+		conditionAlias = [snowoff_buff]
+		//neg speed	이동속도		
+		skillIndex = 181801
+	}
+	action
+    {
+		actionType = playSound
+		bgm = true
+		sound = 1370
+    }
+	action
+	{
+		actionType = setState
+		State = [buff],[on]
+
+		target = condition
+		conditionAlias = [snowoff_buff]
+	}	
+}
+//아래로내려가면 버프를 다시 삭제시킨다
+Trigger, player
+{
+	info
+	{
+		loop = true
+	}
+	condition, [buff_off]
+	{
+		objectKind = player
+		ttbProperty = 4
+		
+		range < 1000
+        range_x = 184
+        range_z = 48
+		
+		state <> [buff],[off]
+	}
+	
+	action	
+	{					
+		actionType = removeBuff
+
+		target = condition
+		conditionAlias = [buff_off]		
+		//산소부족	해제스킬		
+		skillIndex = 181701
+	}
+	action	
+	{					
+		actionType = removeBuff
+		target = condition
+		conditionAlias = [buff_off]		
+		//산소부족	해제스킬		
+		skillIndex = 181801
+	}
+	action
+    {
+		actionType = playSound
+		bgm = true
+		sound = 1368
+    }
+	action
+	{
+		actionType = setState
+		State = [buff],[off]
+
+		target = condition
+		conditionAlias = [buff_off]	
+	}	
+}
+
+// 비밀의 방 이름 출력-----------------------------------------
+//비밀의 방a 이름
+Trigger, player
+{
+	condition, [room1]
+    {
+        range < 500
+        range_x = 484
+        range_z = 485	
+		objectKind = player
+		state <> [msg_1],[on1]
+    }
+	action
+    {
+        actionType = putNotice		
+        text = "< 사형 집행장: 사형수를 잡아라. >"
+		target = condition
+		conditionAlias = [room1]
+    }
+	action
+	{
+		actionType = setState
+		State = [msg_1],[on1]
+		target = condition
+		conditionAlias = [room1]
+	}
+	
+}
+//비밀의 방b 이름
+Trigger, player
+{
+	condition, [room2]
+    {
+        range < 500
+        range_x = 484
+        range_z = 455
+		objectKind = player
+		state <> [msg_2],[on2]		
+    }	
+	action
+    {
+        actionType = putNotice		
+        text = "< 마력 봉인소: 동력기를 파괴하라. >"
+		target = condition
+		conditionAlias = [room2]
+    }
+	action
+	{
+		actionType = setState
+		State = [msg_2],[on2]
+		target = condition
+		conditionAlias = [room2]
+	}
+	
+}
+Trigger, player
+{
+	condition, [room3]
+    {
+        range < 1000
+        range_x = 484
+        range_z = 425	
+		objectKind = player
+		state <> [msg_3],[on3]	
+    }
+	action
+    {
+        actionType = putNotice		
+        text = "< 지하 서식지: 크루세이더를 처치하라. >"
+		target = condition
+		conditionAlias = [room3]
+    }
+	action
+	{
+		actionType = setState
+		State = [msg_3],[on3]
+			target = condition
+		conditionAlias = [room3]
+	}
+	
+}
+Trigger, player
+{
+	condition, [room4]
+    {
+        range < 1000
+        range_x = 484
+        range_z = 394	
+		objectKind = player
+		state <> [msg_4],[on4]	
+    }
+	action
+    {
+        actionType = putNotice		
+        text = "< 재활 충전소: 상자에 충전된 기운을 담아가자. >"
+		target = condition
+		conditionAlias = [room4]
+    }
+	action
+	{
+		actionType = setState
+		State = [msg_4],[on4]
+		target = condition
+		conditionAlias = [room4]
+	}
+	
+}
+Trigger, player
+{
+	condition, [room5]
+    {
+        range < 500
+        range_x = 484
+        range_z = 365
+		objectKind = player
+		state <> [msg_5],[on5]	
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [room5_msg]
+		target = condition
+		conditionAlias = [room5]
+	}
+	action
+	{
+		actionType = setState
+		State = [msg_5],[on5]
+			target = condition
+		conditionAlias = [room5]
+	}
+	
+}
+Trigger, [room5_msg]
+{
+	condition, [room5_1]
+    {
+        elapsedSecond > 3        
+    }
+	action
+    {
+        actionType = putNotice		
+        text = "< 제국 회의실: 회의를 중단시키자. 참가자가 없는 진행자는 불필요하다. >"
+		target = condition
+		conditionAlias = [room5_1]
+    }
+}
+
+Trigger, player
+{
+	condition, [room6]
+    {
+        range < 700
+        range_x = 484
+        range_z = 334
+		objectKind = player
+		state <> [msg_6],[on6]	
+    }
+	action
+    {
+        actionType = putNotice		
+        text = "< 특수 훈련소: 챔피언을 제거하라. >"
+		target = condition
+		conditionAlias = [room6]
+    }
+	action
+	{
+		actionType = setState
+		State = [msg_6],[on6]
+		target = condition
+		conditionAlias = [room6]
+	}
+	
+}
+//스위치 누르면 포탈 생성 
+//스위치[a]사형 집행장-------------------------------------------------------------------------------------
+Trigger, map						
+{	
+	condition, [a_switch]				
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6501
+		objectKind = player
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 1				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6501				
+		effectDescNum = 9445
+	}
+	action
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65001				
+	}
+	action
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [pyramithtrap]		
+	}
+	action
+    {
+        actionType = putNotice
+		text = "사형당한 자들을 재물로 바치기 위해 두발 요정들이 피라미드로 이동한다."
+		target = condition
+		conditionAlias = [a_switch]
+    }
+	action
+    {
+        actionType = playSound
+        sound = 1373
+		target = condition
+		conditionAlias = [a_switch]
+    }	
+}
+//스위치[b]----------------------------------------------------------------------------------------
+Trigger, map						
+{						
+	condition, [bswitch]
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6502
+		objectKind = player
+	}					
+	action
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 2				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6502
+		effectDescNum = 9445
+	}
+	action				
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65002
+	}
+	action
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [faerie_trap_middle]
+		
+		target = condition
+		conditionAlias = [bswitch]
+	}
+	action
+    {
+        actionType = putNotice
+		target = condition
+		conditionAlias = [bswitch]
+        text = "경보가 울린다. 요정들이 분수대로 모이기 시작한다."
+    }
+	action
+    {
+        actionType = playSound
+        sound = 1372
+		target = condition
+		conditionAlias = [bswitch]
+    }	
+	action					
+	{					
+		actionType = createTrigger	
+		name = [room_b_trap]
+	}	
+}
+Trigger, [room_b_trap]
+{
+	condition, [trap2]
+    {
+        elapsedSecond > 5
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [hidden_b]
+		target = condition
+		conditionAlias = [trap2]
+	}	
+}
+//스위치[c]------------------------------------------------------------------------------------
+Trigger, map						
+{						
+	condition			
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6503
+		objectKind = player
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 3				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6503
+		effectDescNum = 9445
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65003
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//스위치[d]---------------------------------------------------------------------------------------
+Trigger, map						
+{						
+	condition				
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6504
+		objectKind = player	
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 4				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6504
+		effectDescNum = 9445
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65004
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus_1]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus2]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus3]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus4]				
+	}	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus5]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [d_room_bonus6]				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//--------------------------재활 충전소 보너스 상자
+//왼쪽 top
+Trigger, [d_room_bonus_1]						
+{						
+	condition, [bonus]				
+	{							
+		activeNpcId = 6511				
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 22				
+		target = channelplayer				
+		objectkind = npc		
+		activeNpcId = 6511
+		effectDescNum = 9445
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]				
+	}
+	//버프------------------------------------
+	action					
+	{					
+		actionType = buff
+		target = condition
+		conditionAlias = [bonus]		
+		//설인의 힘
+		skillIndex = 181901		
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		target = condition
+		conditionAlias = [bonus]
+    }
+}	
+//오른쪽 middle
+Trigger, [d_room_bonus2]						
+{						
+	condition				
+	{							
+		activeNpcId = 6512	
+		objectKind = player
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 17				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6512
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]
+	}
+	//버프
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [bonus_chest_trap]
+	}
+
+	
+}	
+Trigger, [d_room_bonus3]						
+{						
+	condition, [bonus3]				
+	{							
+		activeNpcId = 6513
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 18				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6513
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		target = condition
+		conditionAlias = [bonus3]
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]				
+	}
+	//버프
+	action					
+	{					
+		actionType = buff
+				
+		target = condition
+		conditionAlias = [bonus3]	
+			//오로라의 신비함
+		skillIndex = 182001
+	}	
+}	
+Trigger, [d_room_bonus4]						
+{						
+	condition, [bonus4]				
+	{							
+		activeNpcId = 6514				
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 19				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6514
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		target = condition
+		conditionAlias = [bonus4]
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]				
+	}
+	
+	//버프
+	action					
+	{					
+		actionType = buff
+		target = channelplayer
+		//conditionAlias = [bonus4]			
+		//얼음공주의 지혜 +wis
+		skillIndex = 181703			
+	}
+	action					
+	{					
+		actionType = buff
+		target = channelplayer
+		//conditionAlias = [bonus4]			
+		//얼음공주의 지혜 +movespeed
+		skillIndex = 181803			
+	}	
+}	
+Trigger, [d_room_bonus5]						
+{						
+	condition, [bonus5]				
+	{							
+		activeNpcId = 6515				
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 20				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6515
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		target = condition
+		conditionAlias = [bonus5]
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]				
+	}
+	
+	//버프
+	action					
+	{					
+		actionType = buff
+				
+		target = condition
+		conditionAlias = [bonus5]	
+		//개미의 풍만함
+		skillIndex = 182101
+	}	
+}	
+Trigger, [d_room_bonus6]						
+{						
+	condition, [bonus6]				
+	{							
+		activeNpcId = 6516				
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 21				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6516
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1374
+		target = condition
+		conditionAlias = [bonus6]
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [exit_portal_d]				
+	}
+	
+	//버프
+	action					
+	{					
+		actionType = buff				
+		target = channelplayer
+		//conditionAlias = [bonus6]	
+		//키메라의 상처
+		skillIndex = 182201
+	}	
+}
+//스위치[e]---------------------------------------------------------------------------------------
+Trigger, map						
+{						
+	condition
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6505				
+		objectKind = player				
+	}
+	
+	action
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 5				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6505
+		effectDescNum = 9445
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+	action
+	{					
+		actionType = dungeon_warpon
+		dungeon_warpon = 65005	
+	}	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [room_monster_pop]				
+	}
+	//회의실 삭제 워프 삭제
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [meeting_rooom]
+    }
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [room_monster_trap]
+    }
+	action					
+	{					
+		actionType = dungeon_warpoff				
+		dungeon_warpoff = 65012				
+	}
+}
+Trigger, [room_monster_pop]
+{	
+	condition
+    {
+        elapsedSecond > 4
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [meeting_rooom]
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [room_monster_trap]
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [trap_room]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [repop_portal]				
+	}
+	
+
+}
+//회의실에서 리더 죽일 경우 리셋되는 컨셉
+Trigger, [trap_room]
+{
+	condition, [roomreset]
+	{
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster				
+		//참모요정 트랩
+	
+		victimMonsterGroupAlias = [room_monster_trap]		
+	}	
+	action
+    {
+        target = condition
+		conditionAlias = [roomreset]
+		actionType = putNotice		
+        text = "..회의 주도하던 리더가 죽었다. 결론을 짓기 위해 제군들은 새로운 리더를 뽑고 회의를 다시 진행한다..."
+    }
+	//회의실 삭제 워프 삭제
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [meeting_rooom]
+    }	
+	action					
+	{					
+		actionType = dungeon_warpoff				
+		dungeon_warpoff = 65012				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [room_monster_pop]				
+	}
+	
+	
+}	
+//스위치[f]
+Trigger, map						
+{						
+	condition
+	{					
+		//checktype = onetime	
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.				
+		activeNpcId = 6506				
+		objectKind = player				
+	}					
+	action					
+	{					
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 6				
+		target = channelplayer				
+		objectkind = npc				
+		activeNpcId = 6506
+		effectDescNum = 9445				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65006	
+	}
+}
+//-----------비밀의 방 나오는 포탈 설정--------------
+//비밀의^s방^s출구포탈[a]사형 집행장
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 1    // 쉬움
+    }
+
+	condition
+	{
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster				
+		//세비지 죽였을때
+		victimMonsterKind = 962
+		//victimMonsterGroupAlias = [miniboss]		
+	}
+	action
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65008				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+
+}
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 3    // hard mode pl mode
+    }
+	condition
+	{
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster				
+		//세비지 죽였을때
+		victimMonsterKind = 1138
+				
+	}
+	action
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65008				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+
+//비밀의^s방^s출구포탈[b]
+Trigger, map
+{	
+	condition		
+	{			
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster				
+		
+		victimMonsterGroupAlias = [hidden_b]		
+	}
+	action					
+	{			
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65009
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//비밀의^s방^s출구포탈[c]
+Trigger, map		
+{	
+	condition
+    {
+        Dungeon_Difficulty = 1    // easy mode
+    }
+	condition
+	{			
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//크루세이더
+		victimMonsterKind = 961
+			
+	}
+	action	
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65010				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+Trigger, map		
+{	
+	condition
+    {
+        Dungeon_Difficulty = 3    // hard mode pl mode
+    }
+	condition
+	{			
+		//checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//크루세이더
+		victimMonsterKind = 1137
+			
+	}
+	action	
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65010				
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//비밀의^s방^s출구포탈[d]
+Trigger, [exit_portal_d]		
+{		
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65011				
+	}
+}
+//비밀의^s방^s출구포탈[e]
+Trigger, [repop_portal]	
+{	
+	condition		
+	{			
+		checkCount > 6
+		event = kill		
+		victimObjectKind = monster				
+		victimMonsterGroupAlias = [meeting_rooom]		
+	}
+	action				
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65012	
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//비밀의^s방^s출구[f]
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 1    // easy mode
+    }
+	condition		
+	{			
+		//checkCount = 1
+		event = kill		
+		victimObjectKind = monster				
+		//챔피언
+		victimMonsterKind = 965
+		
+				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65013
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 3    //  hard mode pl mode
+    }
+	condition		
+	{			
+		//checkCount = 1
+		event = kill		
+		victimObjectKind = monster				
+		//챔피언
+		victimMonsterKind = 1141
+		
+			
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65013
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+}
+//------배경 효과 생성 -------------------------------------------------------
+//분수대 이펙트
+trigger, map
+{			
+	condition		
+	{		
+		playerCountInChannel > 0
+	}		
+	action
+    {
+        actionType = addEffect
+        target = channelPlayer
+        effectDescNum = 10157
+        effectAddToMap = 1
+		pos_x = 298;
+        pos_y = 0;
+        pos_z = 257;
+    }
+}
+//------서몬 아군----ally set-------------------------------------------------------------
+Trigger, map
+{
+    info
+	{	
+		loop = true
+	}
+	condition, [summon]
+    {
+        objectkind = player
+		range < 700
+        range_x = 440
+        range_z = 134
+		state <> [summon_ally],[On]
+    }
+	
+    action
+    {
+        actionType = ActiveSkill
+        skillIndex = 5165901
+		//서먼 스킬 인덱스----------------------------summon
+		target = condition
+		conditionAlias = [summon]
+	
+    }
+	 action
+    {
+        actionType = ActiveSkill
+        skillIndex = 5165901
+		//서먼 스킬 인덱스----------------------------summon
+		target = condition
+		conditionAlias = [summon]	
+    }
+	
+	action
+    {
+        target = condition
+		conditionAlias = [summon]
+		actionType = putNotice		
+        text = "군사적으로 철저히 감시 받고 있는 지역. 미션에 참패한 동맹군들이 합류를 하는데...."
+    }
+	action
+    {
+        target = condition
+		conditionAlias = [summon]
+		actionType = putNotice		
+        text = "<저항군>: 용사들이여 이 지역은 위험한 곳입니다. 우리와 같이 싸웁시다.!"
+    }
+	action
+	{
+		actionType = setState
+		state = [summon_ally],[On]
+		
+		target = condition
+		conditionAlias = [summon]
+	}
+	
+}
+
+
+
+
+//----다리 흔들림----------------------
+//시작점 다리 카메라 
+Trigger, map
+{
+	info
+	{	
+		loop = true
+	}
+	
+	condition, [cameraShakeOnCondition]
+	{
+		objectkind = player
+		ttbProperty = 6
+		state <> [CarmeraShake],[On]
+	}	
+	action
+	{        
+		actionType = CameraShake
+		target = condition
+		conditionAlias = [camera1]
+		cameraShakeNum = 2
+		cameraShakeAmp = 1
+		cameraShakeTimes = 2
+		
+		target = condition
+		conditionAlias = [cameraShakeOnCondition]
+	}	
+	action
+	{
+		actionType = setState
+		state = [CarmeraShake],[On]
+		
+		target = condition
+		conditionAlias = [cameraShakeOnCondition]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [CameraShakeDelay]
+		
+		target = condition
+		conditionAlias = [cameraShakeOnCondition]
+	}
+}
+
+Trigger, [CameraShakeDelay]
+{
+	condition
+	{
+		elapsedSecond > 3
+	}
+	action
+	{
+		actionType = setState
+		state = [CarmeraShake],[Off]
+	}
+}
+//-----------수정 다리 연출 1-1---------------------------------------------------------
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [ttbSet2]
+	{
+		objectKind = player
+		ttbProperty = 2
+		moveMode = run
+		moving = true
+	}
+	action
+	{
+		actionType = buff
+       	skillIndex = 37901
+		buffRandomAngleRange = 45
+		
+		target = condition
+		conditionAlias = [ttbSet2]
+	} 
+	action
+	{
+		actionType = animation
+		name = E_W_NaggingDance.beff
+		//name = E_W_NaggingDance.beff
+
+		target = condition
+		conditionAlias = [ttbSet2]
+	}
+}
+
+
+//---------player fallin -----------플레이어 떨구는-연출----------------------------------------------------------
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [DropOnPlayerCondition]
+	{
+		objectKind = player
+		ttbProperty = 3
+		state <> [Drop],[On]
+	}
+	action
+	{
+		actionType = setState
+		state = [Drop],[On]
+		
+		target = condition
+		conditionAlias = [DropOnPlayerCondition]
+	}
+	action
+	{
+		actionType = DropObject
+		drop = on
+		// 중력가속도 = gravityAcceleration / 1000
+		gravityAcceleration = -9800
+		elapsedSecond = 3
+		
+		target = condition
+		conditionAlias = [DropOnPlayerCondition]
+	}
+	action
+	{
+		actionType = AddShockedTime
+		elapsedSecond = 3
+		
+		target = condition
+		conditionAlias = [DropOnPlayerCondition]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [DropPlayerCameraFilterMove]
+		
+		target = condition
+		conditionAlias = [DropOnPlayerCondition]
+	}
+}
+
+Trigger, [DropPlayerCameraFilterMove]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	
+	action
+	{
+		actionType = CameraFilterMove
+		cameraFilterIndex = 5
+		cameraFilterNoRepeat = true
+		cameraFilterFadeIn = true
+		cameraFilterFadeTime = 1000	
+		pos_x = 475
+		pos_z = 359
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [DropPlayerDelay]
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1377		
+    }
+}
+
+Trigger, [DropPlayerDelay]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [drop_monstertrap]
+	}
+	action
+	{					
+		actionType = dungeon_warpoff
+		dungeon_warpoff = 65012
+	}
+	action
+	{
+		actionType = DropObject
+		drop = off
+	}
+	action
+	{
+		actionType = setState
+		state = [Drop],[Off]
+	}
+	
+}
+
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [BridgeTrapMonsterCheck]
+	{			
+		checkCount > 2
+		event = kill		
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [drop_monstertrap]
+	}
+	action
+	{					
+		actionType = dungeon_warpon
+		dungeon_warpon = 65012
+		
+		target = channelplayer
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1378		
+    }
+	//action
+	//{
+	//	actionType = putNotice
+	//	text = "BridgeTrapMonsterCheck"
+	//	
+	//	target = condition
+	//	conditionAlias = [BridgeTrapMonsterCheck]
+	//}
+}
+//ride fallin--monster fallin---------------------------------- 플레이어 이외의 것들
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [DropNonPlayerCondition]
+	{
+		objectKind <> player
+		ttbProperty = 3
+		state <> [Drop],[On]
+	}
+	action
+	{
+		actionType = setState
+		state = [Drop],[On]
+		
+		target = condition
+		conditionAlias = [DropNonPlayerCondition]
+	}
+	action
+	{
+		actionType = DropObject
+		drop = on
+		// 중력가속도 = gravityAcceleration / 1000
+		gravityAcceleration = -9800
+		elapsedSecond = 3
+		
+		target = condition
+		conditionAlias = [DropNonPlayerCondition]
+	}
+	action
+	{
+		actionType = AddShockedTime
+		elapsedSecond = 3
+		
+		target = condition
+		conditionAlias = [DropNonPlayerCondition]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [DropNonPlayerMove]
+		
+		target = condition
+		conditionAlias = [DropNonPlayerCondition]
+	}
+	//action
+	//{
+	//	actionType = putNotice
+	//	text = "DropNonPlayer On Excuted"
+	//	
+	//	target = channelplayer
+	//}
+}
+Trigger, [DropNonPlayerMove]
+{
+	condition
+	{
+		elapsedSecond > 2
+	}
+	//떨어져서 이동하는곳
+	action
+	{
+		actionType = MoveObject
+		pos_x = 278
+		pos_z = 258
+	}
+	action
+	{
+		actionType = DropObject
+		drop = off
+	}
+	action
+	{
+		actionType = setState
+		state = [Drop],[Off]
+	}
+	//action
+	//{
+	//	actionType = putNotice
+	//	text = "DropNonPlayer Off Excuted"
+	//	
+	//	target = channelplayer
+	//}
+}
+
+//맘모스 암컷 트랩Alias
+Trigger, map
+{	
+	condition		
+	{			
+				
+		event = kill		
+		victimObjectKind = monster		
+				
+		victimMonsterGroupAlias = [female_ele_northeast]		
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [left_north_mammoth]
+	}
+}
+Trigger, map
+{	
+	condition		
+	{			
+		event = kill		
+		victimObjectKind = monster		
+		victimMonsterGroupAlias = [female_ele_northwest]		
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [right_north_mammoth]
+	}
+}
+Trigger, map
+{	
+	condition		
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+				
+		victimMonsterGroupAlias = [female_ele_southeast]		
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [left_south_mammoth]
+	}
+}
+Trigger, map
+{	
+	condition		
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+				
+		victimMonsterGroupAlias = [female_ele_southwest]		
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [right_south_mammoth]
+	}
+}
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 1    // easy mode
+    }
+	condition		
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+		victimMonsterKind = 967		
+			
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [center_mammoth]
+	}
+}
+Trigger, map
+{	
+	condition
+    {
+        Dungeon_Difficulty = 3    // hard mode, pl mode
+    }
+	condition		
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+		victimMonsterKind = 1143		
+			
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [center_mammoth]
+	}
+}
+//오브젝트 누르면 발생하는 트랩----------------
+//보스 전투 설정Alias
+
+
+// -----!!!!!-----보스 출연 설정  --------!!!!!!!---------------------
+// -----!!!!!-----보스 출연 설정  --------!!!!!!!---------------------
+// -----!!!!!-----보스 출연 설정  --------!!!!!!!---------------------
+// -----!!!!!-----보스 출연 설정  --------!!!!!!!---------------------
+
+// 준보스 갯수별 포인트 정립 패턴------------------------------------
+Trigger, map		
+{		
+	info
+	{
+		loop = true
+	}	
+	condition, [soundkill]		
+	{			
+		event = kill		
+		victimObjectKind = monster				
+		victimMonsterGroupAlias = [miniboss]		
+	}	
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 100
+    }
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "+100[KillPoint]"		
+    }
+	action
+    {
+        actionType = playSound        
+		sound = 1476
+		target = condition				
+		conditionAlias = [soundkill]		
+    }
+}
+
+	
+
+
+
+
+//보스소환 14마리 잡으면 무조건 보스 출연---------------------------------
+Trigger, map		
+{		
+	condition, [all_clear]
+    {
+        RangeFlag = [killpointsave]
+        RangeMin > 1400
+        RangeMax < 1600
+    }
+	action
+    {
+        actionType = TimerState
+        timerName = [timer]
+        timerState = Pause
+        target = channelPlayer
+    }
+	//action		
+	//{		
+	//	actionType = putNpcChat	
+	//	text = 2227	
+	//	name = "mon866_basic.tif"	
+	//	elapsedSecond = 3	
+	//	target = channelPlayer	
+	//}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [named_allkill]				
+	}
+		
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<티란수스의 크리스탈 킹>: 초대하지 않은 손님들이 왔다! 잡아라!"
+    }
+	action
+    {
+        actionType = playSound        
+		sound = 1470
+	}
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [all_clear]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 5				
+		cameraShakeTimes = 5				
+	}	
+	//--------보스 출연시 남아 있는 준보스 삭제-----
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [miniboss]
+    }
+	//kill yetis
+	action					
+	{					
+		actionType = createTrigger				
+		name = [yetikill]				
+	}	
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [room_monster_trap]
+    }
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65008				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65009				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65010				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65011				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65012				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65013				
+	}
+}
+Trigger, [named_allkill]
+{
+	condition
+    {
+        range < 2000
+        range_x = 90
+        range_z = 107
+    }
+	action
+    {
+        actionType = addEffect
+        target = channelPlayer
+        effectDescNum = 10159
+        effectAddToMap = 1
+        pos_x = 56;
+        //pos_y = 10;
+        pos_z = 106;
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_a_02]				
+	}	
+}
+//포인트에따른 보스 소환 main trigger 설정--------------------------------------
+Trigger, map
+{	
+	condition
+    {
+        event = timeOver
+        timerName = [timer]
+    }	
+	action
+    {
+        actionType = TimerState
+        timerName = [timer]
+        timerState = Stop
+        target = channelPlayer
+    }
+	//보스 대사창 이미지 뿌려주기
+	//action		
+	//{		
+	//	actionType = putNpcChat	
+	//	text = 2227	
+	//	name = "mon866_basic.tif"	
+	//	elapsedSecond = 3	
+	//	target = channelPlayer	
+	//}	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_a]				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_b]				
+	}	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_c]				
+	}
+	//timeover 시 준보스 삭제
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [miniboss]
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [yetikill]				
+	}
+	//timeover 되면 동상 앞으로 이동
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 299								
+		pos_z = 48								
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "< 시간이 초과되어 크리스탈킹의 신전으로 텔레포트 되었습니다. >"
+    }	
+	action
+    {
+        actionType = killMonster
+        target = groupAlias        
+        groupAlias = [room_monster_trap]
+    }
+	//if boss dies, opens all portal in 6 hidden room
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65008				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65009				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65010				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65011				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65012				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65013				
+	}
+}
+//spawning boss [a] type/////////////////////////////////
+//spawning boss [a] type/////////////////////////////////
+//spawning boss [a] type/////////////////////////////////
+//spawning boss [a] type/////////////////////////////////
+Trigger, [bosspop_a]
+{
+	condition
+    {
+        range < 1000
+        range_x = 90
+        range_z = 107
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_a_01]				
+	}	
+}
+Trigger, [bosspop_a_01]
+{			
+	condition, [pop_a]
+    {
+        RangeFlag = [killpointsave]
+        RangeMin > 1100
+        RangeMax < 1350
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_a_02]				
+	}	
+	action
+    {
+        actionType = addEffect
+        target = channelPlayer
+        effectDescNum = 10159
+        effectAddToMap = 1
+        pos_x = 56;
+        //pos_y = 10;
+        pos_z = 106;
+    }	
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<티란수스의 크리스탈 킹>: 초대하지 않은 손님들이 왔다! 잡아라!"
+    }
+	action
+    {
+        actionType = playSound        
+		sound = 1470
+	}
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [pop_a]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 5				
+	}
+Trigger, [bosspop_a_02]
+{	
+	condition
+    {
+        elapsedSecond > 0
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [the_boss_a]
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [hp_a]				
+	}	
+}
+// 마력의 준보스 소환
+Trigger, [hp_a]
+{		
+	condition, [hpa]
+	{	
+		objectkind = monster
+		//MonsterKind = 959
+		groupAlias = [the_boss_a]
+		life < 95%
+	}
+	action
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [reanimated_named]
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<티란수스의 크리스탈 킹>: 부활하라 마력의 군사들이여!!!!!"
+    } 
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "수정의 힘이 강해지기 시작한다. 제군들은 마력을 흡수하고 부활하는데..."
+    } 
+	action
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [hpa]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 10				
+		cameraShakeTimes = 8				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [reward_chest_a]				
+	}
+}
+//spawning boss [b] type//////////////////////////////////////////
+//spawning boss [b] type//////////////////////////////////////////
+//spawning boss [b] type//////////////////////////////////////////
+//spawning boss [b] type//////////////////////////////////////////
+Trigger, [bosspop_b]
+{	
+	condition
+    {
+        range < 1000
+        range_x = 90
+        range_z = 107
+    }
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_b_01]				
+	}
+}
+Trigger, [bosspop_b_01]
+{		
+	condition, [pop_b]
+    {
+        RangeFlag = [killpointsave]
+        RangeMin > 600
+        RangeMax < 1050
+    }	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_b_02]				
+	}	
+	action
+    {
+        actionType = addEffect
+        target = channelPlayer
+        effectDescNum = 10159
+        effectAddToMap = 1
+        pos_x = 56;
+        //pos_y = 10;
+        pos_z = 106;
+    }	
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [pop_b]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 5				
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<마력의 크리스탈 킹>: 초대하지 않은 손님들이 왔다! 잡아라!"
+    }
+	action
+    {
+        actionType = playSound        
+		sound = 1470
+	}
+}
+Trigger, [bosspop_b_02]
+{	
+	condition
+    {
+        elapsedSecond > 0
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [the_boss_b]
+	}
+	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [hp_b]				
+	}	
+}
+
+// 마력의 준보스 소환
+Trigger, [hp_b]
+{		
+	condition, [hpb]
+	{	
+		objectkind = monster
+		//MonsterKind = 958
+		groupAlias = [the_boss_b]
+		life < 95%
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [reanimated_named]
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<마력의 크리스탈 킹>: 부활하라 마력의 군사들이여!!!!!"
+    }
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "수정의 힘이 강해지기 시작한다. 제군들은 마력을 흡수하고 부활하는데..."
+    } 
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [hpb]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 10				
+		cameraShakeTimes = 8				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [reward_chest_b]				
+	}
+}
+//spawning boss [c] type////////////////////////////////////////////////
+//spawning boss [c] type////////////////////////////////////////////////
+//spawning boss [c] type////////////////////////////////////////////////
+//spawning boss [c] type////////////////////////////////////////////////
+
+Trigger, [bosspop_c]
+{
+	condition
+    {
+        range < 1000
+        range_x = 90
+        range_z = 107
+    }
+	action
+	{					
+		actionType = createTrigger				
+		name = [bosspop_c_01]			
+	}	
+}
+Trigger, [bosspop_c_01]
+{		
+	condition, [pop_c]
+    {
+        RangeFlag = [killpointsave]
+        RangeMin > 0
+        RangeMax < 500
+    }	 
+	action					
+	{					
+		actionType = createTrigger				
+		name = [bosspop_c_02]				
+	}	
+	action
+    {
+        actionType = addEffect
+        target = channelPlayer
+        effectDescNum = 10159
+        effectAddToMap = 1
+        pos_x = 56;
+        //pos_y = 10;
+        pos_z = 106;
+    }
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<잊혀진 고대 크리스탈 킹>: 초대하지 않은 손님들이 왔다! 잡아라!"
+    }
+	action
+    {
+        actionType = playSound        
+		sound = 1470
+	}
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [pop_c]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 5				
+	}			
+}
+Trigger, [bosspop_c_02]
+{
+	condition
+    {
+        elapsedSecond > 0
+    }
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [the_boss_c]
+	}	
+	
+	action					
+	{					
+		actionType = createTrigger				
+		name = [hp_c]				
+	}   
+}
+//---------보스 피에 따른 전투소환- 마력의 준보스를 다시 소환------
+Trigger, [hp_c]
+{		
+	condition, [hpc]
+	{	
+		objectkind = monster
+		//MonsterKind = 957
+		groupAlias = [the_boss_c]
+		life < 95%
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [reanimated_named]
+	}	
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "<잊혀진 고대 크리스탈 킹>: 부활하라 마력의 군사들이여!!!!!"
+    }
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "수정의 힘이 강해지기 시작한다. 제군들은 마력을 흡수하고 부활하는데..."
+    } 	
+	action					
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [hpc]					
+		cameraShakeNum = 2				
+		cameraShakeAmp = 10				
+		cameraShakeTimes = 8				
+	}
+	action					
+	{					
+		actionType = createTrigger				
+		name = [reward_chest_c]				
+	}
+}
+////보스 죽기전 마지막 준보스 소환
+Trigger, map
+{		
+	condition
+	{	
+		objectkind = monster
+		//MonsterKind = 959
+		groupAlias = [the_boss_a]
+		life < 20%
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [miniboss_endspawn]
+	}
+}
+Trigger, map
+{		
+	condition
+	{	
+		objectkind = monster
+		//MonsterKind = 958
+		groupAlias = [the_boss_b]
+		life < 20%
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [miniboss_endspawn]
+	}
+}
+Trigger, map
+{		
+	condition
+	{	
+		objectkind = monster
+		//MonsterKind = 957
+		groupAlias = [the_boss_c]
+		life < 20%
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [miniboss_endspawn]
+	}
+}
+
+//-----보스 죽은 후 npc 보상 상자  생성 ---kill 마력의 준보스--------------------------------------------
+//-----보스 죽은 후 npc 보상 상자  생성 ---kill 마력의 준보스--------------------------------------------
+//-----보스 죽은 후 npc 보상 상자  생성 ---kill 마력의 준보스--------------------------------------------
+Trigger, [reward_chest_a]
+{
+	condition
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+				
+		victimMonsterGroupAlias = [the_boss_a]		
+	}
+	//--------보스 죽을때 남아 있는 마력의 준보스 삭제-----
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [reanimated_named]
+    }
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [miniboss_endspawn]
+    }	
+	action
+	{					
+		actionType = createTrigger				
+		name = [chest_pop_a]				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [win_move]				
+	}
+	
+}
+Trigger, [reward_chest_b]
+{   
+	condition
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+		
+		victimMonsterGroupAlias = [the_boss_b]		
+	}
+//--------보스 죽을때 남아 있는 마력의 준보스 삭제-----
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [reanimated_named]
+    }
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [miniboss_endspawn]
+    }	
+	action
+	{					
+		actionType = createTrigger				
+		name = [chest_pop_b]				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [win_move]				
+	}
+	
+}
+Trigger, [reward_chest_c]
+{   
+	condition		
+	{			
+		//checkCount = 1		
+		event = kill		
+		victimObjectKind = monster		
+		
+		victimMonsterGroupAlias = [the_boss_c]		
+	}    
+	//--------보스 죽을때 남아 있는 마력의 준보스 삭제-----
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [reanimated_named]
+    }
+	action
+    {
+        actionType = killMonster        
+        target = groupAlias        
+        groupAlias = [miniboss_endspawn]
+    }	
+	action
+	{					
+		actionType = createTrigger				
+		name = [chest_pop_c]				
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [win_move]				
+	}
+	
+}
+///보스에 따른 보상
+Trigger, [chest_pop_a]
+{   
+	condition, [reward_a]
+    {
+        elapsedSecond > 5
+    }
+	action
+    {
+        actionType = Dungeon_SwitchNpcOn
+        activeNpcId = 6507
+		
+		target = condition				
+		conditionAlias = [reward_a]		
+		effectDescNum = 10162
+    }
+	
+	
+}
+Trigger, [chest_pop_b]
+{   
+	condition, [reward_b]
+    {
+        elapsedSecond > 5
+    }
+	action
+    {
+        actionType = Dungeon_SwitchNpcOn
+        activeNpcId = 6508
+		effectDescNum = 10162
+		target = condition				
+		conditionAlias = [reward_b]	
+		effectDescNum = 10162		
+    }
+	
+	
+}
+Trigger, [chest_pop_c]
+{   
+	condition, [reward_c]
+    {
+        elapsedSecond > 5
+    }
+	action
+    {
+        actionType = Dungeon_SwitchNpcOn
+        activeNpcId = 6509
+		
+		target = condition				
+		conditionAlias = [reward_c]
+		effectDescNum = 10162		
+    }
+	
+	
+}
+////보스 사망 하면 보물상자로 이동///
+Trigger, [win_move]
+{ 
+	condition
+    {
+        elapsedSecond > 6
+    }
+	action									
+	{									
+		actionType = CameraFilterMove								
+		target = channelPlayer								
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 89								
+		pos_z = 107								
+	}	
+}	
+//보물상자 클릭 하는 설정 6507 -------------------------------------------------
+//보물상자 상승 아이템 설정  
+//
+Trigger, map
+{						
+	condition, [click1]
+	{							
+		activeNpcId = 6507				
+		objectKind = player				
+	}
+	action
+	{
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 15			
+		target = channelplayer				
+		objectkind = npc
+		activeNpcId = 6507
+		effectDescNum = 10161
+	}
+	action
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [click1]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 4				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65007
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "...보물 상자가 열리며 엄청난 마력을 분출하기 시작한다..."
+    }
+	action
+	{
+		actiontype = createTrigger
+		name = [evolving_item_A]
+		target = condition
+		conditionAlias = [click1]
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1376
+		target = condition				
+		conditionAlias = [click1]
+    }
+	action
+    {
+        actionType = playSound
+        bgm = true
+		sound = 1367
+	}
+}
+//보물상자b 클릭 하는 설정 6508 -------------------------------------------------
+//보물상자b 상승 아이템 설정  
+//
+Trigger, map
+{						
+	condition, [click2]
+	{							
+		activeNpcId = 6508				
+		objectKind = player				
+	}
+	action
+	{
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 25			
+		target = channelplayer				
+		objectkind = npc
+		activeNpcId = 6508
+		effectDescNum = 10161
+	}
+	action
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [click2]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 4				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65007
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "...보물 상자가 열리며 엄청난 마력을 분출하기 시작한다..."
+    }	
+	action
+	{
+		actiontype = createTrigger
+		name = [evolving_item_B]
+		target = condition
+		conditionAlias = [click2]
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1376
+		target = condition				
+		conditionAlias = [click2]
+    }
+	action
+    {
+        actionType = playSound
+        bgm = true
+		sound = 1367
+	}
+}
+//보물상자c 클릭 하는 설정 6509 -------------------------------------------------
+Trigger, map
+{						
+	condition, [click3]
+	{							
+		activeNpcId = 6509				
+		objectKind = player				
+	}
+	action
+	{
+		actionType = Dungeon_switchon				
+		Dungeon_switchon = 35			
+		target = channelplayer				
+		objectkind = npc
+		activeNpcId = 6509
+		effectDescNum = 10161
+	}
+	action
+	{					
+		actionType = CameraShake				
+		target = condition				
+		conditionAlias = [click3]				
+		cameraShakeNum = 2				
+		cameraShakeAmp = 3				
+		cameraShakeTimes = 4				
+	}
+	action					
+	{					
+		actionType = dungeon_warpon				
+		dungeon_warpon = 65007
+	}
+	action
+    {
+        actionType = putNotice
+		target = channelPlayer
+        text = "...보물 상자가 열리며 엄청난 마력을 분출하기 시작한다..."
+    }
+	action
+	{
+		actiontype = createTrigger
+		name = [evolving_item_C]
+		target = condition
+		conditionAlias = [click3]
+	}
+	action
+    {
+        actionType = playSound
+        sound = 1376
+		target = condition				
+		conditionAlias = [click3]
+    }
+	action
+    {
+        actionType = playSound
+        bgm = true
+		sound = 1367
+	}
+}
+	
+	
+
+//-----제국 강화 아이템 설정-------------------------------------------END--------END--------------
+//-----제국 강화 아이템 설정-------------------------------------------END--------END--------------
+//-----제국 강화 아이템 설정-------------------------------------------END--------END--------------
+//-----제국 강화 아이템 설정-------------------------------------------END--------END--------------
+//-----제국 강화 아이템 설정-------------------------------------------END--------END--------------
+
+/*
+strength
+dexterity
+vitality
+intelligence
+wisdom
+mana
+recovery_mana
+life
+recovery_life
+physic_defense
+physic_attack
+magic_defense
+magic_attack
+move_speed
+evade
+accuracy
+critical_rate
+critical_damage
+*/
+
+//-----제국 강화 아이템 설정--보상c  는 잊혀진-1슬롯--------------------------------END------------END---------------
+//-----제국 강화 아이템 설정--보상b 는 잊혀진, 마력의-2슬롯------------------------END------------END---------------
+//-----제국 강화 아이템 설정--보상a 는 잊혀진, 마력의 3슬롯-------------------------END------------END---------------	
+
+
+Trigger, [evolving_item_C]
+{		
+	//잊혀진 수정 반지
+	action
+	{
+		//최대슬롯
+		itemQuantity = 1
+		//최대강화횟수
+		event = 50
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		//아이템설정부문
+		itemIndex = 13005732
+		value = 15
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005732
+		value = 25
+		event = 50
+		itemOption = recovery_mana
+	}
+//잊혀진^s수정^s귀걸이------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		event = 50
+		value = 15
+		itemOption = strength
+		//itemOption = physicdefence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		value = 850
+		event = 50
+		itemOption = life
+	}	
+	//잊혀진^s수정^s목걸이--------------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 30
+		event = 65
+		itemOption = dexterity
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 350
+		event = 65
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s벨트-----------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = physic_defense
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = magic_defense
+	}	
+//잊혀진^s수정^s검---------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 35
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 10
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 825
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s단검-----------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 34
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 11
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}	
+	//잊혀진^s수정^s쌍검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75		
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 375
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s완드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 39
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 6
+		event = 75
+		itemOption = wisdom
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 600
+		event = 75
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s활
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 25
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 12
+		event = 75
+		itemOption = accuracy
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+//잊혀진^s수정^s철퇴
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 5
+		event = 75		
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 40
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 75
+		event = 75
+		itemOption = recovery_life
+	}	
+//잊혀진^s수정^s소드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 26
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 19
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 750
+		event = 75
+		itemOption = mana
+	}		
+	//잊혀진^s수정^s머스켓
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 31
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 14
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+	//잊혀진^s수정^s방패
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = magic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 8
+		event = 75
+		itemOption = accuracy
+	}
+	//잊혀진^s수정^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = intelligence
+	}		
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+}
+///보상 B///////////////////B 보상박스 설정////////////////////////////////////////
+Trigger, [evolving_item_B]
+{	
+	//잊혀진 수정 반지
+	action
+	{
+		//최대슬롯
+		itemQuantity = 2
+		//최대강화횟수
+		event = 50
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		//아이템설정부문
+		itemIndex = 13005732
+		value = 15
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005732
+		value = 25
+		event = 50
+		itemOption = recovery_mana
+	}	
+//잊혀진^s수정^s귀걸이------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		event = 50
+		value = 15
+		itemOption = strength
+		//itemOption = physicdefence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		
+		value = 850
+		event = 50
+		itemOption = life
+	}	
+	//잊혀진^s수정^s목걸이--------------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 30
+		event = 65
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 350
+		event = 65
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s벨트-----------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = physic_defense
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = magic_defense
+	}	
+//잊혀진^s수정^s검---------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 35
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 10
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 825
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s단검-----------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 34
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 11
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}	
+	//잊혀진^s수정^s쌍검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75		
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 375
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s완드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 39
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 6
+		event = 75
+		itemOption = wisdom
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 600
+		event = 75
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s활
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 25
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 12
+		event = 75
+		itemOption = accuracy
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+//잊혀진^s수정^s철퇴
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 5
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 40
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 75
+		event = 75
+		itemOption = recovery_life
+	}	
+//잊혀진^s수정^s소드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 26
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 19
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 750
+		event = 75
+		itemOption = mana
+	}		
+	//잊혀진^s수정^s머스켓
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 31
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 14
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+	//잊혀진^s수정^s방패
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = magic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 8
+		event = 75
+		itemOption = accuracy
+	}
+	//잊혀진^s수정^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = intelligence
+	}		
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	//마력의^s수정^s반지
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005736
+		value = 20
+		event = 55
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005736
+		value = 55
+		event = 55
+		itemOption = recovery_mana
+	}	
+	//마력의^s수정^s귀걸이
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005737
+		value = 20
+		event = 55
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005737
+		value = 1100
+		event = 55
+		itemOption = life
+	}	
+	//마력의^s수정^s목걸이
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005738
+		value = 40
+		event = 70
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005738
+		value = 500
+		event = 70
+		itemOption = mana
+	}	
+	//마력의^s수정^s벨트
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005739
+		value = 53
+		event = 70
+		itemOption = physic_defense
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005739
+		value = 53
+		event = 70
+		itemOption = magic_defense
+	}
+	//마력의^s수정^s검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 40
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 12
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 1100
+		event = 85
+		itemOption = life
+	}	
+	//마력의^s수정^s단검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 39
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 13
+		event = 85
+		itemOption = vitality
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 500
+		event = 85
+		itemOption = physic_attack
+	}	
+	//마력의^s수정^s쌍검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 40
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 40
+		event = 85
+		itemOption = intelligence
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 12
+		event = 85
+		itemOption = evade
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 500
+		event = 85
+		itemOption = life
+	}
+	//마력의^s수정^s완드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 44
+		event = 85
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 8
+		event = 85
+		itemOption = wisdom
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 600
+		event = 85
+		itemOption = mana
+	}	
+	//마력의^s수정^s활
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 23
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 29
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 15
+		event = 85
+		itemOption = accuracy
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 55
+		event = 85
+		itemOption = recovery_mana
+	}	
+	//마력의^s수정^s철퇴
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 7
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 45
+		event = 85
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 110
+		event = 85
+		itemOption = recovery_life
+	}
+//마력의^s수정^s소드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 30
+		event = 85
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 22
+		event = 85
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 12
+		event = 85
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 850
+		event = 85
+		itemOption = mana
+	}
+	//마력의^s수정^s머스켓
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 36
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 16
+		event = 85
+		itemOption = vitality
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 55
+		event = 85
+		itemOption = recovery_mana
+	}
+	//마력의^s수정^s방패
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 500
+		event = 85
+		itemOption = physic_attack
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 500
+		event = 85
+		itemOption = magic_attack
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 12
+		event = 85
+		itemOption = accuracy
+	}	
+	//마력의^s수정^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 35
+		event = 85
+		itemOption = strength
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 35
+		event = 85
+		itemOption = intelligence
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 12
+		event = 85
+		itemOption = evade
+	}
+}
+///// 보상 A///////////////////////////////////
+Trigger, [evolving_item_A]
+{
+//잊혀진 수정 반지
+	action
+	{
+		//최대슬롯
+		itemQuantity = 3
+		//최대강화횟수
+		event = 50
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		//아이템설정부문
+		itemIndex = 13005732
+		value = 15
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005732
+		value = 25
+		event = 50
+		itemOption = recovery_mana
+	}	
+//잊혀진^s수정^s귀걸이------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		event = 50
+		value = 15
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005733
+		value = 850
+		event = 50
+		itemOption = life
+	}	
+	//잊혀진^s수정^s목걸이--------------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 30
+		event = 65
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005734
+		value = 350
+		event = 65
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s벨트-----------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = physic_defense
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005735
+		value = 33
+		event = 65
+		itemOption = magic_defense
+	}	
+//잊혀진^s수정^s검---------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 35
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 10
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007767
+		value = 825
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s단검-----------------------------------------------------------------
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 34
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 11
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007768
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}	
+	//잊혀진^s수정^s쌍검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75		
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 35
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007769
+		value = 375
+		event = 75
+		itemOption = life
+	}	
+	//잊혀진^s수정^s완드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 39
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 6
+		event = 75
+		itemOption = wisdom
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007770
+		value = 600
+		event = 75
+		itemOption = mana
+	}	
+	//잊혀진^s수정^s활
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 25
+		event = 75
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 12
+		event = 75
+		itemOption = accuracy
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007771
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+//잊혀진^s수정^s철퇴
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 5
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 40
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007772
+		value = 75
+		event = 75
+		itemOption = recovery_life
+	}	
+//잊혀진^s수정^s소드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 26
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 19
+		event = 75
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007794
+		value = 750
+		event = 75
+		itemOption = mana
+	}		
+	//잊혀진^s수정^s머스켓
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 31
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 14
+		event = 75
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007773
+		value = 38
+		event = 75
+		itemOption = recovery_mana
+	}	
+	//잊혀진^s수정^s방패
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = physic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 375
+		event = 75
+		itemOption = magic_attack
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009643
+		value = 8
+		event = 75
+		itemOption = accuracy
+	}
+	//잊혀진^s수정^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 20
+		event = 75
+		itemOption = intelligence
+	}		
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005741
+		value = 8
+		event = 75
+		itemOption = evade
+	}	
+	//마력의^s수정^s반지
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005736
+		value = 20
+		event = 55
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005736
+		value = 55
+		event = 55
+		itemOption = recovery_mana
+	}	
+	//마력의^s수정^s귀걸이
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005737
+		value = 20
+		event = 55
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005737
+		value = 1100
+		event = 55
+		itemOption = life
+	}	
+	//마력의^s수정^s목걸이
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005738
+		value = 40
+		event = 70
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005738
+		value = 500
+		event = 70
+		itemOption = mana
+	}	
+	//마력의^s수정^s벨트
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005739
+		value = 53
+		event = 70
+		itemOption = physic_defense
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005739
+		value = 53
+		event = 70
+		itemOption = magic_defense
+	}
+	//마력의^s수정^s검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 40
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 12
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007774
+		value = 1100
+		event = 85
+		itemOption = life
+	}	
+	//마력의^s수정^s단검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 39
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 13
+		event = 85
+		itemOption = vitality
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007775
+		value = 500
+		event = 85
+		itemOption = physic_attack
+	}	
+	//마력의^s수정^s쌍검
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 40
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 40
+		event = 85
+		itemOption = intelligence
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 12
+		event = 85
+		itemOption = evade
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007776
+		value = 500
+		event = 85
+		itemOption = life
+	}
+	//마력의^s수정^s완드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 44
+		event = 85
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 8
+		event = 85
+		itemOption = wisdom
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007777
+		value = 600
+		event = 85
+		itemOption = mana
+	}	
+	//마력의^s수정^s활
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 23
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 29
+		event = 85
+		itemOption = dexterity
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 15
+		event = 85
+		itemOption = accuracy
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007778
+		value = 55
+		event = 85
+		itemOption = recovery_mana
+	}	
+	//마력의^s수정^s철퇴
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 7
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 45
+		event = 85
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007779
+		value = 110
+		event = 85
+		itemOption = recovery_life
+	}
+//마력의^s수정^s소드
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 30
+		event = 85
+		itemOption = vitality
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 22
+		event = 85
+		itemOption = intelligence
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 12
+		event = 85
+		itemOption = evade
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007795
+		value = 850
+		event = 85
+		itemOption = mana
+	}
+	//마력의^s수정^s머스켓
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 36
+		event = 85
+		itemOption = strength
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 16
+		event = 85
+		itemOption = vitality
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 11007780
+		value = 55
+		event = 85
+		itemOption = recovery_mana
+	}
+	//마력의^s수정^s방패
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 500
+		event = 85
+		itemOption = physic_attack
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 500
+		event = 85
+		itemOption = magic_attack
+	}	
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 12009644
+		value = 12
+		event = 85
+		itemOption = accuracy
+	}	
+	//마력의^s수정^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 35
+		event = 85
+		itemOption = strength
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 35
+		event = 85
+		itemOption = intelligence
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005742
+		value = 12
+		event = 85
+		itemOption = evade
+	}
+	//크리스탈^s킹의^s고대^s날개
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005740
+		value = 45
+		event = 70
+		itemOption = strength
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005740
+		value = 45
+		event = 70
+		itemOption = intelligence
+	}
+	action
+	{
+		actionType = cristalEmpireBonus
+		target = channelPlayer
+		itemIndex = 13005740
+		value = 7
+		event = 70
+		itemOption = evade
+	}
+}

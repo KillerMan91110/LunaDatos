@@ -1,0 +1,6 @@
+# Git no debe tocar los finales de línea: el juego solo separa líneas en CRLF (\r\n).
+* -text
+*.txt diff
+*.py diff
+*.json diff
+*.md diff

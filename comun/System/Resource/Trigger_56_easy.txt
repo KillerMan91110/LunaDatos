@@ -1,0 +1,4969 @@
+//Portal몬스터 소환start-------------------------------------------------------------------------------------------------------------------------------------------------											
+Trigger, map											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 74									
+		range_z = 394									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [MercyRoomGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [MercyRoomGroup4]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [MercyRoomGroup5]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [MercyRoomGroup6]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomStandCenter1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomSideCenter1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomPoisonArea1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomCurePoisonArea1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomSummonsLoop1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Mercy-LobbyWaySummonsPortal1]									
+	}										
+}											
+Trigger, [Mercy-LobbyWaySummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 74									
+		range_z = 332									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Mercy-LobbyWayGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Mercy-LobbyWayGroup2]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Mercy-LobbyWayGroup3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [LobbySummonsPortal1]									
+	}										
+}											
+Trigger, [LobbySummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 74									
+		range_z = 197									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup10]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup11]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup12]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [PatienceRoomSummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [AdversityroomSummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SilenceroomSummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch5]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch6]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch7]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch8]									
+	}										
+}											
+Trigger, [SilenceroomSummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 300									
+		range_x = 462									
+		range_z = 171									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch17]									
+	}										
+}											
+Trigger, [PatienceRoomSummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 162									
+		range_z = 45									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [PatienceRoomGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [PatienceRoomGroup2]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Summons15times]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch9]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch10]									
+	}										
+}											
+Trigger, [AdversityroomSummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 149									
+		range_z = 167									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup6]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup5]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup7]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [AdversityGroup8]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-HardshipWaySummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [AdversityGroup1Clear]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-PainWaySummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-SilenceWaySummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [PainroomSummonsPortal1]									
+	}										
+}											
+Trigger, [Adversity-HardshipWaySummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 226									
+		range_z = 101									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Adversity-HardshipGroup1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Adversity-HardshipGroup2]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-PainWaySummonsPortal1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-HardshipWayDirection1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [HardshiproomSummonsPortal1]									
+	}										
+}											
+Trigger, [HardshiproomSummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 291									
+		range_z = 42									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch11]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch12]									
+	}										
+}											
+Trigger, [Adversity-PainWaySummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 302									
+		range_z = 232									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Adversity-PainGroup1]									
+	}										
+}											
+Trigger, [Adversity-SilenceWaySummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 379									
+		range_z = 166									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [Adversity-SilenceGroup1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Adversity-SilenceGroup1Clear]									
+	}										
+}											
+Trigger, [PainroomSummonsPortal1]											
+{											
+	condition										
+	{										
+		range < 700									
+		range_x = 178									
+		range_z = 287									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch13]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch14]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch21]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch22]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch23]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch24]									
+	}										
+}											
+//Portal몬스터 소환 END==========================================================================================											
+											
+											
+//필터지역 설정START-------------------------------------------------------------------------------------------------------------------------------------------------											
+Trigger, map											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		range < 100									
+		range_x = 149									
+		range_z = 167									
+		state <> [Cloud],[On]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [Cloud],[On]									
+	}										
+	action										
+	{										
+		actionType = CameraFilterAttach									
+		cameraFilterIndex = 1									
+	}										
+}											
+Trigger, map											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		range < 100									
+		range_x = 104									
+		range_z = 166									
+		state = [Cloud],[On]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [Cloud],[Off]									
+	}										
+	action										
+	{										
+		actionType = CameraFilterDetach									
+		cameraFilterIndex = 1									
+	}										
+}											
+Trigger, map											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		range < 100									
+		range_x = 390									
+		range_z = 299									
+		state = [Cloud],[On]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [Cloud],[Off]									
+	}										
+	action										
+	{										
+		actionType = CameraFilterDetach									
+		cameraFilterIndex = 1									
+	}										
+}											
+//필터지역 설정 END======================================================================================											
+											
+//입장 메시지-------------------------------------------------------------------------------------------------------------------------------------------------											
+Trigger, map											
+{											
+	// 특정 지역										
+	condition										
+	{										
+		range < 700									
+		range_x = 230									
+		range_z = 496									
+	}										
+	// 메시지가 출력된다										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2338									
+	}										
+}											
+//입장메시지START=============================================================================================											
+											
+//시작WaySTART///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//시작Way에서 Switch 1번 올리고,PortalOpenstart========================================================											
+Trigger, map											
+{											
+	condition, [NPCClick]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5000									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 1									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5000									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch1on]									
+	}										
+}											
+Trigger, [Switch1on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [EntranceTrap1]									
+	}										
+}											
+Trigger, [EntranceTrap1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [EntranceGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1001									
+	}										
+}											
+//시작Way에서 Switch 1번 올리고,PortalOpenend========================================================											
+											
+//시작WayEND///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//MercyRoomSTART///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//캐릭터 지나가면 몬스터 나오게 하는 Directionstart========================================================											
+											
+Trigger, [MercyRoomStandCenter1]											
+{											
+	//중앙에 캐릭터가 오면 참이된다										
+	condition, [CloseToMercyCenter]										
+	{										
+		checktype = onetime									
+		objectkind = player									
+		range < 800									
+		range_x = 54									
+		range_z = 378									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[MercyRoom1]								
+	}										
+											
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [CloseToMercyCenter]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+}											
+Trigger, [MercyRoomSideCenter1]											
+{											
+	condition, [CloseToMercySide]										
+	{										
+		checktype = onetime									
+		objectkind = player									
+		range < 800									
+		range_x = 93									
+		range_z = 378									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[MercyRoom2]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [CloseToMercySide]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+}											
+Trigger, [MercyRoom1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [MercyRoomGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[MercyGroup2PortalOpen]								
+	}										
+}											
+Trigger, [MercyRoom2]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [MercyRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[MercyGroup3PortalOpen]								
+	}										
+											
+}											
+//캐릭터 지나가면 몬스터 나오게 하는 Directionend=============================================											
+											
+//소환된 몬스터 다 죽이면 Portal이 생기게하는 DirectionSTART====================================											
+											
+Trigger, [MercyGroup2PortalOpen]											
+{											
+	condition, [PortalOpen1]										
+	{										
+		checkCount = 10									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [MercyRoomGroup2]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Portal1]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [PortalOpen1]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2339									
+		target = channelplayer									
+	}										
+}											
+Trigger, [MercyGroup3PortalOpen]											
+{											
+	condition, [PortalOpen2]										
+	{										
+		checkCount = 15									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [MercyRoomGroup3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Portal2]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [PortalOpen2]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2339									
+		target = channelplayer									
+	}										
+}											
+Trigger, [Portal1]											
+{											
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1002									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1003									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1004									
+	}										
+}											
+Trigger, [Portal2]											
+{											
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1005									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1006									
+	}										
+}											
+//소환된 몬스터 다 죽이면 Portal이 생기게하는 DirectionEND====================================											
+// 독지대 수정작업 1											
+Trigger, map											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 2									
+	}										
+	condition, [copoison1]										
+	{										
+		objectKind = player									
+		state <> [poison], [on]									
+											
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [poison], [on]									
+		target = condition									
+		conditionalias = [copoison1]									
+	}										
+	action										
+	{										
+		actionType = buff									
+		target = condition									
+		conditionalias = [copoison1]									
+		skillIndex = 85201									
+	}										
+}											
+											
+// 독지대 해제 및 포탈 수정작업 											
+Trigger, map											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 3									
+	}										
+	condition, [poisonremove1]										
+	{										
+		objectKind = player									
+		state <> [Sportal], [on]									
+											
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [Sportal], [on]									
+		target = condition									
+		conditionalias = [poisonremove1]									
+	}										
+	action										
+	{										
+		actionType = removeBuff									
+		target = condition									
+		conditionalias = [poisonremove1]									
+		skillIndex = 85201									
+	}										
+}											
+											
+											
+											
+											
+											
+											
+											
+//Switch2 누르면 방전체에 독이 퍼지고, 인내의방 Entrance가 열리는 DirectionSTART=========================================											
+Trigger, [MercyRoomPoisonArea1]											
+{											
+	condition, [NPCClick2]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5001									
+		objectKind = player									
+	}										
+	/*action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 2									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5001									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 3									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5002									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [Sportal], [off]									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick2]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakTimes = 3									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomPoisonArea1]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch2on]									
+	}									
+}											
+Trigger,  [Switch2on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 2									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1007									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1008									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1009									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1010									
+	}										
+}	*/										
+//Switch2 누르면 방전체에 독이 퍼지고, 인내의방 Entrance가 열리는 DirectionEND=========================================											
+											
+//Switch3 누르면 독필드 Clear되고,Switch2꺼지는 DirectionSTART=========================================											
+Trigger, [MercyRoomCurePoisonArea1]											
+{											
+	condition, [NPCClick3]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5002									
+		objectKind = player									
+	}										
+	/*action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 3									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5002									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 2									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5001									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick3]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakTimes = 3									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [poison], [off]									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyRoomCurePoisonArea1]									
+	}										
+											
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch3on]									
+	}										
+}											
+Trigger, [Switch3on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 3									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1007									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1008									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1009									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1010									
+	}										
+}	*/										
+//Switch3 누르면 독필드 Clear되고,Switch2꺼지는 DirectionEND=========================================											
+											
+//Switch4 누르면 몬스터 주기적으로 2번 소환하는 Direction START(15초단위 3회,기존것은 주석처리로 막음)=========================================											
+Trigger, [MercyRoomSummonsLoop1]											
+{											
+	condition, [NPCClick4]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5003									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 4									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5003									
+		effectDescNum = 9446									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick4]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakTimes = 3									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch4]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch4OpenAndMonster]									
+	}										
+}											
+Trigger, [Switch4OpenAndMonster]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 4									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyTrap1]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2340									
+		target = channelplayer									
+	}										
+}											
+Trigger, [MercyTrap1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [MercyRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MercyTrap2]									
+	}										
+}											
+Trigger, [MercyTrap2]											
+{											
+	condition										
+	{										
+		elapsedSecond > 15									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [MercyRoomGroup7]									
+		//alias = [Entrance3]									
+	}										
+//	action										
+//	{										
+//		actionType = createTrigger									
+//		name = [MercyTrap3]									
+//	}										
+}											
+//Trigger, [MercyTrap3]											
+//{											
+//	condition										
+//	{										
+//		elapsedSecond > 20									
+//	}										
+//	action										
+//	{										
+//		actionType = Dungeon_summonMonsterGroup									
+//		//monsterkind = 3									
+//		groupAlias = [MercyRoomGroup7]									
+//		//alias = [Entrance3]									
+//	}										
+//	action										
+//	{										
+//		actionType = createTrigger									
+//		name = [MercyTrap4]									
+//	}										
+}											
+//Trigger, [MercyTrap4]											
+//{											
+//	condition										
+//	{										
+//		elapsedSecond > 15									
+//	}										
+//	action										
+//	{										
+//		actionType = Dungeon_summonMonsterGroup									
+//		//monsterkind = 3									
+//		groupAlias = [MercyRoomGroup3]									
+//		//alias = [Entrance3]									
+//	}										
+//	action										
+//	{										
+//		actionType = createTrigger									
+//		name = [MercyTrap5]									
+//	}										
+//}											
+//Trigger, [MercyTrap5]											
+//{											
+//	condition										
+//	{										
+//		elapsedSecond > 15									
+//	}										
+//	action										
+//	{										
+//		actionType = Dungeon_summonMonsterGroup									
+//		//monsterkind = 3									
+//		groupAlias = [MercyRoomGroup3]									
+//		//alias = [Entrance3]									
+//	}										
+//}											
+//Switch4 누르면 몬스터 주기적으로 5번 소환하는 Direction END=========================================											
+											
+//MercyRoomEND///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//LobbySTART///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//Lobby에서 Switch5 열면 몬스터 등장START=========================================											
+Trigger, [Switch5]											
+{											
+	condition, [NPCClick5]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5004									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 5									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5004									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick5]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch5on]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [LobbyGroup2Clear]									
+	}										
+}											
+Trigger, [Switch5on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 5									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [LobbyTrap1]									
+	}										
+}											
+Trigger, [LobbyTrap1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [LobbyGroup2]									
+		//alias = [LobbyGroup2]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup4]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup5]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup6]									
+	}										
+}											
+//Lobby에서 Switch5 열면 몬스터 등장END=========================================											
+											
+//Lobby에서 Switch7 열면 몬스터 등장START=========================================											
+Trigger, [Switch7]											
+{											
+	condition, [NPCClick7]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5006									
+		objectKind = player									
+	}										
+	/*action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 7									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5006									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick6]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch7on]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [LobbyGroup3Clear]									
+	}*/										
+}											
+Trigger, [Switch7on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 7									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [LobbyTrap2]									
+	}										
+}											
+Trigger, [LobbyTrap2]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [LobbyGroup3]									
+		//alias = [LobbyGroup3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup7]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup8]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [LobbyGroup9]									
+	}										
+}											
+//Lobby에서 Switch7 열면 몬스터 등장END=========================================											
+											
+//Lobby에서 Switch8 열면 Silence의 방으로 가는 Portal 등장과 몬스터 생성START=========================================											
+Trigger, [Switch8]											
+{											
+	condition, [NPCClick8]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5007									
+		objectKind = player									
+	}										
+	/*action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 8									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5007									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick6]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch8on]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SilenceSummons1]									
+	}	*/									
+}											
+Trigger, [Switch8on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 8									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1029									
+	}										
+}											
+Trigger, [SilenceSummons1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SilenceGroup1]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		groupAlias = [SilenceGroup2]									
+	}										
+}											
+											
+//Lobby에서 Switch8 열면 Silence의 방으로 가는 Portal 등장과 몬스터 생성END=========================================											
+											
+//6번Switch 올리면 Adversity의 방 Portal 열림START=========================================											
+Trigger, [Switch6]											
+{											
+	condition, [NPCClick6]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5005									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 6									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5005									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick6]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch6on]									
+	}										
+}											
+Trigger, [Switch6on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 6									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1011									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1012									
+	}										
+}											
+//6번Switch 올리면 Adversity의 방 Portal 열림END=========================================											
+											
+//Lobby방 소환 몬스터(LobbyGroup2) 다 잡으면 Switch 18번 Switch 올리고 포인트 추가START===========											
+Trigger, [LobbyGroup2Clear]											
+{											
+	condition, [Switch18Open]										
+	{										
+		checkCount = 4									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [LobbyGroup6]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5017									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Switch18Open]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2341									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [KnightSilenceSealCreation]									
+	}										
+}											
+Trigger, [KnightSilenceSealCreation]											
+{											
+	condition, [NPCClick18]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5017									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 18									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5017									
+		effectDescNum = 9447									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick18]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2342									
+		target = channelplayer									
+	}										
+}											
+//Lobby방 소환 몬스터(LobbyGroup2) 다 잡으면 Switch 18번 Switch 올리고 포인트 추가END===========											
+											
+//Lobby방 소환 몬스터(LobbyGroup3) 다 잡으면 Switch 19번 Switch 올리고 포인트 추가START===========											
+Trigger, [LobbyGroup3Clear]											
+{											
+	condition, [Switch19Open]										
+	{										
+		checkCount = 8									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [LobbyGroup8]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5018									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Switch19Open]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2341									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [KnightPatienceSealCreation]									
+	}										
+}											
+Trigger, [KnightPatienceSealCreation]											
+{											
+	condition, [NPCClick19]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5018									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 19									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5018									
+		effectDescNum = 9447									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick19]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2343									
+		target = channelplayer									
+	}										
+}											
+//Lobby방 소환 몬스터(LobbyGroup3) 다 잡으면 Switch 19번 Switch 올리고 포인트 추가END===========											
+											
+//LobbyEND-///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//Silence의방START///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//17번Switch(Silence) 올리면 ScoreSTART=========================================											
+Trigger, [Switch17]											
+{											
+	condition, [NPCClick17]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5016									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 17									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5016									
+		effectDescNum = 9446									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick17]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SilenceSummons2]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2344									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [SilenceGroup1Clear]									
+	}										
+}											
+Trigger, [SilenceSummons2]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SilenceGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SilenceGroup4]									
+		//alias = [Entrance3]									
+	}										
+}											
+//17번Switch(Silence) 올리면 ScoreEND=========================================											
+											
+//Silence의 방이동후 몬스터 다 잡으면 Lobby로 다시 오는 Portal 열림(이때 Lobby에 있던 Portal은 Clear함)START=========================================											
+Trigger, [SilenceGroup1Clear]											
+{											
+	condition, [LobbyPortalOpen1]										
+	{										
+		checkCount = 10									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [SilenceGroup3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [LobbyPortal1]									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [LobbyPortalOpen1]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2339									
+		target = channelplayer									
+	}										
+}											
+Trigger, [LobbyPortal1]											
+{											
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1029									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1030									
+	}										
+}											
+//Silence의 방이동후 몬스터 다 잡으면 Lobby로 다시 오는 Portal 열림(이때 Lobby에 있던 Portal은 Clear함)END=========================================											
+											
+											
+//SilenceEND///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//Lobby:인내WaySTART///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+/*											
+//Lobby-PatienceWay 지나가면 몬스터 소환되는 DirectionSTART=========================================											
+Trigger, [Lobby-PatienceWayDirection]											
+{											
+//	//중앙에 캐릭터가 오면 참이된다										
+//	condition, [Lobby-PatienceWay1Close]										
+//	{										
+//		checktype = onetime									
+//		objectkind = player									
+//		range < 500									
+//		range_x = 74									
+//		range_z = 92									
+//	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Lobby-PatienceWayGroup1]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Lobby-PatienceWayDirection2]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Lobby-PatienceWay1Close]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+											
+}											
+Trigger, [Lobby-PatienceWayDirection2]											
+{											
+//	//중앙에 캐릭터가 오면 참이된다										
+//	condition, [Lobby-PatienceWay2Close]										
+//	{										
+//		checktype = onetime									
+//		objectkind = player									
+//		range < 500									
+//		range_x = 113									
+//		range_z = 90									
+//	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Lobby-PatienceWayGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Lobby-PatienceWayDirection3]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Lobby-PatienceWay2Close]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+											
+}											
+Trigger, [Lobby-PatienceWayDirection3]											
+{											
+//	//중앙에 캐릭터가 오면 참이된다										
+//	condition, [Lobby-PatienceWay3Close]										
+//	{										
+//		checktype = onetime									
+//		objectkind = player									
+//		range < 500									
+//		range_x = 161									
+//		range_z = 89									
+//	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Lobby-PatienceWayGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Lobby-PatienceWay3Close]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+}											
+//자인Way 지나가면 몬스터 소환되는 DirectionSTART=========================================											
+*/											
+//인내의방 Switch9번 올리고 Lobby인내Way에 오면 다시 몬스터 등장하게 DirectionSTART=========================================											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 9									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch9Group3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch9Group2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch9Group1]									
+		//alias = [Entrance3]									
+	}										
+}											
+//인내의방 Switch9번 올리고 Lobby인내Way에 오면 다시 몬스터 등장하게 DirectionEND=========================================											
+											
+//인내의방 Switch10번 올리고 Lobby인내Way에 오면 다시 몬스터 등장하게 DirectionSTART=========================================											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 10									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch10Group3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch10Group2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Switch10Group1]									
+		//alias = [Entrance3]									
+	}										
+}											
+//인내의방 Switch10번 올리고 Lobby인내Way에 오면 다시 몬스터 등장하게 DirectionEND=========================================											
+											
+											
+//Lobby:인내WayEND///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////											
+											
+//PatienceRoomSTART-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+											
+//인내의방 몬스터죽이면 15회 소환되는 몬스터 START=========================================											
+											
+Trigger, [Summons15times]											
+{											
+	condition, [15times]										
+	{										
+		checkCount = 4									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [PatienceRoomGroup2]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Patience15times]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [15times]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+}											
+Trigger, [Patience15times]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [2times]									
+	}										
+}											
+Trigger, [2times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [3times]									
+	}										
+}											
+Trigger, [3times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [4times]									
+	}										
+}											
+Trigger, [4times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [5times]									
+	}										
+}											
+Trigger, [5times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [6times]									
+	}										
+}											
+Trigger, [6times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+//	action										
+//	{										
+//		actionType = createTrigger									
+//		name = [7times]									
+//	}										
+}											
+/*											
+Trigger, [7times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [8times]									
+	}										
+}											
+Trigger, [8times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [9times]									
+	}										
+}											
+Trigger, [9times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [10times]									
+	}										
+}											
+Trigger, [10times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [11times]									
+	}										
+}											
+Trigger, [11times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [12times]									
+	}										
+}											
+Trigger, [12times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [13times]									
+	}										
+}											
+Trigger, [13times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [14times]									
+	}										
+}											
+Trigger, [14times]											
+{											
+	condition										
+	{										
+		elapsedSecond > 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PatienceRoomGroup4]									
+		//alias = [Entrance3]									
+	}										
+}											
+*/											
+//인내의방 몬스터죽이면 15회 소환되는 몬스터 END=========================================											
+											
+//인내의방 Switch 9번 올리면 Fire(삭제)걸리고, Hardship의방 Portal 열리며, Switch10번내려감 DirectionSTART=========================================											
+Trigger, [Switch9]											
+{											
+	condition, [NPCClick9]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5008									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 9									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5008									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 10									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5009									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakTimes = 3									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch9]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch9on]									
+	}										
+}											
+Trigger, [Switch9on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 9									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1013									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1014									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1015									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1016									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1017									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1018									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1019									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1020									
+	}										
+}											
+											
+//인내의방 Switch 9번 올리면 이속저하(삭제)걸리고, Hardship의방 Portal 열리며,Switch10번 내려감 DirectionEND=========================================											
+											
+//인내의방 Switch 10번 올리면 Fire(삭제)걸리고, Pain의방 Portal 열리며,9번Switch 내려감 DirectionSTART=========================================											
+Trigger, [Switch10]											
+{											
+	condition, [NPCClick10]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5009									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 10									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5009									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 9									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5008									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick10]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakTimes = 3									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch10]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch10on]									
+	}										
+}											
+Trigger, [Switch10on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 10									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1013									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1014									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1015									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1016									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1017									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1018									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1019									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1020									
+	}										
+}											
+											
+//인내의방 Switch 10번 올리면 Fire걸리고, Pain의방 Portal 열리며,9번Switch 내려감 DirectionEND=========================================											
+											
+//PatienceRoomEND-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Adversity의방START-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+											
+//Adversity의방 몬스터 다 잡으면 두번째 몬스터군 소환START=========================================											
+Trigger, [AdversityGroup1Clear]											
+{											
+	condition, [AdversityGroupSummons]										
+	{										
+		checkCount = 5									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [AdversityGroup8]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[AdversityGroup2Summons]								
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [AdversityGroupSummons]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+}											
+Trigger, [AdversityGroup2Summons]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [AdversityGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Adversity-SilencePortal1]									
+	}										
+}											
+//Adversity의방 몬스터 다 잡으면 두번째 몬스터군 소환END=========================================											
+											
+//Adversity의방 AdversityGroup2까지 다잡으면 Adversity-SilencePortalOpenSTART=========================================											
+Trigger, [Adversity-SilencePortal1]											
+{											
+	condition, [Adversity-SilencePortalOpen1]										
+	{										
+		checkCount = 30									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [AdversityGroup2]									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1021									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1022									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Adversity-SilencePortalOpen1]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2339									
+		target = channelplayer									
+	}										
+}											
+//Adversity의방 AdversityGroup2까지 다잡으면 Adversity-SilencePortalOpenEND=========================================											
+											
+//Adversity의방END-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Adversity:HardshipWaySTART-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Adversity-Hardship의 Way 지나가면 몬스터 출연STRAT=========================================											
+Trigger, [Adversity-HardshipWayDirection1]											
+{											
+	//중앙에 캐릭터가 오면 참이된다										
+	condition, [Adversity-HardshipClose1]										
+	{										
+		checktype = onetime									
+		objectkind = player									
+		range < 500									
+		range_x = 227									
+		range_z = 42									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Adversity-HardshipWay1]								
+	}										
+											
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Adversity-HardshipClose1]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+											
+}											
+Trigger, [Adversity-HardshipWay1]											
+{											
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Adversity-HardshipGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Adversity-HardshipWay2]								
+	}										
+}											
+Trigger, [Adversity-HardshipWay2]											
+{											
+	condition										
+	{										
+		elapsedSecond > 15									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Adversity-HardshipGroup2]									
+		//alias = [Entrance3]									
+	}										
+//	action										
+//	{										
+//		actiontype = createtrigger									
+//		name =	[Adversity-HardshipWay3]								
+//	}										
+}											
+/*											
+Trigger, [Adversity-HardshipWay3]											
+{											
+	condition										
+	{										
+		elapsedSecond > 15									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Adversity-HardshipGroup2]									
+		//alias = [Entrance3]									
+	}										
+}											
+*/											
+//Adversity-Hardship의 Way 지나가면 몬스터 출연END=========================================											
+											
+//Adversity:HardshipWayEND-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Hardship의방START-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+											
+//11번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch11]											
+{											
+	condition, [NPCClick11]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5010									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 11									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5010									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick11]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch11on]									
+	}										
+}											
+Trigger,  [Switch11on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 11									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num11Off1]									
+	}										
+}											
+Trigger, [Num11Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 3									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 11									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5010									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Switch11]								
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Switch11on]								
+	}										
+}											
+//11번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//12번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch12]											
+{											
+	condition, [NPCClick12]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5011									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 12									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5011									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick12]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch12on]									
+	}										
+}											
+Trigger, [Switch12on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 12									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Num12Off1]								
+	}										
+}											
+Trigger, [Num12Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 3									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 12									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5011									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Switch12]								
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Switch12on]								
+	}										
+}											
+//12번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//11번,12번 Switch가 동시에 켜지면 Portal 없어지고 몬스터 생성되며, 다죽이면 Portal다시 생기는DirectionSTART====================											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 11									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 12									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1013									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1014									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1015									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1016									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name =	[Switch1112On]								
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 20									
+	}										
+}											
+Trigger, [Switch1112On]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 11									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5010									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 12									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5011									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [HardshipGroup2Appear]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Adversity-HardshipGroup1]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [Adversity-HardshipGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [HardshipGroup1]									
+		//alias = [Entrance3]									
+	}										
+}											
+Trigger, [HardshipGroup2Appear]											
+{											
+	condition										
+	{										
+		checkCount = 33									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [HardshipGroup1]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [HardshipGroup3Appear]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [HardshipGroup2]									
+		//alias = [Entrance3]									
+	}										
+}											
+Trigger, [HardshipGroup3Appear]											
+{											
+	condition										
+	{										
+		checkCount = 20									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [HardshipGroup2]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [PortalReAppear3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [HardshipGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [HardshipGroup4]									
+		//alias = [Entrance3]									
+	}										
+}											
+Trigger, [PortalReAppear3]											
+{											
+	condition										
+	{										
+		checkCount = 9									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [HardshipGroup4]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5019									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2341									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 20									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [HardshipRoomClear]									
+	}										
+}											
+Trigger, [HardshipRoomClear]											
+{											
+	condition, [NPCClick20]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5019									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 20									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5019									
+		effectDescNum = 9447									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick20]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1013									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1014									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1015									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1016									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2345									
+		target = channelplayer									
+	}										
+}											
+//11번,12번 Switch가 동시에 켜지면 Portal 없어지고 몬스터 생성되며, 다죽이면 Portal다시 생기는DirectionEND====================											
+//Hardship의방END-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Pain의방START-------------------------------------------------------------------------------------------------------------------------------------------------											
+//Pain의방=====================================================											
+											
+											
+//13번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch13]											
+{											
+	condition, [NPCClick13]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5012									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 13									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5012									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick13]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch13on]									
+	}										
+}											
+Trigger, [Switch13on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 13									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num13Off1]									
+	}										
+}											
+Trigger, [Num13Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 13									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5012									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch13]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch13on]									
+	}										
+}											
+//13번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//14번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch14]											
+{											
+	condition, [NPCClick14]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5013									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 14									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5013									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick14]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch14on]									
+	}										
+}											
+Trigger, [Switch14on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 14									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num14Off1]									
+	}										
+}											
+Trigger, [Num14Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 14									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5013									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch14]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch14on]									
+	}										
+}											
+//14번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//21번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch21]											
+{											
+	condition, [NPCClick21]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5020									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 21									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5020									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick21]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch21on]									
+	}										
+}											
+Trigger, [Switch21on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 21									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num21Off1]									
+	}										
+}											
+Trigger, [Num21Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 21									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5020									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch21]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch21on]									
+	}										
+}											
+//21번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//22번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch22]											
+{											
+	condition, [NPCClick22]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5021									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 22									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5021									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick22]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch22on]									
+	}										
+}											
+Trigger, [Switch22on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 22									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num22Off1]									
+	}										
+}											
+Trigger, [Num22Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 22									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5021									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch22]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch22on]									
+	}										
+}											
+//22번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//23번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch23]											
+{											
+	condition, [NPCClick23]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5022									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 23									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5022									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick23]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch23on]									
+	}										
+}											
+Trigger, [Switch23on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 23									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num23Off1]									
+	}										
+}											
+Trigger, [Num23Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 23									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5022									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch23]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch23on]									
+	}										
+}											
+//23번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//24번 Switch 켜면 2초뒤에 꺼지는 DirectionSTART====================================											
+Trigger, [Switch24]											
+{											
+	condition, [NPCClick24]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5023									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 24									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5023									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick24]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch24on]									
+	}										
+}											
+Trigger, [Switch24on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 24									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Num24Off1]									
+	}										
+}											
+Trigger, [Num24Off1]											
+{											
+	condition										
+	{										
+		elapsedSecond > 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 24									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5023									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch24]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch24on]									
+	}										
+}											
+//24번 Switch 켜면 2초뒤에 꺼지는 DirectionEND====================================											
+//13,14,21,22,23,24번 Switch가 동시에 켜지면 Portal 없어지고 몬스터 생성되며, 다죽이면 Portal다시 생기는DirectionSTART====================											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 13									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 14									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 21									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 22									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 23									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 24									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1017									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1018									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1019									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1020									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 26									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [PainSwitchOnAll]									
+	}										
+}											
+Trigger, [PainSwitchOnAll]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 26									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 13									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5012									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 14									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5013									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 21									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5020									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 22									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5021									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 23									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5022									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 24									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5023									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [PainGroup2Appear]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PainGroup1]									
+		//alias = [Entrance3]									
+	}										
+}											
+Trigger, [PainGroup2Appear]											
+{											
+	condition										
+	{										
+		checkCount = 40									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [PainGroup1]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [PainPortalReAppear1]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [PainGroup2]									
+		//alias = [Entrance3]									
+	}										
+}											
+Trigger, [PainPortalReAppear1]											
+{											
+	condition										
+	{										
+		checkCount = 26									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [PainGroup2]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [PainPortalReAppear2]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5024									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2341									
+		target = channelplayer									
+	}										
+}											
+Trigger, [PainPortalReAppear2]											
+{											
+	condition, [NPCClick25]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5024									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 25									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5024									
+		effectDescNum = 9447									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick25]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1017									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1018									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1019									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1020									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2346									
+		target = channelplayer									
+	}										
+}											
+//13,14,21,22,23,24번 Switch가 동시에 켜지면 Portal 없어지고 몬스터 생성되며, 다죽이면 Portal다시 생기는DirectionEND====================											
+											
+											
+//Pain의방END-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Adversity-SilenceWaySTART-------------------------------------------------------------------------------------------------------------------------------------------------											
+Trigger, [Adversity-SilenceGroup1Clear]											
+{											
+	condition, [Adversity-SilencePortalOpen2]										
+	{										
+		checkCount = 25									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [Adversity-SilenceGroup1]									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [Adversity-SilencePortalOpen2]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 2									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1023									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1024									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2339									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch15]									
+	}										
+}											
+//Adversity-SilenceWayEND------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+//Score환산START-------------------------------------------------------------------------------------------------------------------------------------------------											
+// Switch 15번 누르면 Score 체크하고, 보스 소환후, Portal 열림											
+Trigger, [Switch15]											
+{											
+	condition, [NPCClick15]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5014									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 15									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5014									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick15]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch15on]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch4Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch17Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch18Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch19Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch20Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [Switch25Score]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [BossDirection1]									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1027									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1028									
+	}										
+}											
+//SafetyArea 생성 및 보스셋START											
+Trigger, [Switch15on]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 15									
+	}										
+	condition										
+	{										
+		range < 700									
+		range_x = 390									
+		range_z = 299									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SetBossMonster									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [CreationSafetyArea1]									
+	}										
+}											
+Trigger, [CreationSafetyArea1]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 15									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1001									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpoff									
+		dungeon_warpoff = 1028									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1031									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 40									
+	}										
+}											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 40									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [EntranceSafetyArea1]									
+	}										
+	action										
+	{										
+		actiontype = createtrigger									
+		name = [EntranceSafetyAreaClear1]									
+	}										
+}											
+Trigger, [EntranceSafetyArea1]											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 40									
+	}										
+	condition, [safezonecreat1]										
+	{										
+		range < 1500									
+		range_x = 230									
+		range_z = 492									
+		state <> [safezone],[On]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [safezone],[On]									
+		target = condition									
+		conditionalias = [safezonecreat1]									
+	}										
+	action										
+	{										
+		actionType = buff									
+		target = condition									
+		conditionalias = [safezonecreat1]									
+		skillIndex = 86801									
+	}										
+}											
+Trigger, [EntranceSafetyAreaClear1]											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 40									
+	}										
+	condition, [safezoneclear1]										
+	{										
+		range > 1500									
+		range_x = 230									
+		range_z = 492									
+		state = [safezone],[On]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [safezone],[Off]									
+		target = condition									
+		conditionalias = [safezoneclear1]									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = condition									
+		conditionalias = [safezoneclear1]									
+		skillIndex = 86801									
+	}										
+}											
+											
+											
+Trigger, [Switch4Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 4									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 100									
+	}										
+}											
+Trigger, [Switch17Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 17									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 100									
+	}										
+}											
+Trigger, [Switch18Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 18									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 500									
+	}										
+}											
+Trigger, [Switch19Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 19									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 500									
+	}										
+}											
+Trigger, [Switch20Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 20									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 500									
+	}										
+}											
+Trigger, [Switch25Score]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 25									
+	}										
+	action										
+	{										
+		actionType = Dungeon_AddPoint									
+		Dungeon_AddPoint = 500									
+	}										
+}											
+//Score환산END-------------------------------------------------------------------------------------------------------------------------------------------------											
+											
+											
+											
+											
+											
+//BossDirectionSTART=========================================											
+											
+//체력90%이하가 되면 몬스터 소환START											
+											
+Trigger, [BossDirection1]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 90%									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup1]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2351									
+		target = channelplayer									
+	}										
+//	action										
+//	{										
+//		actionType = createTrigger									
+//		name = [SummonsLoop1]									
+//	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection2]									
+	}										
+}											
+/*											
+Trigger, [SummonsLoop1]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 32									
+	}										
+	condition										
+	{										
+		elapsedSecond > 420									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup5]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SummonsLoop2]									
+	}										
+}											
+Trigger, [SummonsLoop2]											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 32									
+	}										
+	condition										
+	{										
+		elapsedSecond > 420									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup6]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SummonsLoop1]									
+	}										
+}											
+*/											
+//체력90%이하가 되면 몬스터 소환 END											
+//체력80%이하가 되면 몬스터 소환START											
+Trigger, [BossDirection2]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 80%									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup1]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2352									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 32									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [PoisonKnifeFieldClear]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 32									
+	}										
+}											
+//체력80%이하가 되면 몬스터 소환 END											
+//체력70%이하이면 PoisonKnife지대 활성화(Switch31활성화) START											
+Trigger, [BossDirection3]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 70%									
+	}	 									
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch27]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch28]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch29]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch30]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection4]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5026									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5027									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5028									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5029									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 31									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2353									
+		target = channelplayer									
+	}										
+}											
+// 독칼지대 수정작업 1											
+Trigger, player											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 31									
+	}										
+	action										
+	{										
+		actionType = buff									
+		skillIndex = 86101									
+	}										
+}											
+//체력70%이하이면 PoisonKnife지대 활성화(Switch31활성화) END											
+//27,28,29,30번Switch가 모두 올라가면 31번꺼지고 PoisonArea 없어짐START											
+Trigger, [PoisonKnifeFieldClear] 											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 27									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 28									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 29									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 30									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 31									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [PoisonKnifeBuffClear]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2354									
+		target = channelplayer									
+	}										
+}											
+Trigger, [PoisonKnifeBuffClear]											
+{											
+	condition, [PoisonKnife2]										
+	{										
+		objectkind = player									
+		range > 1000									
+		range_x = 0									
+		range_z = 0									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		//conditionAlias = [PoisonKnife2]									
+		// Buff_List.bin의 Index									
+		skillIndex = 86101									
+	}										
+}											
+//27,28,29,30번Switch가 모두 올라가면 31번꺼지고 PoisonArea 없어짐 END											
+//27,28,29,30번 Switch NPC를 Click하면 각각의 Switch가 켜지는 DirectionSTART											
+Trigger, [Switch27]											
+{											
+	condition, [NPCClick27]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5026									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 27									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5026									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick27]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+Trigger, [Switch28]											
+{											
+	condition, [NPCClick28]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5027									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 28									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5027									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick28]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+Trigger, [Switch29]											
+{											
+	condition, [NPCClick29]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5028									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 29									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5028									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick29]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+Trigger, [Switch30]											
+{											
+	condition, [NPCClick30]										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5029									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 30									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5029									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = condition									
+		conditionAlias = [NPCClick30]									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+//27,28,29,30번 Switch NPC를 Click하면 각각의 Switch가 켜지는 Direction END											
+//보스체력이 60%가 되면 무적상태가 되며, 몬스터 소환하는 DirectionSTART											
+Trigger, [BossDirection4]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 60%									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection5]									
+	}										
+											
+	action										
+	{										
+		actionType = buff									
+		target = groupAlias									
+		groupAlias = [BossGroup]									
+		// Buff_List.bin의 Index		 							
+		skillIndex = 86201									
+	}
+	action										
+	{										
+		actionType = buff									
+		target = groupAlias									
+		groupAlias = [BossGroup]									
+		// Buff_List.bin의 Index		 							
+		skillIndex = 183501									
+	}	
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup2]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2355									
+		target = channelplayer									
+	}										
+}											
+//보스체력이 60%가 되면 무적상태가 되며, 몬스터 소환하는 Direction END											
+											
+//SummonsBossGroup2를 다잡으면 보호막이 사라지는 DirectionSTRAT											
+Trigger, [BossDirection5]											
+{											
+	condition										
+	{										
+		checkCount = 20									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [SummonsBossGroup2]									
+	}										
+	action										
+	{										
+		actionType = removeBuff									
+		target = GroupAlias									
+		GroupAlias = [BossGroup]									
+		skillIndex = 86201									
+	}
+	action										
+	{										
+		actionType = removeBuff									
+		target = GroupAlias									
+		GroupAlias = [BossGroup]									
+		skillIndex = 183501									
+	}	
+	action										
+	{										
+		actionType = putNotice									
+		text = 2356									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection6]									
+	}										
+}											
+//SummonsBossGroup2를 다잡으면 보호막이 사라지는 Direction END											
+//체력 50%가 되면 보호의돌생성되고, 이외지역에 있으면 (DeathArea)3000데미지START											
+Trigger, [BossDirection6]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 50%									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [DeathFieldCreation]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection7]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5032									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5033									
+	}										
+	action										
+	{										
+		actionType = Dungeon_SwitchNpcOn									
+		activeNpcId = 5034									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2357									
+		target = channelplayer									
+	}										
+}											
+											
+											
+Trigger,  [DeathFieldCreation]											
+{											
+	info										
+	{										
+	loop = true										
+	}										
+	condition, [DeathField1]										
+	{										
+											
+		range > 1000									
+		range_x = 393									
+		range_z = 378									
+		state <> [DeathField],[on]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [DeathField],[on]									
+		target = condition									
+		conditionalias = [DeathField1]									
+	}										
+	action										
+	{										
+		actionType = buff									
+		target = condition									
+		conditionalias = [DeathField1]									
+		skillIndex = 86301									
+	}										
+}											
+//체력 50%가 되면 보호의돌생성되고, 이외지역에 있으면 (DeathArea)3000데미지END											
+//33.34.35가 켜지면 기존 DeathArea(36), SafetyDeathArea(37)이 생성되면 이펙트 붙음START											
+Trigger, map											
+{											
+	condition										
+	{										
+		Dungeon_switchOn = 33									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 34									
+	}										
+	condition										
+	{										
+		Dungeon_switchOn = 35									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SafetyDeathArea2]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [SafetyDeathArea3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2358									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 38									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5032									
+		effectDescNum = 9449									
+	}										
+}											
+//33.34.35가 켜지면 기존 DeathArea(36), SafetyDeathArea(37)이 생성되면 이펙트 붙음 END											
+//37번이 켜지면 CreationSafetyArea START											
+Trigger, [SafetyDeathArea2] 											
+{											
+	info										
+	{										
+		loop = true									
+	}										
+	condition, [safetyDeath1]										
+	{										
+											
+		range < 1000									
+		range_x = 393									
+		range_z = 378									
+		state = [DeathField],[on]									
+	}										
+	action										
+	{										
+		actionType = setState									
+		state = [DeathField],[off]									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = condition									
+		conditionalias = [safetyDeath1]									
+		skillIndex = 86301									
+	}										
+}											
+											
+											
+											
+											
+//33.34.35번 Switch NPC를 Click하면 각각의 Switch가 켜지는 DirectionSTART											
+Trigger, [BossDirection7]											
+{											
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch33]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch34]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [Switch35]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection8]									
+	}										
+}											
+Trigger, [Switch33]											
+{											
+	condition										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5032									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 33									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5032									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+Trigger, [Switch34]											
+{											
+	condition										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5033									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 34									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5033									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+Trigger, [Switch35]											
+{											
+	condition										
+	{										
+		// activeNpcId는 staticNpc.bin의 uniqueID값을 사용.									
+		activeNpcId = 5034									
+		objectKind = player									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchon									
+		Dungeon_switchon = 35									
+		target = channelplayer									
+		objectkind = npc									
+		activeNpcId = 5034									
+		effectDescNum = 9445									
+	}										
+	action										
+	{										
+		actionType = CameraShake									
+		target = channelplayer									
+		cameraShakeNum = 2									
+		cameraShakeAmp = 2									
+		cameraShakeTimes = 1									
+	}										
+}											
+//33.34.35번 Switch NPC를 Click하면 각각의 Switch가 켜지는 Direction END											
+											
+//보스체력이 40%가 되면 무적상태가 되며, 몬스터 소환하는 DirectionSTART											
+Trigger, [BossDirection8]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 40%									
+	}										
+	action										
+	{										
+		actionType = buff									
+		target = groupAlias									
+		groupAlias = [BossGroup]									
+		// Buff_List.bin의 Index									
+		skillIndex = 86201									
+	}
+	action										
+	{										
+		actionType = buff									
+		target = groupAlias									
+		groupAlias = [BossGroup]									
+		// Buff_List.bin의 Index									
+		skillIndex = 183501									
+	}
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup3]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossATShieldClear2]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2359									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection9]									
+	}										
+}											
+											
+//보스체력이 40%가 되면 무적상태가 되며, 몬스터 소환하는 Direction END											
+											
+//SummonsBossGroup3를 다잡으면 보호막이 사라지는 DirectionSTRAT											
+Trigger, [BossATShieldClear2]											
+{											
+	condition										
+	{										
+		checkCount = 20									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [SummonsBossGroup3]									
+	}										
+	action										
+	{										
+		actionType = removeBuff									
+		target = GroupAlias									
+		GroupAlias = [BossGroup]									
+		skillIndex = 86201									
+	}
+	action										
+	{										
+		actionType = removeBuff									
+		target = GroupAlias									
+		GroupAlias = [BossGroup]									
+		skillIndex = 183501									
+	}	
+	action										
+	{										
+		actionType = putNotice									
+		text = 2356									
+		target = channelplayer									
+	}										
+}											
+//SummonsBossGroup3를 다잡으면 보호막이 사라지는 Direction END											
+											
+//보스 체력 30%가 되면 몬스터 소환하는 DirectionSTART											
+Trigger, [BossDirection9]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 30%									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2360									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection10]									
+	}										
+}											
+//BossDirectionEND=========================================											
+//보스 체력 20%가 되면 몬스터 소환하는 DirectionSTART											
+Trigger, [BossDirection10]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 20%									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2360									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection11]									
+	}										
+}											
+//BossDirectionEND=========================================											
+//보스 체력 10%가 되면 몬스터 소환하는 DirectionSTART											
+Trigger, [BossDirection11]											
+{											
+	condition										
+	{										
+		ObjectKind = monster									
+		//target = groupAlias									
+		groupAlias = [BossGroup]									
+		//MonsterKind = 663									
+		life < 10%									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup5]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = Dungeon_summonMonsterGroup									
+		//monsterkind = 3									
+		groupAlias = [SummonsBossGroup4]									
+		//alias = [Entrance3]									
+	}										
+	action										
+	{										
+		actionType = putNotice									
+		text = 2361									
+		target = channelplayer									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BossDirection12]									
+	}										
+}											
+//BossDirectionEND=========================================											
+//보스죽으면 Portal열리고 BuffAllClear1되는 DirectionSTRAT----------------------------------------------------------------------------											
+Trigger, [BossDirection12] 											
+{											
+											
+	condition										
+	{										
+		checkCount = 1									
+		event = kill									
+		victimObjectKind = monster									
+		//victimMonsterKind = 3									
+		victimMonsterGroupAlias = [BossGroup]									
+	}										
+	action										
+	{										
+		actionType = dungeon_warpon									
+		dungeon_warpon = 1032									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 2									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 9									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 10									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 31									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 32									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 36									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 37									
+	}										
+	action										
+	{										
+		actionType = Dungeon_switchoff									
+		Dungeon_switchoff = 40									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [BuffAllClear11]									
+	}										
+}											
+Trigger, [BuffAllClear11] 											
+{											
+	condition, [BuffAllDelete1]										
+	{										
+		objectkind = player									
+		range > 1000									
+		range_x = 0									
+		range_z = 0									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 86301									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 85201									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 85301									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 85401									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 86101									
+	}										
+	action										
+	{										
+		actionType = removebuff									
+		target = channelplayer									
+		conditionAlias = [BuffAllDelete1]									
+		// Buff_List.bin의 Index									
+		skillIndex = 86801									
+	}										
+	action										
+	{										
+		actionType = createTrigger									
+		name = [MonsterAllDelete]									
+	}										
+}											
+Trigger, [MonsterAllDelete] 											
+{											
+	action										
+	{										
+		actionType = killMonster									
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다									
+		target = groupAlias									
+		// 그룹 별칭은 [group.1]									
+		groupAlias = [SummonsBossGroup1]									
+	}										
+	action										
+	{										
+		actionType = killMonster									
+		target = groupAlias									
+		groupAlias = [SummonsBossGroup2]									
+	}										
+	action										
+	{										
+		actionType = killMonster									
+		target = groupAlias									
+		groupAlias = [SummonsBossGroup3]									
+	}										
+	action										
+	{										
+		actionType = killMonster									
+		target = groupAlias									
+		groupAlias = [SummonsBossGroup4]									
+	}										
+	action										
+	{										
+		actionType = killMonster									
+		target = groupAlias									
+		groupAlias = [SummonsBossGroup5]									
+	}										
+	action										
+	{										
+		actionType = killMonster									
+		target = groupAlias									
+		groupAlias = [SummonsBossGroup6]									
+	}										
+}											
+//보스죽으면 Portal열리기END---------------------------------------------------------------------------

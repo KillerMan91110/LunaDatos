@@ -1,0 +1,1669 @@
+1	1
+2	2
+3	3
+4	4
+5	5
+6	6
+7	7
+8	8
+9	9
+10	0
+11	Ok
+12	Cancel
+13	Select Server
+14	Server name
+15	Change Server
+16	Connect to Game
+17	Connect
+18	Exit
+19	ID
+20	PASS
+21	Log in
+22	Quit
+23	Title
+24	Contents
+25	Name
+26	Sex
+27	Race
+28	Class
+29	Male
+30	Female
+31	Level
+32	Lvl
+33	Fighter
+34	Rogue
+35	Mage
+36	Select Class
+37	Select Sex
+38	Appearance
+39	Hair
+40	Face
+41	Human Fighter
+42	Human Rogue
+43	Human Mage
+44	Elf Fighter
+45	Elf Rogue
+46	Elf Mage
+47	Character
+48	Guild
+49	Connect
+50	Party Invite
+51	Guild Invite
+52	Family Invite
+53	Register Guild Emblem
+54	Register Family Logo
+55	File Name
+56	Nick
+57	10
+58	11
+59	12
+60	13
+61	14
+62	15
+63	
+64	
+65	
+66	
+67	
+68	
+69	
+70	The Gate of Alker
+71	Alker Harbor
+72	Ruins of Draconian
+73	Zakandia Outpost
+74	Tarintus
+75	Moon Blind Forest
+76	Moon Blind Swamp
+77	Red Orc Outpost
+78	Red Orc Village A
+79	Red Orc Village B
+80	Mont Blanc Port
+81	Dryed Gazell Fall
+82	Island of Death A
+83	Island of Death B
+84	Island of Death: The Dark Portal
+85	The Way to The Howling Ravine
+86	
+87	
+88	
+89	
+90	
+91	
+92	
+93	
+94	
+95	
+96	
+97	Equipped
+98	Item Shop
+99	OK
+100	Check duplication
+101	Location
+102	Channel
+103	Select Channel
+104	Select race
+105	Name
+106	Create Character
+107	Character
+108	Make character
+109	Delete Character
+110	Make
+111	Delete
+112	Sell
+113	Buy
+114	Edit
+115	Register
+116	Open
+117	Close
+118	Next
+119	Back
+120	Amount
+121	Total
+122	Bag 1
+123	Bag 2
+124	Bag 3
+125	Bag 4
+126	Local
+127	Barter
+128	Friend
+129	Party
+130	Family
+131	Guild
+132	Union
+133	System
+134	You
+135	Opponent
+136	Lock
+137	Booth
+138	Shop Name
+139	Select Personal Shop
+140	Shop (Buy)
+141	Shop (Sell)
+142	Open Booth
+143	Enter an item to search.
+144	Select an item to register.
+145	Item Type
+146	Item Classification
+147	Select Item
+148	Strength Level
+149	Price
+150	Chatting
+151	Block whispers
+152	Close speech bubble
+153	View conversations
+154	Chat Options
+155	System message
+156	Close experience point messages
+157	Close money/item messages
+158	Item Arrangement
+159	Withdraw from party
+160	Party Invitation Arrangement
+161	[Progressive]
+162	[Random]
+163	[Damage]
+164	Whisper
+165	Party
+166	Trade
+167	Duel
+168	Kick from Party
+169	Assign Party Leader
+170	Family Lvl
+171	Family points
+172	Add a family member
+173	Change Nick
+174	Change family name
+175	Withdraw from family
+176	Assign Family Leader
+177	Demote Family Sub-Leader
+178	Kick
+179	Quest (Q)
+180	Quest List
+181	Quest Items
+182	Character Information (C)
+183	Basic Info
+184	Level
+185	Race
+186	Guild
+187	Family
+188	Class
+189	Stats
+190	Str
+191	Dex
+192	Vit
+193	Int
+194	Wis
+195	POINT
+196	
+197	Details
+198	Phys Atk
+199	Crit Chance
+200	Evasion
+201	Hit
+202	Phys Def
+203	Mag Atk
+204	Mag Def
+205	P K
+206	What type of shop would you like to open?
+207	Enter Shop Name
+208	Aqua
+209	Earth
+210	Air
+211	Darkness
+212	Sacred
+213	Inventory (I)
+214	Skill (S)
+215	1st Trial
+216	2nd Trial
+217	3rd Trial
+218	4th Trial
+219	5th Trial
+220	6th Trial
+221	Game Options
+222	Tutorial (T)
+223	Select Character
+224	QUIT :-(
+225	Character(C)
+226	Skill (S)
+227	Quest (Q)
+228	Guild (G)
+229	Family (F)
+230	Friends (B)
+231	Note (N)
+232	Inventory (I)
+233	Game Options
+234	Shop
+235	I'm Sorry
+236	Happy
+237	Sad
+238	Smile
+239	Greet
+240	Help
+241	Clap
+242	Love
+243	Heal
+244	Thanks
+245	There
+246	Scold
+247	Human
+248	Elf
+249	By entering the numbers on the screen, your character will be deleted. 
+250	Humans were the first creatures the gods created. Their tendency to follow their emotions often gets them into trouble. In fact, humans have been at the center of all the Blue Land's major conflicts, surviving thanks to their exceptional adaptability.
+251	Fighters dominate the battlefield, preferring to dish out damage at melee range. These powerful combatants are just as comfortable wielding two-handed weapons or using a sword and shield for extra defense.
+252	Rogues are versatile hunters able to wield daggers and bows with deadly proficiency. These nimble damage dealers wear light armor, focusing on evasion to avoid attacks and defeating their enemies before they have a chance to strike back.
+253	Mages are the magical masters of the Blue Land, able to harness the elements to attack foes with powerful offensive magic or heal and buff allies with the most sought after support skills available.
+254	Elves share a special bond with the environment and are able to commune with nature. Usually gentle pacifists, elves will only go to battle if the cause is just, often focusing on defense rather than offense.
+255	Fighters dominate the battlefield, preferring to dish out damage at melee range. These powerful combatants are just as comfortable wielding two-handed weapons or using a sword and shield for extra defense.
+256	Rogues are versatile hunters able to wield daggers and bows with deadly proficiency. These nimble damage dealers wear light armor, focusing on evasion to avoid attacks and defeating their enemies before they have a chance to strike back.
+257	Mages are the magical masters of the Blue Land, able to harness the elements to attack foes with powerful offensive magic or heal and buff allies with the most sought after support skills available.
+258	Aww, you've been killed. Where do you want to resurrect?
+259	Here!
+260	Safe Area.
+261	Notice
+262	Character Selection.
+263	Would you like to exit the game?
+264	ID or PASS is incorrect.  Please double check, and try again.
+265	Logging in. Just a Moment... 
+266	There's no more space to create a character. You'll have to delete a current character and try again.
+267	Do you want to delete this character?
+268	Yes
+269	No
+270	Character cannot be deleted because you are participating in a guild or party.
+271	Physical Attack
+272	Physical Defense
+273	Critical Chance
+274	Magical Attack
+275	Magical Defense
+276	Strength
+277	Dexterity
+278	Vitality
+279	Wisdom
+280	Intelligence
+281	Evasion chance
+282	Physical Hit rate
+283	Magical Hit rate
+284	HP
+285	MP
+286	Chill
+287	Poppin'
+288	BRB 'sploding!
+289	Failed to delete the character.
+290	Changing Maps.
+291	Please enter your ID and PASSWORD.
+292	Register guild
+293	Union
+294	Guild management
+295	Guild
+296	Stronghold
+297	Guild level
+298	President
+299	Guild member
+300	Character name
+301	Rank
+302	Guild Notice
+303	Guild Info
+304	Invite
+305	Kick
+306	Withdraw
+307	Nicks
+308	Mem. Rank
+309	Level
+310	Union Invite
+311	Quit Union
+312	Union Kick
+313	Guild Battle
+314	Choose the guild you want to end the battle with.
+315	Soc. Status
+316	End Battle
+317	Surrender
+318	Guild Buff
+319	Ap. Mgt.
+320	Enter the guild name.
+321	Enter the guild name
+322	Terms for guild establishment and caution
+323	2. Guild name can't have more than 16 letters.
+324	3. Guild name can't have special characters. Letters and Numbers Only.
+325	Your personal storage can have up to 5 tabs.
+326	You must purchase an extra tab to unlock it.
+327	Each tab is more expensive than the last.
+328	You must purchase an extra storage tab.
+329	Do you want to buy an additional storage tab?
+330	Price tag
+331	Instructions
+332	Current tabs:
+333	Detailed information
+334	Additional storage tabs are available in the Item Shop.
+335	can be used.
+336	Sell
+337	Buy
+338	Slot
+339	Max Gold
+340	Price
+341	Delete
+342	Sct
+343	
+344	Edit Intro
+345	Edit
+346	Bank
+347	Withdraw
+348	Cancel
+349	Yes
+350	Personal Storage
+351	Skill training
+352	Party
+353	Select option
+354	Loot Type
+355	Party Invite
+356	Expulsion
+357	Party President Delegation
+358	Cancel
+359	Party war
+360	Withdraw from party
+361	Arrangement
+362	Random
+363	Damage first
+364	Fighter
+365	Guard
+366	Warrior
+367	Infantryman
+368	Swordsman
+369	Mercenary
+370	Phalanx
+371	Knight
+372	Gladiator
+373	Rune Knight
+374	Paladin
+375	Panzer
+376	Crusader
+377	Destroyer
+378	Sword Master
+379	Magnus
+380	Lord
+381	Death Knight
+382	Arch Templar
+383	Rogue
+384	Voyager
+385	Ruffian
+386	Archer
+387	Thief
+388	Scout
+389	Ranger
+390	Treasure Hunter
+391	Assassin
+392	Rune Walker
+393	Sniper
+394	Entrapper
+395	Blade Taker
+396	Templar Master
+397	Soul Eye
+398	Blood Stalker
+399	Arch Breezer
+400	Mage
+401	Cleric
+402	Wizard
+403	Priest
+404	Sorcerer
+405	Monk
+406	Bishop
+407	Warlock
+408	Inquirer
+409	Elemental Master
+410	Cardinal
+411	Soul Arbiter
+412	Grand Master
+413	Necromancer
+414	Rune Master
+415	Saint
+416	Dark Archon
+417	Arch Celebrant
+418	Guild Fnc
+419	Relationship
+420	Rank
+421	Level
+422	Union Suggestion
+423	Auth Trans
+424	Resurrect at the portal?
+425	Guild Battle Revival
+426	Safe Zone
+427	
+428	
+429	
+430	Form Party
+431	Loot Type
+432	Alternate
+433	Random
+434	Damage
+435	Invite another player to the party. (Leader only)
+436	Remove another player from the party. (Leader only)
+437	Transfer leadership to another party member. (Leader only)
+438	Disband the party. (Leader only)
+439	Begin a war with another party. (Leader only)
+440	Leave the party. (Party member only)
+441	Exchange
+442	Target:
+443	Self:
+444	Putting money
+445	Exchange
+446	Learn
+447	System
+448	Option
+449	Costume
+450	Register family
+451	Please enter the family name.
+452	Enter the family name
+453	Family name can't be more than 16 characters.
+454	Family name can't have special characters. Letters and numbers only.
+455	Register
+456	Guild (G)
+457	Guild
+458	Family (F)
+459	Family Name
+460	Family Leader
+461	Family
+462	Fame Points
+463	Class
+464	Level
+465	ID
+466	Connect
+467	Name
+468	Guild
+469	Invite
+470	Logo
+471	Name ON
+472	ID
+473	Class
+474	Name
+475	Guild
+476	Level
+477	Connect
+478	Change Nick
+479	Active skills
+480	Passive skills
+481	Actions
+482	Emoticons
+483	Motions
+484	Magnified map
+485	Close
+486	Current position:
+487	Enter the name of the image you want to register as your logo. The image must be an 8-bit .BMP file that is 16x16 pixels. The image must be located in your Luna Online install directory and its file name can only contain number and letters.
+488	File name should be number/alphebets, and check to see if the corresponding file is in the folder with LUNA ONLINE client installed.
+489	(May enter maximum of 16 characters including special characters/null)
+490	Game System
+491	Matching (H)
+492	Family (F)
+493	Skill Rank
+494	MP Cost
+495	Req SP
+496	Req GOLD
+497	LEARN
+498	Total play time (min.)
+499	Total number of monsters killed (monsters)
+500	Shout
+501	
+502	Date Matching (Remaining Dates Today: %d)
+503	Dating Partners
+504	Flirt Chat
+505	Age
+506	Region
+507	Sex
+508	M
+509	F
+510	Search
+511	Refresh
+512	Chat
+513	Searching age
+514	Teenage
+515	20s
+516	30s
+517	40s
+518	50s
+519	Searching region
+520	Pacific Standard Time
+521	Mountain Time
+522	Central Time
+523	Eastern Time
+524	Outside the US
+525	Name
+526	Sex
+527	Region
+528	Age
+529	Favorite
+530	Info
+531	Intro
+532	Save
+533	My Info
+534	Match
+535	Date Record
+536	Write Letter
+537	Add Friend
+538	Recommend
+539	Last date
+540	Match
+541	Sex
+542	Age
+543	Select
+544	Save
+545	Cancel
+546	Issue Residence Card
+547	Select Preferences
+548	Select your likes and dislikes.
+549	Drag the icons to move them.
+550	Matching (D)
+551	Member
+552	Apprentice
+553	Invite character as a guild member or guild apprentice?
+554	Guild Invitation
+555	Notice
+556	Guild Notice
+557	A guild notice will display for all
+558	guild members when they log in.
+559	Do you want to join a guild?
+560	Menu
+561	Game Option (O)
+562	Restart
+563	UI
+564	Chat
+565	Gfx
+566	Sfx
+567	Block trade
+568	Block Friend
+569	Block Party
+570	Block duels
+571	View Guilds
+572	View Party
+573	View Names
+574	View Party Damage
+575	View game tips
+576	View guild introduction
+577	Chat Mode
+578	Hotkey Mode
+579	Block whispers
+580	Hide local chat
+581	Hide speech bubbles
+582	Automatic hiding
+583	Hide Shouts
+584	Hide guild chat
+585	Hide union chat
+586	Chat Notification Options
+587	Hide System Messages
+588	Hide EXP messages
+589	Hide Item Messages
+590	Graphic Options
+591	Sound Options
+592	Apply
+593	Construction
+594	Place construction materials below:
+595	Auto Adj
+596	Brightness
+597	Adjust viewing range
+598	Graphic cursor
+599	Shadow Effects
+600	Self
+601	Monster/NPC
+602	Others
+603	Graphic Quality
+604	Basic Settings
+605	Minimum Settings
+606	Graphic Effects
+607	Basic Settings
+608	Self
+609	Snow Effect
+610	Brightness of character
+611	Music
+612	Sfx
+613	Item Construction
+614	[Const]
+615	[Complete]
+616	Place the item you want to destruct:
+617	[Destruction Target]
+618	Result
+619	[Special Result]
+620	Item Destruction
+621	Destruction
+622	Construction
+623	Hide family chat
+624	Hide party chat
+625	Change Nick
+626	Construction List:
+627	Level Requirement:
+628	Necessary Material:
+629	Cost:
+630	Number
+631	You can obtain one of the above.
+632	[0]Set effect:
+633	[%d]Set effect:
+634	HP Recovery
+635	MP Recovery
+636	Skill Rank
+637	Construction available
+638	Destruction available
+639	Reinforcement available
+640	Place the item you want to reinforce:
+641	Place items of reinforcement material.
+642	Reinforce
+643	Components of reinforcement
+644	Compatible Mats
+645	* Warning: You can only enter a maximum of 16 characters.
+646	Weap.
+647	Armor
+648	Helm
+649	Gloves
+650	Shoes
+651	Ring
+652	Neck
+653	Ear
+654	Shield
+655	Belt
+656	Compatible Mats
+657	Register Family Logo
+658	Enter file path:
+659	Back
+660	Quit
+661	Go back to the first chatting window.
+662	Close the chatting window.
+663	Quest List
+664	Details
+665	Reward
+666	Gold:
+667	Experience point:
+668	Track
+669	Abandon
+670	Position Delegation
+671	Select position
+672	Cadet
+673	Private
+674	Officer
+675	General
+676	Guild Points
+677	Enchant
+678	Foreign relationship
+679	Guild Battle
+680	Guild Union
+681	GB Record 
+682	Guild Battle Declaration
+683	Enter the name of the guild you want to battle.
+684	Declare
+685	Obtain farm site
+686	To obtain a farm, you must satisfy the following conditions:
+687	1. The applicant must be a family leader and at least level 50.
+688	2. The family of the applicant must have at least 5 members.
+689	3. The family of the applicant must not possess any other farm.
+690	4. The family of the applicant must have at least 500,000 fame.
+691	5. The applicant must possess 2,000,000 gold.
+692	Do you want to obtain this farm site?
+693	Obtain
+694	Farm upgrade
+695	Current level:
+696	Next level:
+697	Required gold:
+698	Required fame:
+699	Upgrade
+700	Form Union
+701	Union invitation
+702	Cancel Union
+703	Storage
+704	Select authority
+705	Enter the guild name
+706	Battle Declaration Cost
+707	Friend Manager
+708	Add
+709	Delete
+710	Note
+711	Whisper
+712	Note Management
+713	Guild Level Up
+714	Gen. Note
+715	Gift Note
+716	Write Note
+717	Delete Note
+718	Friend
+719	TO
+720	FROM
+721	Reply
+722	Enter the name of the friend you want to add
+723	ff
+724	Select all
+725	Friends List
+726	Guild Level Up
+727	Level 1
+728	Level 2
+729	Level 3
+730	Level 4
+731	Level 5
+732	Level 6
+733	Level 7
+734	Level 8
+735	Requirements
+736	Features
+737	Gold: 10,000                    Guild Points: 0
+738	Maximum Members: 15
+739	Gold: 200,000                    Guild Points: 0
+740	Maximum Members: 25           Can register guild emblem
+741	Gold: 1 million                    Guild Points: 0
+742	Maximum Members: 30           Guild Storage Tabs: 1          Can form union: 1                 Can invite apprentices: 10
+743	Gold: 5 million                    Guild Points: 0
+744	Maximum Members: 35           Can form union: 2              Can invite apprentices: 15
+745	Gold: 10 million                    Guild Points: 300,000
+746	Maximum Members: 40           Guild Storage Tabs: 2          Guild Buffs: 1                 Can form union: 3              Can invite apprentices: 20
+747	Gold: 20 million                    Guild Points: 500,000
+748	Maximum Members: 45           Guild Buffs: 2                 Can form union: 4
+749	Gold: 50 million                    Guild Points: 1 million
+750	Maximum Members: 50           Guild Buffs: 3                 Guild Active Skill: 1
+751	Gold: 100 million                     Guild Points: 5 million
+752	Maximum Members: 60           Guild Buffs: 5                 Guild Active Skill: 2
+753	Register Guild Emblem
+754	Battle Declaration Cost
+755	Guild
+756	Wager Battle Declaration Cost
+757	Cost
+758	You can wager a battle declaration cost by clicking the box below. (Warning: In the case of defeat, the wager goes to the victorious guild.)
+759	<My guild information>
+760	The opposing guild has declared a battle. Do you want to battle with the guild above?
+761	Surrender and end the battle.
+762	1. Request Draw: Ends the battle in a tie without penalty.
+763	2. Surrender: End the battle in a loss, losing the wager and guild points.
+764	1. Guild creation requires your character to be level 10 or higher and 10,000 Gold.
+765	You have been defeated. (No revival penalty)
+766	[Strength]: Affects physical attack power.
+767	[Dexterity]: Affects Hit, Evasion, and Critical rates.
+768	[Vitality]: Affects physical defense / Maximum HP / HP recovery rate.
+769	[Intelligence]: Affects magical attack power.
+770	[Wisdom]: Affects Magical defense / Maximum MP / MP recovery rate.
+771	Create Union
+772	Enter Union Name
+773	Union Name
+774	Union name
+775	Farm upgrade
+776	Random
+777	Progressive
+778	Damage Priority
+779	Farm Mgt
+780	Owner
+781	Total Time
+782	Time Left
+783	Growth Lvl
+784	Vitality
+785	Location:
+786	Field
+787	Stable
+788	Expel
+789	Withdraw
+790	Start
+791	Quit
+792	Hide
+793	Tutorial (T)
+794	Tutorial list
+795	Pass
+796	Start
+797	Name
+798	Farm Location:
+799	Our Farm
+800	NW Farm Region
+801	NE Farm Region
+802	SE Farm Region
+803	SW Farm Region
+804	With less than 10 reinforcement jewels, the possibility of failure increases.
+805	Jewels
+806	[Current/Maximum]
+807	You cannot use 2 or more kinds of reinforcement jewels at a time.
+808	(       )
+809	Caution
+810	Move to Date Dungeon
+811	Date Dungeon
+812	Move
+813	Reconnect to safety zone
+814	Item Shop Storage
+815	[Caution] Once removed, items cannot be returned to Item Shop storage.
+816	Target:
+817	Number of trials left:
+818	Number of acquisition:
+819	Time left:
+820	Date!
+821	Possible moving range
+822	Guild storage
+823	  1  ~  20
+824	 21  ~  40
+825	 41  ~  60
+826	 61  ~  80
+827	 81  ~  100
+828	101  ~  120
+829	121  ~  140
+830	141  ~  150
+831	Change the name of your character
+832	Enter the new name of your character
+833	Security number
+834	(Basic:   time/Item:   time)
+835	Add
+836	Kick
+837	Lead
+838	End
+839	War
+840	Leave
+841	In order to begin the date dungeon, you must be in flirt chat with a partner that has at least 30 compatibility and be the leader of a party with your partner in it.
+842	1. Union name can't be more than 16 letters.
+843	2. Union name can't have special characters.
+844	Challenge Score
+845	Prizes
+846	Best Time
+847	[Sealing]
+848	Likes
+849	Dislikes
+850	Problem:
+851	Special Ability Addition
+852	Grant Option
+853	Shop (Buy)
+854	Shop Name
+855	Caution
+856	You can buy a maximum of 2,000 consumable
+857	or crafting material items per slot.
+858	All other item types are limited to
+859	1 per slot.
+860	Register/Cancel
+861	Register item
+862	Select the item you want to register
+863	Select the type of item
+864	Select item
+865	Level
+866	Amount:
+867	Price:
+868	Enchant(Protection)
+869	Reinforcement(Protection)
+870	Protecting..
+871	Item Combination(Protection)
+872	Chat Room
+873	Go
+874	Title
+875	Player
+876	Create Room
+877	Join Room
+878	Number
+879	Refresh
+880	Party
+881	Trade
+882	General
+883	Region
+884	Friends
+885	Create Chat Room
+886	Chat Room Options
+887	Open/Lock Chat Room
+888	Password (Locked Only)
+889	Chat Room Size
+890	Classification
+891	Chat Room Title:
+892	Open
+893	Lock
+894	Chat Options
+895	Enter room number
+896	Enter password
+897	Title of chat room
+898	Chat Message
+899	Participants
+900	Options
+901	Players in This Chat Room
+902	Level
+903	Room Owner
+904	Block/Unblock
+905	Kick
+906	Add as Friend
+907	Enter Shout (Server-Wide)
+908	Enter Search Term
+909	Search for Shop
+910	Enter a word or phrase to search.
+911	View all buff icons
+912	View individual buff icons
+913	Pet storage
+914	Fish
+915	Goal
+916	Bait
+917	Hook(Ctrl)
+918	Beauty salon
+919	5 people
+920	10 people
+921	15 people
+922	20 people
+923	View all
+924	Item Shop Storage
+925	Item count down
+926	View all
+927	Result
+928	Pressing Ctrl key when the fishing bar is at a certain position will increase the possibility of catching a fish.
+929	Sunny
+930	Cloudy
+931	Rain
+932	Wind
+933	Fog
+934	Storm
+935	
+936	Goal time left : You must complete the mission within this amount of time.
+937	Fishing Point Exchange
+938	Place the fish you want to exchange for fishing points in the slots below.
+939	Exchange Total: 
+940	Current Fishing Points: 
+941	Exchange
+942	Clear
+943	Cutie Country Girl
+944	Green-tea Roll Cake
+945	Refreshing, Lively Hair
+946	Charisma All Back Hair
+947	Neat Student Hair
+948	Brave Soldier
+949	Hot-Tempered
+950	Always Smiling
+951	Force of Sister
+952	Everything is Mine
+953	Best Charisma
+954	Unconscious Dark Circle
+955	Modest Blonde Girl
+956	Cutie Prim Girl
+957	Pure, Innocent Girl
+958	Sky Blue
+959	Fabulous Spiky Hair
+960	Refreshing Peach Hair
+961	Cynical Queen
+962	Any worries at home..
+963	Smiley Queen
+964	Shaky Shaky Sulky
+965	Always With Smile
+966	Insufficient Charisma
+967	Mumble Mumble Candy
+968	Harvesting
+969	Pet Information
+970	Stats
+971	Equip
+972	Name
+973	Level
+974	Type
+975	Bond
+976	Evo.
+977	Behavior
+978	STR
+979	DEX
+980	VIT
+981	INT
+982	WIS
+983	Phys Atk
+984	Phys Def
+985	Hit
+986	Mag Atk
+987	Mag Def
+988	Evasion
+989	Evolution
+990	Aggressive
+991	Defensive
+992	Passive
+993	Pet Resurrection
+994	Pet Skill Slot
+995	Costume
+996	Equip
+997	Physical
+998	Magical
+999	Support
+1000	Default
+1001	Step 1 
+1002	Step 2
+1003	Step 3
+1004	Arch Ranger
+1005	Common
+1006	Summon
+1007	Sealed
+1008	Evolution Booster in Use
+1009	Set Guild Tournament Team
+1010	Level
+1011	Guild
+1012	Participant Name
+1013	Guild Tournament Bracket
+1014	Guild Tournament - Final 16
+1015	Close
+1016	Kill Points
+1017	Save
+1018	Guild Tournament Result
+1019	Rank
+1020	Low
+1021	Mid
+1022	High
+1023	Top
+1024	Cuisine List
+1025	Details
+1026	Cook!
+1027	Close
+1028	Cooking ratings
+1029	Prepared
+1030	Used
+1031	Fire
+1032	Short Order
+1033	Sous Chef
+1034	Top Chef
+1035	Title
+1036	Quantity of Food
+1037	View Range
+1038	Close
+1039	Far
+1040	Basic Settings
+1041	Minimum Settings
+1042	Hide Costume
+1043	Hide All
+1044	Head - Equip
+1045	Face - Equip
+1046	Back - Equip
+1047	Head - Costume
+1048	Body - Costume
+1049	Hands - Costume
+1050	Feet - Costume
+1051	Hide megaphone chat
+1052	Item Construction
+1053	Search for Guild
+1054	Guild
+1055	Character Name
+1056	Chairman Name
+1057	Guild Level
+1058	Guild Number
+1059	PR contents
+1060	Register PR
+1061	Whisper
+1062	Basecamp Information
+1063	[ The Decree of Nera Castle's Magician Guild ]
+1064	1. We acknowledge that Nera Castle's 
+1065	belongs to the Guild
+1066	according to 
+1067	The Magician Guild Union Act.
+1068	2. The master of the guild is 
+1069	, And raise your sword
+1070	If you have any objection
+1071	on it.
+1072	Effects of the Dishes:
+1073	Glutton
+1074	Cooking¡¦
+1075	Follow
+1076	Duel
+1077	Hide Players
+1078	Hide Pets
+1079	Hide Shops
+1080	N/A
+1081	Arrangement
+1082	Collection
+1083	House Storage
+1084	Decorating Mode
+1085	Points Used
+1086	Furniture
+1087	Appliances
+1088	Wall
+1089	Floor
+1090	Prop
+1091	Decoration
+1092	Decoration List
+1093	Name
+1094	Points
+1095	Special Points
+1096	Please enter the character name you are searching for
+1097	Visit the house.
+1098	Mural
+1099	Job-Class Tree
+1100	Tier 1 Jobs
+1101	Tier 2 Jobs
+1102	Tier 3 Jobs
+1103	Tier 4 Jobs
+1104	Tier 5 Jobs
+1105	Tier 6 Jobs
+1106	Arch Ranger
+1107	Ride
+1108	Exit
+1109	Recall
+1110	Character
+1111	Write a house name
+1112	Write a house name
+1113	House name
+1114	Create
+1115	Edit
+1116	Random Position
+1117	House Storage
+1118	Decorating Points
+1119	Total number of visitors
+1120	House name
+1121	Sahel Zone
+1122	Mirage in the Parasus
+1123	Ruins of Ancient Elpis
+1124	Dragonian Tomb 1F
+1125	Dragonian Tomb 2F
+1126	Magical Tower
+1127	Alker Area
+1128	Desolate Ravine
+1129	Majin
+1130	Majin Description
+1131	Majin aristocrats have fallen to greed, the young generations were dissatisfied with their living conditions and wished to escape the influence of the Satanic Five. They dreamed of a life away from there stagnent ways.
+1132	Len eopeu Tees
+1133	Combatant
+1134	Expert
+1135	Master
+1136	Expand Road
+1137	House Position
+1138	General Effects
+1139	Area Effects
+1140	Common Use
+1141	Human / Elf
+1142	Majins
+1143	Cost
+1144	Decorating Results
+1145	Select the item you want to combine
+1146	Select item division
+1147	Item combination results
+1148	Quant
+1149	Cost:
+1150	Max
+1151	Construction Materials
+1152	Number needed: %d more
+1153	Combination time: %d
+1154	Name
+1155	Level
+1156	%s(Lv%d)
+1157	China faces the option to change the message
+1158	Accept
+1159	Quests
+1160	Accept the currently selected quest
+1161	Complete the currently selected quest
+1162	Complete all quests which are possible
+1163	Majins skillfully manage the force of destruction of their own mana to use their specialized skills. As such, no change in the separate classes is strengthened through upgrades.
+1164	Minimum required skills
+1165	Maximum increased proficiency
+1166	Buffs needed: %s
+1167	Str increases weapon damage.
+1168	Vit increases health points.
+1169	Dex increases chance to critically strike.
+1170	Dex increases chance to hit.
+1171	Dex increases chance to dodge.
+1172	Attack rate compared to the base attack speed is equal to the % displayed.
+1173	Casting time compared to the base spell cast time is equal to the % displayed.
+1174	Movement speed compared to the base movement speed is equal to the % displayed.
+1175	Mag Critical
+1176	Atk Speed
+1177	Cast Speed
+1178	Move Speed
+1179	Magical Tower
+1180	Monster Limit
+1181	Time Limit
+1182	Advanced items
+1183	Rare items
+1184	Unique items
+1185	Legendary items
+1186	Rating
+1187	Level
+1188	Item Duration
+1189	Go
+1190	Combination Results List
+1191	Double-click the item you want to combine
+1192	Categories
+1193	All items
+1194	Common items
+1195	Enter the character name you want to invite
+1196	Myspace
+1197	Reset
+1198	Level
+1199	Tax
+1200	Cuisine
+1201	Chef
+1202	Search Results List
+1203	Set Record Details
+1204	Resolution
+1205	Full screen
+1206	500 x 375
+1207	Quality
+1208	High
+1209	Low
+1210	Recording
+1211	[PC] Shop
+1212	hide cursor
+1213	FP
+1214	Farm
+1215	Home
+1216	Web Features
+1217	Decorating
+1218	Mode
+1219	PC Room points to: %s
+1220	PC Rooms
+1221	List of connections
+1222	¢º A PC has connected to the room.
+1223	¢º PC Room is not registered.
+1224	¢º PC Room Benefit: %d level (%d or more)
+1225	Stop Recording
+1226	Power of Modification
+1227	[Enhancement Guide]
+1228	[Item Modification]
+1229	Lan Center Gifts
+1330	Luna Net
+1331	Fighters are the battle-hardened combatants of the Blue land. Fighters prefer close-quarters combat and dish out punishment on enemies from within melee range. 
+1332	Defensive-minded fighters can learn skills related to increasing health points as well as the use of shields.
+1333	Offensive-minded fighters can learn skills that increase damage dealt as well as proficiency with different weapon types.
+1334	Guards are a Tier 2 class for fighters who wish to follow a more defensive path. Guards are the only Tier 2 class able to learn Heavy Armor Expertise, increasing their defense even more when wearing heavy armor.
+1335	In addition to physical skills, magic skills can also be learned. These magic skills are often associated with active weapons and may be passive.
+1336	Warriors are a Tier 2 class for fighters who wish to follow a more offensive path. Using two-handed weapons, warriors are able to deal large amounts of damage. 
+1337	The Infantryman is a Tier 3 class for fighters who wish to focus on defensive abilities. This class is the only Tier 3 fighter class capable of casting Attract Circle, which is an area of effect taunt skill.
+1338	The Swordsman is one of the two damage-focused Tier 3 fighter classes. The swordsman specializes in skills that require the use of swords, and has the fastest attack speed of the three Tier 3 fighter classes.
+1339	The Mercenary is one of the two damage-focused Tier 3 fighter classes. Mercenaries specialize in using two-handed weapons and have multiple area of effect skills.
+1340	The Swordsman can also acquire buff-related magical skills.
+1341	The Paladin defends its party at all costs.
+1342	The versatile Panzer uses firearms while wearing heavy armor.
+1343	The Crusader is a champion skilled in the elements of divine magic.
+1344	The Destroyer is adept at consuming the flesh and bones of its enemies.
+1345	The Sword Master wields a sword in each hand, wreaking havoc on its enemies.
+1346	The Magnus is a versatile fighter and has a variety of helpful buffs at its disposal.
+1347	Rogues are versatile hunters able to wield daggers and bows with deadly proficiency. 
+1348	These nimble damage dealers wear light armor, focusing on evasion to avoid attacks and defeating their enemies before they have a chance to strike back.
+1349	Nothing strikes fear into the heart of your enemy like a rogue.
+1350	Trained by the legendary Star Seekers themselves, Voyagers use their deadly marksmanship skills to assault their enemies from afar with bows and arrows. 
+1351	Ruffians excel at attacking quickly with daggers at close range. What they lack in long distance attacks they more than make up for in pure melee damage.
+1352	Self-healing and magical attack skills can be acquired as well.
+1353	Archers control the battlefield from a distance, taking in the full range of a conflict and unleashing deadly ranged attacks into the fray.
+1354	The following classes mainly use daggers as their weapon of choice:
+1355	The Human Thief is master of the shadows, and is a perfect choice for players that like to hide in stealth and wait for the perfect opportunity to strike.
+1356	The Elven Scout trades focused effectiveness for increased utility, including powerful buffs to critical rate and evasion and increased mana control and regeneration.
+1357	The Sniper specializes in firearms and uses precision aiming for extremely lethal attacks.
+1358	The Entrapper plants traps around the battlefield, waiting for its enemies to make a single wrong move.
+1359	The Blade Taker wields a dagger in both hands, ready to ambush enemies in the blink of an eye.
+1360	The Templar Master utilizes the energy of nature to empower its attacks.
+1361	The Arch Ranger uses bows and arrows in order to quickly dispose of its foes.
+1362	Mages are the spell-casting combatants of the Blue land. Mages tend to prefer combat from afar, channeling the elements to conjure spells that cause great harm to their foes.
+1363	Mages are also able to cast healing spells which allow them to rejuvenate themselves and their allies.
+1364	Although mages are the least sturdy of the Tier 1 classes and can only wear light armor, their potential for destruction is unmatched.
+1365	The Cleric is a support-oriented class. Clerics are equipped with multiple heals and buffs, including buffs to wisdom, movement speed, attack power, and physical defense.
+1366	The Wizard is able to inflict copious amounts of damage on its enemies. Wizards have exclusive access to INT and magic attack power buffs, as well as curses and debuffs against enemy monsters.
+1367	Active attack skills as well as passive health point enhancing skills can be acquired.
+1368	The Priest focuses on defensive and supportive spell-casting. Priests are the prototypical healing class.
+1369	The Sorcerer is an active intellectual who is focused in the art of destruction. Sorcerers are the prototypical damage-dealing class.
+1370	The Monk is a hybrid damage-dealing class. Unlike the sorcerer who deals damage from afar, Monks prefer close-quarters combat.
+1371	Priests are equipped with strong heal spells and many buffs to improve the effectiveness of themselves and those around them. 
+1372	The Cardinal, the master of healing based skills, is the symbol of righteousness.
+1373	The Soul Arbiter exploits the weaknesses in its foes and torments their souls.
+1374	The Grand Master, through years of intense study, has become the master of the mind.
+1375	The Necromancer draws upon satanic powers and enjoys unleashing torture, blood, and death.
+1376	The Rune Master channels the force of nature in order to destroy those who cause harm to nature.
+1377	Under Preparation
+1378	Others On Board
+1379	Confirmation
+1380	Unidentified person on board
+1381	Boarding Price
+1382	* You may set a price for characters on board.
+1383	Boarding Tool Options
+1384	Passengers
+1385	The first tier represents the common Citizens of the Blue Land.
+1386	The second tier represents the Knights of the Blue Land.
+1387	The thid tier represents the Champions of the Blue Land.
+1388	The fourth tier represents the Masters of the Blue Land.
+1389	The fifth tier represents the Lords of the Blue Land.
+1390	Magical damage is determined by a character's INT stat as well as weapon magical attack power.
+1391	Magical defense is determined by a character's WIS stat.
+1392	Magic Critical Chance is determined by a character's INT stat.
+1393	Automatic Registration Tracker
+1394	[Deconstruction Results]
+1395	[Possible Results]
+1396	Q. Item
+1397	After checking the settings, move to date dungeon.
+1398	Archive
+1399	Inbox (Notes older than 60 days will be automatically deleted.)
+1400	Date
+1401	From
+1402	Atch
+1403	Inbox
+1404	Save
+1405	Charge
+1406	Update
+1407	Reply
+1408	To
+1409	Compose
+1410	Gold
+1411	Send
+1412	Buy Item
+1413	Selling
+1414	Item Duration
+1415	  Lv
+1416	Amount
+1417	Seller
+1418	Buy Item
+1419	Weapons
+1420	Armor
+1421	Acessories
+1422	Costumes
+1423	Pet
+1424	Consumables
+1425	Misc.
+1426	Housing
+1427	Common (White)
+1428	Advanced (Green)
+1429	Rare (Blue)
+1430	Unique (Red)
+1431	Legendary (Pink)
+1432	Level
+1433	Reset
+1434	Sales Rep
+1435	Read
+1436	Atch
+1437	Sales Price
+1438	Max Price
+1439	Min Price
+1440	
+1441	Tax
+1442	Register
+1443	Deadline
+1444	Cancel
+1445	Change Channels
+1446	Secondary Skill
+1447	Class Change
+1448	Change
+1449	Quest Progress
+1450	Current Quest
+1451	Get
+1452	Price Per Item
+1453	Total
+1454	Mailbox is full!
+1455	Purchase Item
+1456	1. Select a category for the item you want. All items corresponding to that category will be displayed.
+1457	2. You can search for keyword matches for the selected category.
+1458	3. Buttons can be used to filter the categories.
+1459	4. Each item can be purchased individually.
+1460	5. You may sort the results by item duration, level, and cost.
+1461	Register Items
+1462	1. Put the item you wish to sell in the top slot along with the price.
+1463	2. If items are stackable, input price is per item. The total price will be automatically registered.
+1464	3. Your deposit will be returned by mail if the sale is completed or if the deadline expires. You will not receive your deposit if your sale is canceled.
+1465	4. An amount of the sale will be cut as a sales commission.
+1466	5. You can list the items that you have registered for sale.
+1467	6. Using the Cancel button on the right, you can immediately cancel the sale.
+1468	7. One character can register up to ten items at a time.
+1469	Sales Rep Guide
+1470	Overall Rating
+1471	Gold
+1472	Lv ¡ã
+1473	Lv ¡å
+1474	Price¡ã
+1475	Price¡å
+1476	Enter your Search, or select category and press the search button.
+1477	Insert Feather
+1478	Afro Hair
+1479	Hair with bangs
+1480	Retro Hair 
+1481	Indian Headdress
+1482	Grey Wolf Hair
+1483	Pink Tights Hat
+1484	Royal Wig
+1485	Vehicle
+1486	Category 1
+1487	Category 2
+1488	Block Dates
+1489	Alker Farm
+1490	Nera Harbor Farm
+1491	Entrance to the Gate of Alker
+1492	Alker Harbor
+1493	Ruins of Draconian
+1494	Zakandia Outpost
+1495	Zakandia Town
+1496	Haunted Mine
+1497	Tarintus
+1498	Moon Blind Forest
+1499	Moon Blind Swamp
+1500	Red Orc Outpost
+1501	Mont Blanc Port
+1502	Dryed Gazell Fall
+1503	Dark Portal
+1504	Distorted Crack
+1505	Entrance to the Howling Ravine
+1506	Howling Ravine
+1507	Howling Cave
+1508	Ghost Tree Swamp
+1509	Kierra's Lair
+1510	The Valley of Faerie
+1511	Nera Castletown
+1512	Giant Garden
+1513	Knights Graveyard
+1514	Nera Port
+1515	Temple of Greed
+1516	Shipwreck
+1517	The Nexus
+1518	Tower of Death
+1519	Spirit of the Forest
+1520	Ancient Empire
+1521	Sahel
+1522	Mirage in the Parasus
+1523	Ruins of Ancient Elpis
+1524	Dragonian Temple
+1525	Seige Area
+1526	Date Dungeon
+1527	Guild Tournament Grounds
+1528	Desolate Ravine
+1529	View Target
+1530	Release
+1531	Disable All
+1532	Present Location
+1533	View Battle Guage
+1534	CandyLand
+1535	Charisma
+1536	Sleep
+1537	¡Ý Pet Information ¡Ý
+1538	1. Pet Window (shortcut: P) for information about your pet
+1539	2.There are sevearl pets, obtained at random throught quests.
+1540	3. Pets do not gain experience from monsters more than 16 levels above or below.
+1541	4. Depending on the type of pet evolution pill you give your pet their stats will very.
+1542	5. 30% of pet bond is restored with pet food.
+1543	6. Behavior is selected in the Pet window, Aggressive, Defensive, Passive.
+1544	¡Ý Pet Evolution ¡Ý
+1545	1. Pets evolve 3 times, at level 20, 50, and 80.
+1546	2. Pets will grow in size each time they are Evolved
+1547	3. Pets will have an additional Skill slot opened with Evolvution.
+1548	4. You can decide what type of Evolution you want your pet to have by choosing the corrisponding pill
+1549	5. It's best to continue with the same Pet Type as they evolve at higher levels.
+1550	6. Type of combat pets are [Physical / Magical / Support]
+1550	¡Ý Pet Supplies ¡Ý
+1550	1. Pet Supplies are available from Serie of the Acting Troupe in Nera Castle
+1550	2. Pets can only equip a limited number of skills depending on their starting skill slots
+1550	¡Ý Pet Death ¡Ý
+1550	1. 1% and 2 per pet summoned pet intimacy (FP) is decreased by 0 to yidoe Pet will die.
+1550	2. If HP is at 0% sanyangjung pet will die Pet.
+1550	3. "[P]Resurrection Scrolls" revive dead pets.
+1551	Charge
+1552	Destination and the target level of recruitment
+1553	Current Location
+1554	Field
+1555	Wreck
+1556	Forest Spirit
+1557	Temple of Greed
+1558	Tower of Death
+1559	Destination
+1560	Level                      ¡­
+1561	Publish
+1562	Public
+1563	Private
+1564	Party Configuration Number
+1565	Patients
+1566	Quick Party
+1567	Use Features
+1568	Disable
+1569	Advanced Settings
+1570	Party set to open details
+1571	Party Configuration
+1572	Party 1
+1573	Party 2
+1574	Party 3
+1575	Party 4
+1576	Party 5
+1577	Party 6
+1578	No
+1579	Tank
+1580	DPS
+1590	Healer
+1591	Fighter
+1592	Guard
+1593	Warrior
+1594	Infantryman
+1595	Swordman
+1596	Mercenary
+1597	Phalanx
+1598	Knight
+1599	Gladiator
+1600	Rune Knight
+1601	Paladin
+1602	Panzer
+1603	Crusader
+1604	Destroyer
+1605	Sword Master
+1606	Magnus
+1607	Rogue
+1608	Voyager
+1609	Ruffian
+1610	Archer
+1611	Thief
+1612	Scout
+1613	Ranger
+1614	Treasure Hunter
+1615	Assassin
+1616	Rune Walker
+1617	Sniper
+1618	Entrapper
+1619	Blade Taker
+1620	Templar Master
+1621	Arch Breezer
+1622	Mage
+1623	Cleric
+1624	Wizard
+1625	Priest
+1626	Sorcerer
+1627	Monk
+1628	Bishop
+1629	Warlock
+1630	Inquirer
+1631	Elemental Master
+1632	Cardinal
+1633	Soul Arbiter
+1634	Grand Master
+1635	Necromancer
+1636	Rune Master
+1637	Board Options
+1638	Conditions can be boarded at a job
+1639	Conditions can be boarded at the correct level
+1640	View my level versus
+1641	Lv 20 or lower
+1642	Lv 21 -  Lv 40
+1643	Lv 41 -  Lv 60
+1644	Lv 61 -  Lv 70
+1645	Lv 71 -  Lv 80
+1646	Lv 81 -  Lv 90
+1647	Lv 91 -  Lv 100
+1648	Lv 101 - Lv 110
+1649	Lv 111 - Lv 120
+1650	Lv 121 - Lv 130
+1651	Lv 131 - Lv 140
+1652	Lv 141 - Lv 150
+1653	Details
+1654	Get Party
+1655	No
+1656	Destination
+1657	Level vs.
+1658	Party Description
+1659	Party
+1660	Personnel
+1661	Party
+1662	Find your party
+1663	Quick party
+1664	Open Party
+1665	Update List
+1666	Party requested an icon
+1667	Select the icon
+1668	Do you want to?
+1669	Role
+1670	Party can request
+1671	The party establishment and modification.
+1672	       1person
+1673	       2person
+1674	       3person
+1675	       4person
+1676	       5person
+1677	       6person
+1678	       7person
+1679	Detailed Settings
+1680	1 select a primary role
+1681	2 select a primary role
+1682	Class
+1683	Character Name
+1684	Party approval
+1685	Party requester list
+1686	Approval to
+1687	Close and reject
+1688	Party Role
+1689	Party Info Window
+1690	Party list
+1691	Edit details
+1692	Current Location
+1693	Level
+1694	Character Name
+1695	Update Information
+1696	Lv                 ¡­
+1697	Default Conditions
+1698	Party Description
+1699	Lv                 ¡­
+1700	Role request
+1701	Class of
+1702	Revise Party
+1703	All Fighters
+1704	All Rogues
+1705	All Mages
+1706	All Players
+1707	[Party match]: View list of active parties
+1708	[Party Match]: party people to see, to obtain, character name in the list of party members to register to find, by clicking the icon changes too late. Upon registration, "party"Find button can be found.
+1709	[Party Match]: to see people party to obtain, character name in the list to find your party is registered. If you want to delete from the list by clicking the Change icon detail.
+1710	Is the current output is up to date list of the party. Gaengsinhu list again to update the list, try the 2 seconds.
+1711	Helps open the party. (also available through the existing parties to open.)
+1712	The parties currently are offered to modify the information helps.
+1713	Been established among the parties to enter the party, I choose a random party automatically gives the mechanics. However, if the condition does not meet one party can not enter. Opening Party at "whether to use a quick party functions"to"Enable" is set to apply patiman.
+1714	Party wants to see a list of individual users, also enables a party invitation from a list immediately to help. To register and unlock button on the lower left of the image change is possible.
+1715	Parties of the description can be used to search the contents.
+1716	Details of the members of the party to set concrete can help.
+1717	Party configuration description
+1718	1. 1,2 The role of members of the class you want and select the car category.
+1719	         - 1 chakategorineun party matching icon that is displayed in the window is determined.
+1720	2. Detailed setting, does not meet the class does not participate in the party.
+1721	3. The role of party members have already entered can not be modified.
+1722	[Note] If you close the window on the list acceptable to all users know that the rich are treated.
+1723	Level and the conditions for a class to retrieve the user list.
+1724	Send Party Invite
+1725	Enter Character role to invite.
+1726	Character Information
+1727	Denial of the Party Bonus 
+1728	Tyrant
+1729	Tyrant is the sixth class of Majin
+1730	Charge-horsepower target
+1731	[Siege maximum horsepower charging information]
+1732	[Siege horsepower charge]
+1733	Siege of charge bonus horsepower
+1734	Slot machines can be run when you click (viable count:% d)
+1735	Select a rating, then please select dishes. Cook yourself you can meet grade.
+1736	Cook!
+1737	About Me
+1738	Recipe Results
+1739	For recipes
+1740	Wed dog
+1741	¡ß Eastern Stars
+1742	¡ß materials needed
+1743	?????? % s% d seconds
+1744	¡ß Remaining time:
+1745	¡Ý ¡Ý View Pet
+1746	1. Pet of the window (shortcut: P) by using the detailed information you can hakinhal.
+1747	2. Types of pet blueberries, oranges, cherries, and [buyuseok decision] to some kind of random to get through
+1748	3. Fett character and does not differ more than 16 levels of monsters to gain EXP when hunting, and will level up.
+1749	4. Depending on the type of pet evolution mulrihyeong, mabeophyeong, the secondary type is broken down into type.
+1750	5. [P] pet food can be recovered by 30% through familiarity.
+1751	6. Anticipate the type of AI / support / standby petege by selecting one of you can make the appropriate command.
+1752	¡Ý ¡Ý Pet Evolution
+1753	1. Pet of the level of evolution 20lvl, 50lvl, 80lvl when it has evolved over three times the total available.
+1754	2. Whenever the evolution of the pet and the level to get a more powerful ability to be mounted if the pet's appearance will change.
+1755	3. When a pet evolves the ability to grow in width ttyae rising and falling stages in the evolution 2,3 are added one by one skill slot.
+1756	4. Evolved during evolution that I use depending on the type and place your pet's when summoned evolution is possible.
+1757	5. Continuing on with extinguishing agents used by one kind of evolution can be used.
+1758	6. Type extinguishing agents, the [mulrihyeong / mabeophyeong / Assisted] has.
+1759	Pet Supplies ¡Ý ¡Ý
+1760	1. Pet Supplies neraseong town's NPC serie (Vagrant extreme) with associated petgwa can buy some supplies.
+1761	2. A certain number of pets, each item can be equipped with skills.
+1762	¡Ý ¡Ý pet deaths
+1763	1. 2 min at 1% pet summon the pet intimacy (FP) is reduced and becomes zero if the pet will die.
+1764	2. If HP is 0% sanyangjung pet pet will die.
+1765	3. [P] order generic resurrection can save another dead pet back.
+1766	NPC / Monster Name Hide
+1767	There are remaining status points. Please press distribution.
+1768	Coupon myeongpumjeom
+1769	~
+1770	Order to move a friend
+1771	After selecting the name of a friend to go to the front.

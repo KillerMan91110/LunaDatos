@@ -1,0 +1,103 @@
+//분스우디 수호신  설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [chief]
+	{
+		event = kill
+		victimMonsterKind =	716
+		random < 50 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "chief dead"
+		target = condition
+		conditionAlias = [chief]
+	}*/
+	action
+	{					
+		actionType = createTrigger				
+		name = [rune]		
+	}
+}
+Trigger, [rune]
+{	
+	condition, [runepop]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.1]
+		monsterkind = 1247
+		pos_x = 142
+		pos_z = 424
+		target = condition
+		conditionAlias = [runepop]
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [runekill]				
+	}
+}
+Trigger, [runekill]
+{	
+	condition, [kill]
+	{
+		event = kill
+		victimMonsterKind =	1247
+		//random < 1 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "rune dead"
+		target = condition
+		conditionAlias = [kill]
+	}	*/
+	action
+	{
+		actionType = buff
+		target = channelplayer
+		// Buff_List.bin의 Index
+		//skillIndex = 183601
+		//buffRandomAngleRange = 30
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [boss]			
+	}
+}
+Trigger, [boss]
+{	
+	condition, [spawn]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.4]
+		monsterkind = 1246
+		pos_x = 120
+		pos_z = 390
+		target = condition
+		conditionAlias = [spawn]
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 120
+		pos_z = 390
+	}
+}

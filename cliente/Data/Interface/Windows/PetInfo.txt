@@ -1,0 +1,671 @@
+$PETINFODLG
+{
+	#POSITION	380 80 476 160 615 240
+	#SETWH		330 350
+	#ACTIVE 	0
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	1	
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 330 40
+	#ALPHA		240
+	#AUTOCLOSE	1
+	#ID 		PET_INFO_DLG
+	#FUNC		PET_INFO_DLG_FUNC
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	$STATIC @메인박스1
+	{	
+		#POINT		0 0 330 40
+		#BASICIMAGE	( 3		261 0 521 350 )
+		#SCALE		1.28 1
+		#ALPHA		240
+	}
+	$STATIC @메인박스2
+	{	
+		#POINT		0 40 330 2
+		#BASICIMAGE	( 3		261 329 521 331 )
+		#SCALE		1.28 150
+		#ALPHA		240
+	}
+	$STATIC	@메인박스3
+	{		
+		#POINT		0 350 330 10
+		#BASICIMAGE	( 3		261 350 521 360 )
+		#SCALE		1.28 1		
+		#ALPHA		240
+	}
+	$STATIC @타이틀명
+	{
+		#POINT		15 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		969
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$BTN @닫기 버튼
+	{
+		#ID		CMI_CLOSEBTN
+		#POINT 		298 5 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+	#TABNUM	2
+	$PUSHUPBTN @펫인포 탭버튼
+	{
+		#ID		PET_STATUS_BTN
+		#FUNC		PET_INFO_DLG_FUNC
+		#POINT		14 41 39 19
+		#PUSHUP		0
+		#TEXTALIGN 	2
+		#BTNTEXTANI	0 0
+		#BTNTEXT	970 255 255 255 255 255 0 255 255 0
+		#TEXTXY		0 5
+		#BASICIMAGE	( 4		434 346 473 365 )
+		#PRESSIMAGE	( 4		476 346 515 365 )
+		#ALPHA		255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$PUSHUPBTN @펫 장비 탭 버튼
+	{
+		#ID		PET_INVEN_BTN
+		#FUNC		PET_INFO_DLG_FUNC
+		#POINT		53 41 62 19
+		#PUSHUP		0
+		#TEXTALIGN	2
+		#BTNTEXTANI	0 0
+		#BTNTEXT	971 255 255 255 255 255 0 255 255 0
+		#TEXTXY		0 5
+		#BASICIMAGE	( 4		595 565 657 584 )
+		#PRESSIMAGE	( 4		595 585 657 604 )
+		#ALPHA		240
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@--------------------------------------------------------------------------
+	$PETSTATEDLG
+	{
+		#ID		PET_STATUS_DLG
+		#POINT		8 60 315 280
+		#ACTIVE		0
+		#ALPHA		240
+		#FUNC		PET_STATUS_DLG_FUNC
+		$STATIC @box1
+		{
+			#POINT		0 0 315 7
+			#BASICIMAGE	( 3		9 672 324 679 )
+			#ALPHA		150
+		}
+		$STATIC @box2
+		{
+			#POINT		0 7 315 1
+			#BASICIMAGE	( 3		9 763 324 764 )
+			#SCALE		1 266
+			#ALPHA		150
+		}
+		$STATIC	@box3
+		{
+			#POINT		0 273 315 7
+			#BASICIMAGE	( 3		9 783 324 790 )
+			#ALPHA		150
+		}
+@---- QoL: retrato a la izquierda ----
+		$STATIC @img1
+		{
+			#POINT		5 5 146 10
+			#BASICIMAGE	( 3		820 997 966 1007 )
+			#ALPHA		240
+		}
+		$STATIC @img2
+		{
+			#POINT		5 15 146 2
+			#BASICIMAGE	( 3		820 1008 966 1010 )
+			#SCALE		1 90
+			#ALPHA		240
+		}
+		$STATIC	@img3
+		{
+			#POINT		5 195 149 9
+			#BASICIMAGE	( 3		820 1014 966 1024 )
+			#ALPHA		240
+		}
+		$STATIC	@portrait
+		{
+			#POINT		35 18 89 145
+			#BASICIMAGE	( 2		279 145 368 290 )
+			#ALPHA		240
+		}
+		$STATIC @evo on
+		{
+			#ID		PET_STATUS_GRADE_UP_ACTIVE
+			#POINT		40 168 75 23
+			#BASICIMAGE	( 4		746 853 821 876 )
+		}
+		$STATIC @evo off
+		{
+			#ID		PET_STATUS_GRADE_UP_INACTIVE
+			#POINT		40 168 75 23
+			#BASICIMAGE 	( 4		746 901 821 924 )
+		}
+		$STATIC @evo text
+		{
+			#ID		PET_STATUS_GRADE_UP
+			#POINT		40 164 75 14
+			#FGCOLOR	255 255 255
+			#TEXT		989
+			#TEXTALIGN	2
+		}
+@---- QoL: datos (etiqueta dorada | valor) ----
+		$STATIC @l name
+		{
+			#POINT		164 9 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		972
+		}
+		$STATIC @l level
+		{
+			#POINT		164 27 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		973
+		}
+		$STATIC @l type
+		{
+			#POINT		164 45 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		974
+		}
+		$STATIC @l bond
+		{
+			#POINT		164 63 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		975
+		}
+		$STATIC @l evo
+		{
+			#POINT		164 81 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		976
+		}
+		$STATIC @l ai
+		{
+			#POINT		164 107 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		977
+		}
+		$STATIC @v name
+		{
+			#ID		PET_STATUS_NAME
+			#POINT		218 9 92 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	0
+		}
+		$STATIC @v level
+		{
+			#ID		PET_STATUS_LEVEL
+			#POINT		218 27 92 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	0
+		}
+		$STATIC @v type
+		{
+			#ID		PET_STATUS_TYPE
+			#POINT		218 45 92 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	0
+		}
+		$STATIC @v bond
+		{
+			#ID		PET_STATUS_EXP
+			#POINT		218 63 92 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	0
+		}
+		$STATIC @v evo
+		{
+			#ID		PET_STATUS_GRADE
+			#POINT		218 81 92 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	0
+		}
+		$STATIC @combo bg
+		{
+			#POINT			216 104 80 19
+			#BASICIMAGE		( 4	907 674 957 692 )
+			#ALPHA		240
+			#SCALE 1.3 1
+		}
+@---- QoL: estadisticas basicas ----
+		$STATIC @sep1
+		{
+			#POINT		160 124 150 1
+			#BASICIMAGE	( 3		9 763 324 764 )
+			#SCALE		0.47 1
+			#ALPHA		200
+		}
+		$STATIC @l str
+		{
+			#POINT		164 131 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		978
+		}
+		$STATIC @l dex
+		{
+			#POINT		164 147 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		979
+		}
+		$STATIC @l vit
+		{
+			#POINT		164 163 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		980
+		}
+		$STATIC @l int
+		{
+			#POINT		164 179 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		981
+		}
+		$STATIC @l wis
+		{
+			#POINT		164 195 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		982
+		}
+		$STATIC @v str
+		{
+			#ID		PET_STATUS_STR
+			#POINT		240 131 60 14
+			#FGCOLOR	255 255 255
+			#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+			#TEXTALIGN	1
+		}
+		$STATIC @v dex
+		{
+			#ID		PET_STATUS_DEX
+			#POINT		240 147 60 14
+			#FGCOLOR	255 255 255
+			#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+			#TEXTALIGN	1
+		}
+		$STATIC @v vit
+		{
+			#ID		PET_STATUS_VIT
+			#POINT		240 163 60 14
+			#FGCOLOR	255 255 255
+			#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+			#TEXTALIGN	1
+		}
+		$STATIC @v int
+		{
+			#ID		PET_STATUS_INT
+			#POINT		240 179 60 14
+			#FGCOLOR	255 255 255
+			#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+			#TEXTALIGN	1
+		}
+		$STATIC @v wis
+		{
+			#ID		PET_STATUS_WIS
+			#POINT		240 195 60 14
+			#FGCOLOR	255 255 255
+			#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+			#TEXTALIGN	1
+		}
+@---- QoL: combate (dos columnas iguales) ----
+		$STATIC @sep2
+		{
+			#POINT		8 214 300 1
+			#BASICIMAGE	( 3		9 763 324 764 )
+			#SCALE		0.95 1
+			#ALPHA		200
+		}
+		$STATIC @l patk
+		{
+			#POINT		16 222 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		983
+		}
+		$STATIC @l pdef
+		{
+			#POINT		16 238 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		984
+		}
+		$STATIC @l hit
+		{
+			#POINT		16 254 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		985
+		}
+		$STATIC @l matk
+		{
+			#POINT		164 222 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		986
+		}
+		$STATIC @l mdef
+		{
+			#POINT		164 238 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		987
+		}
+		$STATIC @l eva
+		{
+			#POINT		164 254 0 0
+			#FGCOLOR	255 205 110
+			#TEXT		988
+		}
+		$STATIC @v patk
+		{
+			#ID		PET_STATUS_PHY_ATT
+			#POINT		90 222 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$STATIC @v pdef
+		{
+			#ID		PET_STATUS_PHY_DEF
+			#POINT		90 238 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$STATIC @v hit
+		{
+			#ID		PET_STATUS_ACCURACY
+			#POINT		90 254 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$STATIC @v matk
+		{
+			#ID		PET_STATUS_MAG_ATT
+			#POINT		244 222 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$STATIC @v mdef
+		{
+			#ID		PET_STATUS_MAG_DEF
+			#POINT		244 238 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$STATIC @v eva
+		{
+			#ID		PET_STATUS_AVOID
+			#POINT		244 254 56 14
+			#FGCOLOR	255 255 255
+			#TEXTALIGN	1
+		}
+		$COMBOBOX @AI타입 콤보박스
+		{
+			#ID			PET_STATUS_AI_COMBOBOX
+			#FUNC			PET_STATUS_DLG_FUNC
+			#POINT			216 102 80 19
+			#COMBOTEXTCOLOR		255 255 255
+			#LISTSCALE		1.3 1
+			#INITCOMBOLIST		96 3 ( 4	3 469 69 487 ) 18 ( 4	3 489 69 507 ) 17 ( 4	3 508 69 527 ) 18 ( 4	3 528 69 546 ) 
+			#SELECTCOMBOINDEX	0		
+			$PUSHUPBTN
+			{
+				#ID		PET_STATUS_AI_COMBOBOX_BTN
+				#POINT 		65 3 13 10
+				#BASICIMAGE     ( 4		887 609 903 625 )
+				#OVERIMAGE     	( 4		887 609 903 625 )
+				#PRESSIMAGE	( 4		904 609 920 625 )
+			}
+			#ADDSTRING		990	255 255 255 	
+			#ADDSTRING		991	255 255 255
+			#ADDSTRING		992	255 255 255
+		}
+	}
+@----------------------------------------------------------------------------------
+	$PETINVENDLG
+	{
+		#ID			PET_INVEN_DLG		
+		#POINT			8 60 315 280
+		#ACTIVE 		0	
+		#ALPHA			240
+		#FUNC			PET_INVEN_DLG_FUNC
+		$STATIC @서브박스1
+		{	
+			#POINT		0 0 315 7
+			#BASICIMAGE	( 3		9 672 324 679 )
+			#ALPHA		240
+		}
+		$STATIC @서브박스2
+		{	
+			#POINT		0 7 315 1
+			#BASICIMAGE	( 3		9 763 324 764 )
+			#SCALE		1 266
+			#ALPHA		240
+		}
+		$STATIC	@서브박스3
+		{	
+			#POINT		0 273 315 7
+			#BASICIMAGE	( 3		9 783 324 790 )
+			#ALPHA		240
+		}
+
+@----------------------------------------------------------
+		$STATIC @이미지박스1
+		{	
+			#POINT		10 5 146 10
+			#BASICIMAGE	( 3		820 997 966 1007 )
+			#ALPHA		240
+		}
+		$STATIC @이미지박스2
+		{	
+			#POINT		10 15 146 2
+			#BASICIMAGE	( 3		820 1008 966 1010 )
+			#SCALE		1 90
+			#ALPHA		240
+		}
+		$STATIC	@이미지박스3
+		{	
+			#POINT		10 195 146 9
+			#BASICIMAGE	( 3		820 1014 966 1024 )
+			#ALPHA		240
+		}
+		$BTN	@ 코스튬 항목 제목
+		{	
+			#POINT		13 8 50 18 
+			#BASICIMAGE	( 4		907 674 957 692 )
+			#OVERIMAGE	( 4		907 674 957 692 )
+			#PRESSIMAGE	( 4		907 674 957 692 )
+			#BTNTEXT	995 255 255 255 255 255 255 255 255 255
+			#TEXTALIGN 	2
+			#TEXTXY		4 3
+			#ALPHA		240
+		}	
+
+@---------------------------------------------------------
+		$STATIC @이미지박스1
+		{	
+			#POINT		160 5 146 10
+			#BASICIMAGE	( 3		820 997 966 1007 )
+			#ALPHA		240
+		}
+		$STATIC @이미지박스2
+		{	
+			#POINT		160 15 146 2
+			#BASICIMAGE	( 3		820 1008 966 1010 )
+			#SCALE		1 90
+			#ALPHA		240
+		}
+		$STATIC	@이미지박스3
+		{	
+			#POINT		160 195 146 9
+			#BASICIMAGE	( 3		820 1014 966 1024 )
+			#ALPHA		240
+		}
+		$BTN	@ 장비 항목 제목
+		{	
+			#POINT		171 8 51 18 
+			#BASICIMAGE	( 4		907 674 957 692 )
+			#OVERIMAGE	( 4		907 674 957 692 )
+			#PRESSIMAGE	( 4		907 674 957 692 )
+			#BTNTEXT	996 255 255 255 255 255 255 255 255 255
+			#SCALE		1.1 1
+			#TEXTALIGN 	0
+			#TEXTXY		8 3
+			#ALPHA		240
+		}		
+@-------------------------------스킬창
+		$STATIC @스킬창1
+		{	
+			#POINT		8 225 280 47
+			#BASICIMAGE	( 3		596 891 886 938 )
+			#SCALE 1 1
+			#ALPHA 240
+		}
+		$STATIC	@이미지박스3
+		{	
+			#POINT		298 225 9 47
+			#BASICIMAGE	( 3		975 891 984 938 )
+			#ALPHA		240
+		}
+		$STATIC	@아이콘 박스
+		{	
+			#POINT		15 230 231 36
+			#BASICIMAGE	( 3		362 905 593 941 )
+			#ALPHA		240
+		}
+		$BTN	@ 스킬창 탭
+		{	
+			#POINT		15 210 81 19 
+			#BASICIMAGE	( 4		506 565 587 584 )
+			#OVERIMAGE	( 4		506 565 587 584 )
+			#PRESSIMAGE	( 4		506 565 587 584 )
+			#BTNTEXT	994 255 255 255 255 255 255 255 255 255
+			#TEXTALIGN 	2
+			#TEXTXY		4 3
+			#ALPHA		240
+		}
+		@$STATIC @스킬 슬롯 비 활성화 2번 (스킬 슬롯 비 활성화 시 이미지)
+		@{
+			@#ID
+		@	#POINT		58 234 29 29
+		@	#BASICIMAGE	( 4		798 592 826 621 )
+		@	#ALPHA		240
+			@#FUNC
+		@}
+		@$STATIC @스킬 슬롯 비 활성화 3번 (스킬 슬롯 비 활성화 시 이미지)
+		@{
+			@#ID
+		@	#POINT		97 234 29 29
+		@	#BASICIMAGE	( 4		798 592 826 621 )
+		@	#ALPHA		240
+			@#FUNC
+		@}
+		@$STATIC @스킬 슬롯 비 활성화 4번 (스킬 슬롯 비 활성화 시 이미지)
+		@{
+			@#ID
+		@	#POINT		136 234 29 29
+		@	#BASICIMAGE	( 4		798 592 826 621 )
+		@	#ALPHA		240
+			@#FUNC
+		@}
+		@$STATIC @스킬 슬롯 비 활성화 5번 (스킬 슬롯 비 활성화 시 이미지)
+		@{
+			@#ID
+			@#POINT		175 234 29 29
+			@#BASICIMAGE	( 4		798 592 826 621 )
+			@#ALPHA		240
+			@#FUNC
+		@}
+		@$STATIC @스킬 슬롯 비 활성화 6번 (스킬 슬롯 비 활성화 시 이미지)
+		@{
+			@#ID
+			@#POINT		214 234 29 29
+			@#BASICIMAGE	( 4		798 592 826 621 )
+			@#ALPHA		240
+			@#FUNC
+		@}
+@-------------------------------------
+		$PETWEAREDDLG @캐릭터 장비 창
+		{
+			#ID			PET_WEARED_DLG
+			#FUNC			PET_WEARED_DLG_FUNC
+			#POINT			0 0 315 280
+			#VALIDXY 		7 27
+			#ICONCELLNUM		16
+			#ICONCELL		190 40 226 76			@장비 투구
+			#ICONCELL		246 40 282 76			@장비 갑옷
+			#ICONCELL		246 110 282 146			@장비 장갑
+			#ICONCELL		218 160 254 196			@장비 악세서리
+			#ICONCELL		190 110 226 146			@장비 무기
+			#ICONCELL		96 40 132 76			@코스튬 얼굴
+			#ICONCELL		40 40 76 76			@코스튬 머리
+			#ICONCELL		40 110 76 146			@코스튬 등
+			#ICONCELL		96 110 132 146			@코스튬 꼬리
+			#ICONCELL		15 230 51 266			@스킬슬롯1
+			#ICONCELL		54 230 90 266			@스킬슬롯2
+			#ICONCELL		93 230 129 266			@스킬슬롯3
+			#ICONCELL		132 230 168 266			@스킬슬롯4
+			#ICONCELL		171 230 207 266			@스킬슬롯5
+			#ICONCELL		210 230 246 266			@스킬슬롯6
+			#ICONCELLBGIMAGE	( 17	820 140 856 176 )
+			#DRAGOVERBGIMAGE	( 17	900 140 940 180 )
+		$STATIC	@코스튬머리
+		{	
+			#POINT		40 40 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@코스튬얼굴
+		{	
+			#POINT		96 40 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@코스튬등
+		{	
+			#POINT		40 110 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@코스튬꼬리
+		{	
+			#POINT		96 110 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@장비투구
+		{	
+			#POINT		190 40 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@장비갑옷
+		{	
+			#POINT		246 40 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@장비무기
+		{	
+			#POINT		190 110 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@장비장갑
+		{	
+			#POINT		246 110 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240
+		}
+		$STATIC	@악세사리
+		{	
+			#POINT		218 160 36 36
+			#BASICIMAGE	( 17		820 140 856 176 )
+			#ALPHA		240		
+		}
+
+	}
+}

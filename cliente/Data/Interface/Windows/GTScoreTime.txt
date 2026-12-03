@@ -1,0 +1,116 @@
+$GTSCORETIMEDLG
+{
+	#ID		GTSCORETIMEDLG
+	#POSITION	293 1 395 1 546 1
+	#SETWH		232 60
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 268 65
+	#ALPHA		240	
+	$PUSHUPBTN 		@@ 왼쪽 - 킬 카운트
+	{
+		#ID		GT_SCOREBACK1
+		#POINT		0 0 82 60
+		#BASICIMAGE	( 3	491 361 572 421 )
+		#OVERIMAGE	( 3	491 361 572 421 )
+		#PRESSIMAGE	( 3	491 361 572 421 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN		@@ 왼쪽 - 길드 이름 출력 범위
+	{
+		#ID		GT_GUILDNAME1
+		#POINT		4 43 0 0
+		#BASICIMAGE	( 3	46 605 95 622 )
+		#SCALE		1.5	1
+		#TEXTXY		0 1	
+		#TEXTALIGN	0
+		#ALPHA		170
+	}
+@---------------------------------------------------------------
+	$PUSHUPBTN 		@@ 오른쪽 - 킬 카운트 배경
+	{
+		#ID		GT_SCOREBACK2
+		#POINT		155 0 82 60
+		#BASICIMAGE	( 3	491 361 572 421 )
+		#OVERIMAGE	( 3	491 361 572 421 )
+		#PRESSIMAGE	( 3	491 361 572 421 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN		@@ 오른쪽 - 길드 이름 출력 범위
+	{
+		#ID		GT_GUILDNAME2
+		#POINT		159 42 0 0
+		#BASICIMAGE	( 3	46 605 95 622 )
+		#SCALE		1.5	1
+		#TEXTXY		0 1
+		#TEXTALIGN	0
+		#ALPHA		170
+	}
+@--------------------------------------------------------------
+	$PUSHUPBTN 		@@ 가운데 목표 포인트 배경
+	{
+		#ID		GT_GOALSCORE	
+		#POINT		94 5 43 27
+		#BASICIMAGE	( 3	573 360 617 388 )
+		#OVERIMAGE	( 3	573 360 617 388 )
+		#PRESSIMAGE	( 3	573 360 617 388 )
+		#SCALE		1.08	1
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN 		@@ 시간 타이머 배경
+	{
+		#ID		GT_TIMER
+		#POINT		83 35 64 24
+		#BASICIMAGE	( 3	573 388 638 413 )
+		#OVERIMAGE	( 3	573 388 638 413 )
+		#PRESSIMAGE	( 3	573 388 638 413 )
+		#SCALE		1.08	1
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+@------------------------------------------------------------------
+	$STATIC 		@@숫자 이미지(왼쪽) - y0 ~ y9.tif
+	{
+		#ID		GT_SCORE1
+		#POINT		5 4 0 0
+		#FGCOLOR	255 0 0
+		#FONTIDX 	1
+		#TEXTALIGN	2
+		#TEXTXY		0 0
+	}
+	$STATIC 		@@숫자 이미지(오른쪽) - y0 ~ y9.tif
+	{
+		#ID		GT_SCORE2
+		#POINT		160 4 0 0
+		#FGCOLOR	0 255 0
+		#FONTIDX 	1
+		#TEXTALIGN	2
+		#TEXTXY		0 0
+	}
+@------------------------------------------------------------------
+	$STATIC			@목표 킬 수
+	{
+		#ID		GT_GOALSCOREIMG
+		@#POINT		130 12 0 0	@@ 두자리일때 좌표
+		#POINT		135 12 0 0	@@ 세자리일때 좌표
+	}
+	$STATIC			@제한 시간(단위 00:00)
+	{
+		#ID		GT_TIMERIMG
+		#POINT		115 38 0 0
+	}
+	$STATIC			@콜론
+	{
+		#POINT		115 42 6 12
+		#BASICIMAGE 	( 2		338 0 344 12 )
+		#ALPHA		255
+		#SCALE 1.0 1.0
+	}
+}

@@ -1,0 +1,2186 @@
+//1명 이상 입장시 트리거 Summon			
+Trigger, map			
+{			
+	condition		
+	{		
+		playerCountInChannel > 0	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss1Summon]	
+		//alias = [입구3]	
+		groupAlias = [Boss1]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2380	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 1	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss1ttbSummon]	
+	}		
+	action		
+	{		
+		actionType = playWeather	
+		target = channelPlayer	
+		name = Spirit	
+		weatherState = On	
+		intensity = 10	
+	}		
+}			
+//인원 입장 시 ttb 입구 막기 및 이펙트 생성			
+trigger, [Boss1ttbSummon]			
+{			
+	condition		
+	{		
+		elapsedSecond > 3
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss1"	
+		rectLeft =  280	
+		rectTop = 168	
+		rectRight = 290	
+		rectBottom = 150	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = addEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+		effectAddToMap = 1	
+		pos_x = 284;	
+		pos_y = 0;	
+		pos_z = 159;	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss1talkstart]	
+	}		
+}			
+//해당 위치에서 보스 출현 및 만날시 보스 무적, 포즈 및 대화			
+trigger, [boss1talkstart]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 1	
+	}		
+	condition		
+	{		
+		elapsedSecond > 5	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2227	
+		name = "mon866_basic.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss1talkend]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss1Summon1]	
+	}		
+}			
+trigger, [boss1talkend]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss1]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOff	
+		Dungeon_switchOff = 1	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2228	
+		name = "mon866_lose.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss1"	
+		value = 0	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2381
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = removeEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+	}		
+}			
+//보스1 부하Summon1			
+Trigger, [Boss1Summon1]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 1	
+	}		
+	condition, [Summon1]		
+	{		
+		elapsedSecond > 5	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss1Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss1_Summon1]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2382
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon1]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss1Summon2]	
+	}		
+}			
+//보스1 부하Summon2			
+Trigger, [Boss1Summon2]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 1	
+	}		
+	condition, [Summon2]		
+	{		
+		elapsedSecond > 20	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss1Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss1_Summon2]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2383
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon2]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss1Summon3]	
+	}		
+}			
+//보스1 부하Summon3			
+Trigger, [Boss1Summon3]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 1	
+	}		
+	condition, [Summon3]		
+	{		
+		elapsedSecond > 30	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss1Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss1_Summon3]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2384
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon3]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss1Summon4]	
+	}		
+}			
+//보스1 부하Summon4			
+Trigger, [Boss1Summon4]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 1	
+	}		
+	condition, [Summon4]		
+	{		
+		elapsedSecond > 40	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss1Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss1_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon4]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+}			
+			
+//보스1 죽을 시 트리거 Summon			
+Trigger, map			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss1]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2ttbSummon]	
+	}		
+}			
+//보스2ttb 생성 및 이펙트 생성			
+trigger, [Boss2ttbSummon]			
+{			
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss2"	
+		rectLeft = 99	
+		rectTop = 219	
+		rectRight = 119	
+		rectBottom = 215	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2ttbcancel]	
+	}		
+	action		
+	{		
+		actionType = addEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+		effectAddToMap = 1	
+		pos_x = 109;	
+		pos_y = 0;	
+		pos_z = 218;	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boos2talkstart]	
+	}		
+}			
+//해당 위치에서 보스 출현 및 만날시 대화			
+trigger, [boos2talkstart]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition		
+	{		
+		objectKind = player	
+		range < 6000	
+		range_x = 91	
+		range_z = 138	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2229	
+		name = "mon867_basic.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boos2talkend]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon1]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon5]	
+	}		
+}			
+//보스2가 죽을때 대화 표시			
+trigger, [boos2talkend]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss2]	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2230	
+		name = "mon867_lose.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+}			
+//Boss2 죽일시 입구 ttb 해제 및 이펙트 해제			
+trigger, [Boss2ttbcancel]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss2]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOff	
+		Dungeon_switchOff = 2	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss2"	
+		value = 0	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2385
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = removeEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+	}		
+}			
+//보스2 Summon			
+Trigger, [Boss2Summon]			
+{			
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon]	
+		//alias = [입구3]	
+		groupAlias = [Boss2]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 2	
+	}		
+}			
+//보스2 부하Summon1			
+Trigger, [Boss2Summon1]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition, [Summon5]		
+	{		
+		elapsedSecond > 5	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon1]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2386
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon5]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon2]	
+	}		
+}			
+//보스2 부하Summon2			
+Trigger, [Boss2Summon2]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition, [Summon6]		
+	{		
+		elapsedSecond > 15	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon2]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2387	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon6]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon3]	
+	}		
+}			
+//보스2 부하Summon3			
+Trigger, [Boss2Summon3]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition, [Summon7]		
+	{		
+		elapsedSecond > 30	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon3]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2386	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon7]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon4]	
+	}		
+}			
+//보스2 부하Summon4			
+Trigger, [Boss2Summon4]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition, [Summon8]		
+	{		
+		elapsedSecond > 40	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon8]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+}			
+//보스2 80% 일때 마법석 Summon			
+Trigger, [Boss2Summon5]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss2]	
+		life < 80%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon5]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2388
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon6]	
+	}		
+}			
+//보스2 60% 일때 마법석 Summon			
+Trigger, [Boss2Summon6]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss2]	
+		life < 60%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon6]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2388
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon7]	
+	}		
+}			
+//보스2 40% 일때 마법석 Summon			
+Trigger, [Boss2Summon7]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss2]	
+		life < 40%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon7]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2388	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss2Summon8]	
+	}		
+}			
+//보스2 20% 일때 마법석 Summon			
+Trigger, [Boss2Summon8]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 2	
+	}		
+	condition		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss2]	
+		life < 20%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss2Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss2_Summon8]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2388	
+		target = channelPlayer	
+	}		
+}			
+			
+			
+//보스2가 죽을 시 트리거 Summon 및 보스3 Summon			
+Trigger, map			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss3]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [3boos_Invincibility]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3ttbSummon]	
+	}		
+}			
+//보스2 클리어시 보스3ttb 생성			
+trigger, [Boss3ttbSummon]			
+{			
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3"	
+		rectLeft = 214	
+		rectTop = 336	
+		rectRight = 225	
+		rectBottom = 319	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = addEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+		effectAddToMap = 1	
+		pos_x = 219;	
+		pos_y = 0;	
+		pos_z = 324;	
+	}		
+}			
+//3보스가 Summon 되면 무적이 된다.			
+Trigger, [3boos_Invincibility]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss3talkstart]	
+	}		
+//	action 		
+//	{		
+//		actionType = buff	
+//		target = condition	
+//		conditionAlias = [Boss3Invincibility]	
+//		skillIndex = 86001	
+//	}		
+}			
+//해당 지역에 도착하면 NPC 대화창 출력			
+trigger, [boss3talkstart]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2231	
+		name = "mon868_basic.tif"	
+		elapsedSecond = 5	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2389	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = TimerStart	
+		timerName = [Boss3Start]	
+		timerType = CountDown	
+		timerDuration = 300000	
+		target = channelPlayer	
+	}		
+//	action		
+//	{		
+//		actionType = createTrigger	
+//		name = [보스3TTBSummon]	
+//	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon1]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss3timeover]	
+	}		
+}			
+//해당 지역 TTB로 막는것 및 카운트 다운			
+Trigger, [보스3TTBSummon]			
+{			
+	condition		
+	{		
+		objectKind = player	
+		range < 1000	
+		range_x = 118	
+		range_z = 345	
+	}		
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3actionup"	
+		rectLeft = 100	
+		rectTop = 357	
+		rectRight = 150	
+		rectBottom = 352	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3actionright"	
+		rectLeft = 148	
+		rectTop = 355	
+		rectRight = 152	
+		rectBottom = 326	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3actiondown"	
+		rectLeft = 96	
+		rectTop = 330	
+		rectRight = 155	
+		rectBottom = 328	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3actionleft"	
+		rectLeft = 96	
+		rectTop = 363	
+		rectRight = 102	
+		rectBottom = 328	
+		angle = 0	
+		value = 1	
+	}		
+}			
+Trigger, [boss3timeover]			
+{			
+	Condition		
+	{		
+		elapsedSecond > 299	
+	}		
+//	condition		
+//	{		
+//		event = timeOver	
+//		timerName = [Boss3Start]	
+//	}		
+	action		
+	{		
+		actionType = TimerState	
+		timerName = [Boss3Start]	
+		timerState = Stop	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss3TTBcancle]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss3TTBcancle1]	
+	}		
+}			
+//Boss3 죽일시 입구 ttb 해제			
+trigger, [boss3TTBcancle1]			
+{			
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3"	
+		value = 0	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOff	
+		Dungeon_switchOff = 3	
+	}		
+	action		
+	{		
+		actionType = removeEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+	}		
+}			
+//보스 이펙트 TTB 해제			
+Trigger, [boss3TTBcancle]			
+{			
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [BattleResultTalk1]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 11	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss3"	
+		value = 0	
+	}		
+}			
+//전투가 종료되며 대사를 하고 몬스터가 삭제된다			
+Trigger, [BattleResultTalk1]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 11	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2232	
+		name = "mon868_lose.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 12	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2390	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [3boosCancel]	
+	}		
+}			
+//보스 대사 종료 후 보스 및 TTB 삭제			
+Trigger, [3boosCancel]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 12	
+	}		
+	condition		
+	{		
+		elapsedSecond > 3	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss3]	
+	}		
+//	action		
+//	{		
+//		actionType = CollisionTile	
+//		target = channelPlayer	
+//		name = "Boss3actionup"	
+//		value = 0	
+//	}		
+//	action		
+//	{		
+//		actionType = CollisionTile	
+//		target = channelPlayer	
+//		name = "Boss3actiondown"	
+//		value = 0	
+//	}		
+//	action		
+//	{		
+//		actionType = CollisionTile	
+//		target = channelPlayer	
+//		name = "Boss3actionleft"	
+//		value = 0	
+//	}		
+//	action		
+//	{		
+//		actionType = CollisionTile	
+//		target = channelPlayer	
+//		name = "Boss3actionright"	
+//		value = 0	
+//	}		
+}			
+//보스3 부하Summon1			
+Trigger, [Boss3Summon1]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon9]		
+	{		
+		elapsedSecond > 5	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2391
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon9]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon2]	
+	}		
+}			
+//보스3 부하Summon2			
+Trigger, [Boss3Summon2]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon10]		
+	{		
+		elapsedSecond > 35	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2391
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon10]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon3]	
+	}		
+}			
+//보스3 부하Summon3			
+Trigger, [Boss3Summon3]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon11]		
+	{		
+		elapsedSecond > 65	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2392
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon11]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon4]	
+	}		
+}			
+//보스3 부하Summon4			
+Trigger, [Boss3Summon4]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon12]		
+	{		
+		elapsedSecond > 105	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2392
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon12]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon5]	
+	}		
+}			
+//보스3 부하Summon5			
+Trigger, [Boss3Summon5]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon13]		
+	{		
+		elapsedSecond > 145	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2393
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon13]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon6]	
+	}		
+}			
+//보스3 부하Summon6			
+Trigger, [Boss3Summon6]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon14]		
+	{		
+		elapsedSecond > 195	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon14]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2394
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss3Summon7]	
+	}		
+}			
+//보스3 부하Summon7			
+Trigger, [Boss3Summon7]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 3	
+	}		
+	condition, [Summon15]		
+	{		
+		elapsedSecond > 245	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon1]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon2]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss3Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss3_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon15]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2395	
+		target = channelPlayer	
+	}		
+}			
+			
+//보스3가 죽을 시 트리거 Summon			
+Trigger, map			
+{			
+	condition		
+	{		
+		objectKind = player	
+		range < 3000	
+		range_x = 368	
+		range_z = 324	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4ttbSummon]	
+	}		
+}			
+//보스3 클리어시 보스4ttb 생성			
+trigger, [Boss4ttbSummon]			
+{			
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss4"	
+		rectLeft = 403	
+		rectTop = 329	
+		rectRight = 414	
+		rectBottom = 314	
+		angle = 0	
+		value = 1	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4ttbcancel]	
+	}		
+	action		
+	{		
+		actionType = addEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+		effectAddToMap = 1	
+		pos_x = 408;	
+		pos_y = 0;	
+		pos_z = 322;	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss4talkstart]	
+	}		
+}			
+//Boss4 죽일시 입구 ttb 해제			
+trigger, [Boss4ttbcancel]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss4]	
+	}		
+	action		
+	{		
+		actionType = CollisionTile	
+		target = channelPlayer	
+		name = "Boss4"	
+		value = 0	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2396	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOff	
+		Dungeon_switchOff = 4	
+	}		
+	action		
+	{		
+		actionType = removeEffect	
+		target = channelPlayer	
+		effectDescNum = 9541	
+	}		
+}			
+//해당 위치에서 보스 출현 및 만날시 보스 무적, 포즈 및 대화			
+trigger, [boss4talkstart]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 4	
+	}		
+	condition		
+	{		
+		objectKind = player	
+		range < 8000	
+		range_x = 369	
+		range_z = 323	
+	}		
+//	action		
+//	{		
+//		actionType = controlMonster	
+//		target = groupAlias	
+//		groupAlias = [boss4]	
+//		controlObject = pause	
+//	}		
+//	action 		
+//	{		
+//		actionType = buff	
+//		target = groupAlias	
+//		groupAlias = [boss4]	
+//		//홀리베리어(무적) or 인벌너러블	
+//		skillIndex = 86001	
+//	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2233	
+		name = "mon869_basic.tif"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [boss4talkend]	
+	}		
+//	action		
+//	{		
+//		actionType = Dungeon_switchOn	
+//		Dungeon_switchOn = 9	
+//	}		
+//	action		
+//	{		
+//		actionType = createTrigger	
+//		name = [boss4_cancel_Invincibility]	
+//	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon1]	
+	}		
+			
+}			
+//결투가 시작되기 전 대화가 끝나면 무적 해제			
+trigger, [boss4_cancel_Invincibility]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 9	
+	}		
+	condition		
+	{		
+		elapsedSecond > 6	
+	}		
+	action 		
+	{		
+		actionType = removeBuff	
+		target = Groupalias	
+		groupAlias = [boss4]	
+		//홀리베리어(무적) or 인벌너러블	
+		skillIndex = 86001	
+	}		
+}			
+trigger, [boss4talkend]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss4]	
+	}		
+	action		
+	{		
+		actionType = putNpcChat	
+		text = 2234	
+		name = "mon869_lose.tiff"	
+		elapsedSecond = 3	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 15	
+	}		
+}			
+			
+//보스4 Summon			
+Trigger, [Boss4Summon]			
+{			
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2391	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 4	
+	}		
+}			
+//보스4 부하Summon1			
+Trigger, [Boss4Summon1]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon16]		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss4]	
+		life < 75%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon16]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2397
+		target = channelPlayer	
+	}		
+	action 		
+	{		
+		actionType = buff	
+		target = Groupalias	
+		groupAlias = [Boss4]	
+		//홀리베리어(무적) or 인벌너러블	
+		skillIndex = 86001	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [4boss1Invincibility_cancel]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon2]	
+	}		
+//	action		
+//	{		
+//		actionType = createTrigger	
+//		name = [4보스1무적]	
+//	}		
+}			
+//준보스를 죽이면 무적을 해제하자			
+Trigger, [4boss1Invincibility_cancel]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss4_Summon1]	
+	}		
+	action 		
+	{		
+		actionType = removeBuff	
+		target = Groupalias	
+		Groupalias = [Boss4]	
+		skillIndex = 86001	
+	}		
+}			
+			
+//보스4 부하Summon2			
+Trigger, [Boss4Summon2]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon17]		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss4]	
+		life < 50%	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon5]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2398
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon17]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action 		
+	{		
+		actionType = buff	
+		target = Groupalias	
+		groupAlias = [Boss4]	
+		skillIndex = 86001	
+	}	
+	action		
+	{		
+		actionType = createTrigger	
+		name = [4boss2Invincibility_cancel]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon3]	
+	}		
+}			
+//준보스를 Summon할 때 보스를 무적을 만들자			
+Trigger, [4boos2Invincibility]			
+{			
+	condition, [boss4Invincibility]		
+	{		
+		objectkind = monster	
+		Groupalias = [Boss4]	
+	}		
+}			
+//준보스를 죽이면 무적을 해제하자			
+Trigger, [4boss2Invincibility_cancel]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss4_Summon2]	
+	}		
+	action 		
+	{		
+		actionType = removeBuff	
+		target = Groupalias	
+		Groupalias = [Boss4]	
+		skillIndex = 86001	
+	}		
+}			
+//보스4 부하Summon3			
+Trigger, [Boss4Summon3]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon18]		
+	{		
+		objectkind = Monster	
+		groupAlias = [Boss4]	
+		life < 25%	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss4Summon3]	
+		//alias = [입구3]	
+		groupAlias = [Boss4_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon6]	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2399
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon18]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon4]	
+	}		
+	action 		
+	{		
+		actionType = buff	
+		target = groupAlias	
+		groupAlias = [Boss4]	
+		//홀리베리어(무적) or 인벌너러블	
+		skillIndex = 86001	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [4boos2Invincibility_cancel]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_switchOn	
+		Dungeon_switchOn = 10	
+	}		
+}			
+//준보스를 Summon할 때 보스를 무적을 만들자			
+Trigger, [4보스3무적]			
+{			
+	condition, [boss4Invincibility]		
+	{		
+		objectkind = monster	
+		Groupalias = [Boss4]	
+	}		
+}			
+//준보스를 죽이면 무적을 해제하자			
+Trigger, [4boos2Invincibility_cancel]			
+{			
+	condition		
+	{		
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterGroupAlias = [Boss4_Summon3]	
+	}		
+	action 		
+	{		
+		actionType = removeBuff	
+		target = GroupAlias	
+		GroupAlias = [Boss4]	
+		skillIndex = 86001	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Summon_cancel]	
+	}		
+}			
+//보스4 부하Summon4			
+Trigger, [Boss4Summon4]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 10	
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon19]		
+	{		
+		elapsedSecond > 3	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss4Summon4]	
+		//alias = [입구3]	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon19]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2387
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon5]	
+	}		
+}			
+//보스4 부하Summon5			
+Trigger, [Boss4Summon5]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 10	
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon20]		
+	{		
+		elapsedSecond > 20	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss4Summon5]	
+		//alias = [입구3]	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon20]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2387	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon6]	
+	}		
+}			
+//보스4 부하Summon6			
+Trigger, [Boss4Summon6]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 10	
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon21]		
+	{		
+		elapsedSecond > 35	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss4Summon5]	
+		//alias = [입구3]	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon21]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2386	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [Boss4Summon7]	
+	}		
+}			
+//보스4 부하Summon7			
+Trigger, [Boss4Summon7]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 10	
+		Dungeon_switchOn = 4	
+	}		
+	condition, [Summon22]		
+	{		
+		elapsedSecond > 45	
+	}		
+	action 		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		target = groupAlias	
+		//conditionAlias = [Boss4Summon5]	
+		//alias = [입구3]	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [Summon22]	
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 3	
+	}		
+}			
+//보스4 부하Summon7			
+Trigger, [Summon_cancel]			
+{			
+	condition		
+	{		
+		Dungeon_switchOn = 15	
+	}		
+	action		
+	{		
+		actionType = putNotice	
+		text = 2400
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon4]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon5]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon6]	
+	}		
+	action		
+	{		
+		actionType = killMonster	
+		target = groupAlias	
+		groupAlias = [Boss4_Summon7]	
+	}		
+}

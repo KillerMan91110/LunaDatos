@@ -1,0 +1,24 @@
+#MOTIONID	1
+#STANDRATE 	20 	@IDLE 이 선택될 확률 0 ~ 100
+
+#STAND	3
+{
+	@Wait, 기본IDLE1, 기본IDLE2	chx파일에 등록된 순서
+	#MOTION	11 1 2
+}
+#WALK	1
+{
+	#MOTION	8
+}
+#RUN	1
+{
+	#MOTION	7
+}
+#DAMAGE	1
+{
+	#MOTION	4
+}
+#DIE	2
+{
+	#MOTION	5 6
+}

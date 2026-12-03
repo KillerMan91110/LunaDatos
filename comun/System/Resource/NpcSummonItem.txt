@@ -1,0 +1,8 @@
+@@ NPC소환 스크립트 입니다.
+
+#FORBIDDENMAP 0	@@ 사용금지 지역
+
+	@@INDEX		NpcList의 Index		생존시간(sec, 0:무한)
+#NPC	101		109			60
+#NPC	102		109			300
+#NPC	103		114			30

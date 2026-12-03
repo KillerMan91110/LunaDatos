@@ -1,0 +1,79 @@
+$NEWBIEGUIDE
+{
+	// 0 ~ 10 : interface
+	#0	&CHAR		41
+	#1	&INVEN		42
+	#2	&MUGONG		43
+	#3	&QUEST		44
+	#4	&JIDO		45
+	#5	&MUNPA		46
+	#6	&FRIEND		47
+	#7	&NOTE		48
+	#8	&OPTION		49
+	#9	&EXIT		50
+	#10	&PK		51	
+
+	// 11 ~ 30 : etc
+	#11	&HUNT		52
+	#12	&DIE		60
+	#13	&DIEAFTER5	61
+	#14	&NPCCLICK	62
+	#15	&DIEFROMPK	63
+	#16	&KILLPK		64	
+	#17	&OBTAINITEM	65
+	#18	&ITEMSETTING	66
+	#19	&LOGINPOINT	67
+	#20	&MUGONG0	68
+	#21	&MUGONG1	69
+	
+	// 31 ~ 45 : ability
+	#31	&ABILITY 401 	80	//운기조식
+	#32	&ABILITY 402	81	//비무신청
+	#33	&ABILITY 403	82	//방파
+	#34	&ABILITY 404	83	//문파
+	#35	&ABILITY 405	84	//거래
+	#36	&ABILITY 406	85	//노점상
+	#37	&ABILITY 407	86	//아이템등급업
+	#38	&ABILITY 408	87	//아이템조합
+	#39	&ABILITY 409	88	//아이템강화
+	#40	&ABILITY 410	89	//아이템분해
+	#42	&ABILITY 412	92	//견제
+
+	// 45 ~ 63 : levelup 
+	#45	&LEVEL	2	100
+	#46	&LEVEL 	3	101
+	#47	&LEVEL 	4	102
+	#48	&LEVEL 	5 	103
+	#49	&LEVEL 	8 	104
+	#78	&LEVEL  15      91      //지도력 특기
+	#50	&LEVEL 	10	105
+	#51	&LEVEL 	25	106
+	#52	&LEVEL 	30	107
+	#53	&LEVEL 	40	108
+	#54	&LEVEL	70	109
+	#55	&LEVEL	6	112	//무공습득 관련 메시지
+
+	// 64 ~ 95 : mapchange
+	#64	&MAP	1 	120
+	#65	&MAP	2 	121
+	#66	&MAP	6 	122
+	#67	&MAP	7 	123
+	#68	&MAP	8 	124
+	#69	&MAP	12 	125
+	#70	&MAP	13 	126
+	#71	&MAP	15	127
+	#72	&MAP	17	128
+	#73	&MAP	18	129
+	#74	&MAP	19	130
+	#75	&MAP	35	131
+	#76	&MAP	59	132
+	#77	&MAP	65	129
+	#79	&MAP	10	135
+	#80	&MAP	68	136
+	#81	&MAP	69	137
+	#82	&MAP	70	138
+	#83	&MAP	9	139
+	#84	&MAP	14	140
+	#85	&MAP	21	141
+	#86	&MAP	25	142
+}

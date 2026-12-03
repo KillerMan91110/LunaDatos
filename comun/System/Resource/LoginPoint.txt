@@ -1,0 +1,7 @@
+2018	Desolate^sRavine	96	1	14700	11900	0
+2019	Alker^sHarbor	20	1	43100	43100	0
+2020	Mont^sBlanc^sPort	25	1	21600	40200	0
+2021	Zakandia	22	1	27600	39300	0
+2022	Moon^sBlind^sSwamp	13	1	30000	40300	0
+2023	Nera^sCastletown	52	1	27600	25400	0
+2024	Fairy^sValley	51	1	12600	15900	0

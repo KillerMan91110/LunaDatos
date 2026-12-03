@@ -1,0 +1,127 @@
+@ 070910 조합/분해/강화/인챈트 때 진행 정도가 표시되는 프로그레스바가 들어있는 창 
+@
+@
+$PROGRESSDLG
+{
+	#ID 	PROGRESS_DIALOG
+	#POSITION 320 200 432 280 560 410
+	@#FUNC
+	#SETWH	170 80
+	#ACTIVE		0
+	#MOVEABLE	1
+
+	$STATIC @상단
+	{
+		#POINT 		0 0 170 20
+		#BASICIMAGE	( 3	161 977 331 997 ) 
+		#ALPHA 240
+	}
+	$STATIC @중단
+	{
+		#POINT 		0 20 170 2
+		#BASICIMAGE	( 3	161 998 331 1000 )
+		#SCALE	1 25
+		#ALPHA 240
+	}
+	$STATIC @하단
+	{
+		#POINT 		0 70 170 20
+		#BASICIMAGE	( 3	161 1004 331 1024 ) 
+		#ALPHA 240
+	}
+@---------------------------------------------------------------------
+	$STATIC  @서브박스 상단(10픽셀)                                      
+        {
+		#POINT 		8 8 150 10                       
+		#BASICIMAGE	( 3		0 902 149 912 ) 
+		#SCALE 1.035 1
+		#ALPHA 150
+	}
+	$STATIC  @서브박스 중단(140픽셀)                                      
+        {
+		#POINT 		8 17 150 2                       
+		#BASICIMAGE	( 3		0 913 149 915 ) 
+		#SCALE 1.035 27
+		#ALPHA 150
+	}
+	$STATIC  @서브박스 하단(10픽셀)                                      
+        {
+		#POINT 		8 71 150 10                       
+		#BASICIMAGE	( 3		0 919 149 929 ) 
+		#SCALE 1.035 1
+		#ALPHA 150
+	}
+@--------------------------------------------------------------
+	$STATIC @텍스트 박스
+	{
+		#ID		PROGRESS_TEXT_IMAGE
+		#POINT 		30 18 137 19
+		#BASICIMAGE	( 4	865 714 974 732 ) 
+	}
+	$STATIC @게이지 박스
+	{
+		#POINT 		21 42 131 12
+		#BASICIMAGE	( 4	288 508 419 520 ) 
+	}
+	$STATIC @출력 텍스트
+	{
+		#ID 		PROGRESS_DIALOG_TEXT
+		#POINT		30 16 109 18
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+	}
+	$GUAGENE @ 게이지
+	{
+		#ID			PROGRESS_DIALOG_GAUGE
+		#POINT			22 42 127 10	@-->가로 8더하고 세로 5픽셀부터 시작하네요.
+		@#BASICIMAGE		( 4		0 0 0 0 )
+		@#GUAGEPIECEIMAGE	( 4		1 141 2 152 )  @--> 713, 714로 해줘야 해요.			
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		127
+		#GUAGEPIECEWIDTH	1	
+		#GUAGEEFFECTPIECEIMAGE	( 4		1 164 2 174 )	@--> 715, 716으로 해줘야 해요.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1
+		#ACTIVE			1	@--> 기본 1로 해 주세요 ^^
+		#GUAGENEVALUE		1	5000
+		#FUNC 			CharGuageFunc
+	}
+
+	$TEXTAREA
+	{
+		#ID		PROGRESS_TEXT_AREA
+		#LIMITLINENUM	7
+		#POINT		34 22 109 18
+		#LIMITBYTES	250
+		#TEXTRECT	0 0 140 35
+		#FGCOLOR	255 255 255
+	}
+
+	$BTN @확인 버튼
+	{	
+		#ID 		PROGRESS_TEXT_CANCELBTN
+		#POINT		55 58 57 19
+		#ACTIVE		1
+		#BASICIMAGE	( 4		0 40 57 59 )
+		#OVERIMAGE 	( 4		58 40 115 59 )
+		#PRESSIMAGE 	( 4		116 40 173 59 )
+		#TEXTXY		0 4
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN 	2
+		#FUNC		PROGRESS_DlgFunc
+	}
+
+	@$BTN @확인 버튼
+	@{	
+	@	#ID 		PROGRESS_DIALOG_CLOSE
+	@	#POINT		55 58 57 19
+	@	#ACTIVE		1
+	@	#BASICIMAGE	( 4		0 40 57 59 )
+	@	#OVERIMAGE 	( 4		58 40 115 59 )
+	@	#PRESSIMAGE 	( 4		116 40 173 59 )
+	@	#TEXTXY		0 4
+	@	#BTNTEXT	11 255 255 255 255 255 0 255 255 0
+	@	#TEXTALIGN 	2
+	@	#FUNC		PROGRESS_DlgFunc
+	@}
+}

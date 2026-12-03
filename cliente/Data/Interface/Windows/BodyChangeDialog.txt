@@ -1,0 +1,201 @@
+@ 08.04.14 이웅주
+@
+@ 몸뚱이를 바꾸는 창. 아이템을 클릭하여 표시된다.
+@
+@ 설정 내용은 ItemBodyChange.bin에 들어있다.
+@
+$BODYCHANGEDIALOG
+{
+	#ID 		BODY_CHANGE_DIALOG
+	#POSITION 320 190 432 274 560 402
+	#SETWH	192 155
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 192 34
+	#ALPHA	240
+	#AUTOCLOSE	1
+	@#FUNC		BodyChangeFunc
+
+	$STATIC  @상단(30픽셀)                                          
+        {
+		#POINT 		0 0 192 39                        
+		#BASICIMAGE	( 3		0 932 160 971 ) 
+		#SCALE 1.2 1
+	}
+	$STATIC  @중단(2픽셀-170픽셀)                                        
+        {
+		#POINT 		0 39 192 2                       
+		#BASICIMAGE	( 3		0 972 160 974 ) 
+		#SCALE 1.2 48
+	}
+	$STATIC  @하단(20픽셀)                                         
+        {
+		#POINT 		0 135 192 20                       
+		#BASICIMAGE	( 3		0 978 160 998 ) 
+		#SCALE 1.2 1
+	}
+@------------------------------------------------------------
+	$STATIC  @서브박스 상단(10픽셀)                                      
+        {
+		#POINT 		5 55 179 10                       
+		#BASICIMAGE	( 3		0 902 149 912 ) 
+		#SCALE 1.2 1
+	}
+	$STATIC  @서브박스 중단(140픽셀)                                      
+        {
+		#POINT 		5 65 179 2                       
+		#BASICIMAGE	( 3		0 913 149 915 ) 
+		#SCALE 1.2 35
+	}
+	$STATIC  @서브박스 하단(10픽셀)                                      
+        {
+		#POINT 		5 135 179 10                       
+		#BASICIMAGE	( 3		0 919 149 929 ) 
+		#SCALE 1.2 1
+	}
+@----------------------------------------------------------------------
+	$STATIC  @타이틀2 이미지                                  
+        {
+		#POINT 		61 36 150 10                       
+		#BASICIMAGE	( 4		595 565 657 584 ) 
+	}
+	$STATIC  @헤어박스 이미지                         
+        {
+		#POINT 		65 63 96 17                       
+		#BASICIMAGE	( 2		894 411 990 428 ) 
+	}
+	$STATIC  @헤어박스 이미지                                  
+        {
+		#POINT 		65 85 150 10                       
+		#BASICIMAGE	( 2		894 411 990 428 ) 
+	}
+@---------------------------------------------------------------
+	$STATIC @종족 남/여 변환 텍스트
+	{
+		#ID		BODY_CHANGE_TITLE_TEXT
+		#POINT		0 6 180 12
+		#TEXT		918 
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#FONTIDX	1
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @외모 선택 텍스트
+	{
+		#POINT		65 35 62 19
+		#FGCOLOR	255 255 255
+		#TEXT		918
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @머리 텍스트
+	{
+		#POINT		30 60 0 0
+		#FGCOLOR	255 255 255
+		#TEXT		39
+		#TEXTALIGN	2
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @얼굴 텍스트
+	{
+		#POINT		30 84 0 0
+		#FGCOLOR	255 255 255
+		#TEXT		40
+		#TEXTALIGN	2
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@----------------------------------------------------
+	$BTN @ 머리 좌측 버튼
+	{
+		#ID		BODY_CHANGE_HAIR_LEFT
+		#POINT		53 63 11 15
+		#BASICIMAGE	( 2		812 568 823 584 )
+		#OVERIMAGE	( 2		812 551 823 567 )
+		#PRESSIMAGE	( 2		812 534 823 550 )
+		#FUNC		BodyChangeFunc
+	}
+	$BTN @머리 우측 버튼
+	{
+		#ID		BODY_CHANGE_HAIR_RIGHT
+		#POINT		162 63 11 17
+		#BASICIMAGE	( 2		824 568 835 584 )
+		#OVERIMAGE	( 2		824 551 835 567 )
+		#PRESSIMAGE	( 2		824 534 835 550 )
+		#FUNC		BodyChangeFunc
+	}
+	$BTN @얼굴 좌측 버튼
+	{
+		#ID		BODY_CHANGE_FACE_LEFT
+		#POINT		53 85 11 17
+		#BASICIMAGE	( 2		812 568 823 584 )
+		#OVERIMAGE	( 2		812 551 823 567 )
+		#PRESSIMAGE	( 2		812 534 823 550 )
+		#FUNC		BodyChangeFunc
+	}
+	$BTN @얼굴 우측 버튼
+	{
+		#ID		BODY_CHANGE_FACE_RIGHT
+		#POINT		162 85 11 17
+		#BASICIMAGE	( 2		824 568 835 584 )
+		#OVERIMAGE	( 2		824 551 835 567 )
+		#PRESSIMAGE	( 2		824 534 835 550 )
+		#FUNC		BodyChangeFunc
+	}
+	$STATIC @머리 메뉴 텍스트
+	{
+		#ID		BODY_CHANGE_HAIR_TEXT
+		#POINT		65 60 90 17
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#FONTIDX 0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @얼굴 메뉴 텍스트
+	{
+		#ID		BODY_CHANGE_FACE_TEXT
+		#POINT		65 82 90 17
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#FONTIDX 0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$BTN
+	{
+		#ID		BODY_CHANGE_SUBMIT
+		#POINT		20 115 64 23 
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTALIGN	2
+		#TEXTXY 0 6
+		#BTNTEXT	11 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		53
+		#ALPHA 240
+		#FUNC		BodyChangeFunc
+	}
+	$BTN
+	{
+		#ID		CMI_CLOSEBTN
+		#POINT		105 115 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTALIGN	2
+		#TEXTXY 0 6
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		54
+		#ALPHA 240
+		#FUNC		BodyChangeFunc
+	}
+}

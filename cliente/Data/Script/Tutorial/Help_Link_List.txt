@@ -1,0 +1,12 @@
+0	0	- Start of Advanture
+1	1	- Tutorial Assistant Wisy
+2	12	1) Where can I get quests?
+3	3	2) How can I learn skills?
+4	4	3) How can I raise my stat points?
+5	5	4) How can I collect items?
+6	6	5) How to view enlarged map?
+7	7	6) Where is short-cut key list?
+8	8	7) How can I form a party?
+9	9	8) How can I add friends?
+10	10	9) How can I send messages?
+11	11	10) How can I divide overlapped items?

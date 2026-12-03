@@ -1,0 +1,137 @@
+$LIMITDUNGEONDLG
+{
+	#ID		LD_LIMIT_INFO_DLG
+	#POSITION 632 1 856 1 1112 1
+	#SETWH	155 175 
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 151 30
+	#VALIDXY 	0 0
+	#AUTOCLOSE	0
+@--------------------------------------------------------------배경1	
+	$STATIC @상
+	{
+		#POINT			0 0 151 54
+		#BASICIMAGE 	( 3		3 832 154 886 )
+		#ALPHA 240
+		#SCALE 1.1 1
+	}
+	$STATIC @중
+	{
+		#POINT			0 54 151 20 
+		#BASICIMAGE 	( 3		3 868 154 888 )
+		#ALPHA 240
+		#SCALE 1.1 1
+	}
+	$STATIC @중
+	{
+		#POINT			0 74 151 20 
+		#BASICIMAGE 	( 3		3 868 154 888 )
+		#ALPHA 240
+		#SCALE 1.1 1
+	}
+
+	
+	$STATIC @하
+	{
+		#POINT			0 94 151 54 
+		#BASICIMAGE 	( 3		3 868 154 898 )
+		#ALPHA 240
+		#SCALE 1.1 1.1
+	}
+@---------------------------------------------------------------배경2
+	$STATIC @남은 몬스터 배경
+	{
+		#POINT			10 54 147 21
+		#BASICIMAGE 	( 4		653 766 800 787 )
+		#ALPHA 240
+	}
+	$STATIC @남은 시간 배경
+	{
+		#POINT			10 96 147 21
+		#BASICIMAGE 	( 4		653 766 800 787 )
+		#ALPHA 240
+	}
+	$STATIC @난이도 배경
+	{
+		#POINT			106 9 50 18
+		#BASICIMAGE 	( 4		907 674 957 692 )
+	}
+	$STATIC @난이도 배경
+	{
+		#POINT			93 9 30 18
+		#BASICIMAGE 	( 4		907 674 930 692 )
+	}
+
+@--------------------------------------------------------------
+	$BTN @시간:타이틀
+	{
+		#POINT			15 36 81 19
+		#BASICIMAGE 	( 4		506 585 587 604 )
+		#OVERIMAGE 	( 4		506 585 587 604 )
+		#PRESSIMAGE 	( 4		506 585 587 604 )
+		#BTNTEXT 1181 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN	2 
+		#TEXTXY 0 5
+		#ALPHA 240
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$BTN @몬스터:타이틀
+	{
+		#POINT			15 78 81 19
+		#BASICIMAGE 	( 4		506 585 587 604 )
+		#OVERIMAGE 	( 4		506 585 587 604 )
+		#PRESSIMAGE 	( 4		506 585 587 604 )
+		#TEXTALIGN	2
+		#TEXTXY 0 5
+		#BTNTEXT 1180 255 255 255 255 255 0 255 255 0
+		#ALPHA 240
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}	
+@--------------------------------------------------------------
+	$STATIC @던전 이름
+	{
+		#ID		LD_MAPNAME
+		#POINT			10 8 0 0 
+		#FGCOLOR		255 255 255
+		#TEXT			1179
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @난이도: 텍스트
+	{
+		#ID		LD_DIFFICULTY
+		#POINT			108 7 50 18
+		#FGCOLOR		255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	
+	$STATIC @남은 시간: 숫자
+	{
+		#ID		LD_LIMIT_TIME
+		#POINT			45 53 147 21
+		#FGCOLOR		255 255 255
+		#SHADOW		1
+		#TEXTALIGN 3
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @남은 몬스터: 숫자
+	{
+		#ID		LD_LIMIT_MONSTER
+		#POINT			71 95 147 21
+		#FGCOLOR		255 255 255
+		#SHADOW		1
+		#TEXTALIGN 3
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+}

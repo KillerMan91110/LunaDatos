@@ -1,0 +1,246 @@
+$QUESTQUICKVIEWDLG
+{
+	#POSITION 600 210 800 220 1100 230
+	#SETWH	250 22
+	#ACTIVE 	1
+	#SAVE_POSITION	1
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 250 22
+	#VALIDXY 	0 0
+	#ALPHA		0
+	#AUTOCLOSE	0
+	#ID 		QUE_QUICKVIEWDLG
+	
+	$STATIC   @
+	{
+		#ID 		QUE_QUICKVIEW_TOP
+		#POINT		0 0 250 22
+		#SCALE		1.25 1
+		#BASICIMAGE 	( 9		820 593 1020 615 )
+		#ALPHA 255
+		#ACTIVE 	0
+	}
+	$STATIC   @
+	{
+		#ID 		QUE_QUICKVIEW_MIDDLE
+		#POINT		0 22 250 15
+		#SCALE		1.25 1
+		#BASICIMAGE 	( 9		820 616 1020 631 )
+		#ALPHA 255
+		#ACTIVE 	0
+	}
+
+	$STATIC   @
+	{
+		#ID 		QUE_QUICKVIEW_BOTTOM
+		#POINT		0 0 250 11
+		#SCALE		1.25 1
+		#BASICIMAGE 	( 9		820 632 1020 642 )
+		#ALPHA 255
+		#ACTIVE 	0	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_1
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_2
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_3
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_4
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_5
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_6
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_7
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_8
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_9
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 개별닫기 버튼 ---------------------------★NEW
+	{
+		#ID 		QUE_QUICKVIEW_CLOSE_10
+		#POINT		3 25 13 13
+		#BASICIMAGE 	( 9		853 643 863 653 )
+		#OVERIMAGE 	( 9		863 643 873 653 )
+		#PRESSIMAGE 	( 9		873 643 883 653 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1530
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 20
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc	
+	}
+	$BTN   @ 전체닫기 버튼 ---------------------------★NEW
+	{
+@--- 전체 닫기 버튼을 누르면 등록되어 있는 모든 퀘스트가 알리미 등록 해제 된다. (알리미 자동등록 거부상태가 되진 않고 모두 해제만 된다) ---
+		#ID 		QUE_QUICKVIEW_CLOSE_ALL
+		#POINT		230 9 11 11
+		#BASICIMAGE 	( 9		820 643 831 654 )
+		#OVERIMAGE 	( 9		831 643 842 654 )
+		#PRESSIMAGE 	( 9		842 643 853 654 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 224 )
+		#TOOLTIPMSG 	1531
+		#TOOLTIPCOL 	255 255 255
+		#TOOLTIPLINESIZE 8
+		#ALPHA 255
+		#FUNC 		QuickView_DlgFunc			
+		#ACTIVE 	0
+	}
+	
+	$LISTDLG   @협행제목
+	{
+		#ID 			QUE_QUICKVIEWLIST
+		#POINT			15 22 0 0
+		#ACTIVE			1
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 0		0 0 0 0 ) 15
+		#DOWNIMAGE		( 0		0 0 0 0 ) 0
+		#LISTSCALE		1	1
+		#MIDDLENUM		1
+		#MINMAXMIDDLENUM	1 100
+		#TEXTRECT 	 	0 0 0 0
+		#LISTMAXLINE		100
+		#SHOWSCROLL		0
+		#AUTOSCROLL		0
+		#ALPHA 255
+	
+		$BTN   @up버튼
+		{
+			#POINT		229 8 13 11
+			#BASICIMAGE	( 4		406 39 419 50 )
+			#OVERIMAGE 	( 4		406 39 419 50 )
+			#PRESSIMAGE 	( 4		420 39 433 50 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		229 144 13 11
+			#BASICIMAGE	( 4		406 50 419 61 )
+			#OVERIMAGE 	( 4		406 50 419 61 )
+			#PRESSIMAGE 	( 4		420 50 433 61 )
+		}		
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		228 20 13 125
+			#INITGUAGEBAR 	125 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	125
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 1 -1 13 15
+				#BASICIMAGE ( 4  		392 40 405 55 )
+				#OVERIMAGE  ( 4  		392 40 405 55 )
+				#PRESSIMAGE ( 4  		378 40 391 55 )
+			}
+		}
+	}     
+}

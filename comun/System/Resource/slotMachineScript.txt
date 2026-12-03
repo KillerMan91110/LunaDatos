@@ -1,0 +1,47 @@
+//지급시간(초)
+//최대 제한 슬롯 머신 포인트
+//슬롯 머신 아이콘 클릭 후 돌아가기까지의 대기 시간
+//슬롯머신과 카메라의 거리(짦아 질수록 머신 확대)
+TIME = 600
+MAXLIMIT = 0
+WAITTIME = 2
+SLOTMACHINEDISTANCE = 600
+map
+{
+	mapNum = 99
+	index = 0
+
+	//상자 모델
+	SlotBoxModel = slotmachine.chx
+	
+	ReelModel_1 = slotmachine_Co.chx
+	ReelModel_2 = slotmachine_Co.chx
+	ReelModel_3 = slotmachine_Co.chx
+	
+	successRate = 100%
+	
+	//1,2,3,4,5,6,7,8,9
+	reelObjects
+	{
+		M043.chx 
+		M030.chx
+		M019.chx 
+		M005.chx 
+		M010.chx
+		M015.chx 
+		M009.chx 
+		M013.chx 
+		M014.chx 
+	}
+
+	//확률
+	rewardTable
+	{
+		point 1 1 1 1 95%
+		point 2 2 2 2 1%
+		point 3 3 3 3 1%
+		point 4 4 4 4 1%
+		point 5 5 5 5 1%
+		item 6 6 6 21001531 1%
+	}
+}

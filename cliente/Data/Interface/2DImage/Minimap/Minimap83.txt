@@ -1,0 +1,4 @@
+mini_83_ful.tif
+512 512
+mini_83.tif
+512 512

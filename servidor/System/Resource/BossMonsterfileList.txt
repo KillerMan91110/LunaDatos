@@ -1,0 +1,9 @@
+1	system/resource/Boss_Tarintus
+2	system/resource/Boss_kierra
+3	system/resource/Boss_Arach
+4	system/resource/Boss_LeoStein
+5	system/resource/Boss_Dragonian
+6	system/resource/Boss_Tarintus_Raid86
+7	system/resource/Boss_Tarintus_Raid87
+8	system/resource/Boss_Tarintus_Raid85
+9	system/resource/Boss_Tarintus_Raid88

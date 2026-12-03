@@ -1,0 +1,85 @@
+	info			
+	{			
+		// 일단위 날씨이벤트 설정 시간(매일)		
+		reset_time = 17:20		
+				
+		// 랜덤 계산 시간 단위(분단위)		
+		random_time_unit = 10		
+				
+		// 날씨타입, 버튼 ID, 이벤트명칭 인덱스, 이펙트 밀도		
+		// 날씨타입 : 아래의 이벤트에서 사용하는 키값 문자열		
+		// 버튼 ID : WeatherDlg.bin에서 지정한 버튼ID		
+		// 이벤트 명칭 인덱스 : systemMsg.bin에서 지정한 명칭의 인덱스		
+		// 이펙트 밀도 : 해당 이벤트에 사용되는 이펙트의 밀도(count)		
+		//weather_add = clean, 1001, 2470, 30		
+		weather_add = flower, 1002, 2470, 30		
+		weather_add = leaf, 1003, 2471, 30		
+		weather_add = leaf_fall, 1004, 2472, 30		
+		weather_add = Spirit, 1005, 2473, 30		
+				
+		// 이펙트를 표시하지 않는 맵지정(맵번호).		
+		effect_off_map = 21, 64		
+	}			
+				
+	// event = fix(고정), random(랜덤)			
+	// time  = start time(고정), start time ~ end time(랜덤)			
+	//         00:00형태로 표현.			
+	// count = 정수( 삭제시 디폴트 1적용 )			
+	// weather = flower, leaf, leaf_fall, snow ... info의 weather_add에 설정한 타입사용			
+	//           exp_rate(경험치), iterm_rate(아이템드롭), money_Rate(골드드롭)			
+	//           발생확률은 총합을 100%로 유지시킨다.  적용비율은 (-)적용되지 않으며, 			
+	//			 상승시키고자하는 %수치를 기입한다.
+	// apply_time = 이벤트 적용시간을 분단위로 기입한다.			
+//	event = random			
+//	{			
+//		// 발생시간		
+//		time = 00:00 ~ 08:00		
+//				
+//		count = 2		
+//				
+//		// 각 날씨에 이벤트를 링크시킨다.		
+//		// 날씨(이벤트, 발생확률, 적용비율)		
+//		weather = flower(exp_rate, 30%, 20%)		
+//		weather = leaf(item_rate, 30%, 20%)		
+//		weather = leaf_fall(item_rate, 30%, 20%)		
+//		weather = snow(exp_rate, 10%, 20%)		
+//				
+//		// 이벤트 적용시간(분단위)		
+//		apply_time = 60		
+//	}			
+//				
+//	event = random			
+//	{			
+//		// 발생시간		
+//		time = 08:00 ~ 16:00		
+//				
+//		count = 2		
+//				
+//		// 각 날씨에 이벤트를 링크시킨다.		
+//		// 날씨(이벤트, 발생확률, 적용비율)		
+//		weather = flower(exp_rate, 30%, 20%)		
+//		weather = leaf(item_rate, 30%, 20%)		
+//		weather = leaf_fall(item_rate, 30%, 20%)		
+//		weather = snow(exp_rate, 10%, 20%)		
+//				
+//		// 이벤트 적용시간(분단위)		
+//		apply_time = 60		
+//	}			
+//				
+//	event = random			
+//	{			
+//		// 발생시간		
+//		time = 16:00 ~ 24:00		
+//				
+//		count = 3		
+//				
+//		// 각 날씨에 이벤트를 링크시킨다.		
+//		// 날씨(이벤트, 발생확률, 적용비율)		
+//		weather = flower(exp_rate, 30%, 20%)		
+//		weather = leaf(item_rate, 30%, 20%)		
+//		weather = leaf_fall(item_rate, 30%, 20%)		
+//		weather = snow(exp_rate, 10%, 20%)		
+//				
+//		// 이벤트 적용시간(분단위)		
+//		apply_time = 60		
+//	}			

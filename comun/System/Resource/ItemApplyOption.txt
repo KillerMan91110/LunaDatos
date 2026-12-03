@@ -1,0 +1,1304 @@
+// 유료 아이템을 사용하여 아이템에 랜덤으로 옵션을 붙인다											
+											
+// 작성: 080215 이웅주											
+											
+// 지정 가능한 장비											
+// 	sword, axe, dagger, bow, staff, mace										
+// 	robe, light_armor, heavy_armor										
+// 	shoes, helmet, shield, armor, helmet, gloves										
+// 	ring, necklace, earring, belt, band, wing, glasses, mask										
+// 	costume_body, costume_foot, costume_hand, costume_head										
+											
+// 무기에 설정 가능한 타입: 기본값 none											
+// 	one_hand, two_hand, dagger, staff, bow, gun, two_blade, dual_weapon, all(모든 타입이 적용됨)										
+											
+// 방어구에 설정 가능한 타입: 기본값 none, 											
+// 	robe, light_armor, heavy_armor, all(모든 타입이 적용됨)										
+											
+// 액세서리에 설정 가능한 타입											
+// 	없음										
+											
+											
+item = 21000248											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 39								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring
+			gun( all )
+			dual_weapon( all )					
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	1 ~ 4			
+			plus_intelligence	(	7.00%	)	=	1 ~ 4			
+			plus_dexterity	(	7.00%	)	=	1 ~ 4			
+			plus_wisdom	(	7.00%	)	=	1 ~ 4			
+			plus_vitality	(	7.00%	)	=	1 ~ 4			
+			plus_physic_attack	(	5.00%	)	=	0.5 ~ 1.5			
+			plus_physic_defense	(	5.00%	)	=	0.5 ~ 1.5			
+			plus_magic_attack	(	5.00%	)	=	0.5 ~ 2.5			
+			plus_magic_defense	(	5.00%	)	=	0.5 ~ 2			
+			plus_critical_rate	(	5.00%	)	=	1 ~ 10			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	1 ~ 5			
+			plus_evade	(	5.00%	)	=	1 ~ 4			
+			plus_move_speed	(	2.00%	)	=	1 ~ 15			
+			plus_life	(	10.75%	)	=	1 ~ 50			
+			plus_mana	(	10.75%	)	=	1 ~ 50			
+			plus_recovery_life	(	2.00%	)	=	1 ~ 3			
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 3			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	0.5% ~ 1.5%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	1% ~ 3%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000249											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			40 ~ 74								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring	
+			gun( all )
+			dual_weapon( all )							
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	2 ~ 7			
+			plus_intelligence	(	7.00%	)	=	2 ~ 7			
+			plus_dexterity	(	7.00%	)	=	2 ~ 7			
+			plus_wisdom	(	7.00%	)	=	2 ~ 7			
+			plus_vitality	(	7.00%	)	=	2 ~ 7			
+			plus_physic_attack	(	5.00%	)	=	0.5 ~ 2.5			
+			plus_physic_defense	(	5.00%	)	=	0.5 ~ 2.5			
+			plus_magic_attack	(	5.00%	)	=	0.5 ~ 3.5			
+			plus_magic_defense	(	5.00%	)	=	0.5 ~ 3			
+			plus_critical_rate	(	5.00%	)	=	3 ~ 15			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	2 ~ 7			
+			plus_evade	(	5.00%	)	=	2 ~ 6			
+			plus_move_speed	(	2.00%	)	=	3 ~ 17			
+			plus_life	(	10.75%	)	=	30 ~ 100			
+			plus_mana	(	10.75%	)	=	30 ~ 100			
+			plus_recovery_life	(	2.00%	)	=	1 ~ 3.5			
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 3.5			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	0.5% ~ 2%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	1% ~ 3%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000250											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			75 ~ 99								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring		
+			gun( all )
+			dual_weapon( all )								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	3 ~ 9.5			
+			plus_intelligence	(	7.00%	)	=	3 ~ 9.5			
+			plus_dexterity	(	7.00%	)	=	3 ~ 9.5			
+			plus_wisdom	(	7.00%	)	=	3 ~ 9.5			
+			plus_vitality	(	7.00%	)	=	3 ~ 9.5			
+			plus_physic_attack	(	5.00%	)	=	0.8 ~ 2.5			
+			plus_physic_defense	(	5.00%	)	=	0.8 ~ 2.5			
+			plus_magic_attack	(	5.00%	)	=	1 ~ 4			
+			plus_magic_defense	(	5.00%	)	=	1 ~ 3.5			
+			plus_critical_rate	(	5.00%	)	=	5 ~ 20			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	2 ~ 7			
+			plus_evade	(	5.00%	)	=	2 ~ 6			
+			plus_move_speed	(	2.00%	)	=	5 ~ 19			
+			plus_life	(	10.75%	)	=	50 ~ 130			
+			plus_mana	(	10.75%	)	=	50 ~ 130			
+			plus_recovery_life	(	2.00%	)	=	1.5 ~ 3.5			
+			plus_recovery_mana	(	2.00%	)	=	1.5 ~ 3.5			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	1% ~ 2.5%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	1.5% ~ 3.5%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000251											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			100 ~ 124								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring	
+			gun( all )
+			dual_weapon( all )						
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	4 ~ 11.5			
+			plus_intelligence	(	7.00%	)	=	4 ~ 11.5			
+			plus_dexterity	(	7.00%	)	=	4 ~ 11.5			
+			plus_wisdom	(	7.00%	)	=	4 ~ 11.5			
+			plus_vitality	(	7.00%	)	=	4 ~ 11.5			
+			plus_physic_attack	(	5.00%	)	=	1 ~ 3			
+			plus_physic_defense	(	5.00%	)	=	1 ~ 3			
+			plus_magic_attack	(	5.00%	)	=	1.5 ~ 4			
+			plus_magic_defense	(	5.00%	)	=	2 ~ 4.5			
+			plus_critical_rate	(	5.00%	)	=	7 ~ 23			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	3 ~ 10			
+			plus_evade	(	5.00%	)	=	2 ~ 8			
+			plus_move_speed	(	2.00%	)	=	5 ~ 20			
+			plus_life	(	10.75%	)	=	100 ~ 170			
+			plus_mana	(	10.75%	)	=	100 ~ 170			
+			plus_recovery_life	(	2.00%	)	=	1.5 ~ 3.5			
+			plus_recovery_mana	(	2.00%	)	=	1.5 ~ 3.5			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	1% ~ 3%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	1.5% ~ 4%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000252											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			125 ~ 150								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring	
+			gun( all )
+			dual_weapon( all )					
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	5 ~ 13			
+			plus_intelligence	(	7.00%	)	=	5 ~ 13			
+			plus_dexterity	(	7.00%	)	=	5 ~ 13			
+			plus_wisdom	(	7.00%	)	=	5 ~ 13			
+			plus_vitality	(	7.00%	)	=	5 ~ 13			
+			plus_physic_attack	(	5.00%	)	=	1 ~ 3.5			
+			plus_physic_defense	(	5.00%	)	=	1 ~ 3.5			
+			plus_magic_attack	(	5.00%	)	=	1.5 ~ 5			
+			plus_magic_defense	(	5.00%	)	=	2 ~ 4.5			
+			plus_critical_rate	(	5.00%	)	=	7 ~ 23			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	3.5 ~ 12			
+			plus_evade	(	5.00%	)	=	2.5 ~ 8.5			
+			plus_move_speed	(	2.00%	)	=	6 ~ 21			
+			plus_life	(	10.75%	)	=	125 ~ 200			
+			plus_mana	(	10.75%	)	=	125 ~ 200			
+			plus_recovery_life	(	2.00%	)	=	2 ~ 4			
+			plus_recovery_mana	(	2.00%	)	=	2 ~ 4			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	1% ~ 3.5%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	2% ~ 4.5%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000364											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			wing								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			2 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	50.00%	)	=	2 ~ 10			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	50.00%	)	=	1 ~ 5			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000365											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			wing								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			2 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	50.00%	)	=	2 ~ 10			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	50.00%	)	=	10 ~ 50			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000366											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			wing								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	100.00%	)	=	1% ~ 5%			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+											
+item = 21000367											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			wing								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			2 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	50.00%	)	=	2 ~ 10			
+			plus_vitality	(	50.00%	)	=	2 ~ 10			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000462											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	100.00%	)	=	10 ~ 20			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000463											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	100.00%	)	=	10 ~ 20			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000464											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	100.00%	)	=	5 ~ 10			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000465											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	100.00%	)	=	25 ~ 50			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000466											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	100.00%	)	=	5 ~ 10			
+			plus_recovery_mana	(	0.00%	)	=	0 ~ 0			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}											
+item = 21000467											
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			ring								
+			necklace								
+			earring								
+			belt								
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 100%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	0.00%	)	=	0 ~ 0			
+			plus_intelligence	(	0.00%	)	=	0 ~ 0			
+			plus_dexterity	(	0.00%	)	=	0 ~ 0			
+			plus_wisdom	(	0.00%	)	=	0 ~ 0			
+			plus_vitality	(	0.00%	)	=	0 ~ 0			
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0			
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0			
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	0.00%	)	=	0 ~ 0			
+			plus_evade	(	0.00%	)	=	0 ~ 0			
+			plus_move_speed	(	0.00%	)	=	0 ~ 0			
+			plus_life	(	0.00%	)	=	0 ~ 0			
+			plus_mana	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_life	(	0.00%	)	=	0 ~ 0			
+			plus_recovery_mana	(	100.00%	)	=	5 ~ 10			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	0.00%	)	=	0 ~ 0			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	0.00%	)	=	0 ~ 0			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}
+item = 21000737											
+{											
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150								
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			helmet( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring	
+			gun( all )
+			dual_weapon( all )						
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			1 = 70%								
+			2 = 20%								
+			3 = 7.5%								
+			4 = 2%								
+			5 = 0.5%								
+		}									
+											
+		type									
+		{									
+			plus_strength	(	7.00%	)	=	2 ~ 7			
+			plus_intelligence	(	7.00%	)	=	2 ~ 7			
+			plus_dexterity	(	7.00%	)	=	2 ~ 7			
+			plus_wisdom	(	7.00%	)	=	2 ~ 7			
+			plus_vitality	(	7.00%	)	=	2 ~ 7			
+			plus_physic_attack	(	5.00%	)	=	0.5 ~ 2.5			
+			plus_physic_defense	(	5.00%	)	=	0.5 ~ 2.5			
+			plus_magic_attack	(	5.00%	)	=	0.5 ~ 3.5			
+			plus_magic_defense	(	5.00%	)	=	0.5 ~ 3			
+			plus_critical_rate	(	5.00%	)	=	3 ~ 15			
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0			
+			plus_accuracy	(	5.00%	)	=	2 ~ 7			
+			plus_evade	(	5.00%	)	=	2 ~ 6			
+			plus_move_speed	(	2.00%	)	=	3 ~ 17			
+			plus_life	(	10.75%	)	=	30 ~ 100			
+			plus_mana	(	10.75%	)	=	30 ~ 100			
+			plus_recovery_life	(	2.00%	)	=	1 ~ 3.5			
+			plus_recovery_mana	(	2.00%	)	=	1 ~ 3.5			
+			percent_strength	(	0.00%	)	=	0 ~ 0			
+			percent_intelligence	(	0.00%	)	=	0 ~ 0			
+			percent_dexterity	(	0.00%	)	=	0 ~ 0			
+			percent_wisdom	(	0.00%	)	=	0 ~ 0			
+			percent_vitality	(	0.00%	)	=	0 ~ 0			
+			percent_physic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_physic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_magic_attack	(	0.00%	)	=	0 ~ 0			
+			percent_magic_defense	(	0.00%	)	=	0 ~ 0			
+			percent_critical_rate	(	0.00%	)	=	0 ~ 0			
+			percent_critical_damage	(	1.50%	)	=	0.5% ~ 2%			
+			percent_accuracy	(	0.00%	)	=	0 ~ 0			
+			percent_evade	(	0.00%	)	=	0 ~ 0			
+			percent_move_speed	(	1.00%	)	=	1% ~ 3%			
+			percent_life	(	0.00%	)	=	0 ~ 0			
+			percent_mana	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0			
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0			
+		}									
+	}										
+}
+
+item = 21001723										
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150							
+		}									
+											
+		type									
+		{									
+			sword( all )								
+			axe( all )								
+			mace( all )								
+			dagger( all )								
+			bow( all )								
+			staff( all )								
+			armor( all )								
+			gloves( all )								
+			shoes( all )								
+			ring								
+			necklace								
+			earring
+			gun( all )
+			dual_weapon( all )	
+			helmet( all )
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			2 = 91%								
+			3 = 7%								
+			4 = 1.5%								
+			5 = 0.5%								
+		}									
+		type						
+		{						
+			plus_strength	(	7.00%	)	=	4 ~ 12
+			plus_intelligence	(	7.00%	)	=	4 ~ 12
+			plus_dexterity	(	7.00%	)	=	4 ~ 12
+			plus_wisdom	(	7.00%	)	=	4 ~ 12
+			plus_vitality	(	7.00%	)	=	4 ~ 12
+			plus_physic_attack	(	0.00%	)	=	0 ~ 0
+			plus_physic_defense	(	0.00%	)	=	0 ~ 0
+			plus_magic_attack	(	0.00%	)	=	0 ~ 0
+			plus_magic_defense	(	0.00%	)	=	0 ~ 0
+			plus_critical_rate	(	0.00%	)	=	0 ~ 0
+			plus_critical_damage	(	0.00%	)	=	0 ~ 0
+			plus_accuracy	(	5.00%	)	=	3 ~ 9
+			plus_evade	(	5.00%	)	=	3 ~ 9
+			plus_move_speed	(	0.00%	)	=	0 ~ 0
+			plus_life	(	0.00%	)	=	0 ~ 0
+			plus_mana	(	0.00%	)	=	0 ~ 0
+			plus_recovery_life	(	5.00%	)	=	4 ~ 12
+			plus_recovery_mana	(	5.00%	)	=	4 ~ 12
+			percent_strength	(	0.00%	)	=	0 ~ 0
+			percent_intelligence	(	0.00%	)	=	0 ~ 0
+			percent_dexterity	(	0.00%	)	=	0 ~ 0
+			percent_wisdom	(	0.00%	)	=	0 ~ 0
+			percent_vitality	(	0.00%	)	=	0 ~ 0
+			percent_physic_attack	(	5.00%	)	=	2% ~ 5%
+			percent_physic_defense	(	5.00%	)	=	2% ~ 5%
+			percent_magic_attack	(	5.00%	)	=	2% ~ 5%
+			percent_magic_defense	(	5.00%	)	=	2% ~ 5%
+			percent_critical_rate	(	5.00%	)	=	2% ~ 3%
+			percent_critical_damage	(	5.00%	)	=	2% ~ 4%
+			percent_accuracy	(	0.00%	)	=	0 ~ 0
+			percent_evade	(	0.00%	)	=	0 ~ 0
+			percent_move_speed	(	5.00%	)	=	2% ~ 5%
+			percent_life	(	5.00%	)	=	2% ~ 5%
+			percent_mana	(	5.00%	)	=	2% ~ 5%
+			percent_recovery_life	(	0.00%	)	=	0 ~ 0
+			percent_recovery_mana	(	0.00%	)	=	0 ~ 0
+		}						
+	}										
+}
+// Costume Philo 50001181
+item = 50001181										
+{											
+	// 적용 대상										
+	target										
+	{										
+		level									
+		{									
+			0 ~ 150							
+		}									
+											
+		type									
+		{
+			costume_body( all )
+			costume_foot( all )
+			costume_hand( all )
+			costume_head( all )
+		}									
+	}										
+											
+	option										
+	{										
+		size									
+		{									
+			2 = 91%								
+			3 = 7%								
+			4 = 1.5%								
+			5 = 0.5%								
+		}									
+		type						
+		{						
+			percent_physic_attack	(	5.00%	)	=	2% ~ 5%
+			percent_physic_defense	(	5.00%	)	=	2% ~ 5%
+			percent_magic_attack	(	5.00%	)	=	2% ~ 5%
+			percent_magic_defense	(	5.00%	)	=	2% ~ 5%
+			percent_critical_rate	(	5.00%	)	=	2% ~ 3%
+			percent_critical_damage	(	5.00%	)	=	2% ~ 4%
+			percent_accuracy	(	0.00%	)	=	0 ~ 0
+			percent_evade	(	0.00%	)	=	0 ~ 0
+			percent_move_speed	(	5.00%	)	=	2% ~ 5%
+			percent_life	(	5.00%	)	=	2% ~ 5%
+			percent_mana	(	5.00%	)	=	2% ~ 5%
+		}						
+	}										
+}

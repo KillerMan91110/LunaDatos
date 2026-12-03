@@ -1,0 +1,136 @@
+# QoL D:\World: misiones diarias, ranking y drops de evento. Lo lee cada servidor de mapa al arrancar.
+# Texto normal (sin cifrar). Lo que va detras de # es comentario.
+
+# ---------------- Misiones diarias (se reinician a las 00:00, hora del servidor) ----------------
+diaria_caza     150     # 1 Hunter: monstruos de tu nivel (o hasta 8 niveles por debajo)
+diaria_elite    2       # 2 Elite Hunt: jefes, jefes de campo, monstruos especiales, Iron Slime o [Gem] Goblin
+diaria_mision   2       # 3 Adventurer: misiones terminadas
+
+# ---------------- Ranking por nivel ----------------
+ranking_hora    22      # hora del reparto diario de premios (hora del servidor)
+ranking_gm      1       # 1 = tambien salen los personajes de cuentas GM (ahora en 1 para probar; pon 0 al abrir el servidor)
+#               puesto_desde puesto_hasta objeto cantidad
+ranking_premio  1   1   30000003  5     # 1o: High Quality Ruby x5
+ranking_premio  1   1   30000042  3     #     High Quality Heart Stone x3
+ranking_premio  2   2   30000003  3     # 2o: High Quality Ruby x3
+ranking_premio  2   2   30000042  1
+ranking_premio  3   3   30000003  2     # 3o: High Quality Ruby x2
+ranking_premio  4   10  30000002  2     # 4o a 10o: Ruby x2
+
+# ---------------- Drops de evento ----------------
+# evento objeto cantidad 1_entre_N nivel_monstruo_min nivel_monstruo_max desde(aaaammdd) hasta(aaaammdd) aviso_global(0/1) [mapa 0=todos] [tipo 0=todos, 32 normal, 33 jefe, 35 jefe de campo]
+evento  30000003  1  1500  1  200  20261124  20261231  1      # High Quality Ruby, 1 de cada 1500 muertes, con aviso
+evento  30000002  1  300   1  200  20261124  20261231  0      # Ruby, 1 de cada 300, sin aviso
+
+# ---------------- Pase de temporada (ventana "Pass") ----------------
+pase_temporada    1  20261124  30    # numero de la primera temporada, dia de inicio (aaaammdd), dias que dura (luego empieza la siguiente sola)
+pase_exp_nivel    800                # EXP de pase por nivel (30 niveles)
+pase_premium_oro  10000000           # oro para desbloquear la fila premium de la temporada
+pase_exp_mision   150 600 1500       # EXP de pase por mision diaria, semanal y de temporada
+pase_semanal      1000 10 10 4       # semanales: monstruos, elites, misiones, dias con las 3 diarias hechas
+pase_temporal     8000 60 50 60      # de temporada: monstruos, elites, misiones, diarias completadas
+#            nivel fila(0 libre, 1 premium) objeto cantidad
+# QoL: premios del pase (nivel, fila 0 normal / 1 premium, objeto, cantidad). Normal = lo basico para avanzar; premium = eleccion, mas cantidad o un nivel mas, sin romper el juego
+pase_premio  1 0 63000938 1   # EXP +100% (3h)
+pase_premio  1 1 63000939 1   # EXP +200% (3h)
+pase_premio  2 0 63000346 1   # [Choice] Enchant Scroll
+pase_premio  2 1 63000346 2   # [Choice] Enchant Scroll x2
+pase_premio  3 0 63000307 1   # [Choice] Enchant Protection
+pase_premio  3 1 63000307 2   # [Choice] Enchant Protection x2
+pase_premio  4 0 63000951 1   # Pet EXP +30% (6h)
+pase_premio  4 1 63000952 1   # Pet EXP +50% (6h)
+pase_premio  5 0 63000332 1   # Random Uncommon Pet Egg
+pase_premio  5 1 63000342 1   # Choice Uncommon Pet Egg
+pase_premio  6 0 63000954 1   # Forge Luck +10% (3h)
+pase_premio  6 1 63000955 1   # Forge Luck +25% (1h)
+pase_premio  7 0 63000321 2   # Magic Philosopher's Stone x2
+pase_premio  7 1 63000322 2   # Rare Philosopher's Stone x2
+pase_premio  8 0 63000304 1   # [Choice] High Quality Gem
+pase_premio  8 1 63000304 2   # [Choice] High Quality Gem x2
+pase_premio  9 0 63000301 1   # [Choice] Rune Stone I
+pase_premio  9 1 63000302 1   # [Choice] Rune Stone II
+pase_premio  10 0 62000025 1   # [M] Bluzzy
+pase_premio  10 1 63000309 1   # [Choice] Mount Box
+pase_premio  11 0 63000938 2   # EXP +100% x2
+pase_premio  11 1 63000939 2   # EXP +200% x2
+pase_premio  12 0 63000346 1   # [Choice] Enchant Scroll
+pase_premio  12 1 63000346 3   # [Choice] Enchant Scroll x3
+pase_premio  13 0 63000307 1   # [Choice] Enchant Protection
+pase_premio  13 1 63000307 2   # [Choice] Enchant Protection x2
+pase_premio  14 0 63000811 2   # Soul Stone (classic) x2
+pase_premio  14 1 63000811 4   # Soul Stone (classic) x4
+pase_premio  15 0 63000333 1   # Random Rare Pet Egg
+pase_premio  15 1 63000343 1   # Choice Rare Pet Egg
+pase_premio  16 0 63000325 1   # Option Lock Seal
+pase_premio  16 1 63000325 2   # Option Lock Seal x2
+pase_premio  17 0 63000322 1   # Rare Philosopher's Stone
+pase_premio  17 1 63000323 1   # Unique Philosopher's Stone
+pase_premio  18 0 63000952 1   # Pet EXP +50% (6h)
+pase_premio  18 1 63000953 2   # Pet EXP +100% (1h) x2
+pase_premio  19 0 63000305 1   # [Choice] Ingot
+pase_premio  19 1 63000305 2   # [Choice] Ingot x2
+pase_premio  20 0 63000302 1   # [Choice] Rune Stone II
+pase_premio  20 1 62000037 1   # [M] Gold Wings
+pase_premio  21 0 63000939 1   # EXP +200% (3h)
+pase_premio  21 1 63000939 2   # EXP +200% x2
+pase_premio  22 0 63000346 2   # [Choice] Enchant Scroll x2
+pase_premio  22 1 63000346 3   # [Choice] Enchant Scroll x3
+pase_premio  23 0 63000307 2   # [Choice] Enchant Protection x2
+pase_premio  23 1 63000307 3   # [Choice] Enchant Protection x3
+pase_premio  24 0 63000955 1   # Forge Luck +25% (1h)
+pase_premio  24 1 63000955 2   # Forge Luck +25% x2
+pase_premio  25 0 63000334 1   # Random Epic Pet Egg
+pase_premio  25 1 63000344 1   # Choice Epic Pet Egg
+pase_premio  26 0 63000812 1   # Soul Stone (6 Star)
+pase_premio  26 1 63000812 3   # Soul Stone (6 Star) x3
+pase_premio  27 0 63000323 1   # Unique Philosopher's Stone
+pase_premio  27 1 63000324 1   # Legendary Philosopher's Stone
+pase_premio  28 0 63000303 1   # [Choice] Rune Stone III
+pase_premio  28 1 63000303 2   # [Choice] Rune Stone III x2
+pase_premio  29 0 63000325 2   # Option Lock Seal x2
+pase_premio  29 1 63000325 3   # Option Lock Seal x3
+pase_premio  30 0 63000335 1   # Random Legendary Pet Egg
+pase_premio  30 1 63000345 1   # Choice Legendary Pet Egg
+
+# ---------------- Despertar de mascotas (comando /awaken con la mascota invocada) ----------------
+despertar_oro     5000000   # oro que cuesta
+despertar_nivel   80        # nivel minimo (la mascota ademas tiene que estar en su ultima evolucion)
+
+# ---------------- Runas de mascota (botin permanente) y coleccion ----------------
+# evento objeto cantidad 1_entre_N nivel_min nivel_max desde hasta aviso
+evento  63000211  1  3000   20  200  20260101  20991231  0      # runa rango I
+evento  63000212  1  12000  60  200  20260101  20991231  0      # runa rango II
+evento  63000213  1  40000  100 200  20260101  20991231  1      # runa rango III (con aviso)
+evento  63000221  1  3000   20  200  20260101  20991231  0      # runa rango I
+evento  63000222  1  12000  60  200  20260101  20991231  0      # runa rango II
+evento  63000223  1  40000  100 200  20260101  20991231  1      # runa rango III (con aviso)
+evento  63000231  1  3000   20  200  20260101  20991231  0      # runa rango I
+evento  63000232  1  12000  60  200  20260101  20991231  0      # runa rango II
+evento  63000233  1  40000  100 200  20260101  20991231  1      # runa rango III (con aviso)
+evento  63000241  1  3000   20  200  20260101  20991231  0      # runa rango I
+evento  63000242  1  12000  60  200  20260101  20991231  0      # runa rango II
+evento  63000243  1  40000  100 200  20260101  20991231  1      # runa rango III (con aviso)
+evento  63000251  1  3000   20  200  20260101  20991231  0      # runa rango I
+evento  63000252  1  12000  60  200  20260101  20991231  0      # runa rango II
+evento  63000253  1  40000  100 200  20260101  20991231  1      # runa rango III (con aviso)
+evento  63000290  1  8000   30  200  20260101  20991231  0      # extractor de runas
+# coleccion_hito especies objeto cantidad (7 hitos, en orden)
+coleccion_hito  5    63000211  1
+coleccion_hito  10   63000290  2
+coleccion_hito  20   63000222  1
+coleccion_hito  30   63000232  1
+coleccion_hito  50   63000243  1
+coleccion_hito  80   63000253  1
+coleccion_hito  119  63000213  3
+
+# materiales de la forja (mapa 0 = todos; tipo 35 = jefe de campo, 33 = jefe)
+evento  63000702  1  400  20  200  20260101  20991231  0  0  32   # Moonlight Stone de monstruos normales
+# evento  63000700  1  3    1   200  20260101  20991231  1  0  35   # Forge Catalyst de jefes de campo (1 de cada 3, con aviso)
+   (sin uso: la forja no encanta)
+evento  63000701  1  4    1   200  20260101  20991231  1  0  33   # Transfer Stone de jefes (1 de cada 4, con aviso)
+
+# ---------------- Piedras de alma de mascota (Pets > Fusion: 10 = 1 huevo) ----------------
+evento  63000811  1  400    1   200  20260101  20991231  0      # Pet Soul Stone (Classic)
+evento  63000812  1  2500   60  200  20260101  20991231  0      # Pet Soul Stone (6 Star)
+evento  63000813  1  9000   100 200  20260101  20991231  0      # Pet Soul Stone (7 Star)
+evento  63000814  1  30000  130 200  20260101  20991231  1      # Pet Soul Stone (8 Star), con aviso

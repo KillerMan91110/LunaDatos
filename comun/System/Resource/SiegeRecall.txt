@@ -1,0 +1,75 @@
+// ======== 네라성 공성 스크립트 시작 ======== //											
+// 공성 테마 추가 시작.											
+#ADD_THEME											
+{											
+	// 테마 번호(인덱스)를 추가한다.										
+	#ADD_THEME_IDX	0									
+											
+											
+	// 공성관련 맵을 추가한다.										
+	#ADD_MAP	82									
+	{										
+		#ADD_STEP									
+		{									
+			// 1. A_A 소환물을 소환한다.								
+			#ADD_OBJECT	82	352	46900	30500	0	0		
+			{								
+				// 오브젝트가 죽으면, 아래 조건으로 오브젝트를 소환한다.							
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	81	356	8900	23400	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	353	47900	32100	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	81	357	12600	22000	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	354	30100	8300	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	81	358	9700	14200	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	355	31300	10100	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	81	359	9900	16400	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	360	8500	41500	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	83	364	8900	23400	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	361	6700	41500	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	83	365	12600	22000	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	362	8900	22700	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	83	366	9700	14200	0	0
+				}							
+			}								
+			#ADD_OBJECT	82	363	9600	21200	0	0		
+			{								
+				#COMMAND							
+				{							
+					#DIE_RECALL_OBJ	83	367	9900	16400	0	0
+				}							
+			}								
+		}									
+	}										
+}											
+// ======== 네라성 공성 스크립트 종료 ======== //

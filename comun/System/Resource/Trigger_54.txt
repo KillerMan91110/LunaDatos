@@ -1,0 +1,313 @@
+//아라세두알 설정
+Trigger, map
+{
+	condition, [cri1]
+	{
+		elapsedSecond > 1
+	}
+	/*action
+	{
+		actionType = summonMonster
+		monsterkind = 1237
+		pos_x = 395
+		pos_z = 430
+		target = condition
+		conditionAlias = [cri1]		
+	}*/	
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist1_kill]				
+	}
+	action
+	{					
+		actionType = createTrigger			
+		name = [spawn]		
+	}
+}
+Trigger, [crist1_kill]
+{
+	info
+	{
+		loop = true
+	}
+	condition, [cri_kill]
+	{
+		event = kill
+		victimMonsterKind =	1237
+		//random < 10 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "까칠한 진혼수정 down"
+		target = condition
+		conditionAlias = [cri_kill]
+	}*/
+	action
+	{					
+		actionType = createTrigger			
+		name = [crist2]		
+	}	
+}
+Trigger, [crist2]
+{
+	condition, [cri2]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.1]
+		monsterkind = 1238
+		pos_x = 75
+		pos_z = 318
+		target = condition
+		conditionAlias = [cri2]		
+	}	
+	action
+	{					
+		actionType = createTrigger			
+		name = [spawn2]		
+	}
+	action
+	{					
+		actionType = createTrigger			
+		name = [spawn3]		
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist2_kill]				
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist2delete]			
+	}
+}
+Trigger, [crist2_kill]
+{	
+	condition, [cri2kill]
+	{
+		event = kill
+		victimMonsterKind =	1238
+		//random < 1 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "심원의 진혼수정 down"
+		target = condition
+		conditionAlias = [cri2kill]
+	}*/	
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist3]		
+	}
+}
+Trigger, [crist2delete]
+{
+	condition, [chat1]
+	{
+		elapsedSecond > 1800
+		//elapsedSecond > 10
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist2delete2]		
+	}
+	action
+	{
+		actionType = monsterChat
+		target = condition
+		conditionAlias = [chat1]
+		monsterSpeech = 3511
+	}
+}	
+Trigger, [crist2delete2]
+{
+	condition
+	{
+		objectkind = monster
+		Monsterkind = 1238
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.1]
+	}	
+}
+Trigger, [crist3]
+{	
+	condition, [cri3]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.2]
+		monsterkind = 1239
+		pos_x = 345
+		pos_z = 175
+		target = condition
+		conditionAlias = [cri3]
+	}	
+	action
+	{					
+		actionType = createTrigger			
+		name = [spawn_mang]		
+	}
+	action
+	{					
+		actionType = createTrigger			
+		name = [spawn_mang1]		
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist3_kill]			
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist3delete]			
+	}
+}
+Trigger, [crist3_kill]
+{	
+	condition, [cri3kill]
+	{
+		event = kill
+		victimMonsterKind =	1239
+		//random < 1 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "망자의 진혼수정 down"
+		target = condition
+		conditionAlias = [cri3kill]
+	}*/	
+	action
+	{			
+		actionType = createTrigger				
+		name = [boss]			
+	}
+}
+Trigger, [crist3delete]
+{
+	condition, [chat3]
+	{
+		elapsedSecond > 1200
+		//elapsedSecond > 10
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [crist3delete2]		
+	}
+	/*action
+	{
+		actionType = monsterChat
+		target = condition
+		conditionAlias = [chat3]
+		monsterSpeech = 3511
+	}*/
+}	
+Trigger, [crist3delete2]
+{
+	condition
+	{
+		objectkind = monster
+		Monsterkind = 1239
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.2]
+	}	
+}
+Trigger, [boss]
+{	
+	condition, [bos]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterkind = 1236
+		pos_x = 340
+		pos_z = 130
+		target = condition
+		conditionAlias = [bos]
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 340
+		pos_z = 130
+	}	
+}
+//////hp까칠한
+Trigger, [spawn]
+{
+	condition
+	{
+		objectkind = monster
+		MonsterKind = 1237
+		life < 50%
+	}
+	
+}
+//심원의 수정
+Trigger, [spawn2]
+{
+	condition
+	{
+		objectkind = monster
+		MonsterKind = 1238
+		life < 70%
+	}	
+}
+Trigger, [spawn3]
+{
+	condition
+	{
+		objectkind = monster
+		MonsterKind = 1238
+		life < 30%
+	}
+
+}
+//망자의 수정
+Trigger, [spawn_mang]
+{
+	condition
+	{
+		objectkind = monster
+		MonsterKind = 1239
+		life < 80%
+	}
+}
+Trigger, [spawn_mang1]
+{
+	condition
+	{
+		objectkind = monster
+		MonsterKind = 1239
+		life < 20%
+	}
+}

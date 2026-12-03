@@ -1,0 +1,181 @@
+// PC방 Mall로 사용할 NPC Index
+MallNPCIndex = 9999
+
+// 하루 한번 06:00 기준 지급, 변경시 Code, DB 수정필요
+// item의 요일별 최대 개수는 현재 5개. 초과시 적용되지 않음
+ProvideItem
+{
+	sunday
+	{
+		// Item Index, 개수
+		item = 30000817, 1
+	}
+	monday
+	{
+		item = 30000818, 1
+	}
+	tuesday
+	{
+		item = 30000819, 1
+	}
+	wednesday
+	{
+		item =30000820, 1
+	}
+	thursday
+	{
+		item =30000821, 1
+	}
+	friday
+	{
+		item = 30000822, 1
+	}
+	saturday
+	{
+		item = 30000823, 1
+	}
+}
+
+ProvideBuff
+{
+	sunday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146201,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	monday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146001,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	tuesday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146001,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	wednesday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146001,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	thursday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146001,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	friday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146001,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+	saturday
+	{
+		info
+		{
+			level = 0~74
+			buff = 146201,146101
+		}
+		
+		info
+		{
+			level = 75~150
+			buff = 146401,146301
+		}
+	}
+}
+
+ProvidePartyBuff
+{
+	info
+	{
+		// 같은 PC방 접속자 수
+		playernum = 0~1
+	}
+	
+	info
+	{
+		playernum = 2~4
+		buff = 144301,144401
+	}
+	
+	info
+	{
+		playernum = 5~7
+		buff = 144501,144601,145001,145101
+	}
+	
+	info
+	{
+		playernum = 8~10
+		buff = 144701,145301,145401,145201
+	}
+	
+	info
+	{
+		playernum = 11~999
+		buff =144801,144901,145501,145601
+	}
+}
+
+ProvidePoint
+{
+	// 포인트 적립 시간(초)
+	time = 60
+	
+	// 포인트 적립 수치
+	add = 1
+}

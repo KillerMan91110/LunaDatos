@@ -1,0 +1,2701 @@
+//입장 시 돌떨어지는 카운트 시작		
+Trigger, [timeout]	
+{		
+	condition	
+	{	
+		event = timeOver
+		timerName = [timer_wall]
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [timer_wall]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 1
+	}	
+	action	
+	{	
+		target = channelPlayer
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [timer_wall_switch]
+	}	
+}		
+//떨어진 후 스위치		
+Trigger, [timer_wall_switch]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 1
+	}	
+	condition	
+	{	
+		elapsedSecond > 1
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 2
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2362
+		target = channelPlayer
+	}	
+}		
+//점수부여 끝		
+//몬스터를 죽이면 다른 몬스터가 소환되도록 수정		
+Trigger, [mob_summon]		
+{		
+	action	
+	{	
+		actionType = createTrigger
+		name = [mob_summon_link]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mob_summon_link2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mob_summon_link3]
+	}	
+}		
+//링크3과 링크4가 죽으면 링크 1, 2을 다시 소환하는 구간		
+Trigger, [mob_summon_link]		
+{		
+	condition	
+	{	
+	event = kill	
+	victimObjectKind = monster	
+	victimMonsterGroupAlias = [link3]	
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [summon_link1]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [summon_link2]
+	}	
+}		
+//링크5과 링크6가 죽으면 링크 3, 4을 다시 소환하는 구간		
+Trigger, [mob_summon_link2]		
+{		
+	condition	
+	{	
+	event = kill	
+	victimObjectKind = monster	
+	victimMonsterGroupAlias = [link5]	
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [summon_link3]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [summon_link4]
+	}	
+}		
+//링크5과 링크6가 죽으면 링크 3을 다시 소환하는 구간		
+Trigger, [mob_summon_link3]		
+{		
+	condition	
+	{	
+	event = kill	
+	victimObjectKind = monster	
+	victimMonsterGroupAlias = [poison_trap1]	
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [link5]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [link_6]
+	}	
+}		
+//동굴 1지역.		
+Trigger, [area_poison]		
+{		
+	action	
+	{	
+		actionType = createTrigger
+		name = [poisongas_delete1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poisongas_delete2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poisongas_delete3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poisongas_delete4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poisongas_delete5]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poison_delete_group1]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poison_delete_group2]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poison_delete_group3]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poison_delete_group4]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poison_delete_group5]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [cave1_group1]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poisongas_group1]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poisongas_group2]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poisongas_group3]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poisongas_group4]
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [poisongas_group5]
+	}	
+}		
+//몬스터 클리어 시 독가스 삭제 시작		
+Trigger, [poisongas_delete1]		
+{		
+	condition	
+	{	
+		checkCount = 3
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterGroupAlias = [poison_delete_group1]
+	}	
+	action	
+	{	
+		actionType = killMonster
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다
+		target = groupAlias
+		// 그룹 별칭은 [group.1]
+		groupAlias = [poisongas_group1]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2363
+		target = channelPlayer
+	}	
+}		
+Trigger, [poisongas_delete2]		
+{		
+	condition	
+	{	
+		checkCount = 3
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterGroupAlias = [poison_delete_group2]
+	}	
+	action	
+	{	
+		actionType = killMonster
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다
+		target = groupAlias
+		// 그룹 별칭은 [group.1]
+		groupAlias = [poisongas_group2]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2376
+		target = channelPlayer
+	}	
+}		
+Trigger, [poisongas_delete3]		
+{		
+	condition	
+	{	
+		checkCount = 4
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterGroupAlias = [poison_delete_group3]
+	}	
+	action	
+	{	
+		actionType = killMonster
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다
+		target = groupAlias
+		// 그룹 별칭은 [group.1]
+		groupAlias = [poisongas_group3]
+	}	
+}		
+Trigger, [poisongas_delete4]		
+{		
+	condition	
+	{	
+		checkCount = 4
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterGroupAlias = [poison_delete_group4]
+	}	
+	action	
+	{	
+		actionType = killMonster
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다
+		target = groupAlias
+		// 그룹 별칭은 [group.1]
+		groupAlias = [poisongas_group4]
+	}	
+}		
+Trigger, [poisongas_delete5]		
+{		
+	condition	
+	{	
+		checkCount = 4
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterGroupAlias = [poison_delete_group5]
+	}	
+	action	
+	{	
+		actionType = killMonster
+		// 그룹 별칭을 가진 오브젝트를 대상으로 한다
+		target = groupAlias
+		// 그룹 별칭은 [group.1]
+		groupAlias = [poisongas_group5]
+	}	
+}		
+// 동굴 2지역, 특정 지역에 도달하면 특정 그룹의 몬스터를 소환한다.		
+// 아래는 트리거 생성		
+Trigger, [poison_area]	
+{		
+	condition	
+	{	
+		objectKind = player
+		range < 1000
+		range_x = 311
+		range_z = 73
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area_summon1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area_summon2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area_summon3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area_summon4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area_summon5]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_buff1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_buff2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_buff3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_buff4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_buff5]
+	}	
+}		
+Trigger, [poison_area_summon1]		
+{		
+	// 컨디션에 이름을 부여한다 	
+	condition, [norm_summon1]
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 100이하여야 한다
+		range < 600
+		range_x = 263
+		range_z = 102
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [norm_summon1]
+		//alias = [입구3]
+		groupAlias = [poison_summon1]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2364
+		target = channelPlayer
+	}	
+}		
+Trigger, [poison_area_summon2]		
+{		
+	condition, [norm_summon2] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 500이하여야 한다
+		range < 600
+		range_x = 254
+		range_z = 117
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [norm_summon2]
+		//alias = [입구3]
+		groupAlias = [poison_summon2]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2365
+		target = channelPlayer
+	}	
+}		
+Trigger, [poison_area_summon3]		
+{		
+	// 컨디션에 이름을 부여한다 	
+	condition, [norm_summon3] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 450
+		range_x = 244
+		range_z = 102
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [norm_summon3]
+		groupAlias = [poison_summon3]
+	}	
+}		
+Trigger, [poison_area_summon4]		
+{		
+	// 컨디션에 이름을 부여한다 	
+	condition, [norm_summon4] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 550
+		range_x = 232
+		range_z = 106
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [norm_summon4]
+		//alias = [입구3]
+		groupAlias = [poison_summon4]
+	}	
+}		
+Trigger, [poison_area_summon5]		
+{		
+	// 컨디션에 이름을 부여한다 	
+	condition, [norm_summon5] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 400
+		range_x = 223
+		range_z = 99
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [norm_summon5]
+		//alias = [입구3]
+		groupAlias = [poison_summon5]
+	}	
+	//공지	
+	action	
+	{	
+		actionType = putNotice
+		text = 2366
+		target = channelPlayer
+	}	
+}		
+// 버프를 부여한다		
+// 특정 지역에 도달하면 특정 버프를 부여한다 		
+Trigger, [poison_buff1]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [poison1] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 100이하여야 한다
+		range < 500
+		range_x = 264
+		range_z = 102
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison1] 조건을 조사한다
+		conditionAlias = [poison1]
+		skillIndex = 80130
+	}	
+}		
+Trigger, [poison_buff2]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	condition, [poison2] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 500이하여야 한다
+		range < 500
+		range_x = 254
+		range_z = 117
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison2] 조건을 조사한다
+		conditionAlias = [poison2]
+		skillIndex = 80130
+	}	
+}		
+Trigger, [poison_buff3]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [poison3] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 350
+		range_x = 244
+		range_z = 102
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison3] 조건을 조사한다
+		conditionAlias = [poison3]
+		skillIndex = 80130
+	}	
+}		
+Trigger, [poison_buff4]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [poison4] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 450
+		range_x = 232
+		range_z = 106
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison4] 조건을 조사한다
+		conditionAlias = [poison4]
+		skillIndex = 80130
+	}	
+}		
+Trigger, [poison_buff5]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [poison5] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 300
+		range_x = 223
+		range_z = 99
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison5] 조건을 조사한다
+		conditionAlias = [poison5]
+		skillIndex = 80130
+	}	
+}		
+//중간보스 전 동굴4 공지 및 중간보스 소환		
+Trigger, [mid_boss_area]		
+{		
+	// 특정 지역	
+	condition	
+	{	
+		range < 800
+		range_x = 117
+		range_z = 306
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mid_boss]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2367
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 11
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [1p_pointlimit]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [5p_pointlimit]
+	}	
+//	action	
+//	{	
+//		actionType = createTrigger
+//		name = [mid_boss_summon1]
+//	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_summon2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_summon3]
+	}	
+	action	
+	{	
+		actionType = TimerStart
+		timerName = [mid_boss_check]
+		timerType = CountUp
+		timerDuration = 3600000
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_point1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_point2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_point3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_point4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_point5]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_spawn1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_spawn2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_spawn3]
+	}	
+}		
+//하급 던전 중간 보스 연출 소환 트리거		
+Trigger, [mid_boss_spawn1]		
+{		
+	condition	
+	{	
+		Dungeon_checkDifficulty = 1
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff10]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff11]
+	}	
+}		
+//중급 던전 중간 보스 연출 소환 트리거		
+Trigger, [mid_boss_spawn2]		
+{		
+	condition	
+	{	
+		Dungeon_checkDifficulty = 2
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff5]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff6]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff12]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff13]
+	}	
+}		
+//중급 던전 중간 보스 연출 소환 트리거		
+Trigger, [mid_boss_spawn3]		
+{		
+	condition	
+	{	
+		Dungeon_checkDifficulty = 3
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff7]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff8]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff9]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff14]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_buff15]
+	}	
+}		
+//하급던전 중간 보스 연출		
+//몬스터 라이프가 80% 이하일때 독 버프 적용		
+Trigger, [mid_boss_buff1]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 725
+		life < 80%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85501
+	}	
+}		
+//몬스터 라이프가 70% 이하일때 부패 버프 적용		
+Trigger, [mid_boss_buff2]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 725
+		life < 70%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85601
+	}	
+}		
+//몬스터 라이프가 60% 이하일때 화염 버프 적용		
+Trigger, [mid_boss_buff3]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 725
+		life < 60%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85701
+	}	
+}		
+//중급 던전 중간 보스 연출		
+//몬스터 라이프가 80% 이하일때 독 버프 적용		
+Trigger, [mid_boss_buff4]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 726
+		life < 80%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85502
+	}	
+}		
+//몬스터 라이프가 70% 이하일때 부패 버프 적용		
+Trigger, [mid_boss_buff5]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 726
+		life < 70%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85602
+	}	
+}		
+//몬스터 라이프가 60% 이하일때 화염 버프 적용		
+Trigger, [mid_boss_buff6]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 726
+		life < 60%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85702
+	}	
+}		
+//상급 던전 중간 보스 연출		
+//몬스터 라이프가 80% 이하일때 독 버프 적용		
+Trigger, [mid_boss_buff7]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 727
+		life < 80%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+}		
+//몬스터 라이프가 70% 이하일때 부패 버프 적용		
+Trigger, [mid_boss_buff8]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 727
+		life < 70%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 60% 이하일때 화염 버프 적용		
+Trigger, [mid_boss_buff9]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 727
+		life < 60%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+}		
+//몬스터 라이프가 50% ~ 35% 까지 소환		
+//Trigger, [mid_boss_summon1]		
+//{		
+//	condition	
+//	{	
+//		objectkind = monster
+//		GroupAlias = [mid_boss]
+//		life < 50%
+//	}	
+//	action 	
+//	{	
+//		actionType = Dungeon_SummonMonsterGroup
+//		groupAlias = [mid_bossroom_summon1]
+//	}	
+//}		
+Trigger, [mid_boss_summon2]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		GroupAlias = [mid_boss]
+		life < 45%
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mid_bossroom_summon2]
+	}	
+}		
+Trigger, [mid_boss_summon3]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		GroupAlias = [mid_boss]
+		life < 35%
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mid_bossroom_summon3]
+	}	
+}		
+//하급 던전 중간 보스 마지막 연출		
+//몬스터 라이프가 30% 이하일때 독과 부패 버프 적용		
+Trigger, [mid_boss_buff10]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 725
+		life < 30%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85501
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85601
+	}	
+}		
+//몬스터 라이프가 10% 이하일때 죽을때 까지 독과 부패와 화염 버프 적용		
+Trigger, [mid_boss_buff11]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 725
+		life < 10%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85501
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85601
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85701
+	}	
+}		
+//중급 던전 중간 보스 마지막 연출		
+//몬스터 라이프가 30% 이하일때 독과 부패 버프 적용		
+Trigger, [mid_boss_buff12]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 726
+		life < 30%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85502
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85602
+	}	
+}		
+//몬스터 라이프가 10% 이하일때 죽을때 까지 독과 부패와 화염 버프 적용		
+Trigger, [mid_boss_buff13]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 726
+		life < 10%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85502
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85602
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85702
+	}	
+}		
+//상급 던전 중간 보스 마지막 연출		
+//몬스터 라이프가 30% 이하일때 독과 부패 버프 적용		
+Trigger, [mid_boss_buff14]		
+{		
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 727
+		life < 30%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 10% 이하일때 죽을때 까지 독과 부패와 화염 버프 적용		
+Trigger, [mid_boss_buff15]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	condition	
+	{	
+		objectkind = monster
+		MonsterKind = 727
+		life < 10%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+}		
+//중간 보스 죽일시 스위치 온		
+Trigger, [mid_boss_timer]		
+{		
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [mid_boss]
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 19
+	}	
+	action	
+	{	
+		target = channelPlayer
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2377
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [stoneguard_msg1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [stoneguard_msg2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [stoneguard_msg3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [stoneguard_msg4]
+	}	
+}		
+//5분 내에 잡았을때의 점수		
+Trigger, [mid_boss_point1]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	condition	
+	{	
+		elapsedSecond < 300
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [mid_boss_check]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 350
+	}	
+}		
+//10분 내에 잡았을때의 점수		
+Trigger, [mid_boss_point2]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	condition	
+	{	
+		elapsedSecond < 301
+	}	
+	condition	
+	{	
+		elapsedSecond > 600
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [mid_boss_check]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 250
+	}	
+}		
+//20분 내에 잡았을때의 점수		
+Trigger, [mid_boss_point3]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	condition	
+	{	
+		elapsedSecond < 601
+	}	
+	condition	
+	{	
+		elapsedSecond > 1200
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [mid_boss_check]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 150
+	}	
+}		
+//30분 내에 잡았을때의 점수		
+Trigger, [mid_boss_point4]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	condition	
+	{	
+		elapsedSecond < 1201
+	}	
+	condition	
+	{	
+		elapsedSecond > 1800
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [mid_boss_check]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 141
+	}	
+}		
+//50분 내에 잡았을때의 점수		
+Trigger, [mid_boss_point5]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	condition	
+	{	
+		elapsedSecond > 1801
+	}	
+	condition	
+	{	
+		elapsedSecond < 3000
+	}	
+	action	
+	{	
+		actionType = TimerState
+		timerName = [mid_boss_check]
+		timerState = Stop
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 50
+	}	
+}		
+//중간보스 연출 완료		
+//파티 인원수에 따른 점수 부여 시작		
+//입장시 파티수 6명		
+//중간보스를 소환할때		
+Trigger, map		
+{		
+	condition	
+	{	
+		Dungeon_CheckPlayerNum = 1
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 40
+	}	
+}		
+//입장시 파티수 7명		
+Trigger, map		
+{		
+	condition	
+	{	
+		Dungeon_CheckPlayerNum = 5
+	}	
+	action	
+	{	
+		actionType = Dungeon_AddPoint
+		Dungeon_AddPoint = 60
+	}	
+}		
+//보스 공지		
+Trigger, [stoneguard_msg1]		
+{		
+	// 오브젝트 파괴	
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterAlias = [stoneguard1]
+	}	
+	// 메시지가 출력된다	
+	action	
+	{	
+		actionType = putNotice
+		text = 2368
+		target = channelPlayer
+	}	
+}		
+//보스 공지		
+Trigger, [stoneguard_msg2]		
+{		
+	// 오브젝트 파괴	
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterAlias = [stoneguard2]
+	}	
+	// 메시지가 출력된다	
+	action	
+	{	
+		actionType = putNotice
+		text = 2369
+		target = channelPlayer
+	}	
+}		
+//보스 공지		
+Trigger, [stoneguard_msg3]		
+{		
+	// 오브젝트 파괴	
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterAlias = [stoneguard3]
+	}	
+	// 메시지가 출력된다	
+	action	
+	{	
+		actionType = putNotice
+		text = 2370
+		target = channelPlayer
+	}	
+}		
+//보스 공지		
+Trigger, [stoneguard_msg4]		
+{		
+	// 오브젝트 파괴	
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+		victimMonsterAlias = [stoneguard4]
+	}	
+	// 메시지가 출력된다	
+	action	
+	{	
+		actionType = putNotice
+		text = 2378
+		target = channelPlayer
+	}	
+}		
+//보스 연출관련		
+//무적 연출		
+//수호 비석이 파괴 되고 다시 소환됨에 따라 보스의 무적상태가 삭제 생성되는 트리거		
+//보스를 소환하면서 5번 스위치를 온 시킨다.		
+//점수에 따른 보스 셋		
+Trigger, map		
+{		
+	// 컨디션에 이름을 부여한다 	
+	condition	
+	{	
+		Dungeon_switchOn = 19
+	}	
+	action	
+	{	
+		actionType = Dungeon_SetBossMonster
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 5
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_invulnerable]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_stoneguard1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_stoneguard2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_stoneguard3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_stoneguard4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_miniboss1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_miniboss2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_miniboss3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_miniboss4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_miniboss5]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff1]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff2]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff3]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff4]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff5]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff6]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff7]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff8]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff9]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff10]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff11]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff12]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff13]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff14]
+	}	
+}		
+//10번 스위치가 켜 있으면 보스를 무적으로 만들어 준다.		
+Trigger, [summon_invulnerable]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 5
+	}	
+	condition, [boss_invul]	
+	{	
+		objectkind = monster
+		Groupalias = [BossGroup]
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = condition
+		conditionAlias = [boss_invul]
+		//홀리베리어(무적) or 인벌너러블
+		skillIndex = 86001
+	}
+	action 	
+	{	
+		actionType = buff
+		target = condition
+		conditionAlias = [boss_invul]
+		//홀리베리어(무적) 면역
+		skillIndex = 183501
+	}
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [stoneguard]
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2372
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [remove_invul]
+	}	
+}		
+Trigger, [remove_invul]		
+{		
+	condition	
+	{	
+		checkCount = 4
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [stoneguard]
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOff
+		Dungeon_switchoff = 5
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchon
+		Dungeon_switchon = 6
+	}	
+	action 	
+	{	
+		actionType = removeBuff
+		target = Groupalias
+		Groupalias = [BossGroup]
+		//홀리베리어(무적) or 인벌너러블
+		skillIndex = 86001
+	}
+	action 	
+	{	
+		actionType = removeBuff
+		target = Groupalias
+		Groupalias = [BossGroup]
+		//홀리베리어면역
+		skillIndex = 183501
+	}
+	action	
+	{	
+		actionType = putNotice
+		text = 2373
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon]
+	}	
+}		
+Trigger, [summon]		
+{		
+	condition	
+	{	
+		Dungeon_switchOn = 6
+	}	
+	condition	
+	{	
+		elapsedSecond > 60
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 5
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOff
+		Dungeon_switchoff = 6
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [summon_invulnerable]
+	}	
+}		
+		
+//보스방 독우물 지역 디버프		
+Trigger, player		
+{		
+	info	
+	{	
+		// 반복 실행 된다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 20
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [boss_area_poison1] 	
+	{	
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 8000
+		range_x = 111
+		range_z = 429
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = condition
+		// [poison5] 조건을 조사한다
+		conditionAlias = [boss_area_poison1]
+		skillIndex = 80130
+	}	
+}		
+//보스독지역 끝		
+//보스방 수호비석 근처 몬스터 소환		
+Trigger, [summon_stoneguard1]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 60
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [bossroom_summon1]	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 100이하여야 한다
+		range < 500
+		range_x = 111
+		range_z = 413
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [bossroom_summon1]
+		//alias = [입구3]
+		groupAlias = [bossroom_mob_summon3]
+	}	
+}		
+Trigger, [summon_stoneguard2]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 60
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [bossroom_summon2] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 500이하여야 한다
+		range < 500
+		range_x = 111
+		range_z = 442
+	}	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [bossroom_summon2]
+		//alias = [입구3]
+		groupAlias = [bossroom_mob_summon4]
+	}	
+}		
+Trigger, [summon_stoneguard3]		
+{		
+// 컨디션에 이름을 부여한다 		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 60
+	}	
+	condition, [bossroom_summon3] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 500
+		range_x = 146
+		range_z = 442
+	}	
+	  	
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [bossroom_summon3]
+		//alias = [입구3]
+		groupAlias = [bossroom_mob_summon2]
+	}	
+}		
+Trigger, [summon_stoneguard4]		
+{		
+	info	
+	{	
+		// 반복 실행 된다. 주의:사용시에 다른 조건을 걸어 지속적으로 시작되지 않게 한다.
+		loop = true
+	}	
+	condition	
+	{	
+		elapsedSecond > 60
+	}	
+	// 컨디션에 이름을 부여한다 	
+	condition, [bossroom_summon4] 	
+	{	
+		// 한번 참이 되면 다시 검사하지 않는다
+		checkType = oneTime
+		// 대상 오브젝트가 플레이어
+		objectKind = player
+		// 범위가 1000이하여야 한다
+		range < 500
+		range_x = 146
+		range_z = 412
+	}	
+  		
+	action 	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		target = condition
+		conditionAlias = [bossroom_summon4]
+		//alias = [입구3]
+		groupAlias = [bossroom_mob_summon1]
+	}	
+}		
+		
+//보스방에서 위치 소환		
+//난이도 하급 보스		
+ //HP변경시 부하소환		
+//alias를 가진 것의 HP가 79%이하가 됬을때에 부하를 소환함		
+Trigger, [summon_miniboss1]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 79%
+	}	
+	action	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mini_boss_summon1]
+	}	
+}		
+//alias를 가진 것의 HP가 69%이하가 됬을때에 부하를 소환함		
+Trigger, [summon_miniboss2]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 69%
+	}	
+	action	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mini_boss_summon2]
+	}	
+}		
+//alias를 가진 것의 HP가 59% 이하가 됬을때에 부하를 소환함		
+Trigger, [summon_miniboss3]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 59%
+	}	
+	action	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mini_boss_summon3]
+	}	
+}		
+//alias를 가진 것의 HP가 49%이하가 됬을때에 부하를 소환함		
+Trigger, [summon_miniboss4]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 49%
+	}	
+	action	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mini_boss_summon4]
+	}	
+}		
+//alias를 가진 것의 HP가 39%이하가 됬을때에 부하를 소환함		
+Trigger, [summon_miniboss5]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 39%
+	}	
+	action	
+	{	
+		actionType = Dungeon_SummonMonsterGroup
+		groupAlias = [mini_boss_summon4]
+	}	
+}		
+//보스가 HP 몇 이하일때 디버프 사용		
+//하급 보스 몬스터 연출		
+//몬스터 라이프가 80% 이하일때 독 버프 적용		
+Trigger, [boss_debuff1]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 80%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+}		
+//몬스터 라이프가 75% 이하일때 부패 버프 적용		
+Trigger, [boss_debuff2]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 75%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 65% 이하일때 화염 버프 적용		
+Trigger, [boss_debuff3]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 65%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+}		
+//몬스터 라이프가 60% 이하일때 독 버프 적용		
+Trigger, [boss_debuff4]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 60%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+}		
+//몬스터 라이프가 55% 이하일때 부패 버프 적용		
+Trigger, [boss_debuff5]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 55%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 50% 이하일때 화염 버프 적용		
+Trigger, [boss_debuff6]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 50%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+}		
+//몬스터 라이프가 45% 이하일때 독과 부패 버프 적용		
+Trigger, [boss_debuff7]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 45%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 40% 이하일때 부패와 화염 버프 적용		
+Trigger, [boss_debuff8]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 40%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 35% 이하일때 독과 부패 버프 적용		
+Trigger, [boss_debuff9]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 35%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 30% 이하일때 부패와 화염 버프 적용		
+Trigger, [boss_debuff10]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 30%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 25% 이하일때 독과 부패 버프 적용		
+Trigger, [boss_debuff11]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 25%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 20% 이하일때 부패와 화염 버프 적용		
+Trigger, [boss_debuff12]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 20%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+}		
+//몬스터 라이프가 15% 이하일때 독과 부패 화염버프 적용		
+Trigger, [boss_debuff13]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 15%
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		// 버프를 부여한다
+		actionType = buff
+		// 컨디션을 차 오브젝트를 대상으로 한다
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_die_msg]
+	}	
+}		
+//몬스터 라이프가 9% 이하일때 죽을때 까지 독과 부패와 화염 버프 적용		
+Trigger, [boss_debuff14]		
+{		
+	condition	
+	{	
+		objectkind = Monster
+		groupAlias = [BossGroup]
+		life < 9%
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85503
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85603
+	}	
+	action 	
+	{	
+		actionType = buff
+		target = channelPlayer
+		skillIndex = 85703
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [boss_debuff14]
+	}	
+}		
+//보스 공지		
+Trigger, [boss_die_msg]		
+{		
+	// 오브젝트 파괴	
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [BossGroup]
+	}	
+	// 메시지가 출력된다	
+	action	
+	{	
+		actionType = putNotice
+		text = 2374
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [delete_buff]
+	}	
+	action	
+	{	
+		actionType = dungeon_warpon
+		dungeon_warpon = 1005
+	}	
+	action	
+	{	
+		target = condition
+		conditionAlias = [portal_exit]
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+}		
+//보스 클리어시 버프 해제		
+Trigger, [delete_buff]		
+{		
+	condition	
+	{	
+		checkCount = 1
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [BossGroup]
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85501
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85502
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85503
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85601
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85602
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85603
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85701
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85702
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85703
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85801
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85802
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85803
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85901
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85902
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 85903
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86401
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86402
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86403
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86501
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86502
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86503
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86601
+	}	
+	action	
+	{	
+		actionType = removeBuff
+		skillIndex = 86701
+	}	
+}		
+//1floor에서 2floor이동하는 포탈 소환		
+Trigger, map		
+{		
+	condition, [portal_entrance1]	
+	{	
+		checkCount = 35
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+	}	
+	action	
+	{	
+		actionType = dungeon_warpon
+		dungeon_warpon = 1001
+	}	
+	action	
+	{	
+		actionType = putNotice
+		text = 2375
+		target = channelPlayer
+	}	
+	action	
+	{	
+		target = condition
+		conditionAlias = [portal_entrance1]
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+	action	
+	{	
+		actionType = TimerStart
+		timerName = [timer_wall]
+		timerType = CountDown
+		timerDuration = 600000
+		target = channelPlayer
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [timeout]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [3rd_floor_portal]
+	}	
+}		
+//2floor에서 3floor이동하는 포탈 소환		
+Trigger, [3rd_floor_portal]		
+{		
+	condition, [portal_entrance2]	
+	{	
+		checkCount = 60
+		event = kill
+		victimObjectKind = monster
+		//victimMonsterKind = 3
+	}	
+	action	
+	{	
+		actionType = dungeon_warpon
+		dungeon_warpon = 1003
+	}	
+	action	
+	{	
+		target = condition
+		conditionAlias = [portal_entrance2]
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 3
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [trigger_wall_trap]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [trigger_poison_onnextmove]
+	}	
+}		
+//포탈 지역 끝		
+Trigger, [trigger_wall_trap]		
+{		
+	condition	
+	{	
+		objectKind = player
+		range < 700
+		range_x = 433
+		range_z = 144
+	}	
+	action	
+	{	
+		actionType = Dungeon_switchOn
+		Dungeon_switchOn = 4
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [area_poison]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [poison_area]
+	}	
+	action	
+	{	
+		actionType = dungeon_warpon
+		dungeon_warpon = 1006
+	}	
+	action	
+	{	
+		target = channelPlayer
+		actionType = CameraShake
+		cameraShakeNum = 1
+		cameraShakeAmp = 3
+	}	
+}		
+Trigger, [trigger_poison_onnextmove]		
+{		
+	condition	
+	{	
+		objectKind = player
+		range < 1000
+		range_x = 190
+		range_z = 82
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mob_summon]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_area]
+	}	
+	action	
+	{	
+		actionType = createTrigger
+		name = [mid_boss_timer]
+	}	
+}

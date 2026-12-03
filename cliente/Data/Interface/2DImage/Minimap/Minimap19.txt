@@ -1,0 +1,4 @@
+mini_19_ful_en.tif
+512 512
+mini_19.tif
+512 512

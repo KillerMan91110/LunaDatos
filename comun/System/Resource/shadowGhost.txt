@@ -1,0 +1,26 @@
+
+#MOTIONID	1
+#STAND	2
+{
+	#MOTION	3 4
+}
+#WALK	2
+{
+	#MOTION	1 2
+}
+#ATTACK	9
+{
+	#MOTION	6 7 8 9 10 11 12 13 16
+}
+#DIE	4
+{
+	#MOTION	14 15 14 15
+}
+#DAMAGE 3
+{
+	#MOTION	5 5 5
+}
+#RUN	2
+{
+	#MOTION	1 2
+}

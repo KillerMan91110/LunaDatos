@@ -1,0 +1,135 @@
+$SERVERSELECTDLG
+{
+	#ID 		SL_SERVERLISTDLG
+	#POSITION 320 190 432 274 560 402
+	#SETWH	160 220
+	#ACTIVE 	1
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 160 37
+	#ALPHA	240
+	#AUTOCLOSE	0
+	$STATIC  @상단(30픽셀)                                          
+        {
+		#POINT 		0 0 160 39                        
+		#BASICIMAGE	( 3		0 932 160 971 ) 
+	}
+	$STATIC  @중단(2픽셀-170픽셀)                                        
+        {
+		#POINT 		0 39 160 2                       
+		#BASICIMAGE	( 3		0 972 160 974 ) 
+		#SCALE 1 105
+	}
+	$STATIC  @하단(20픽셀)                                         
+        {
+		#POINT 		0 249 160 20                       
+		#BASICIMAGE	( 3		0 978 160 998 ) 
+	}
+	$STATIC  @서브박스 상단(10픽셀)                                      
+        {
+		#POINT 		5 45 150 10                       
+		#BASICIMAGE	( 3		0 902 149 912 ) 
+	}
+	$STATIC  @서브박스 중단(140픽셀)                                      
+        {
+		#POINT 		5 55 150 2                       
+		#BASICIMAGE	( 3		0 913 149 915 ) 
+		#SCALE 1 85
+	}
+	$STATIC  @서브박스 하단(10픽셀)                                      
+        {
+		#POINT 		5 225 150 10                       
+		#BASICIMAGE	( 3		0 919 149 929 ) 
+	}
+	$STATIC 
+	{
+		#POINT		0 8 160 12 
+		#FGCOLOR	255 255 255
+		#TEXT		13
+		#TEXTALIGN	2
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC
+	{
+		#ID		SL_ST_SCROLLBGI
+		#POINT		141 34 8 148
+		#BASICIMAGE 	( 150	175 0 183 148 )
+		#ACTIVE		0
+	}	
+	$LISTDLG
+	{
+		#ID			SL_LISTCTRL
+		#POINT			10 50 130 210
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	8 8
+		#TEXTRECT		15 7 130 170
+		#TEXTALIGN		2
+		#COLUMNCOLOR		99 99 0
+		#SELECTCOLUMCOLOR	255 255 255
+		#LISTMAXLINE		30
+		#AUTOSCROLL		1
+		#SHOWSCROLL		1
+		#MIDDELIMAGE		( 4 		597 300 742 319 ) 17
+		$BTN
+		{
+			@Upward button
+			#POINT		138 30 8 7
+			#BASICIMAGE	( 150		140 186 148 193 )
+			#OVERIMAGE 	( 150		148 186 156 193 )
+			#PRESSIMAGE 	( 150		156 186 164 193 )
+		}
+		$BTN
+		{
+			@Downward button
+			#POINT		138 72 8 7
+			#BASICIMAGE	( 150		140 197 148 204 )
+			#OVERIMAGE 	( 150		148 197 156 204 )
+			#PRESSIMAGE 	( 150		156 197 164 204 )
+		}
+		$GUAGEBAR
+		{
+			#POINT 		138 30 8 145
+			@#BASICIMAGE	( 0		0 0 0 0 )
+			#INITGUAGEBAR 	139 1
+			#GUAGEMINVALUE 	13
+			#GUAGEMAXVALUE 	129
+			#GUAGECURVALUE 	13
+			$BTN
+			{
+				#POINT 0 0 6 23
+				#BASICIMAGE ( 3  372 173 378 196 )
+				#OVERIMAGE  ( 3  372 173 378 196 )
+				#PRESSIMAGE ( 3  372 149 378 172 )
+			}
+		}
+	}
+	$BTN
+	{
+		#POINT		13 240 64 23 
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#ID		SL_BTN_CONNECT
+		#FUNC		SL_DlgBtnFunc
+		#TEXTALIGN	2
+		#TEXTXY 0 6
+		#BTNTEXT	17 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		53
+		#ALPHA 240
+	}
+	$BTN
+	{
+		#POINT		83 240 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#ID		SL_BTN_EXIT
+		#FUNC		SL_DlgBtnFunc
+		#TEXTALIGN	2
+		#TEXTXY 0 6
+		#BTNTEXT	18 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		54
+		#ALPHA 240
+	}
+}

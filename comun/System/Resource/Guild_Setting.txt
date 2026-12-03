@@ -1,0 +1,270 @@
+// 070801 문의: 웅주
+
+// 점수 설정
+score_setting
+{
+	// unit_time_score를 부여받는 단위 시간. 단위 분
+	unit_time= 60
+
+	// 단위 점수
+	unit_time_score = 1
+
+	// 괴물 한 마리 잡았을때 얻는 점수
+	hunt_score= 1
+
+	// 전 길드원에게 갱신되는 시간. 단위 분	
+	update_time = 60 
+
+	// 길드전을 승리한 길드가 얻는 보상.
+	won_result
+	{
+		// 상대편 길드원을 살해할 때 얻는 점수
+		killerScore	= 2
+
+		// 양측이 건 선포금에서 획득하는 비율
+		winningMoney	= 95%
+
+		// 기본적으로 얻는 점수
+		winningValue	= 0
+
+		// 패자가  잃은 점수 중에서 획득하는 점수
+		// 주의! 동맹 단위의 전투였을 경우, 동맹에 속한 길드의 수가 n이라면 1/n 된 점수만 얻는다.
+		winningPercent 	= 50%
+	}
+
+	// 길드전 패자가 얻는(?) 보상
+	losed_result
+	{
+		// 상대편 길드원에게 살해당했을때 잃는 점수
+		corpseScore	= 4
+
+		// scoreRange: 해당하는 점수 범위
+		// lostScore:	진 길드가 잃게되는 점수. % 가능.
+		// 주의! +로 하면 져도 더해짐
+		// 주의! 점수 범위가 겹치면 어떤 결과가 나올지 예측할 수 없음
+		{
+			scoreRange  	= 0 ~ 1000
+			lostScore 	= -50
+		}
+
+		{
+			scoreRange  	= 1001 ~ 10000
+			lostScore 	= -100
+		}
+
+		{
+			scoreRange  	= 10001 ~
+			lostScore 	= -2%
+		}
+	}
+}
+
+
+// 레벨에 따른 길드 세팅
+level_setting
+{
+	level = 1
+	{
+		// 레벨업하기 위한 조건
+		condition
+		{			
+			master_level = 10
+			score 	= 0
+			gold	= 10000
+		}
+		
+		// 레벨업해서 얻는 결과
+		result
+		{
+			member_size = 15
+		}
+	}
+	
+	level = 2
+	{
+		condition
+		{
+			score = 0
+			gold	= 200000
+			quest = 0
+		}
+		result
+		{
+			guild_mark = true
+			member_size = 25
+		}
+	}
+	
+	level = 3
+	{
+		condition
+		{
+			score = 0
+			gold	= 1000000
+		}
+		result
+		{
+			union_size = 2 //자신 길드 포함
+			apprentice_size = 10
+
+			// 탭 개수
+			warehouse_size	= 1
+			member_size = 30
+		}
+	}
+
+	level = 4
+	{
+		condition
+		{
+			score = 0
+			gold	= 5000000
+		}
+	
+		result
+		{
+			union_size = 3
+			apprentice_size = 15
+			member_size = 35
+		}
+	}
+	level = 5
+	{
+		condition
+		{
+			score = 300000
+			gold	= 10000000
+		}
+	
+		result
+		{
+			union_size = 4
+			apprentice_size = 20
+
+			// 탭 개수
+			warehouse_size	= 2
+			member_size = 40
+			skill_size	= 1
+		}
+	}
+	level = 6
+	{
+		condition
+		{
+			score = 500000
+			gold	= 20000000
+		}
+	
+		result
+		{
+			union_size = 5
+			member_size = 45
+			skill_size	= 2
+		}
+	}
+	level = 7
+	{
+		condition
+		{
+			score = 1000000
+			gold	= 50000000
+		}
+	
+		result
+		{
+			member_size = 50
+			skill_size	= 3
+		}
+	}
+	level = 8
+	{
+		condition
+		{
+			score = 5000000
+			gold	= 100000000
+			quest = 0
+		}
+	
+		result
+		{
+			member_size = 60
+			skill_size	= 3
+		}
+	}
+}
+
+// 길드 스킬 설정. 길드 NPC를 통해 표시되는 스킬 목록을 지정함
+//
+// 주의: 	세트 아이템에 사용한 스킬을 사용해서는 안됨
+//		1레벨에서 설정된 스킬은 2레벨에서 포함됨
+//		1, 2, 3... 레벨 순서대로 입력되어야 함	
+skill_setting
+{
+	level = 1
+	{
+		// 배우는 순서대로 입력되어야 함
+		// 직위 키워드: master, vice_master, senior, junior, member, student 
+		// 스킬 시작 번호~끝 번호 = 부여 직위
+
+		// 버닝 레이지. 
+		//1400101 ~ 1400101 = master
+
+		// 네이처스 실드
+		//1400301 ~ 1400303 = master, vice_master, senior, junior, member, student 
+	}
+
+	level = 2
+	{
+		// 버닝 레이지
+		//1400101 ~ 1400102 = master
+
+		// 크래쉬 블로우
+		//1100101 ~ 1100103 = student
+	
+		// 부스트 라이트 소드
+		//1101101 ~ 1101101 = vice_master, senior, junior, member
+	}
+
+	level = 3
+	{
+		// 버닝 레이지
+		//1400101 ~ 1400103 = master
+
+		// 파이터 하트
+		//1500101 ~ 1500110 = master, vice_master
+	}
+	level = 4
+	{
+	}
+	level = 5
+	{
+		5300101 ~ 5300103 = master, vice_master, senior, junior
+		5300201 ~ 5300203 = master, vice_master, senior, junior
+		5300901 ~ 5300903 = master, vice_master, senior, junior
+	}
+	level = 6
+	{
+		5300101 ~ 5300105 = master, vice_master, senior, junior
+		5300201 ~ 5300205 = master, vice_master, senior, junior
+		5300901 ~ 5300905 = master, vice_master, senior, junior
+		//5300301 ~ 5300301 = master, vice_master, senior, junior
+	}
+	level = 7
+	{
+		5300101 ~ 5300107 = master, vice_master, senior, junior
+		5300201 ~ 5300207 = master, vice_master, senior, junior
+		5300901 ~ 5300907 = master, vice_master, senior, junior
+		//5300301 ~ 5300303 = master, vice_master, senior, junior
+		5300401 ~ 5300403 = master, vice_master, senior, junior
+		5300501 ~ 5300503 = master, vice_master, senior, junior
+	}
+	level = 8
+	{
+		5300101 ~ 5300110 = master, vice_master, senior, junior
+		5300201 ~ 5300210 = master, vice_master, senior, junior
+		5300901 ~ 5300910 = master, vice_master, senior, junior
+		//5300301 ~ 5300305 = master, vice_master, senior, junior
+		5300401 ~ 5300405 = master, vice_master, senior, junior
+		5300501 ~ 5300505 = master, vice_master, senior, junior
+	}
+}

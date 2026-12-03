@@ -1,0 +1,5525 @@
+// 090316 LUJ, MonsterList.bin의 번호 //백마			
+forbiddeninfo //소환금지정보			
+{			
+	mapnum = 81		
+	mapnum = 82		
+	mapnum = 83		
+	mapnum = 94		
+	mapnum = 99		
+}			
+vehicle  = 497			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 573	
+		moveObjectIdle = V_Move_W_horse_idle1.beff	
+		moveObjectIdle = V_Move_W_horse_idle2.beff	
+		moveObjectWalk = V_Move_W_horse_walk.beff	
+		moveObjectRun = V_Move_W_horse_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //유니콘			
+vehicle  = 446			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 573	
+		moveObjectIdle = V_Move_unicon_idle1.beff	
+		moveObjectIdle = V_Move_unicon_idle2.beff	
+		moveObjectWalk = V_Move_unicon_walk.beff	
+		moveObjectRun = V_Move_unicon_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //슬라임 열기구			
+vehicle  = 498			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1000	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 574	
+		moveObjectIdle = V_Move_airballoon_idle1.beff	
+		moveObjectIdle = V_Move_airballoon_idle2.beff	
+		moveObjectWalk = V_Move_airballoon_walk.beff	
+		moveObjectRun = V_Move_airballoon_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //양탄자			
+vehicle  = 499			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 576	
+		moveObjectIdle = V_Move_carpet_idle1.beff	
+		moveObjectIdle = V_Move_carpet_idle2.beff	
+		moveObjectWalk = V_Move_carpet_walk.beff	
+		moveObjectRun = V_Move_carpet_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //자동차			
+vehicle  = 500			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1000	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 578	
+		moveObjectIdle = V_Move_minicar_idle1.beff	
+		moveObjectIdle = V_Move_minicar_idle2.beff	
+		moveObjectWalk = V_Move_minicar_walk.beff	
+		moveObjectRun = V_Move_minicar_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //자유로드롭			
+vehicle  = 501			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 160501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 575	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_freedropPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_freedropStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //바이킹			
+vehicle  = 502			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+		passenger = "ride06"	
+		passenger = "ride07"	
+		passenger = "ride08"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 163901	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 577	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_VikingPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_VikingStop.beff	
+	}		
+}			
+			
+			
+//2차 탑승도구			
+			
+// 090316 LUJ, MonsterList.bin의 번호 //트위스트			
+vehicle  = 587			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 163401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 579	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_octopusPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_octopusStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //인간대포			
+vehicle  = 588			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 163501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 580	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cannonPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cannonStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //청룡열차			
+vehicle  = 589			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 163601	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 581	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_BtrainPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_BtrainStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //플래시팡팡			
+vehicle  = 590			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 160301	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 582	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_fleshPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_fleshStop.beff	
+	}		
+}			
+/*			
+// 090316 LUJ, MonsterList.bin의 번호 //전차			
+vehicle  = 591			
+{			
+// 최대 20개 제한			
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 591	
+		moveObjectIdle = V_Move_warcart_idle1.beff	
+		moveObjectIdle = V_Move_warcart_idle2.beff	
+		moveObjectWalk = V_Move_warcart_walk.beff	
+		moveObjectRun = V_Move_warcart_run.beff	
+	}		
+}			
+*/			
+// 090316 LUJ, MonsterList.bin의 번호 //회전그네			
+vehicle  = 592			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1 ~ 75	
+		buff = 161101	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 584	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_StreePlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_StreeStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //황소			
+vehicle  = 733			
+{			
+// 최대 20개 제한			
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 587	
+		moveObjectIdle = V_Move_cow_idle1.beff	
+		moveObjectIdle = V_Move_cow_idle2.beff	
+		moveObjectWalk = V_Move_cow_walk.beff	
+		moveObjectRun = V_Move_cow_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //비둘기택배			
+vehicle  = 763			
+{			
+// 최대 20개 제한			
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 588	
+		moveObjectIdle = V_Fix_doveboxe_idle1.beff	
+		moveObjectIdle = V_Fix_doveboxe_idle2.beff	
+		moveObjectWalk = V_Fix_doveboxe_walk.beff	
+		moveObjectRun = V_Fix_doveboxe_run.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //초보자 지급용 백마			
+vehicle  = 843			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 573	
+		moveObjectIdle = V_Move_W_horse_idle1.beff	
+		moveObjectIdle = V_Move_W_horse_idle2.beff	
+		moveObjectWalk = V_Move_W_horse_walk.beff	
+		moveObjectRun = V_Move_W_horse_run.beff	
+	}		
+}			
+// 고등어A			
+vehicle  = 900			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 598	
+		moveObjectIdle = V_Move_fish_A_idle1.beff	
+		moveObjectIdle = V_Move_fish_A_idle2.beff	
+		moveObjectWalk = V_Move_fish_A_walk.beff	
+		moveObjectRun = V_Move_fish_A_run.beff	
+	}		
+}			
+			
+// 고등어B			
+vehicle  = 901			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 598	
+		moveObjectIdle = V_Move_fish_B_idle1.beff	
+		moveObjectIdle = V_Move_fish_B_idle2.beff	
+		moveObjectWalk = V_Move_fish_B_walk.beff	
+		moveObjectRun = V_Move_fish_B_run.beff	
+	}		
+}			
+			
+// 고등어C			
+vehicle  = 902			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 598	
+		moveObjectIdle = V_Move_fish_C_idle1.beff	
+		moveObjectIdle = V_Move_fish_C_idle2.beff	
+		moveObjectWalk = V_Move_fish_C_walk.beff	
+		moveObjectRun = V_Move_fish_C_run.beff	
+	}		
+}			
+			
+// 구름A			
+vehicle  = 903			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_A_idle1.beff	
+		moveObjectIdle = V_Move_cloud_A_idle2.beff	
+		moveObjectWalk = V_Move_cloud_A_walk.beff	
+		moveObjectRun = V_Move_cloud_A_run.beff	
+	}		
+}			
+			
+// 구름B			
+vehicle  = 904			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_B_idle1.beff	
+		moveObjectIdle = V_Move_cloud_B_idle2.beff	
+		moveObjectWalk = V_Move_cloud_B_walk.beff	
+		moveObjectRun = V_Move_cloud_B_run.beff	
+	}		
+}			
+			
+// 구름C			
+vehicle  = 905			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_C_idle1.beff	
+		moveObjectIdle = V_Move_cloud_C_idle2.beff	
+		moveObjectWalk = V_Move_cloud_C_walk.beff	
+		moveObjectRun = V_Move_cloud_C_run.beff	
+	}		
+}			
+			
+// 달팽이			
+vehicle  = 906			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 600	
+		moveObjectIdle = V_Move_snail_A_idle1.beff	
+		moveObjectIdle = V_Move_snail_A_idle2.beff	
+		moveObjectWalk = V_Move_snail_A_walk.beff	
+		moveObjectRun = V_Move_snail_A_run.beff	
+	}		
+}			
+			
+// 달팽이 B			
+vehicle  = 907			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 600	
+		moveObjectIdle = V_Move_snail_B_idle1.beff	
+		moveObjectIdle = V_Move_snail_B_idle2.beff	
+		moveObjectWalk = V_Move_snail_B_walk.beff	
+		moveObjectRun = V_Move_snail_B_run.beff	
+	}		
+}			
+			
+// 달팽이 C			
+vehicle  = 908			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 600	
+		moveObjectIdle = V_Move_snail_C_idle1.beff	
+		moveObjectIdle = V_Move_snail_C_idle2.beff	
+		moveObjectWalk = V_Move_snail_C_walk.beff	
+		moveObjectRun = V_Move_snail_C_run.beff	
+	}		
+}			
+			
+// 거북이1			
+vehicle  = 909			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 601	
+		moveObjectIdle = V_Move_turtle_A_idle1.beff	
+		moveObjectIdle = V_Move_turtle_A_idle2.beff	
+		moveObjectWalk = V_Move_turtle_A_walk.beff	
+		moveObjectRun = V_Move_turtle_A_run.beff	
+	}		
+}			
+			
+// 거북이2			
+vehicle  = 910			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 601	
+		moveObjectIdle = V_Move_turtle_B_idle1.beff	
+		moveObjectIdle = V_Move_turtle_B_idle2.beff	
+		moveObjectWalk = V_Move_turtle_B_walk.beff	
+		moveObjectRun = V_Move_turtle_B_run.beff	
+	}		
+}			
+			
+// 곰1			
+vehicle  = 911			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 602	
+		moveObjectIdle = V_Move_bear_A_idle1.beff	
+		moveObjectIdle = V_Move_bear_A_idle2.beff	
+		moveObjectWalk = V_Move_bear_A_walk.beff	
+		moveObjectRun = V_Move_bear_A_run.beff	
+	}		
+}			
+			
+// 곰2			
+vehicle  = 912			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 602	
+		moveObjectIdle = V_Move_bear_B_idle1.beff	
+		moveObjectIdle = V_Move_bear_B_idle2.beff	
+		moveObjectWalk = V_Move_bear_B_walk.beff	
+		moveObjectRun = V_Move_bear_B_run.beff	
+	}		
+}			
+			
+// 그리폰1			
+vehicle  = 913			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 603	
+		moveObjectIdle = V_Move_griffon_A_idle1.beff	
+		moveObjectIdle = V_Move_griffon_A_idle2.beff	
+		moveObjectWalk = V_Move_griffon_A_walk.beff	
+		moveObjectRun = V_Move_griffon_A_run.beff	
+	}		
+}			
+			
+// 그리폰2			
+vehicle  = 914			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 603	
+		moveObjectIdle = V_Move_griffon_B_idle1.beff	
+		moveObjectIdle = V_Move_griffon_B_idle2.beff	
+		moveObjectWalk = V_Move_griffon_B_walk.beff	
+		moveObjectRun = V_Move_griffon_B_run.beff	
+	}		
+}			
+			
+// 비둘기택배2			
+vehicle  = 915			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 604	
+		moveObjectIdle = V_Move_dovebox_B_idle1.beff	
+		moveObjectIdle = V_Move_dovebox_B_idle2.beff	
+		moveObjectWalk = V_Move_dovebox_B_walk.beff	
+		moveObjectRun = V_Move_dovebox_B_run.beff	
+	}		
+}			
+			
+// 비둘기택배3			
+vehicle  = 916			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 604	
+		moveObjectIdle = V_Move_dovebox_C_idle1.beff	
+		moveObjectIdle = V_Move_dovebox_C_idle2.beff	
+		moveObjectWalk = V_Move_dovebox_C_walk.beff	
+		moveObjectRun = V_Move_dovebox_C_run.beff	
+	}		
+}			
+			
+// 빗자루1			
+vehicle  = 917			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 605	
+		moveObjectIdle = V_Move_magicwand_A_idle1.beff	
+		moveObjectIdle = V_Move_magicwand_A_idle2.beff	
+		moveObjectWalk = V_Move_magicwand_A_walk.beff	
+		moveObjectRun = V_Move_magicwand_A_run.beff	
+	}		
+}			
+			
+// 빗자루2			
+vehicle  = 918			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 605	
+		moveObjectIdle = V_Move_magicwand_B_idle1.beff	
+		moveObjectIdle = V_Move_magicwand_B_idle2.beff	
+		moveObjectWalk = V_Move_magicwand_B_walk.beff	
+		moveObjectRun = V_Move_magicwand_B_run.beff	
+	}		
+}			
+			
+// 빗자루3			
+vehicle  = 919			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 605	
+		moveObjectIdle = V_Move_magicwand_C_idle1.beff	
+		moveObjectIdle = V_Move_magicwand_C_idle2.beff	
+		moveObjectWalk = V_Move_magicwand_C_walk.beff	
+		moveObjectRun = V_Move_magicwand_C_run.beff	
+	}		
+}			
+			
+// 종이비행기1			
+vehicle  = 920			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 606	
+		moveObjectIdle = V_Move_paperairplane_A_idle1.beff	
+		moveObjectIdle = V_Move_paperairplane_A_idle2.beff	
+		moveObjectWalk = V_Move_paperairplane_A_walk.beff	
+		moveObjectRun = V_Move_paperairplane_A_run.beff	
+	}		
+}			
+			
+// 종이비행기2			
+vehicle  = 921			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 606	
+		moveObjectIdle = V_Move_paperairplane_B_idle1.beff	
+		moveObjectIdle = V_Move_paperairplane_B_idle2.beff	
+		moveObjectWalk = V_Move_paperairplane_B_walk.beff	
+		moveObjectRun = V_Move_paperairplane_B_run.beff	
+	}		
+}			
+			
+// 종이비행기3			
+vehicle  = 922			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 606	
+		moveObjectIdle = V_Move_paperairplane_C_idle1.beff	
+		moveObjectIdle = V_Move_paperairplane_C_idle2.beff	
+		moveObjectWalk = V_Move_paperairplane_C_walk.beff	
+		moveObjectRun = V_Move_paperairplane_C_run.beff	
+	}		
+}			
+			
+// 해마1			
+vehicle  = 923			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 607	
+		moveObjectIdle = V_Move_seahorse_A_idle1.beff	
+		moveObjectIdle = V_Move_seahorse_A_idle2.beff	
+		moveObjectWalk = V_Move_seahorse_A_walk.beff	
+		moveObjectRun = V_Move_seahorse_A_run.beff	
+	}		
+}			
+			
+// 해마2			
+vehicle  = 924			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 607	
+		moveObjectIdle = V_Move_seahorse_B_idle1.beff	
+		moveObjectIdle = V_Move_seahorse_B_idle2.beff	
+		moveObjectWalk = V_Move_seahorse_B_walk.beff	
+		moveObjectRun = V_Move_seahorse_B_run.beff	
+	}		
+}			
+			
+// 해마3			
+vehicle  = 925			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 607	
+		moveObjectIdle = V_Move_seahorse_C_idle1.beff	
+		moveObjectIdle = V_Move_seahorse_C_idle2.beff	
+		moveObjectWalk = V_Move_seahorse_C_walk.beff	
+		moveObjectRun = V_Move_seahorse_C_run.beff	
+	}		
+}			
+			
+// UFO1			
+vehicle  = 926			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 608	
+		moveObjectIdle = V_Move_ufo_A_idle1.beff	
+		moveObjectIdle = V_Move_ufo_A_idle2.beff	
+		moveObjectWalk = V_Move_ufo_A_walk.beff	
+		moveObjectRun = V_Move_ufo_A_run.beff	
+	}		
+}			
+			
+// UFO1			
+vehicle  = 927			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 608	
+		moveObjectIdle = V_Move_ufo_B_idle1.beff	
+		moveObjectIdle = V_Move_ufo_B_idle2.beff	
+		moveObjectWalk = V_Move_ufo_B_walk.beff	
+		moveObjectRun = V_Move_ufo_B_run.beff	
+	}		
+}			
+			
+// UFO2			
+vehicle  = 928			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 608	
+		moveObjectIdle = V_Move_ufo_C_idle1.beff	
+		moveObjectIdle = V_Move_ufo_C_idle2.beff	
+		moveObjectWalk = V_Move_ufo_C_walk.beff	
+		moveObjectRun = V_Move_ufo_C_run.beff	
+	}		
+}			
+			
+// 늑대1			
+vehicle  = 929			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_A_idle1.beff	
+		moveObjectIdle = V_Move_wolf_A_idle2.beff	
+		moveObjectWalk = V_Move_wolf_A_walk.beff	
+		moveObjectRun = V_Move_wolf_A_run.beff	
+	}		
+}			
+			
+// 늑대2			
+vehicle  = 930			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_B_idle1.beff	
+		moveObjectIdle = V_Move_wolf_B_idle2.beff	
+		moveObjectWalk = V_Move_wolf_B_walk.beff	
+		moveObjectRun = V_Move_wolf_B_run.beff	
+	}		
+}			
+			
+// 레오파드1			
+vehicle  = 931			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 610	
+		moveObjectIdle = V_Move_leopard_A_idle1.beff	
+		moveObjectIdle = V_Move_leopard_A_idle2.beff	
+		moveObjectWalk = V_Move_leopard_A_walk.beff	
+		moveObjectRun = V_Move_leopard_A_run.beff	
+	}		
+}			
+			
+// 레오파드2			
+vehicle  = 932			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 610	
+		moveObjectIdle = V_Move_leopard_B_idle1.beff	
+		moveObjectIdle = V_Move_leopard_B_idle2.beff	
+		moveObjectWalk = V_Move_leopard_B_walk.beff	
+		moveObjectRun = V_Move_leopard_B_run.beff	
+	}		
+}			
+			
+// 바실리스크1			
+vehicle  = 933			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 611	
+		moveObjectIdle = V_Move_basilisk_A_idle1.beff	
+		moveObjectIdle = V_Move_basilisk_A_idle2.beff	
+		moveObjectWalk = V_Move_basilisk_A_walk.beff	
+		moveObjectRun = V_Move_basilisk_A_run.beff	
+	}		
+}			
+			
+// 바실리스크2			
+vehicle  = 934			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 611	
+		moveObjectIdle = V_Move_basilisk_B_idle1.beff	
+		moveObjectIdle = V_Move_basilisk_B_idle2.beff	
+		moveObjectWalk = V_Move_basilisk_B_walk.beff	
+		moveObjectRun = V_Move_basilisk_B_run.beff	
+	}		
+}			
+			
+// 트랜트1			
+vehicle  = 935			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 612	
+		moveObjectIdle = V_Move_woodwalker_A_idle1.beff	
+		moveObjectIdle = V_Move_woodwalker_A_idle2.beff	
+		moveObjectWalk = V_Move_woodwalker_A_walk.beff	
+		moveObjectRun = V_Move_woodwalker_A_run.beff	
+	}		
+}			
+			
+// 트랜트2			
+vehicle  = 936			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 612	
+		moveObjectIdle = V_Move_woodwalker_B_idle1.beff	
+		moveObjectIdle = V_Move_woodwalker_B_idle2.beff	
+		moveObjectWalk = V_Move_woodwalker_B_walk.beff	
+		moveObjectRun = V_Move_woodwalker_B_run.beff	
+	}		
+}			
+			
+// 로봇1			
+vehicle  = 937			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 613	
+		moveObjectIdle = V_Move_fourlegrobot_A_idle1.beff	
+		moveObjectIdle = V_Move_fourlegrobot_A_idle2.beff	
+		moveObjectWalk = V_Move_fourlegrobot_A_walk.beff	
+		moveObjectRun = V_Move_fourlegrobot_A_run.beff	
+	}		
+}			
+			
+// 로봇2			
+vehicle  = 938			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 613	
+		moveObjectIdle = V_Move_fourlegrobot_B_idle1.beff	
+		moveObjectIdle = V_Move_fourlegrobot_B_idle2.beff	
+		moveObjectWalk = V_Move_fourlegrobot_B_walk.beff	
+		moveObjectRun = V_Move_fourlegrobot_B_run.beff	
+	}		
+}			
+			
+// 로봇3			
+vehicle  = 939			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 613	
+		moveObjectIdle = V_Move_fourlegrobot_C_idle1.beff	
+		moveObjectIdle = V_Move_fourlegrobot_C_idle2.beff	
+		moveObjectWalk = V_Move_fourlegrobot_C_walk.beff	
+		moveObjectRun = V_Move_fourlegrobot_C_run.beff	
+	}		
+}			
+			
+// 호랑이1			
+vehicle  = 940			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_A_idle1.beff	
+		moveObjectIdle = V_Move_tiger_A_idle2.beff	
+		moveObjectWalk = V_Move_tiger_A_walk.beff	
+		moveObjectRun = V_Move_tiger_A_run.beff	
+	}		
+}			
+			
+// 호랑이2			
+vehicle  = 941			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_B_idle1.beff	
+		moveObjectIdle = V_Move_tiger_B_idle2.beff	
+		moveObjectWalk = V_Move_tiger_B_walk.beff	
+		moveObjectRun = V_Move_tiger_B_run.beff	
+	}		
+}			
+			
+// 호랑이3			
+vehicle  = 942			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_C_idle1.beff	
+		moveObjectIdle = V_Move_tiger_C_idle2.beff	
+		moveObjectWalk = V_Move_tiger_C_walk.beff	
+		moveObjectRun = V_Move_tiger_C_run.beff	
+	}		
+}			
+			
+// 위디1			
+vehicle  = 943			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 615	
+		moveObjectIdle = V_Move_weedy_A_idle1.beff	
+		moveObjectIdle = V_Move_weedy_A_idle2.beff	
+		moveObjectWalk = V_Move_weedy_A_walk.beff	
+		moveObjectRun = V_Move_weedy_A_run.beff	
+	}		
+}			
+			
+// 위디2			
+vehicle  = 944			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 615	
+		moveObjectIdle = V_Move_weedy_B_idle1.beff	
+		moveObjectIdle = V_Move_weedy_B_idle2.beff	
+		moveObjectWalk = V_Move_weedy_B_walk.beff	
+		moveObjectRun = V_Move_weedy_B_run.beff	
+	}		
+}			
+			
+// 타린툴라1			
+vehicle  = 945			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 616	
+		moveObjectIdle = V_Move_spider_A_idle1.beff	
+		moveObjectIdle = V_Move_spider_A_idle2.beff	
+		moveObjectWalk = V_Move_spider_A_walk.beff	
+		moveObjectRun = V_Move_spider_A_run.beff	
+	}		
+}			
+			
+// 타린툴라2			
+vehicle  = 946			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 616	
+		moveObjectIdle = V_Move_spider_B_idle1.beff	
+		moveObjectIdle = V_Move_spider_B_idle2.beff	
+		moveObjectWalk = V_Move_spider_B_walk.beff	
+		moveObjectRun = V_Move_spider_B_run.beff	
+	}		
+}			
+			
+// 하이에나1			
+vehicle  = 947			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 617	
+		moveObjectIdle = V_Move_hyena_A_idle1.beff	
+		moveObjectIdle = V_Move_hyena_A_idle2.beff	
+		moveObjectWalk = V_Move_hyena_A_walk.beff	
+		moveObjectRun = V_Move_hyena_A_run.beff	
+	}		
+}			
+			
+// 하이에나2			
+vehicle  = 948			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 617	
+		moveObjectIdle = V_Move_hyena_B_idle1.beff	
+		moveObjectIdle = V_Move_hyena_B_idle2.beff	
+		moveObjectWalk = V_Move_hyena_B_walk.beff	
+		moveObjectRun = V_Move_hyena_B_run.beff	
+	}		
+}			
+			
+// 흑마1			
+vehicle  = 949			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 618	
+		moveObjectIdle = V_Move_blackhorse_A_idle1.beff	
+		moveObjectIdle = V_Move_blackhorse_A_idle2.beff	
+		moveObjectWalk = V_Move_blackhorse_A_walk.beff	
+		moveObjectRun = V_Move_blackhorse_A_run.beff	
+	}		
+}			
+// 흑마2			
+vehicle  = 950			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 618	
+		moveObjectIdle = V_Move_blackhorse_B_idle1.beff	
+		moveObjectIdle = V_Move_blackhorse_B_idle2.beff	
+		moveObjectWalk = V_Move_blackhorse_B_walk.beff	
+		moveObjectRun = V_Move_blackhorse_B_run.beff	
+	}		
+}			
+//090316 LUJ, MonsterList.bin의 번호 자유로드롭			
+vehicle  = 951			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 160501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 575	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_freedropPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_freedropStop.beff	
+	}		
+}			
+//090316 LUJ, MonsterList.bin의 번호 바이킹			
+vehicle  = 952			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+		passenger = "ride06"	
+		passenger = "ride07"	
+		passenger = "ride08"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163901	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 577	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_VikingPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_VikingStop.beff	
+	}		
+}			
+			
+			
+//2차 탑승도구			
+			
+// 090316 LUJ, MonsterList.bin의 번호 //트위스트			
+vehicle  = 953			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163801	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 579	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_octopusPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_octopusStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //인간대포			
+vehicle  = 954			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 580	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cannonPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cannonStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //청룡열차			
+vehicle  = 955			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163601	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 581	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_BtrainPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_BtrainStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //플래시팡팡			
+vehicle  = 956			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	~ 150
+		buff = 163701	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 582	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_fleshPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_fleshStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //회전그네			
+vehicle  = 957			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 584	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_StreePlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_StreeStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //회전그네			
+vehicle  = 1103			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	~ 150
+		buff = 163401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 584	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_StreePlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_StreeStop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //달콤무지개케익			
+vehicle  = 1132			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 160501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 581	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake01Play.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake01stop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //달콤무지개케익			
+vehicle  = 1133			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 160501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 581	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake02Play.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake02stop.beff	
+	}		
+}			
+// [이벤트]크리스마스 썰매			
+vehicle  = 1177			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 621	
+		moveObjectIdle = V_Move_Rudolph_idle1.beff	
+		moveObjectIdle = V_Move_Rudolph_idle2.beff	
+		moveObjectWalk = V_Move_Rudolph_walk.beff	
+		moveObjectRun = V_Move_Rudolph_run.beff	
+	}		
+}			
+// 버그 이벤트용 UFO			
+vehicle  = 1102			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 608	
+		moveObjectIdle = V_Move_ufo_A_idle1.beff	
+		moveObjectIdle = V_Move_ufo_A_idle2.beff	
+		moveObjectWalk = V_Move_ufo_A_walk.beff	
+		moveObjectRun = V_Move_ufo_A_run.beff	
+	}		
+}			
+// [이벤트]크리스마스 썰매			
+vehicle  = 1177			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 621	
+		moveObjectIdle = V_Move_Rudolph_idle1.beff	
+		moveObjectIdle = V_Move_Rudolph_idle2.beff	
+		moveObjectWalk = V_Move_Rudolph_walk.beff	
+		moveObjectRun = V_Move_Rudolph_run.beff	
+	}		
+}	
+// 개구리 스카이콩콩			
+vehicle  = 1249			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164001	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 627	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_SkykongPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_SkykongStop.beff	
+	}		
+}			
+			
+// 대관람차			
+vehicle  = 1250			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+		passenger = "ride06"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164102	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 628	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = v_fix_BigFerrisPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = v_fix_BigFerrisStop.beff	
+	}		
+}			
+			
+// 두더지잡기			
+vehicle  = 1251			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164201	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 629	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = v_fix_MolePangPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = v_fix_MolePangStop.beff	
+	}		
+}			
+			
+// 시소			
+vehicle  = 1252			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164301	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 630	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_SeesawPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_SeesawStop.beff	
+	}		
+}			
+			
+// 우주관람차			
+vehicle  = 1253			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+		passenger = "ride06"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164202	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 631	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = v_Fix_SpaceFerrisPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = v_Fix_SpaceFerrisStop.beff	
+	}		
+}			
+			
+// 코끼리			
+vehicle  = 1254			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 632	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = v_fix_ElepFerrisPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = v_fix_ElepFerrisStop.beff	
+	}		
+}			
+		
+// 090316 LUJ, MonsterList.bin의 번호 //초코케잌			
+vehicle  = 1255		
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 	161401
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 633	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake01Play.beff
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake01stop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //핑크스위티케잌		
+vehicle  = 1256		
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 161501
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 633	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake02Play.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake02stop.beff	
+	}		
+}
+// 090316 LUJ, MonsterList.bin의 번호 //달콤무지개케익			
+vehicle  = 1257			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 161601	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 633	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake01Play.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake01stop.beff	
+	}		
+}			
+// 090316 LUJ, MonsterList.bin의 번호 //달콤무지개케익			
+vehicle  = 1258			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 161701	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 633	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_cake02Play.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_cake02stop.beff	
+	}		
+}
+// 보라색 전투 늑대(영구)			
+vehicle  = 1277			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_A_idle1.beff	
+		moveObjectIdle = V_Move_wolf_A_idle2.beff	
+		moveObjectWalk = V_Move_wolf_A_walk.beff	
+		moveObjectRun = V_Move_wolf_A_run.beff	
+	}		
+}			
+			
+// 검은색 전투 늑대 			
+vehicle  = 1278			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff =162501
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_B_idle1.beff	
+		moveObjectIdle = V_Move_wolf_B_idle2.beff	
+		moveObjectWalk = V_Move_wolf_B_walk.beff	
+		moveObjectRun = V_Move_wolf_B_run.beff	
+	}		
+}
+// 전투 하이에나			
+vehicle  = 1279			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162601
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 617	
+		moveObjectIdle = V_Move_hyena_A_idle1.beff	
+		moveObjectIdle = V_Move_hyena_A_idle2.beff	
+		moveObjectWalk = V_Move_hyena_A_walk.beff	
+		moveObjectRun = V_Move_hyena_A_run.beff	
+	}		
+}			
+			
+// 우두머리 하이에나			
+vehicle  = 1280			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162701	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 617	
+		moveObjectIdle = V_Move_hyena_B_idle1.beff	
+		moveObjectIdle = V_Move_hyena_B_idle2.beff	
+		moveObjectWalk = V_Move_hyena_B_walk.beff	
+		moveObjectRun = V_Move_hyena_B_run.beff	
+	}		
+}			
+// 블러디 전투 늑대(영구)			
+vehicle  = 1281			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162801, 163001	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_A_idle1.beff	
+		moveObjectIdle = V_Move_wolf_A_idle2.beff	
+		moveObjectWalk = V_Move_wolf_A_walk.beff	
+		moveObjectRun = V_Move_wolf_A_run.beff	
+	}		
+}					
+// 우두머리 하이에나			
+vehicle  = 1282			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff =  162901, 163101	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 617	
+		moveObjectIdle = V_Move_hyena_B_idle1.beff	
+		moveObjectIdle = V_Move_hyena_B_idle2.beff	
+		moveObjectWalk = V_Move_hyena_B_walk.beff	
+		moveObjectRun = V_Move_hyena_B_run.beff	
+	}		
+}		
+// 옥토끼^s시소			
+vehicle  = 1283			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 163201, 163301 	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 630	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_SeesawPlay_Rabbit.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_SeesawStop_Rabbit.beff	
+	}		
+}
+// 090316 LUJ, MonsterList.bin의 번호 //중국 트위스트(로큰롤낙지)			
+vehicle  = 1286			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+		passenger = "ride05"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164002	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 579	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_octopusPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_octopusStop.beff	
+	}		
+}
+// 090316 LUJ, MonsterList.bin의 번호 //중국 청룡열차(마천비차)			
+vehicle  = 1287			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 1200	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 581	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Play Motion Index	
+		fixObjectPlay = V_Fix_BtrainPlay.beff	
+		// 090422 ShinJS, 고정형의 탑승자 존재시 Stop Motion Index	
+		fixObjectStop = V_Fix_BtrainStop.beff	
+	}		
+}
+
+// 대만 데던 보상 자전거 탄댐		
+vehicle  = 1285			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 638	
+		moveObjectIdle = V_Move_tandem_A_idle1.beff	
+		moveObjectIdle = V_Move_tandem_A_idle2.beff	
+		moveObjectWalk = V_Move_tandem_A_walk.beff	
+		moveObjectRun = V_Move_tandem_A_run.beff	
+	}	
+}
+
+// 대만 3주년 이벤트 호박 마차 	
+vehicle  = 1299			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		//passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 639
+		moveObjectIdle = v_move_PumpkinCar_idle1.beff	
+		moveObjectIdle = v_move_PumpkinCar_idle2.beff	
+		moveObjectWalk = v_move_PumpkinCar_walk.beff	
+		moveObjectRun = v_move_PumpkinCar_run.beff	
+	}	
+}
+
+// 대만 3주년 이벤트 황금 호박 마차 	
+vehicle  = 1300			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		//passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 639
+		moveObjectIdle = v_move_PumpkinCar_idle1.beff	
+		moveObjectIdle = v_move_PumpkinCar_idle2.beff	
+		moveObjectWalk = v_move_PumpkinCar_walk.beff	
+		moveObjectRun = v_move_PumpkinCar_run.beff	
+	}	
+}
+
+// 대만 3주년 이벤트 루 파티 카 	
+vehicle  = 1301			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		//passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 640
+		moveObjectIdle = V_Move_partycar_idle1.beff	
+		moveObjectIdle = V_Move_partycar_idle2.beff	
+		moveObjectWalk = V_Move_partycar_walk.beff	
+		moveObjectRun = V_Move_partycar_run.beff
+	}	
+}
+// 중국 특색 이동형 탈것  //라마	
+vehicle  = 1303			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 643
+		moveObjectIdle = V_Move_Llama_idle1.beff	
+		moveObjectIdle = V_Move_Llama_idle2.beff	
+		moveObjectWalk = V_Move_Llama_walk.beff	
+		moveObjectRun = V_Move_Llama_run.beff
+	}	
+}
+// 중국 특색 이동형 탈것  //팬더
+vehicle  = 1304			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 644
+		moveObjectIdle = V_Move_panda_idle1.beff	
+		moveObjectIdle = V_Move_panda_idle2.beff	
+		moveObjectWalk = V_Move_panda_walk.beff	
+		moveObjectRun = V_Move_panda_run.beff
+	}	
+}
+// 중국 특색 이동형 탈것  //기린
+vehicle  = 1305			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 645
+		moveObjectIdle = V_Move_Kirin_idle1.beff	
+		moveObjectIdle = V_Move_Kirin_idle2.beff	
+		moveObjectWalk = V_Move_Kirin_walk.beff	
+		moveObjectRun = V_Move_Kirin_run.beff
+	}	
+}
+
+// 대만 우유 솜사탕 구름(영구)
+vehicle  = 1306			
+{			
+	// 최대 20개 제한	
+	
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_A_idle1.beff	
+		moveObjectIdle = V_Move_cloud_A_idle2.beff	
+		moveObjectWalk = V_Move_cloud_A_walk.beff	
+		moveObjectRun = V_Move_cloud_A_run.beff	
+	}	
+}
+
+// 대만 딸기 솜사탕 구름(영구)
+vehicle  = 1307			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164601	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_B_idle1.beff	
+		moveObjectIdle = V_Move_cloud_B_idle2.beff	
+		moveObjectWalk = V_Move_cloud_B_walk.beff	
+		moveObjectRun = V_Move_cloud_B_run.beff	
+	}		
+}
+
+// 대만 초콜렛 솜사탕 구름(영구)
+vehicle  = 1308			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164701	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_C_idle1.beff	
+		moveObjectIdle = V_Move_cloud_C_idle2.beff	
+		moveObjectWalk = V_Move_cloud_C_walk.beff	
+		moveObjectRun = V_Move_cloud_C_run.beff	
+	}		
+}
+
+// 블루베리 솜사탕 구름(영구)
+vehicle  = 1309			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164801	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_C_idle1.beff	
+		moveObjectIdle = V_Move_cloud_C_idle2.beff	
+		moveObjectWalk = V_Move_cloud_C_walk.beff	
+		moveObjectRun = V_Move_cloud_C_run.beff	
+	}		
+}
+
+// 대만 우유 솜사탕 구름-30일
+vehicle  = 1312			
+{			
+	// 최대 20개 제한	
+	
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_A_idle1.beff	
+		moveObjectIdle = V_Move_cloud_A_idle2.beff	
+		moveObjectWalk = V_Move_cloud_A_walk.beff	
+		moveObjectRun = V_Move_cloud_A_run.beff	
+	}	
+}
+// 딸기 솜사탕 구름-30일
+vehicle  = 1313			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_B_idle1.beff	
+		moveObjectIdle = V_Move_cloud_B_idle2.beff	
+		moveObjectWalk = V_Move_cloud_B_walk.beff	
+		moveObjectRun = V_Move_cloud_B_run.beff	
+	}		
+}
+
+// 대만 초콜렛 솜사탕 구름-30일
+vehicle  = 1314			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_C_idle1.beff	
+		moveObjectIdle = V_Move_cloud_C_idle2.beff	
+		moveObjectWalk = V_Move_cloud_C_walk.beff	
+		moveObjectRun = V_Move_cloud_C_run.beff	
+	}		
+}
+
+// 블루베리 솜사탕 구름-30일
+vehicle  = 1315			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 599	
+		moveObjectIdle = V_Move_cloud_C_idle1.beff	
+		moveObjectIdle = V_Move_cloud_C_idle2.beff	
+		moveObjectWalk = V_Move_cloud_C_walk.beff	
+		moveObjectRun = V_Move_cloud_C_run.beff	
+	}		
+}
+
+
+// 검은 얼굴 곱슬머리 양(영구)
+vehicle  = 1310			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164901, 165001	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 642	
+		moveObjectIdle = V_Move_panda_idle1.beff
+		moveObjectIdle = V_Move_panda_idle2.beff
+		moveObjectWalk = V_Move_panda_walk.beff	
+		moveObjectRun = V_Move_panda_run.beff
+	}		
+}
+
+// 곱슬머리 양(영구)
+vehicle  = 1311	
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 165101, 165201	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 642	
+		moveObjectIdle = V_Move_panda_idle1.beff
+		moveObjectIdle = V_Move_panda_idle2.beff
+		moveObjectWalk = V_Move_panda_walk.beff	
+		moveObjectRun = V_Move_panda_run.beff
+	}		
+}
+// 귀여운 펫 썰매			
+vehicle  = 1317			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 646	
+		moveObjectIdle = V_Move_Rudolph_idle1.beff	
+		moveObjectIdle = V_Move_Rudolph_idle2.beff	
+		moveObjectWalk = V_Move_Rudolph_walk.beff	
+		moveObjectRun = V_Move_Rudolph_run.beff	
+	}		
+}	
+// 산타클로스 인력  썰매			
+vehicle  = 1318			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 647	
+		moveObjectIdle = V_Move_Rudolph_idle1.beff	
+		moveObjectIdle = V_Move_Rudolph_idle2.beff	
+		moveObjectWalk = V_Move_Rudolph_walk.beff	
+		moveObjectRun = V_Move_Rudolph_run.beff	
+	}		
+}	
+vehicle  = 802			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 592	
+		moveObjectIdle = V_Move_warcart_idle1.beff	
+		moveObjectIdle = V_Move_warcart_idle2.beff	
+		moveObjectWalk = V_Move_warcart_walk.beff	
+		moveObjectRun = V_Move_warcart_run.beff	
+	}		
+}			
+vehicle  = 1302			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+		passenger = "ride04"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 574	
+		moveObjectIdle = V_Move_airballoon_idle1.beff	
+		moveObjectIdle = V_Move_airballoon_idle2.beff	
+		moveObjectWalk = V_Move_airballoon_walk.beff	
+		moveObjectRun = V_Move_airballoon_run.beff	
+	}		
+}			
+vehicle  = 1316			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162401	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 601	
+		moveObjectIdle = V_Move_turtle_C_idle1.beff	
+		moveObjectIdle = V_Move_turtle_C_idle2.beff	
+		moveObjectWalk = V_Move_turtle_C_walk.beff	
+		moveObjectRun = V_Move_turtle_C_run.beff	
+	}		
+}			
+vehicle  = 1321			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 165401, 165501	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 645	
+		moveObjectIdle = V_Move_Kirin_idle1.beff	
+		moveObjectIdle = V_Move_Kirin_idle2.beff	
+		moveObjectWalk = V_Move_Kirin_walk.beff	
+		moveObjectRun = V_Move_Kirin_run.beff	
+	}		
+}			
+vehicle  = 1322			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_Gumiho_idle.beff	
+		moveObjectIdle = V_Move_Gumiho_idle_c.beff	
+		moveObjectWalk =V_Move_Gumiho_run.beff	
+		moveObjectRun =V_Move_Gumiho_walk.beff	
+	}		
+}			
+vehicle  = 1323			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 649	
+		moveObjectIdle = v_move_gorilla_idle.beff	
+		moveObjectIdle = v_move_gorilla_idle_c.beff	
+		moveObjectWalk =v_move_gorilla_run.beff	
+		moveObjectRun =v_move_gorilla_walk.beff	
+	}		
+}			
+vehicle  = 1324			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 648	
+		moveObjectIdle = v_move_Gold_PumpkinCar_idle.beff	
+		moveObjectIdle = v_move_Gold_PumpkinCar_idle_c.beff	
+		moveObjectWalk =v_move_Gold_PumpkinCar_run.beff	
+		moveObjectRun =v_move_Gold_PumpkinCar_walk.beff	
+	}		
+}			
+vehicle  = 1325			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 648	
+		moveObjectIdle = v_move_Gold_PumpkinCar_idle.beff	
+		moveObjectIdle = v_move_Gold_PumpkinCar_idle_c.beff	
+		moveObjectWalk =v_move_Gold_PumpkinCar_run.beff	
+		moveObjectRun =v_move_Gold_PumpkinCar_walk.beff	
+	}		
+}			
+vehicle  = 1326			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 651	
+		moveObjectIdle = v_move_helicopter_idle.beff	
+		moveObjectIdle = v_move_helicopter_idle_c.beff	
+		moveObjectWalk =v_move_helicopter_run.beff	
+		moveObjectRun =v_move_helicopter_walk.beff	
+	}		
+}			
+vehicle  = 1327			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 573	
+		moveObjectIdle = V_Move_unicon_idle1.beff	
+		moveObjectIdle = V_Move_unicon_idle2.beff	
+		moveObjectWalk = V_Move_unicon_walk.beff	
+		moveObjectRun = V_Move_unicon_run.beff	
+	}		
+}			
+vehicle  = 1328			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 655	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 1329			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 653	
+		moveObjectIdle = v_move_lovebasket_idle.beff	
+		moveObjectIdle = v_move_lovebasket_idle_c.beff	
+		moveObjectWalk =v_move_lovebasket_run.beff	
+		moveObjectRun =v_move_lovebasket_walk.beff	
+	}		
+}			
+vehicle  = 1330			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 591	
+		moveObjectIdle = V_Move_warcart_idle1.beff	
+		moveObjectIdle = V_Move_warcart_idle2.beff	
+		moveObjectWalk = V_Move_warcart_walk.beff	
+		moveObjectRun = V_Move_warcart_run.beff	
+	}		
+}			
+vehicle  = 1331			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 647	
+		moveObjectIdle = santa_idle.beff	
+		moveObjectIdle = santa_idle_c.beff	
+		moveObjectWalk =santa_run.beff	
+		moveObjectRun =santa_walk.beff	
+	}		
+}			
+vehicle  = 1332			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 648	
+		moveObjectIdle = v_move_C_lion_dance_idle.beff	
+		moveObjectIdle = v_move_C_lion_dance_idle_c.beff	
+		moveObjectWalk =v_move_C_lion_dance_run.beff	
+		moveObjectRun =v_move_C_lion_dance_walk.beff	
+	}		
+}			
+vehicle  = 1333			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 591	
+		moveObjectIdle = V_Move_warcart_idle1.beff	
+		moveObjectIdle = V_Move_warcart_idle2.beff	
+		moveObjectWalk = V_Move_warcart_walk.beff	
+		moveObjectRun = V_Move_warcart_run.beff	
+	}		
+}			
+vehicle  = 1334			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 655	
+		moveObjectIdle = v_move_singlecoincar_idle.beff	
+		moveObjectIdle = v_move_singlecoincar_idle_c.beff	
+		moveObjectWalk =v_move_singlecoincar_run.beff	
+		moveObjectRun =v_move_singlecoincar_walk.beff	
+	}		
+}			
+vehicle  = 1335			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 654	
+		moveObjectIdle = V_Move_lovecoincar_idle.beff	
+		moveObjectIdle = v_move_lovecoincar_idle_c.beff	
+		moveObjectWalk =v_move_lovecoincar_run.beff	
+		moveObjectRun =v_move_lovecoincar_walk.beff	
+	}		
+}			
+vehicle  = 1336			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 591	
+		moveObjectIdle = V_Move_warcart_idle1.beff	
+		moveObjectIdle = V_Move_warcart_idle2.beff	
+		moveObjectWalk = V_Move_warcart_walk.beff	
+		moveObjectRun = V_Move_warcart_run.beff	
+	}		
+}			
+vehicle  = 1337			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 658	
+		moveObjectIdle = v_move_tadpole_idle.beff	
+		moveObjectIdle = v_move_tadpole_idle_c.beff	
+		moveObjectWalk =v_move_tadpole_run.beff	
+		moveObjectRun =v_move_tadpole_walk.beff	
+	}		
+}			
+vehicle  = 1359			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 643	
+		moveObjectIdle = V_Move_Llama_idle1.beff	
+		moveObjectIdle = V_Move_Llama_idle2.beff	
+		moveObjectWalk = V_Move_Llama_walk.beff	
+		moveObjectRun = V_Move_Llama_run.beff	
+	}		
+}			
+vehicle  = 1360			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 165101, 165201	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 642	
+		moveObjectIdle = V_Move_panda_idle1.beff	
+		moveObjectIdle = V_Move_panda_idle2.beff	
+		moveObjectWalk = V_Move_panda_walk.beff	
+		moveObjectRun = V_Move_panda_run.beff	
+	}		
+}			
+vehicle  = 1361			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 164901, 165001	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 642	
+		moveObjectIdle = V_Move_panda_idle1.beff	
+		moveObjectIdle = V_Move_panda_idle2.beff	
+		moveObjectWalk = V_Move_panda_walk.beff	
+		moveObjectRun = V_Move_panda_run.beff	
+	}		
+}			
+vehicle  = 1375			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		passenger = "ride01"	
+		passenger = "ride02"	
+		passenger = "ride03"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 579	
+		V_Fix_RotateCup_Play.beff	
+		V_Fix_RotateCup_stop.beff	
+	}		
+}			
+vehicle  = 4001			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4002			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4003			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4004			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4005			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4006			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4007			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4008			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4009			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4010			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4011			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4012			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4013			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4014			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 656	
+		moveObjectIdle = V_Move_partycar_idle.beff	
+		moveObjectIdle = V_Move_partycar_idle_c.beff	
+		moveObjectWalk =V_Move_partycar_run.beff	
+		moveObjectRun =V_Move_partycar_walk.beff	
+	}		
+}			
+vehicle  = 4015			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 609	
+		moveObjectIdle = V_Move_wolf_A_idle1.beff	
+		moveObjectIdle = V_Move_wolf_A_idle2.beff	
+		moveObjectWalk = V_Move_wolf_A_walk.beff	
+		moveObjectRun = V_Move_wolf_A_run.beff	
+	}		
+}			
+vehicle  = 4016			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 121017 Sha, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+	}		
+	// 121017 Sha, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 121017 Sha, 소환 가능 범위	
+		summonRange = 700	
+		// 121017 Sha, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 121017 Sha, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 162501	
+	}		
+			
+	// 121017 Sha, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 121017 Sha, 탑승시의 플레이어 Motion Index	
+		mount = 608	
+		moveObjectIdle = V_Move_Bike_idle1.beff	
+		moveObjectIdle = V_Move_Bike_idle2.beff	
+		moveObjectWalk = V_Move_Bike_walk.beff	
+		moveObjectRun = V_Move_Bike_run.beff	
+	}		
+}			
+vehicle  = 4017			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	이렇게 설정된 좌석은 소유주만 앉을 수 있습니다
+		driver = "ride01"	
+		passenger = "ride02"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 621	
+		moveObjectIdle = V_Move_Rudolph_idle1.beff	
+		moveObjectIdle = V_Move_Rudolph_idle2.beff	
+		moveObjectWalk = V_Move_Rudolph_walk.beff	
+		moveObjectRun = V_Move_Rudolph_run.beff	
+	}		
+}			
+vehicle  = 4020			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_A_idle1.beff	
+		moveObjectIdle = V_Move_tiger_A_idle2.beff	
+		moveObjectWalk = V_Move_tiger_A_walk.beff	
+		moveObjectRun = V_Move_tiger_A_run.beff	
+	}		
+}			
+vehicle  = 4021			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_A_idle1.beff	
+		moveObjectIdle = V_Move_tiger_A_idle2.beff	
+		moveObjectWalk = V_Move_tiger_A_walk.beff	
+		moveObjectRun = V_Move_tiger_A_run.beff	
+	}		
+}			
+vehicle  = 4022			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_A_idle1.beff	
+		moveObjectIdle = V_Move_tiger_A_idle2.beff	
+		moveObjectWalk = V_Move_tiger_A_walk.beff	
+		moveObjectRun = V_Move_tiger_A_run.beff	
+	}		
+}			
+vehicle  = 4023			
+{			
+	// 최대 20개 제한		
+	seat		
+	{		
+		// 090316 LUJ, 탈것을 조종 가능한 좌석은 driver입니다 	
+		//	
+		driver = "ride01"	
+	}		
+	// 090316 LUJ, 탑승 조건(소유주일 경우 검사하지 않음)		
+	condition		
+	{		
+		// 090316 LUJ, 소환 가능 범위	
+		summonRange = 700	
+		// 090316 LUJ, 탑승 시 비용. 소유주가 아닌 경우에만 검사한다	
+		money = 0	
+		// 090316 LUJ, 탑승에 필요한 최저 레벨	
+		playerLevel = 1	
+		buff = 0	
+	}		
+			
+	// 090316 LUJ, 탈것에서의 플레이어 동작. chx에 정의된 애니메이션 순서		
+	motion		
+	{		
+		// 090316 LUJ, 탑승시의 플레이어 Motion Index	
+		mount = 614	
+		moveObjectIdle = V_Move_tiger_A_idle1.beff	
+		moveObjectIdle = V_Move_tiger_A_idle2.beff	
+		moveObjectWalk = V_Move_tiger_A_walk.beff	
+		moveObjectRun = V_Move_tiger_A_run.beff	
+	}		
+}

@@ -1,0 +1,240 @@
+$GTRESULTDLG
+{	
+	#POSITION	139 92 255 172 392 296
+	#SETWH		533 388	
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 533 31
+	#VALIDXY	0 0
+	#ALPHA		240
+	#AUTOCLOSE	1
+	#ID  		GTRESULTDLG
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+
+	$STATIC @@메인-1
+	{
+		#POINT		0 0 444 39
+		#BASICIMAGE	( 9	0 564 443 604 )
+		#SCALE		1.2	1
+		#ALPHA 240
+	}
+	$STATIC @@메인-2
+	{
+		#POINT		0 38 618 100
+		#BASICIMAGE	( 9	0 646 443 863 )
+		#SCALE 		1.2	1.475
+		#ALPHA 240
+	}
+	$STATIC @@메인-3
+	{
+		#POINT		0 359 618 9
+		#BASICIMAGE	( 9	0 889 443 918 )
+		#SCALE 		1.2	1
+		#ALPHA 240
+	}
+@---------------------------------------------------------
+	$STATIC @@창 제목
+	{
+		#POINT		15 10 0 0
+		#TEXT		1018
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@--------------------------------------------------------
+	$STATIC @@ 왼쪽 리스트의 번호 라인
+	{
+		#POINT		20 87 0 0
+		#TEXT		1019
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @@ 왼쪽 리스트의 참가자 이름 라인
+	{
+		#POINT		92 87 0 0
+		#TEXT		1012
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @@ 왼쪽 리스트의 결과 라인
+	{
+		#POINT		217 87 0 0
+		#TEXT		1016
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@------------------------------------------------------------
+	$STATIC @@ 왼쪽 - 리스트 위 길드 이름
+	{
+		#ID		GT_RESULTGUILDNAME
+		#POINT		14 65 103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#SCALE		1.3	1
+		#FGCOLOR	255 255 255
+		#TEXTXY		2 4
+		#TEXTALIGN 	0
+		#ALPHA 		240
+	}
+	$STATIC @@ 오른쪽 - 리스트 위 길드 이름
+	{
+		#ID		GT_RESULTGUILDNAME2
+		#POINT		314 65 103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#SCALE		1.3	1
+		#FGCOLOR	255 255 255
+		#TEXTXY		2 4
+		#TEXTALIGN 	0
+		#ALPHA 		240
+	}
+@------------------------------------------------------------
+	$LISTDLG   @왼쪽 리스트
+	{
+		#ID 			GT_RESULTLIST
+		#POINT			19 114 220 224
+		#ACTIVE			1
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 4		0 0 0 0 ) 15
+		#DOWNIMAGE		( 4		0 0 0 0 ) 8
+		@#LISTOVERIMAGE		( 4 		187 60 316 77 )
+		@#LISTSCALE		1.74	1
+		#MIDDLENUM		13
+		#MINMAXMIDDLENUM	10 50
+		#TEXTRECT 	 	15 5 499 338
+		#LISTMAXLINE		20
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		$BTN   @up버튼
+	 	{
+			#POINT		220 0 16 16
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		220 209 16 16
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$GUAGEBAR   @스크롤바
+		{
+		 	#POINT 		219 17 13 169
+			#INITGUAGEBAR 	193 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	193
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 1 -1 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+@------------------------------------------------------------
+	$LISTDLG   @오른쪽 리스트
+	{
+		#ID 			GT_RESULTLIST2
+		#POINT			280 114 220 224
+		#ACTIVE			1
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 4		0 0 0 0 ) 15
+		#DOWNIMAGE		( 4		0 0 0 0 ) 8
+		@#LISTOVERIMAGE		( 4 		187 60 316 77 )
+		@#LISTSCALE		1.74	1
+		#MIDDLENUM		13
+		#MINMAXMIDDLENUM	10 50
+		#TEXTRECT 	 	15 5 499 338
+		#LISTMAXLINE		20
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		$BTN   @up버튼
+	 	{
+			#POINT		220 0 16 16
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		220 209 16 16
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$GUAGEBAR   @스크롤바
+		{
+		 	#POINT 		219 17 13 169
+			#INITGUAGEBAR 	193 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	193
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 1 -1 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+@------------------------------------------------------------
+	$STATIC @@ 오른쪽 리스트의 번호 라인
+	{
+		#POINT		280 87 0 0
+		#TEXT		1019
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @@ 오른쪽 리스트의 참가자 이름 라인
+	{
+		#POINT		353 87 0 0
+		#TEXT		1012
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @@ 오른쪽 리스트의 결과 라인
+	{
+		#POINT		477 87 0 0
+		#TEXT		1016
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@------------------------------------------------------------
+	$BTN @X버튼
+	{
+		#ID		CMI_CLOSEBTN
+		#POINT		495 7 24 25
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+	$BTN @@ 확인 버튼
+	{
+		#ID		GT_RESULTOK
+		#POINT		440 357 64 22
+		#BASICIMAGE 	( 4	798 623 861 645 ) 
+		#OVERIMAGE	( 4	798 646 861 669 )
+		#PRESSIMAGE	( 4	798 671 861 693 )
+		#BTNTEXT 	11 255 255 255 255 255 0 255 255 0
+		#TEXTXY		0 6
+		#TEXTALIGN	2
+		#FUNC		GDT_DlgFunc
+	}
+}

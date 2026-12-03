@@ -1,0 +1,41 @@
+꾸미기효과(일반)							
+효과인덱스꾸미기포인트효과이름툴팁인덱스효과타입효과벨류타겟타입일회차감포인트							
+#BONUS_NOMAL_START							
+10001	20	Move^sSpeed^s+20%^s-^s2^shour	0	0	9000001	0	20
+10002	40	Phys^sDamage^s+20%^s-^s2^shour	0	0	9000101	0	25
+10003	40	Magic^sDamage^s+20%^s-^s2^shour	0	0	9000201	0	25
+10004	50	Exp^sProtect^s-^s3^stimes	0	0	9000301	0	100
+10005	10	Exp^s+10%^s-^s1^shour	0	0	9000401	0	20
+10006	30	EXP^s+20%^s-^s1^shour	0	0	9000501	0	30
+10007	40	EXP^s+25%^s-^s1^shour	0	0	9000601	0	35
+10008	50	EXP^s+25%^s-^s2^shour	0	0	9000701	0	45
+10009	5	All^sStats^s+1^s-^s1^shour	0	0	9000801	0	10
+10010	10	Physical^sCrit^s+10%^s-^s1^shour	0	0	9000901	0	20
+10011	100	EXP^s+30%^s-^s1^shour	0	0	9001501	0	100
+#BONUS_NOMAL_END							
+							
+							
+							
+							
+꾸미기보너스(외형하우스)							
+효과인덱스꾸미기포인트효과이름		툴팁인덱스	효과타입효과벨류	타겟타입일회차감포인트			
+#BONUS_SPACIAL_START							
+20001	100	Physical^sDef^s+30%^s-^s1^shour	0	0	9001601	0	60
+20002	20	Magic^sAtk^s+10%^s-^s2^shour	0	0	9001701	0	30
+20003	40	Magic^sDef^s+20%^s-^s1^shour	0	0	9001801	0	30
+20004	40	MP^suse^s-10%^s-^s1^shour	0	0	9001901	0	20
+20005	25	Move^sSpeed^s+35%^s-^s2^shour	0	0	9002001	0	20
+20006	300	EXP^s+30%^s-^s2^shour	0	0	9002101	0	100
+20007	500	EXP^s+50%^s-^s1^shour	0	0	9002201	0	130
+20008	1000	EXP^s+100%^s-^s1^shour	0	0	9002301	0	150
+20009	500	All^sStats^s+5^s-^s1^shour	0	0	9002501	0	100
+20010	500	Physical^sCrit^s+20%^s-^s1^shour	0	0	9002601	0	100
+20011	400	Exp^sProtect^s-^s5^stimes	0	0	9002401	0	150
+20012	110	Magic^sCrit^s+25%^s-^s1^shour	0	0	9002901	0	73
+20013	20	Magic^sAtk^s+20%^s-^s2^shour	0	0	9003001	0	76
+20014	500	Physical^sDamage^s+40%^s-^s1^shour	0	0	9003101	0	79
+20015	300	Damage^sSheild^s10%^s-^s1^shour	0	0	9003201	0	83
+20016	300	Max^sHP^s+10%^s-^s1^shour	0	0	9003301	0	88
+20017	200	Max^sHP^s+20%^s-^s1^shour	0	0	9003401	0	92
+20018	200	Max^sMP^s+20%^s-^s1^shour	0	0	9003501	0	96
+#BONUS_SPACIAL_END

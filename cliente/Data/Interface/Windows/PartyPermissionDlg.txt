@@ -1,0 +1,489 @@
+$PARTYPERMISSIONDLG
+{
+	#POSITION 300 242 412 326 540 454
+	#SETWH	420 290
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 420 37
+	#VALIDXY 	0 0
+	#AUTOCLOSE	1
+	#ID 		PARTY_PERMISSION_DLG
+	#SAVE_POSITION	1
+	#ALPHA 240
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+
+@@=====================================파티승인창=======================================
+
+
+	$STATIC @@====전체 백 좌측
+	{	
+		#POINT		0 0 260 37
+		#BASICIMAGE	( 3		261 0 300 360 )
+		#SCALE 1 0.87
+		#ALPHA 240
+	}
+	$STATIC @@====전체 백 중간
+	{	
+		#POINT		39 0 260 37
+		#BASICIMAGE	( 3		300 0 301 360 )
+		#SCALE 265 0.87
+		#ALPHA 240
+	}
+	$STATIC @@====전체 백 우측
+	{	
+		#POINT		304 0 290 37
+		#BASICIMAGE	( 3		400 0 521 360 )
+		#SCALE 1 0.87
+		#ALPHA 240
+	}
+
+
+@@ 파티 승인
+        $STATIC 
+	{
+		#POINT		10 7 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1684
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+@@ 파티 요청자 리스트
+        $STATIC 
+	{
+		#POINT		10 30 0 0 
+		#FGCOLOR	255 255 100
+		#TEXT		1685
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+
+	$STATIC // 첫줄좌단
+	{ 
+		#POINT 13 55 246 15
+		#BASICIMAGE ( 2		0 135 40 158 )
+		#ALPHA	150
+	}
+	$STATIC // 첫줄중단
+	{ 
+		#POINT 53 55 246 15
+		#BASICIMAGE ( 2		42 135 43 158 )
+		#SCALE 321 1
+		#ALPHA	150
+	}
+	$STATIC // 첫줄우단
+	{ 
+		#POINT 374 55 20 15
+		#BASICIMAGE ( 2		84 135 123 158 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트1,2번째줄 좌단
+	{ 
+		#POINT 13 77 246 15
+		#BASICIMAGE ( 2		0 158 35 199 )
+		#ALPHA	150
+	}
+
+	$STATIC // 리스트1,2번째줄 중단
+	{ 
+		#POINT 48 77 246 15
+		#BASICIMAGE ( 2		35 158 36 199 )
+		#SCALE 355 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트1,2번째줄 우단
+	{ 
+		#POINT 403 77 20 15
+		#BASICIMAGE ( 2		113 158 123 199 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트3,4번째줄 좌단
+	{ 
+		#POINT 13 117 246 15
+		#BASICIMAGE ( 2		0 158 35 199 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트3,4번째줄 중단
+	{ 
+		#POINT 48 117 246 15
+		#BASICIMAGE ( 2		35 158 36 199 )
+		#SCALE 355 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트3,4번째줄 우단
+	{ 
+		#POINT 403 117 20 15
+		#BASICIMAGE ( 2		113 158 123 199 )
+		#ALPHA	150
+	}
+
+	$STATIC // 리스트5,6번째줄 좌단
+	{ 
+		#POINT 13 157 246 15
+		#BASICIMAGE ( 2		0 158 35 199 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트5,6번째줄 중단
+	{ 
+		#POINT 48 157 246 15
+		#BASICIMAGE ( 2		35 158 36 199 )
+		#SCALE 355 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트5,6번째줄 우단
+	{ 
+		#POINT 403 157 20 15
+		#BASICIMAGE ( 2		113 158 123 199 )
+		#ALPHA	150
+	}	
+		
+	$STATIC // 리스트7,8번째줄 좌단
+	{ 
+		#POINT 13 197 246 15
+		#BASICIMAGE ( 2		0 158 35 199 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트7,8번째줄 중단
+	{ 
+		#POINT 48 197 246 15
+		#BASICIMAGE ( 2		35 158 36 199 )
+		#SCALE 355 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트7,8번째줄 우단
+	{ 
+		#POINT 403 197 20 15
+		#BASICIMAGE ( 2		113 158 123 199 )
+		#ALPHA	150
+	}			
+				
+					
+
+
+
+
+	$STATIC // 리스트9번째줄 좌단
+	{ 
+		#POINT 13 238 246 15
+		#BASICIMAGE ( 2		0 158 40 179 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트9번째줄 중단
+	{ 
+		#POINT 53 238 246 15
+		#BASICIMAGE ( 2		42 158 43 179 )
+		#SCALE 321 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트9번째줄 우단
+	{ 
+		#POINT 374 238 20 15
+		#BASICIMAGE ( 2		84 158 123 179 )
+		#ALPHA	150
+	}
+
+	$STATIC // 리스트10번째줄 좌단
+	{ 
+		#POINT 13 259 246 15
+		#BASICIMAGE ( 2		0 223 40 244 )
+		#ALPHA	150
+	}
+	$STATIC // 리스트10번째줄 중단
+	{ 
+		#POINT 53 259 246 15
+		#BASICIMAGE ( 2		42 223 43 244 )
+		#SCALE 321 1
+		#ALPHA	150
+	}
+	$STATIC // 리스트10번째줄 우단
+	{ 
+		#POINT 374 259 20 15
+		#BASICIMAGE ( 2		84 223 123 244 )
+		#ALPHA	150
+	}
+
+	$STATIC // 첫줄 칼럼 백그라운드 NO
+	{ 
+		#POINT 13 57 246 15
+		#BASICIMAGE ( 4		865 714 880 732 )
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 NO
+	{ 
+		#POINT 28 57 246 15
+		#BASICIMAGE ( 4		950 714 951 732 )
+		#SCALE 2 1
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 NO
+	{ 
+		#POINT 30 57 246 15
+		#BASICIMAGE ( 4		950 714 974 732 )
+		#ALPHA	150
+	}
+
+	$STATIC // 첫줄 칼럼 백그라운드 1차선택 좌
+	{ 
+		#POINT 56 57 246 15
+		#BASICIMAGE ( 4		865 714 880 732 )
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 1차선택 중
+	{ 
+		#POINT 71 57 246 15
+		#BASICIMAGE ( 4		950 714 951 732 )
+		#SCALE 87 1
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 1차선택 우
+	{ 
+		#POINT 158 57 246 15
+		#BASICIMAGE ( 4		950 714 974 732 )
+		#ALPHA	150
+	}
+
+	$STATIC // 첫줄 칼럼 백그라운드 2차선택 좌
+	{ 
+		#POINT 184 57 246 15
+		#BASICIMAGE ( 4		865 714 880 732 )
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 2차선택 중
+	{ 
+		#POINT 199 57 246 15
+		#BASICIMAGE ( 4		950 714 951 732 )
+		#SCALE 87 1
+		#ALPHA	150
+	}
+	$STATIC // 첫줄 칼럼 백그라운드 2차선택 우
+	{ 
+		#POINT 286 57 246 15
+		#BASICIMAGE ( 4		950 714 974 732 )
+		#ALPHA	150
+	}
+
+
+@@ 레벨
+        $STATIC 
+	{
+		#POINT		17 54 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		309
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+@@ 클래스
+        $STATIC 
+	{
+		#POINT		100 54 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1682
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@@ 캐릭터 명
+        $STATIC 
+	{
+		#POINT		220 54 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1683
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@@ 요청역할 백그라운드
+	$STATIC 
+	{ 
+		#POINT 312 57 100 15
+		#BASICIMAGE ( 4		865 694 950 712 )
+		#ALPHA	150
+	}
+
+@@ 요청역할
+        $STATIC 
+	{
+		#POINT		327 54 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1700
+		#TEXTXY 3 7
+		#FONTIDX        0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+//============등록자 리스트	
+	$LISTCTRL 
+	{
+		#COMPONENT_ID	4001
+		#POINT			12 60 300 300
+		#CREATE			3
+		#COLS			3
+		#ROWS			10
+		#HEADHEIGHT		19
+		#BODYHEIGHT		20
+		#INSERTCOLUMN		0	20000	100
+		#INSERTCOLUMN		1	20000	110
+		#INSERTCOLUMN		2	20000	100
+		#LISTSCALE		0.9 1
+		#LISTOVERIMAGE		( 2		10 910 454 928 )
+	}
+
+//=============가입 승인
+	$BTN 
+	{
+		#COMPONENT_ID		2001
+		#POINT 	280 285 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY			0 6
+		#TEXTALIGN 		2
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1686 255 255 255 255 255 0 255 255 0
+		#FONTIDX		0
+		#ALPHA 240
+	}
+
+//=============닫기및 거부
+	$BTN 
+	{
+		#COMPONENT_ID		2002
+		#POINT 	352 285 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY			0 6
+		#TEXTALIGN 		2
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1687 255 255 255 255 255 0 255 255 0
+		#FONTIDX		0
+		#ALPHA 240
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1722			
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255	
+
+	}
+	
+	$STATIC @@====현재 페이지 백그라운드
+	{	
+		#POINT		141 285 120 19
+		#BASICIMAGE	 ( 4	865 714 974 732 )
+		#ALPHA 255
+	}
+
+	$STATIC @현재 페이지 출력
+	{
+		#COMPONENT_ID		3001
+		#POINT		100 283 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	
+@@============= 페이지 버튼 우측,좌측
+	$BTN 
+	{
+		#COMPONENT_ID		2003
+		#POINT 		253 286 35 23
+		#BASICIMAGE 	( 4		887 558 903 574 )
+		#OVERIMAGE	( 4		904 558 920 574 )
+		#PRESSIMAGE 	( 4		921 558 937 574 )
+		#ALPHA 240
+	}
+	$BTN 
+	{
+		#COMPONENT_ID		2004
+		#POINT 		122 286 35 23
+		#BASICIMAGE 	( 4		887 575 903 591 )
+		#OVERIMAGE	( 4		904 575 920 591 )
+		#PRESSIMAGE 	( 4		921 575 937 591 )
+		#ALPHA 240
+	}		
+	
+	//=============
+	// 역할 버튼 1
+	$BTN
+	{
+		#COMPONENT_ID 	2011
+		#POINT 			350 80 19 19
+@@		#BASICIMAGE 	( 9	578 722 596 740 )
+@@		#OVERIMAGE		( 9	597 722 615 740 )
+@@		#PRESSIMAGE 	( 9	616 722 634 740 )
+@@		#ALPHA 240
+	}
+	// 역할 버튼 2
+	$BTN
+	{
+		#COMPONENT_ID 	2012
+		#POINT 			350 100 19 19
+	}
+	// 역할 버튼 3
+	$BTN
+	{
+		#COMPONENT_ID 	2013
+		#POINT 			350 120 19 19
+	}
+	// 역할 버튼 4
+	$BTN
+	{
+		#COMPONENT_ID 	2014
+		#POINT 			350 140 19 19
+	}
+	// 역할 버튼 5
+	$BTN
+	{
+		#COMPONENT_ID 	2015
+		#POINT 			350 160 19 19
+	}
+	// 역할 버튼 6
+	$BTN
+	{
+		#COMPONENT_ID 	2016
+		#POINT 			350 180 19 19
+	}		
+	// 역할 버튼 7
+	$BTN
+	{
+		#COMPONENT_ID 	2017
+		#POINT 			350 200 19 19
+	}
+	// 역할 버튼 8
+	$BTN
+	{
+		#COMPONENT_ID 	2018
+		#POINT 			350 220 19 19
+	}
+	// 역할 버튼 9
+	$BTN
+	{
+		#COMPONENT_ID 	2019
+		#POINT 			350 240 19 19
+	}
+	// 역할 버튼 10
+	$BTN
+	{
+		#COMPONENT_ID 	2020
+		#POINT 			350 260 19 19
+	}		
+}

@@ -1,0 +1,6901 @@
+					
+//인원 입장시 포탈 소환					
+Trigger, map					
+{					
+	condition				
+	{				
+		playerCountInChannel > 0			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1001			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 86			
+ 		pos_y = 50			
+ 		pos_z = 284			
+ 	   }				
+					
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1FloorEnter]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [EasyTrigerSummon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [NormalTrigerSummon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [HardTrigerSummon]			
+	}				
+}					
+//던전 난이도에 따른 트리거 소환					
+//하급 던전					
+Trigger, [EasyTrigerSummon]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [AbossEasy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossEasy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CbossEasy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastbossEasy]			
+	}				
+}					
+//중급 던전					
+Trigger, [NormalTrigerSummon]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [AbossNormal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossNormal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CbossNormal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastbossNormal]			
+	}				
+}					
+//상급 던전					
+Trigger, [HardTrigerSummon]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [AbossHard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossHard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CbossHard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastbossHard]			
+	}				
+}					
+					
+//1층 입장시 공지					
+Trigger, [1FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 42			
+		range_z = 55			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2514			
+		target = channelPlayer			
+	}				
+					
+					
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor3Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1FloorClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2FloorMove]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor3StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Floor2StepClr]			
+	}				
+}					
+//1층소환 1단계					
+Trigger, [1Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 1			
+	}				
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+					
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [1층 1소환]			
+		//alias = [입구3]			
+		groupAlias = [1Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2515			
+		target = channelPlayer			
+	}				
+					
+}					
+//1층소환 2단계					
+Trigger, [1Floor2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 1			
+	}				
+	condition				
+	{				
+		elapsedSecond > 13			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [1층 2소환]			
+		//alias = [입구3]			
+		groupAlias = [1Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//1층소환 3단계					
+Trigger, [1Floor3Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 1			
+	}				
+	condition				
+	{				
+		elapsedSecond > 23			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [1층 3소환]			
+		//alias = [입구3]			
+		groupAlias = [1Floor3Step]			
+	}				
+}					
+//1층 3단계 몬스터 다이					
+Trigger, [1Floor3StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [1Floor3Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 31			
+	}				
+}					
+//1층 1단계 몬스터 다이					
+Trigger, [1Floor1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 4			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [1Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 32			
+	}				
+}					
+//1층 2단계 몬스터 다이					
+Trigger, [1Floor2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [1Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 33			
+	}				
+}					
+//1층 클리어 공지					
+Trigger, [1FloorClrNotice]					
+	condition				
+	{				
+		Dungeon_switchOn = 31			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 32			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 33			
+	}				
+					
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2FloorEnter]			
+	}				
+}					
+//1층에서 2층 강제 이동					
+Trigger, [2FloorMove]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 31			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 32			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 33			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2FloorMove3S]			
+	}				
+}					
+Trigger, [2FloorMove3S]					
+{					
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2517			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 233			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraFilterMove			
+		target = channelPlayer			
+		cameraFilterIndex = 5			
+		cameraFilterNoRepeat = true			
+		cameraFilterFadeIn = true			
+		cameraFilterFadeTime = 1000			
+		pos_x = 41			
+		pos_z = 117			
+	}				
+}					
+					
+//2층 입장시 공지					
+Trigger, [2FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 41			
+		range_z = 117			
+	}				
+					
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1001			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1023			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2518			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor3Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor1StageClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor2StageClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2Floor3StageClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2FloorClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3FloorMove]			
+	}				
+}					
+//2층소환 1단계					
+Trigger, [2Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 2			
+	}				
+	condition				
+	{				
+		elapsedSecond > 15			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [2층 1소환]			
+		//alias = [입구3]			
+		groupAlias = [2Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2519			
+		target = channelPlayer			
+	}				
+}					
+//2층소환 2단계					
+Trigger, [2Floor2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 2			
+	}				
+	condition				
+	{				
+		elapsedSecond > 25			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [2층 2소환]			
+		//alias = [입구3]			
+		groupAlias = [2Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//2층소환 3단계					
+Trigger, [2Floor3Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 2			
+	}				
+	condition				
+	{				
+		elapsedSecond > 35			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [2층 3소환]			
+		//alias = [입구3]			
+		groupAlias = [2Floor3Step]			
+	}				
+}					
+//2층 클리어 시 공지					
+Trigger, [2Floor1StageClr]					
+{					
+	condition				
+	{				
+		checkCount = 7			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [2Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 34			
+	}				
+}					
+Trigger, [2Floor2StageClr]					
+{					
+	condition				
+	{				
+		checkCount = 9			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [2Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 35			
+	}				
+}					
+Trigger, [2Floor3StageClr]					
+{					
+	condition				
+	{				
+		checkCount = 7			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [2Floor3Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 36			
+	}				
+}					
+Trigger, [2FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 34			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 35			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 36			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3FloorEnter]			
+	}				
+}					
+//2층에서 3층 강제 이동					
+Trigger, [3FloorMove]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 34			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 35			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 36			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3FloorMove3S]			
+	}				
+}					
+Trigger, [3FloorMove3S]					
+{					
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2521			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 233			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraFilterMove			
+		target = channelPlayer			
+		cameraFilterIndex = 5			
+		cameraFilterNoRepeat = true			
+		cameraFilterFadeIn = true			
+		cameraFilterFadeTime = 1000			
+		pos_x = 41			
+		pos_z = 179			
+	}				
+}					
+					
+//3층 입장시 공지					
+Trigger, [3FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 41			
+		range_z = 179			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1023			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1024			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2522			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor31Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor32Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor31StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3Floor32StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3FloorClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [AbossFloorMove]			
+	}				
+}					
+//3층소환 1단계					
+Trigger, [3Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 3			
+	}				
+	condition				
+	{				
+		elapsedSecond > 13			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [3층 1소환]			
+		//alias = [입구3]			
+		groupAlias = [3Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2523			
+		target = channelPlayer			
+	}				
+}					
+//3층소환 2단계					
+Trigger, [3Floor2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 3			
+	}				
+	condition				
+	{				
+		elapsedSecond > 21			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [3층 2소환]			
+		//alias = [입구3]			
+		groupAlias = [3Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2524			
+		target = channelPlayer			
+	}				
+}					
+//3층소환 3-1단계					
+Trigger, [3Floor31Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 3			
+	}				
+	condition				
+	{				
+		elapsedSecond > 30			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [3층 3-1소환]			
+		//alias = [입구3]			
+		groupAlias = [3Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2425			
+		target = channelPlayer			
+	}				
+}					
+//3층소환 3-2단계					
+Trigger, [3Floor32Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 3			
+	}				
+	condition				
+	{				
+		elapsedSecond > 35			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [3층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [3Floor3Step2]			
+	}				
+}					
+//3층 클리어 시 공지					
+Trigger, [3Floor1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 9			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [3Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 37			
+	}				
+}					
+Trigger, [3Floor2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 7			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [3Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 38			
+	}				
+}					
+Trigger, [3Floor31StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [3Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 39			
+	}				
+}					
+Trigger, [3Floor32StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [3Floor3Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 40			
+	}				
+}					
+Trigger, [3FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 37			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 38			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 39			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 40			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [A_bossEnter]			
+	}				
+}					
+//3층에서 A-boss층 강제 이동					
+Trigger, [AbossFloorMove]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 37			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 38			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 39			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 40			
+	}				
+					
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1Step3S]			
+	}				
+}					
+Trigger, [1Step3S]					
+{					
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2526			
+		target = channelPlayer			
+	}				
+					
+	action				
+	{				
+		actionType = playSound			
+		sound = 233			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraFilterMove			
+		target = channelPlayer			
+		cameraFilterIndex = 5			
+		cameraFilterNoRepeat = true			
+		cameraFilterFadeIn = true			
+		cameraFilterFadeTime = 1000			
+		pos_x = 42			
+		pos_z = 215			
+	}				
+}					
+					
+//a-boss층 입장시 공지					
+Trigger, [A_bossEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 43			
+		range_z = 209			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1024			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1017			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2527			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 10			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [boss-4Move]			
+	}				
+}					
+//하급 일때에 A-boss 트리거 소환					
+Trigger, [AbossEasy]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff1_easy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff2_easy]			
+	}				
+}					
+//중급 일때에 A-boss 트리거 소환					
+Trigger, [AbossNormal]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff1_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff2_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff3_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff4_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff5_normal]			
+	}				
+}					
+//상급 일때에 A-boss 트리거 소환					
+Trigger, [AbossHard]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff1_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff2_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff3_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff4_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff5_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff6_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff7_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Abossdebuff8_hard]			
+	}				
+}					
+					
+//하급 A-Boss 연출					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [Abossdebuff1_easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 80%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81733			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2528 			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프 적용					
+Trigger, [Abossdebuff2_easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 30%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82412			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+					
+//중급 A-Boss 연출					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [Abossdebuff1_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 80%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81733			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2530			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 디버프 적용					
+Trigger, [Abossdebuff2_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 60%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83906			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2531			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 40% 이하일때 디버프 적용					
+Trigger, [Abossdebuff3_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82413			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 20% 이하일때 디버프 적용					
+Trigger, [Abossdebuff4_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 20%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81733			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2528			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//몬스터 라이프가 5% 이하일때 디버프 적용					
+Trigger, [Abossdebuff5_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 5%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82413			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+					
+}					
+					
+//상급 A-Boss 연출					
+//몬스터 라이프가 90% 이하일때 디버프 적용					
+Trigger, [Abossdebuff1_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 90%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81735			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [Abossdebuff2_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 80%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83908			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2531			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 70% 이하일때 디버프 적용					
+Trigger, [Abossdebuff3_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 70%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81735			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2530			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 디버프 적용					
+Trigger, [Abossdebuff4_hard]					
+{					
+	condition				
+	{				
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 60%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 디버프 적용					
+Trigger, [Abossdebuff5_hard]					
+{					
+	condition				
+	{				
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 50%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81735			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2530			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//몬스터 라이프가 40% 이하일때 디버프 적용					
+Trigger, [Abossdebuff6_hard]					
+{					
+	condition				
+	{				
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83908			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2531			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프 적용					
+Trigger, [Abossdebuff7_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 30%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2529			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 20% 이하일때 디버프 적용					
+Trigger, [Abossdebuff8_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [A-Boss]			
+		life < 20%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81735			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2528			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+}					
+//A-boss층에서 4층 이동 포탈 생성					
+Trigger, [boss-4Move]					
+{					
+	condition				
+	{				
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [A-Boss]			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 42			
+ 		pos_y = 10			
+ 		pos_z = 236			
+ 	   }				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 42			
+ 		pos_y = 10			
+ 		pos_z = 209			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [1StepPortalOpen]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [1Stage1Summon]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [1Stage2Summon]			
+	}				
+					
+					
+}					
+					
+Trigger, [1StepPortalOpen]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1002			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1003			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1017			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4FloorEnter]			
+	}				
+}					
+					
+//4층 입장시 공지					
+Trigger, [4FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 43			
+		range_z = 301			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2514			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 4			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor3Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4Floor3StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4FloorClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [4-5Move]			
+	}				
+}					
+//4층소환 1단계					
+Trigger, [4Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 4			
+	}				
+	condition				
+	{				
+		elapsedSecond > 15			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [4층 1소환]			
+		//alias = [입구3]			
+		groupAlias = [4Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2515			
+		target = channelPlayer			
+	}				
+}					
+//4층소환 2단계					
+Trigger, [4Floor2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 4			
+	}				
+	condition				
+	{				
+		elapsedSecond > 19			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [4Floor2Summon]			
+		//alias = [입구3]			
+		groupAlias = [4Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//4층소환 3단계					
+Trigger, [4Floor3Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 4			
+	}				
+	condition				
+	{				
+		elapsedSecond > 25			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [4층 3소환]			
+		//alias = [입구3]			
+		groupAlias = [4Floor3Step]			
+	}				
+}					
+//4층 클리어 시 공지					
+Trigger, [4Floor1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 7			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [4Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 20			
+	}				
+}					
+Trigger, [4Floor2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 8			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [4Floor2Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 21			
+	}				
+}					
+Trigger, [4Floor3StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 10			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [4Floor3Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 22			
+	}				
+}					
+Trigger, [4FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 20			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 21			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 22			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5FloorEnter]			
+	}				
+}					
+//4층에서 5층 강제 이동					
+Trigger, [4-5Move]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 20			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 21			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 22			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5FloorMove]			
+	}				
+}					
+Trigger, [5FloorMove]					
+{					
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2521			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 233			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraFilterMove			
+		target = channelPlayer			
+		cameraFilterIndex = 5			
+		cameraFilterNoRepeat = true			
+		cameraFilterFadeIn = true			
+		cameraFilterFadeTime = 1000			
+		pos_x = 42			
+		pos_z = 360			
+	}				
+}					
+					
+//5층 입장시 공지					
+Trigger, [5FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 42			
+		range_z = 360			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1017			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1025			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2522			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 5			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor1summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor2-1summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor2-2summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor3-1summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor3-2summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor1StepClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor2-1StepClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor2-2StepClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor3-1StepClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5Floor3-2StepClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5FloorClrNotice]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [5-6Move]			
+	}				
+}					
+//5층소환 1단계					
+Trigger, [5Floor1summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 5			
+	}				
+	condition				
+	{				
+		elapsedSecond > 17			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [5Floor1summon]			
+		//alias = [입구3]			
+		groupAlias = [5Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2523			
+		target = channelPlayer			
+	}				
+}					
+//5층소환 2-1단계					
+Trigger, [5Floor2-1summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 5			
+	}				
+	condition				
+	{				
+		elapsedSecond > 21			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [5Floor2-1summon]			
+		//alias = [입구3]			
+		groupAlias = [5Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2525			
+		target = channelPlayer			
+	}				
+}					
+//5층소환 2-2단계					
+Trigger, [5Floor2-2summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 5			
+	}				
+	condition				
+	{				
+		elapsedSecond > 29			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [5층 2-2소환]			
+		//alias = [입구3]			
+		groupAlias = [5Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2525			
+		target = channelPlayer			
+	}				
+}					
+//5층소환 3-1단계					
+Trigger, [5Floor3-1summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 5			
+	}				
+	condition				
+	{				
+		elapsedSecond > 34			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [5층 3-1소환]			
+		//alias = [입구3]			
+		groupAlias = [5Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2525			
+		target = channelPlayer			
+	}				
+}					
+//5층소환 3-2단계					
+Trigger, [5Floor3-2summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 5			
+	}				
+	condition				
+	{				
+		elapsedSecond > 25			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [5층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [5Floor3Step2]			
+	}				
+}					
+//5층 클리어 시 공지					
+Trigger, [5Floor1StepClrNotice]					
+{					
+	condition				
+	{				
+		checkCount = 6			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [5Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 23			
+	}				
+}					
+Trigger, [5Floor2-1StepClrNotice]					
+{					
+	condition				
+	{				
+		checkCount = 7			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [5Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 24			
+	}				
+}					
+Trigger, [5Floor2-2StepClrNotice]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [5Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 25			
+	}				
+}					
+Trigger, [5Floor3-1StepClrNotice]					
+{					
+	condition				
+	{				
+		checkCount = 6			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [5Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 26			
+	}				
+}					
+Trigger, [5Floor3-2StepClrNotice]					
+{					
+	condition				
+	{				
+		checkCount = 6			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [5Floor3Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 27			
+	}				
+}					
+Trigger, [5FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 23			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 24			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 25			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 26			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 27			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6FloorEnter]			
+	}				
+}					
+//5층에서 6층 강제 이동					
+Trigger, [5-6Move]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 23			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 24			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 25			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 26			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 27			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6FloorMove]			
+	}				
+}					
+Trigger, [6FloorMove]					
+{					
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2521			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 233			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = CameraFilterMove			
+		target = channelPlayer			
+		cameraFilterIndex = 5			
+		cameraFilterNoRepeat = true			
+		cameraFilterFadeIn = true			
+		cameraFilterFadeTime = 1000			
+		pos_x = 41			
+		pos_z = 420			
+	}				
+}					
+					
+//6층 입장시 공지					
+Trigger, [6FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 41			
+		range_z = 420			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1025			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1026			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2522			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 6			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor2-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor2-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor3-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor3-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor2-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor2-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor3-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6Floor3-2StepClr]			
+	}				
+//클리어 스위치 off					
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 20			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 21			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 22			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 23			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 24			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 25			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 26			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 27			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 28			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 29			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 30			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 31			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 32			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 33			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 34			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 35			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 36			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 37			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 38			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 39			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 40			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [6FloorClrNotice]			
+	}				
+}					
+//6층소환 1단계					
+Trigger, [6Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 6			
+	}				
+	condition				
+	{				
+		elapsedSecond > 14			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor1Summon]			
+		//alias = [입구3]			
+		groupAlias = [6Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2522			
+		target = channelPlayer			
+	}				
+}					
+//6층소환 2-1단계					
+Trigger, [6Floor2-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 6			
+	}				
+	condition				
+	{				
+		elapsedSecond > 20			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor2-1Summon]			
+		//alias = [입구3]			
+		groupAlias = [6Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2519			
+		target = channelPlayer			
+	}				
+}					
+//6층소환 2-2단계					
+Trigger, [6Floor2-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 6			
+	}				
+	condition				
+	{				
+		elapsedSecond > 24			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor2-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [6Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//6층소환 3-1단계					
+Trigger, [6Floor3-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 6			
+	}				
+	condition				
+	{				
+		elapsedSecond > 29			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-1Summon]			
+		//alias = [입구3]			
+		groupAlias = [6Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//6층소환 3-2단계					
+Trigger, [6Floor3-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 6			
+	}				
+	condition				
+	{				
+		elapsedSecond > 35			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [6Floor3Step2]			
+	}				
+}					
+//6층 클리어 시 공지 및 포탈 생성					
+Trigger, [6Floor1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [6Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 20			
+	}				
+}					
+Trigger, [6Floor2-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 6			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [6Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 21			
+	}				
+}					
+Trigger, [6Floor2-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 4			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [6Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 22			
+	}				
+}					
+Trigger, [6Floor3-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 10			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [6Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 23			
+	}				
+}					
+Trigger, [6Floor3-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [6Floor3Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 24			
+	}				
+}					
+Trigger, [6FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 20			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 21			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 22			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 23			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 24			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 54			
+ 		pos_y = 10			
+ 		pos_z = 393			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [2StepEnterPortalopen]			
+	}				
+}					
+					
+Trigger, [2StepEnterPortalopen]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1004			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2533			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [B-bossEnter]			
+	}				
+}					
+					
+//B-boss층 입장시 공지					
+Trigger, [B-bossEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 42			
+		range_z = 454			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1026			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1018			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2534			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 11			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [boss-7Move]			
+	}				
+}					
+//하급 일때에 B-boss 트리거 소환					
+Trigger, [BbossEasy]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon1_easy]			
+	}				
+}					
+//중급 일때에 B-boss 트리거 소환					
+Trigger, [BbossNormal]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon1_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon2_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon3_Normal]			
+	}				
+}					
+//상급 일때에 B-boss 트리거 소환					
+Trigger, [BbossHard]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon1_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon2_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon3_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BbossSummon4_Hard]			
+	}				
+}					
+					
+//하급 B-Boss 연출					
+//몬스터 라이프가 50% 이하일때 소환					
+Trigger, [BbossSummon1_easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 50%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+					
+//중급 B-Boss 연출					
+//몬스터 라이프가 80% 이하일때 소환					
+Trigger, [BbossSummon1_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 80%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2536			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 소환					
+Trigger, [BbossSummon2_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 60%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [BbossSummon3_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 30%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+					
+//상급 B-Boss 고급 연출					
+//몬스터 라이프가 80% 이하일때 소환					
+Trigger, [BbossSummon1_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 80%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 소환					
+Trigger, [BbossSummon2_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 50%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [BbossSummon3_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 40%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 소환					
+Trigger, [BbossSummon4_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [B-Boss]			
+		life < 15%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [6Floor3-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [B-BossSummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2535			
+		target = channelPlayer			
+	}				
+}					
+//B-boss층에서 7층 이동 포탈 생성					
+Trigger, [boss-7Move]					
+{					
+	condition				
+	{				
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [B-Boss]			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 42			
+ 		pos_y = 10			
+ 		pos_z = 468			
+ 	   }				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 28			
+ 		pos_y = 10			
+ 		pos_z = 468			
+ 	   }				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon2]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon3]			
+	}				
+					
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7FloorPortalOpen]			
+	}				
+					
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon1]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon2]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [B-BossSummon3]			
+	}				
+					
+}					
+					
+Trigger, [7FloorPortalOpen]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1006			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1007			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1017			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1018			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7FloorEnter]			
+	}				
+}					
+					
+//7층 입장시 공지					
+Trigger, [7FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 99			
+		range_z = 41			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2514			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 7			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor1-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor1-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor2-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor2-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor3Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor1-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor1-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor2-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor2-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7Floor3StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [7FloorClrNotice]			
+	}				
+}					
+//7층소환 1-1단계					
+Trigger, [7Floor1-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 7			
+	}				
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [7Floor1-1Summon]			
+		//alias = [입구3]			
+		groupAlias = [7Floor1Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2515			
+		target = channelPlayer			
+	}				
+}					
+//7층소환 1-2단계					
+Trigger, [7Floor1-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 7			
+	}				
+	condition				
+	{				
+		elapsedSecond > 15			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [7층 1-2소환]			
+		//alias = [입구3]			
+		groupAlias = [7Floor1Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//7층소환 2-1단계					
+Trigger, [7Floor2-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 7			
+	}				
+	condition				
+	{				
+		elapsedSecond > 24			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [7층 2-1소환]			
+		//alias = [입구3]			
+		groupAlias = [7Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//7층소환 2-2단계					
+Trigger, [7Floor2-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 7			
+	}				
+	condition				
+	{				
+		elapsedSecond > 34			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [7Floor2-2Summon]			
+		//alias = [입구3]			
+		groupAlias = [7Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//7층소환 3단계					
+Trigger, [7층 3소환]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 7			
+	}				
+	condition				
+	{				
+		elapsedSecond > 40			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [7Floor3Summon]			
+		//alias = [입구3]			
+		groupAlias = [7Floor3Step]			
+	}				
+}					
+//7층 클리어 시 공지					
+Trigger, [7Floor1-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [7Floor1Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 25			
+	}				
+}					
+Trigger, [7Floor1-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [7Floor1Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 26			
+	}				
+}					
+Trigger, [7Floor2-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 4			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [7Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 27			
+	}				
+}					
+Trigger, [7Floor2-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 4			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [7Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 28			
+	}				
+}					
+Trigger, [7Floor3StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 2			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [7Floor3Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 29			
+	}				
+}					
+Trigger, [7FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 25			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 26			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 27			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 28			
+	}				
+//	condition				
+//	{				
+//		Dungeon_switchOn = 29			
+//	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 103			
+ 		pos_y = 10			
+ 		pos_z = 47			
+ 	   }				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 104			
+ 		pos_y = 10			
+ 		pos_z = 36			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8FloorPortalOpen]			
+	}				
+}					
+					
+Trigger, [8FloorPortalOpen]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	//마을 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1008			
+	}				
+	//다음층 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1009			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1018			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1019			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2537			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8FloorEnter]			
+	}				
+}					
+					
+//8층 입장시 공지					
+Trigger, [8FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 98			
+		range_z = 102			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2514			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 8			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor2-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor2-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor3-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor3-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor2-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor2-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor3-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8Floor3-2StepClr]			
+	}				
+}					
+//8층소환 1단계					
+Trigger, [8Floor1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 8			
+	}				
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [8Floor1Summon]			
+		//alias = [입구3]			
+		groupAlias = [8Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2515			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [8FloorClrNotice]			
+	}				
+}					
+//8층소환 2-1단계					
+Trigger, [8Floor2-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 8			
+	}				
+	condition				
+	{				
+		elapsedSecond > 20			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [8층 2-1소환]			
+		//alias = [입구3]			
+		groupAlias = [8Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//8층소환 2-2단계					
+Trigger, [8Floor2-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 8			
+	}				
+	condition				
+	{				
+		elapsedSecond > 40			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [8층 2-2소환]			
+		//alias = [입구3]			
+		groupAlias = [8Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//8층소환 3-1단계					
+Trigger, [8Floor3-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 8			
+	}				
+	condition				
+	{				
+		elapsedSecond > 60			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [8Floor3-1Summon]			
+		//alias = [입구3]			
+		groupAlias = [8Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2516			
+		target = channelPlayer			
+	}				
+}					
+//8층소환 3-2단계					
+Trigger, [8Floor3-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 8			
+	}				
+	condition				
+	{				
+		elapsedSecond > 60			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [8층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [8Floor3Step2]			
+	}				
+}					
+//8층 클리어 시 공지					
+Trigger, [8Floor1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 5			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [8Floor1Step]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 30			
+	}				
+}					
+Trigger, [8Floor2-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [8Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 31			
+	}				
+}					
+Trigger, [8Floor2-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 2			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [8Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 32			
+	}				
+}					
+Trigger, [8Floor3-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 2			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [8Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 33			
+	}				
+}					
+Trigger, [8Floor3-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [8Floor3Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 34			
+	}				
+}					
+Trigger, [8FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 30			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 31			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 32			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 33			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 34			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 103			
+ 		pos_y = 10			
+ 		pos_z = 108			
+ 	   }				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 103			
+ 		pos_y = 10			
+ 		pos_z = 97			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9FloorPortalopen]			
+	}				
+}					
+					
+Trigger, [9FloorPortalopen]					
+{					
+					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	//마을 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1010			
+	}				
+	//다음층 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1011			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1019			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1020			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2538			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9FloorEnter]			
+	}				
+}					
+					
+//9층 입장시 공지					
+Trigger, [9FloorEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 97			
+		range_z = 163			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2518			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 9			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor1-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor1-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor2-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor2-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor3-1Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor3-2Summon]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor1-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor1-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor2-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor2-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor3-1StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9Floor3-2StepClr]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [9FloorClrNotice]			
+	}				
+}					
+//9층소환 1-1단계					
+Trigger, [9Floor1-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 3			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 1-1소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor1Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//9층소환 1-2단계					
+Trigger, [9Floor1-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 23			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 1-2소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor1Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//9층소환 2-1단계					
+Trigger, [9Floor2-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 43			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 2-1소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//9층소환 2-2단계					
+Trigger, [9Floor2-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 43			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 2-1소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2520			
+		target = channelPlayer			
+	}				
+}					
+//9층소환 3-1단계					
+Trigger, [9Floor3-1Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 53			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-1소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2539			
+		target = channelPlayer			
+	}				
+}					
+//9층소환 3-2단계					
+Trigger, [9Floor3-2Summon]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 9			
+	}				
+	condition				
+	{				
+		elapsedSecond > 63			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [9Floor3Step2]			
+	}				
+}					
+//9층 클리어 시 공지					
+Trigger, [9Floor1-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 2			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor1Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 35			
+	}				
+}					
+Trigger, [9Floor1-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 1			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor1Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 36			
+	}				
+}					
+Trigger, [9Floor2-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 4			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor2Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 37			
+	}				
+}					
+Trigger, [9Floor2-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 3			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor2Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 38			
+	}				
+}					
+Trigger, [9Floor3-1StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 1			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor3Step1]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 39			
+	}				
+}					
+Trigger, [9Floor3-2StepClr]					
+{					
+	condition				
+	{				
+		checkCount = 1			
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [9Floor3Step2]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 40			
+	}				
+}					
+Trigger, [9FloorClrNotice]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 35			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 36			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 37			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 38			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 39			
+	}				
+	condition				
+	{				
+		Dungeon_switchOn = 40			
+	}				
+					
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 103			
+ 		pos_y = 10			
+ 		pos_z = 169			
+ 	   }				
+					
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 103			
+ 		pos_y = 10			
+ 		pos_z = 158			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3StepPortalOpen]			
+	}				
+}					
+					
+Trigger, [3StepPortalOpen]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	//마을 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1012			
+	}				
+	//보스방 이동				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1013			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1020			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1021			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2540			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [C-bossEnter]			
+	}				
+}					
+					
+//C-boss층 입장시 공지					
+Trigger, [C-bossEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 105			
+		range_z = 216			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2541			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 13			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [boss-LastMove]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastEnter]			
+	}				
+}					
+//하급 일때에 C-boss 트리거 소환					
+Trigger, [CbossEasy]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon1_Easy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff1_Easy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff2_Easy]			
+	}				
+}					
+//중급 일때에 C-boss 트리거 소환					
+Trigger, [CbossNormal]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon1_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon2_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon3_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff1_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff2_Normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff3_Normal]			
+	}				
+}					
+//상급 일때에 C-boss 트리거 소환					
+Trigger, [CbossHard]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon1_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon2_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon3_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossSummon4_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff1_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff2_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff3_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff4_Hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [CBossDebuff5_Hard]			
+	}				
+}					
+					
+//하급 C-Boss 연출					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [CBossSummon1_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 30%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon1]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [3Stage1Summon]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 디버프					
+Trigger, [CBossDebuff1_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 60%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82412			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2543			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프					
+Trigger, [CBossDebuff2_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 30%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2544			
+		target = channelPlayer			
+	}				
+}					
+					
+//중급 C-Boss 연출					
+//몬스터 라이프가 80% 이하일때 소환					
+Trigger, [CBossSummon1_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 65%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 소환					
+Trigger, [CBossSummon2_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 45%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon2]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [3Stage1Summon]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [CBossSummon3_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 20%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [CBossDebuff1_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 70%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82413			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2543			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 소환					
+Trigger, [CBossDebuff2_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2544			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 21% 이하일때 디버프					
+Trigger, [CBossDebuff3_Normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 21%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83907			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2545			
+		target = channelPlayer			
+	}				
+}					
+					
+//상급 C-Boss 연출					
+//몬스터 라이프가 80% 이하일때 소환					
+Trigger, [CBossSummon1_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 80%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		groupAlias = [3Stage1Summon]			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 소환					
+Trigger, [CBossSummon2_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 50%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [CBossSummon3_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 40%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 소환					
+Trigger, [CBossSummon4_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 15%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon4]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [C-Bosssummon5]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2542			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 80% 이하일때 디버프					
+Trigger, [CBossDebuff1_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 80%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2544			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 디버프					
+Trigger, [CBossDebuff2_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 50%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83908			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2545			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프					
+Trigger, [CBossDebuff3_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2543			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 디버프					
+Trigger, [CBossDebuff4_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 15%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2544			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 디버프					
+Trigger, [CBossDebuff5_Hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [C-Boss]			
+		life < 15%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2543			
+		target = channelPlayer			
+	}				
+}					
+//C-boss층에서 Last-boss층 이동 포탈 생성					
+Trigger, [boss-LastMove]					
+{					
+	condition				
+	{				
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [C-Boss]			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9851			
+ 		effectAddToMap = 1			
+ 		pos_x = 105			
+ 		pos_y = 10			
+ 		pos_z = 232			
+ 	   }				
+					
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 95			
+ 		pos_y = 10			
+ 		pos_z = 223			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [3StepPortalOpen1]			
+	}				
+					
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [C-Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [C-Bosssummon2]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [C-Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [C-Bosssummon4]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [C-Bosssummon5]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [3Stage1Summon]			
+	}				
+}					
+					
+Trigger, [3StepPortalOpen1]					
+{					
+					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1014			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1015			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1021			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1022			
+	}				
+}					
+					
+//Last_Boss층 입장시 공지					
+Trigger, [LastEnter]					
+{					
+	condition				
+	{				
+		objectKind = player			
+		range < 1000			
+		range_x = 188			
+		range_z = 36			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2546			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 14			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOn			
+		Dungeon_switchOn = 15			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossShieldRepeat]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [Lastbosskill]			
+	}				
+}					
+//하급 일때에 Last-boss 트리거 소환					
+Trigger, [LastbossEasy]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 1			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon1_Easy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff1_Easy]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff2_Easy]			
+	}				
+}					
+//중급 일때에 C-boss 트리거 소환					
+Trigger, [LastbossNormal]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 2			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon1_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon2_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon3_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff1_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff2_normal]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff3_normal]			
+	}				
+}					
+//상급 일때에 C-boss 트리거 소환					
+Trigger, [LastbossHard]					
+{					
+	condition				
+	{				
+		Dungeon_Difficulty = 3			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon1_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon2_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon3_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossSummon4_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff1_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff2_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff3_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff4_hard]			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [LastBossDebuff5_hard]			
+	}				
+}					
+//하급 Last-Boss 연출					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [LastBossSummon1_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 30%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 디버프					
+Trigger, [LastBossDebuff1_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 60%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83004			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프					
+Trigger, [LastBossDebuff2_Easy]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 30%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83004			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+					
+//중급 Last-boss 연출					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [LastBossSummon1_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 65%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 60% 이하일때 소환					
+Trigger, [LastBossSummon2_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 45%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [LastBossSummon3_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 20%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 80% 이하일때 디버프 적용					
+Trigger, [LastBossDebuff1_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 70%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2549			
+		target = channelPlayer			
+	}				
+					
+}					
+//몬스터 라이프가 60% 이하일때 소환					
+Trigger, [LastBossDebuff2_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83005			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 80131			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 21% 이하일때 디버프					
+Trigger, [LastBossDebuff3_normal]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 21%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83005			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 80131			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+					
+//상급 Last-boss 연출					
+//몬스터 라이프가 80% 이하일때 소환					
+Trigger, [LastBossSummon1_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 80%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 소환					
+Trigger, [LastBossSummon2_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 50%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon2]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 소환					
+Trigger, [LastBossSummon3_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon4]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 소환					
+Trigger, [LastBossSummon4_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 15%			
+	}				
+	action				
+	{				
+		actionType = CameraShake			
+		cameraShakeNum = 1			
+		cameraShakeAmp = 2			
+		cameraShakeTimes = 1			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = playSound			
+		sound = 1232			
+		target = channelPlayer			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon5]			
+	}				
+	action 				
+	{				
+		actionType = Dungeon_SummonMonsterGroup			
+		target = groupAlias			
+		//conditionAlias = [9층 3-2소환]			
+		//alias = [입구3]			
+		groupAlias = [Bosssummon6]			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2547			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 80% 이하일때 디버프					
+Trigger, [LastBossDebuff1_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 80%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83006			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 50% 이하일때 디버프					
+Trigger, [LastBossDebuff2_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 50%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83006			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 80131			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 30% 이하일때 디버프					
+Trigger, [LastBossDebuff3_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 40%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83006			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 80131			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2548			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 15% 이하일때 디버프					
+Trigger, [LastBossDebuff4_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 15%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 81732			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2549			
+		target = channelPlayer			
+	}				
+}					
+//몬스터 라이프가 5% 이하일때 디버프					
+Trigger, [LastBossDebuff5_hard]					
+{					
+	condition				
+	{				
+		//objectkind = monster			
+		//MonsterKind = 725			
+		objectkind = Monster			
+		groupAlias = [Boss]			
+		life < 5%			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 83006			
+	}				
+	action 				
+	{				
+		// 버프를 부여한다			
+		actionType = buff			
+		target = channelPlayer			
+		skillIndex = 82414			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2550			
+		target = channelPlayer			
+	}				
+}					
+Trigger, [Lastbosskill]					
+{					
+	condition				
+	{				
+		event = kill			
+		victimObjectKind = monster			
+		victimMonsterGroupAlias = [Boss]			
+	}				
+ 	action				
+ 	{				
+ 		actionType = addEffect			
+ 		target = channelPlayer			
+ 		effectDescNum = 9852			
+ 		effectAddToMap = 1			
+ 		pos_x = 188			
+ 		pos_y = 10			
+ 		pos_z = 43			
+ 	   }				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2532			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [DungeonClr]			
+	}				
+					
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon1]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon2]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon3]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon4]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon5]			
+	}				
+	action				
+	{				
+		actionType = killMonster			
+		target = groupAlias			
+		groupAlias = [Bosssummon6]			
+	}				
+	action				
+	{				
+		actionType = Dungeon_switchOff			
+		Dungeon_switchOff = 15			
+	}				
+}					
+					
+Trigger, [DungeonClr]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpon			
+		dungeon_warpon = 1016			
+	}				
+	action				
+	{				
+		actionType = dungeon_warpoff			
+		dungeon_warpoff = 1022			
+	}				
+}					
+					
+Trigger, [BossShieldRepeat]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 15			
+	}				
+	action				
+	{				
+		actionType = buff			
+		target = groupAlias			
+		groupAlias = [Boss]			
+		conditionAlias = [BossDamageDefUp]			
+		// Buff_List.bin의 Index			 
+		skillIndex = 89803			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2551			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossPhysicalDefUp1]			
+	}				
+}					
+Trigger, [BossPhysicalDefUp1]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = removeBuff			
+		target = GroupAlias			
+		GroupAlias = [Boss]			
+		skillIndex = 89803			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossPhysicalDefUp]			
+	}				
+}					
+Trigger, [BossPhysicalDefUp]					
+{					
+	condition				
+	{				
+		Dungeon_switchOn = 15			
+	}				
+	action				
+	{				
+		actionType = buff			
+		target = groupAlias			
+		groupAlias = [Boss]			
+		conditionAlias = [BossPhysicalDef]			
+		// Buff_List.bin의 Index			
+		skillIndex = 89804			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2552			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossMagicDefUp1]			
+	}				
+}					
+Trigger, [BossMagicDefUp1]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = removeBuff			
+		target = GroupAlias			
+		GroupAlias = [Boss]			
+		skillIndex = 89804			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossMagicDefUp]			
+	}				
+}					
+Trigger, [BossMagicDefUp]					
+{					
+	action				
+	{				
+		actionType = buff			
+		target = groupAlias			
+		groupAlias = [Boss]			
+		conditionAlias = [BossMagicDef]			
+		// Buff_List.bin의 Index			
+		skillIndex = 89805			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2553			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossDamageDefUp1]			
+	}				
+}					
+Trigger, [BossDamageDefUp1]					
+{					
+	condition				
+	{				
+		elapsedSecond > 10			
+	}				
+	action				
+	{				
+		actionType = removeBuff			
+		target = GroupAlias			
+		GroupAlias = [Boss]			
+		skillIndex = 89805			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossDamageDefUp]			
+	}				
+}					
+Trigger, [BossDamageDefUp]					
+{					
+	action				
+	{				
+		actionType = buff			
+		target = groupAlias			
+		groupAlias = [Boss]			
+		// Buff_List.bin의 Index			
+		skillIndex = 89803			
+	}				
+	action				
+	{				
+		actionType = putNotice			
+		text = 2551			
+		target = channelPlayer			
+	}				
+	action				
+	{				
+		actionType = createTrigger			
+		name = [BossPhysicalDefUp1]			
+	}				
+}

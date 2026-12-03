@@ -1,0 +1,1170 @@
+/////////////////////////////////////////////////////////////ºÎÁ·/Ä³¸¯ÅÍ °ü°è ¼³Á¤			
+Trigger, map			
+{			
+			
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Oregon]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Alibama]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Oregon]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Edahhoe]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Oregon]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Ioways]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Alibama]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Edahhoe]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Alibama]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Ioways]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = monsterGroupAlias	
+		operatorHostileRelationTypeValue = [Edahhoe]	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Ioways]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = playerParty	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Oregon]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = playerParty	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Alibama]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = playerParty 	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Edahhoe]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = addHostileRelation	
+		operatorHostileRelationType = playerParty	
+		targetHostileRelationType = monsterGroupAlias	
+		targetHostileRelationTypeValue = [Ioways]	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1009	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1017	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1025	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1010	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1018	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1026	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1011	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1019	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1027	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1012	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1020	
+	}		
+	action		
+	{		
+		actionType = dungeon_warpon	
+		dungeon_warpon = 1028	
+	}		
+}			
+////´Ù¸® Å×½ºÆ®			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 218	
+		range_z = 117	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [ekfl]	
+	}		
+}			
+Trigger, [ekfl]			
+{			
+	action		
+	{		
+		actionType = engineEffect	
+        name = "67_bridge.chx"			
+        value = 1			
+        target = channelPlayer			
+        pos_x = 194			
+        pos_z = 137			
+        angle = 30			
+        loop = true			
+			
+	}		
+}			
+/////////////////////////////////////////////////////////////°¢ ºÎÁ· ³ª¹« ÀÔÀå Ã¼Å©			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 32	
+		range_z = 464	
+	}		
+	action		
+	{		
+	actionType = createTrigger		
+	name = [OregonTree]		
+	}		
+}			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 32	
+		range_z = 405	
+	}		
+	action		
+	{		
+	actionType = createTrigger		
+	name = [AlibamaTree]		
+	}		
+}			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 94	
+		range_z = 465	
+	}		
+	action		
+	{		
+	actionType = createTrigger		
+	name = [EdahhoeTree]		
+	}		
+}			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 95	
+		range_z = 407	
+	}		
+	action		
+	{		
+	actionType = createTrigger		
+	name = [IowaysTree]		
+	}		
+}			
+/////////////////////////////////////////////////////////////°¢ ºÎÁ· ³ª¹« Æ®¸®°Å			
+//º½ÀÇ ³ª¹«			
+	//1Ãþ 		
+Trigger, [OregonTree]			
+{			
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_2ndFloorEnterCheck]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_1stFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 9			
+	}		
+}			
+Trigger, [OregonTree_1stFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 10			
+	}		
+}			
+	//2Ãþ		
+Trigger, [OregonTree_2ndFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 154	
+		range_z = 465	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_2ndFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_3rdFloorEnterCheck]	
+	}		
+}			
+Trigger, [OregonTree_2ndFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 22			
+	}		
+}			
+	//3Ãþ		
+Trigger, [OregonTree_3rdFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 275	
+		range_z = 461	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_3rdFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 29			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_4thFloorEnterCheck]	
+	}		
+}			
+Trigger, [OregonTree_3rdFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 30			
+	}		
+}			
+// 4Ãþ			
+Trigger, [OregonTree_4thFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 397	
+		range_z = 463	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 41			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree4thFloor_WindBack]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [OregonTree4thFloor_CheifDown]	
+	}		
+}			
+Trigger, [OregonTree_4thFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 6	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 42	
+	}		
+}			
+Trigger, [OregonTree4thFloor_WindBack]			
+{			
+	info		
+	{		
+		loop = true	
+	}		
+	condition, [4Ãþ¹Ù¶÷]		
+	{		
+		objectKind = player	
+		range < 3000	
+		range_x = 402	
+		range_z = 469	
+		elapsedSecond > 3	
+	}		
+	action		
+	{		
+        target = condition			
+        conditionAlias = [4Ãþ¹Ù¶÷]			
+		actionType = buff	
+		skillIndex = 181101	
+		buffRandomAngleRange = 90	
+	}		
+	action		
+	{		
+        actionType = addEffect			
+        target = channelPlayer			
+        effectDescNum = 10155			
+        effectAddToMap = 1			
+        pos_x = 402;			
+        pos_y = 100;			
+        pos_z = 469;			
+    }			
+}			
+Trigger, [OregonTree4thFloor_CheifDown]			
+{			
+	condition		
+	{		
+		checkCount = 1	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1117	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [OregonTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [OregonTree4thFloor_WindBack]	
+	}		
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 49	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 1	
+	}		
+}			
+//¿©¸§ÀÇ ³ª¹«			
+	//1Ãþ		
+Trigger, [AlibamaTree]			
+{			
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_2ndFloorEnterCheck]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_1stFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 12			
+	}		
+}			
+Trigger, [AlibamaTree_1stFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 13			
+	}		
+}			
+	//2Ãþ		
+Trigger, [AlibamaTree_2ndFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 155	
+		range_z = 401	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_2ndFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_3rdFloorEnterCheck]	
+	}		
+}			
+Trigger, [AlibamaTree_2ndFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 24			
+	}		
+}			
+	//3Ãþ		
+Trigger, [AlibamaTree_3rdFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 275	
+		range_z = 401	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_3rdFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 32			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_4thFloorEnterCheck]	
+	}		
+}			
+Trigger, [AlibamaTree_3rdFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 33			
+	}		
+}			
+// 4Ãþ			
+Trigger, [AlibamaTree_4thFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 398	
+		range_z = 404	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 43			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree4thFloor_targetArea]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree4thFloor_moveToTargetArea]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [AlibamaTree4thFloor_CheifDown]	
+	}		
+}			
+Trigger, [AlibamaTree_4thFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 6	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 44	
+	}		
+}			
+Trigger, [AlibamaTree4thFloor_moveToTargetArea]			
+{			
+	info		
+	{		
+		loop = true	
+	}		
+	condition, [4ÃþÅ¸°Ù¹Û]		
+	{		
+		objectKind = player	
+		range > 500	
+		range_x = 399	
+		range_z = 404	
+		elapsedSecond > 20	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [4ÃþÅ¸°Ù¹Û]	
+		actionType = MoveObject	
+		pos_x = 399	
+		pos_z = 404	
+	}		
+	action		
+	{		
+		target = condition	
+		conditionAlias = [4ÃþÅ¸°Ù¹Û]	
+		actionType = CameraFilterAttach	
+		cameraFilterIndex = 5	
+		cameraFilterNoRepeat = true	
+		cameraFilterFadeIn = true	
+		cameraFilterFadeTime = 2000	
+	}		
+}			
+Trigger, [AlibamaTree4thFloor_targetArea]			
+{			
+	info		
+	{		
+		loop = true	
+	}		
+	condition, [4ÃþÅ¸°Ù]		
+	{		
+		objectKind = player	
+		range < 500	
+		range_x = 399	
+		range_z = 404	
+	}		
+	action		
+	{		
+        target = condition			
+        conditionAlias = [4ÃþÅ¸°Ù]			
+		actionType = buff	
+		skillIndex = 181301	
+	}		
+	action		
+	{		
+        actionType = addEffect			
+        target = channelPlayer			
+        effectDescNum = 10156			
+        effectAddToMap = 1			
+        pos_x = 399;			
+        pos_y = 100;			
+        pos_z = 404;			
+    }			
+}			
+Trigger, [AlibamaTree4thFloor_CheifDown]			
+{			
+	condition		
+	{		
+		checkCount = 1	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1118	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [AlibamaTree4thFloor_targetArea]	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [AlibamaTree4thFloor_moveToTargetArea]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 2	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 50	
+	}		
+}			
+//°¡À»ÀÇ ³ª¹«			
+	//1Ãþ		
+Trigger, [EdahhoeTree]			
+{			
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_2ndFloorEnterCheck]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_1stFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 15			
+	}		
+}			
+Trigger, [EdahhoeTree_1stFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 16			
+	}		
+}			
+	//2Ãþ		
+Trigger, [EdahhoeTree_2ndFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 209	
+		range_z = 459	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_2ndFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_3rdFloorEnterCheck]	
+	}		
+}			
+Trigger, [EdahhoeTree_2ndFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 26			
+	}		
+}			
+	//3Ãþ		
+Trigger, [EdahhoeTree_3rdFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 328	
+		range_z = 458	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_3rdFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 35			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_4thFloorEnterCheck]	
+	}		
+}			
+Trigger, [EdahhoeTree_3rdFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 36			
+	}		
+}			
+// 4Ãþ			
+Trigger, [EdahhoeTree_4thFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 469	
+		range_z = 454	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 45			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree4thFloor]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [EdahhoeTree4thFloor_totemregen]	
+	}		
+}			
+Trigger, [EdahhoeTree_4thFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 6	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 46	
+	}		
+}			
+Trigger, [EdahhoeTree4thFloor_totemregen]			
+{			
+	condition		
+	{		
+		objectKind = monster	
+		MonsterKind = 1119	
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	action		
+	{		
+		actionType = ActiveSkill	
+		skillIndex = 5166201	
+	}		
+}			
+Trigger, [EdahhoeTree4thFloor]			
+{			
+	condition		
+	{		
+		checkCount = 1	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1119	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [EdahhoeTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [EdahhoeTree4thFloor_totemregen]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 3	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 51	
+	}		
+}			
+//°Ü¿ïÀÇ ³ª¹«			
+	//1Ãþ		
+Trigger, [IowaysTree]			
+{			
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_2ndFloorEnterCheck]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_1stFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 18			
+	}		
+}			
+Trigger, [IowaysTree_1stFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 19			
+	}		
+}			
+	//2Ãþ		
+Trigger, [IowaysTree_2ndFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 214	
+		range_z = 404	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_2ndFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_3rdFloorEnterCheck]	
+	}		
+}			
+Trigger, [IowaysTree_2ndFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 28			
+	}		
+}			
+	//3Ãþ		
+Trigger, [IowaysTree_3rdFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 231	
+		range_z = 420	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_3rdFloorRegen]	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 38			
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_4thFloorEnterCheck]	
+	}		
+}			
+Trigger, [IowaysTree_3rdFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 3	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 39			
+	}		
+}			
+// 4Ãþ			
+Trigger, [IowaysTree_4thFloorEnterCheck]			
+{			
+	condition		
+	{		
+		range < 500	
+		range_x = 345	
+		range_z = 427	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 47	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [IowaysTree4thFloor]	
+	}		
+}			
+Trigger, [IowaysTree_4thFloorRegen]			
+{			
+	condition		
+	{		
+		elapsedSecond > 30	
+	}		
+	info		
+	{		
+		loop = true	
+	}		
+	info		
+	{		
+		repeat = 6	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 48	
+	}		
+}			
+Trigger,  [IowaysTree4thFloor]			
+{			
+	condition		
+	{		
+		checkCount = 1	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1120	
+	}		
+	action		
+	{		
+		actionType = deleteTrigger	
+		name = [IowaysTree_4thFloorRegen]	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 4	
+	}		
+	action		
+	{		
+		actionType = Dungeon_SummonMonsterGroup	
+		groupIndex = 48	
+	}		
+}

@@ -1,0 +1,46 @@
+// 080228 웅주, 스크립트 포맷 변경, 보호 아이템 추가
+
+// 보호 아이템
+#protection
+0
+
+// 강화 목록
+// 오른손, 왼손, 갑옷, 투구, 장갑, 신발, 반지, 목걸이, 귀걸이, 벨트, 머리장식, [안경], [날개], [마법물체], [코스튬-머리], [코스튬-상의], [코스튬-장갑], [코스튬-신발]
+
+//일반-고급 아이템
+#result
+30000002	strength	28	0.28	FALSE	0	0	1	0	1	0	0	0	0	0	0
+30000005	dexterity	28	0.28	FALSE	0	0	0	1	0	1	0	0	0	0	0
+30000008	vitality	28	0.28	FALSE	0	0	1	0	0	1	0	0	0	0	0
+30000011	intelligence	28	0.28	FALSE	0	0	0	1	1	0	0	0	0	0	0
+30000014	wisdom	28	0.28	FALSE	0	0	0	1	1	0	0	0	0	0	0
+30000017	physic_attack	21	0.21	FALSE	1	0	0	0	0	0	0	0	0	0	0
+30000020	magic_attack	21	0.21	FALSE	1	0	0	0	0	0	0	0	0	0	0
+30000023	physic_defense	21	0.21	FALSE	0	0	1	0	0	0	0	0	0	0	0
+30000026	magic_defense	21	0.21	FALSE	0	0	1	0	0	0	0	0	0	0	0
+30000029	critical_rate	105	1.05	FALSE	1	0	0	0	0	0	0	0	0	0	0
+30000032	accuracy	21	0.21	FALSE	0	0	0	0	1	0	0	0	0	0	0
+30000035	evade	21	0.21	FALSE	0	0	0	0	0	1	0	0	0	0	0
+30000038	move_speed	105	1.05	FALSE	0	0	0	0	0	1	0	0	0	0	0
+30000041	life	1400	14	FALSE	0	0	1	0	0	0	0	1	0	0	0
+30000044	mana	1400	14	FALSE	0	0	0	0	0	0	1	0	1	0	0
+30000047	recovery_life	28	0.28	FALSE	0	0	0	0	0	1	1	1	0	0	0
+30000050	recovery_mana	28	0.28	FALSE	0	0	0	0	0	0	0	1	1	0	0
+//레어-유니크-전설 아이템
+30000003	strength	40 	0.4	TRUE	0	0	1	0	1	0	0	0	0	0	0
+30000006	dexterity	40 	0.4	TRUE	0	0	0	1	0	1	0	0	0	0	0
+30000009	vitality	40 	0.4	TRUE	0	0	1	0	0	1	0	0	0	0	0
+30000012	intelligence	40 	0.4	TRUE	0	0	0	1	1	0	0	0	0	0	0
+30000015	wisdom	40 	0.4	TRUE	0	0	0	1	1	0	0	0	0	0	0
+30000018	physic_attack	30 	0.3	TRUE	1	0	0	0	0	0	0	0	0	0	0
+30000021	magic_attack	30 	0.3	TRUE	1	0	0	0	0	0	0	0	0	0	0
+30000024	physic_defense	30 	0.3	TRUE	0	0	1	0	0	0	0	0	0	0	0
+30000027	magic_defense	30 	0.3	TRUE	0	0	1	0	0	0	0	0	0	0	0
+30000030	critical_rate	150	 1.5	TRUE	1	0	0	0	0	0	0	0	0	0	0
+30000033	accuracy	30	 0.3	TRUE	0	0	0	0	1	0	0	0	0	0	0
+30000036	evade	30 	0.3	TRUE	0	0	0	0	0	1	0	0	0	0	0
+30000039	move_speed	150	1.5	TRUE	0	0	0	0	0	1	0	0	0	0	0
+30000042	life	2000 	20	TRUE	0	0	1	0	0	0	0	1	0	0	0
+30000045	mana	2000 	20	TRUE	0	0	0	0	0	0	1	0	1	0	0
+30000048	recovery_life	40 	0.4	TRUE	0	0	0	0	0	1	1	1	0	0	0
+30000051	recovery_mana	40 	0.4	TRUE	0	0	0	0	0	0	0	1	1	0	0

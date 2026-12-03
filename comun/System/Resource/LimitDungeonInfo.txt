@@ -1,0 +1,230 @@
+// 리미트 던전 정보를 설정하는 Binary File.										
+										
+// #MapNum - 던전 맵 번호										
+// #Type - 던전 종류 0:초급, 1:중급, 2:상급										
+// #MinLevel - 입장 가능 최소 레벨										
+// #MaxLevel - 입장 가능 최대 레벨										
+// [다수 가능]#Date - 시작일 / 시작시간 / 시작분 / 종료일 / 종료시간 / 종료분										
+// #NeedItem - 입장시 필요 아이템 / 개수										
+// #ReturnMap - 귀환 맵 번호 / 귀환 X 좌표 / 귀환 Z 좌표										
+// #ExitMsgSec - 던전 종료 강제이동 전에 몇 초전부터 카운트 할지 설정(60초 이하)										
+// #ExitDelay - 던전 종료 강제이동을 위한 딜레이 초(클라이언트가 카운트하는 시간과 차이가 있을수 있으므로 딜레이를 주어 처리할수 있도록한다)										
+										
+// 초급 던전										
+$Dungeon										
+{										
+	#MapNum		60							
+	#Type		0							
+	#MinLevel	30								
+	#MaxLevel	50								
+	#Date		1	1	0	1	2	0		
+	#Date		1	3	0	1	4	0		
+	#Date		1	5	0	1	6	0		
+	#Date		1	7	0	1	8	0		
+	#Date		1	9	0	1	10	0		
+	#Date		1	11	0	1	12	0		
+	#Date		1	13	0	1	14	0		
+	#Date		1	15	0	1	16	0		
+	#Date		1	17	0	1	18	0		
+	#Date		1	19	0	1	20	0		
+	#Date		1	21	0	1	22	0		
+	#Date		1	23	0	1	23	59		
+	#Date		2	1	0	2	2	0		
+	#Date		2	3	0	2	4	0		
+	#Date		2	5	0	2	6	0		
+	#Date		2	7	0	2	8	0		
+	#Date		2	9	0	2	10	0		
+	#Date		2	11	0	2	12	0		
+	#Date		2	13	0	2	14	0		
+	#Date		2	15	0	2	16	0		
+	#Date		2	17	0	2	18	0		
+	#Date		2	19	0	2	20	0		
+	#Date		2	21	0	2	22	0		
+	#Date		2	23	0	2	23	59		
+	#Date		3	1	0	3	2	0		
+	#Date		3	3	0	3	4	0		
+	#Date		3	5	0	3	6	0		
+	#Date		3	7	0	3	8	0		
+	#Date		3	9	0	3	10	0		
+	#Date		3	11	0	3	12	0		
+	#Date		3	13	0	3	14	0		
+	#Date		3	15	0	3	16	0		
+	#Date		3	17	0	3	18	0		
+	#Date		3	19	0	3	20	0		
+	#Date		3	21	0	3	22	0		
+	#Date		3	23	0	3	23	59		
+	#Date		4	1	0	4	2	0		
+	#Date		4	3	0	4	4	0		
+	#Date		4	5	0	4	6	0		
+	#Date		4	7	0	4	8	0		
+	#Date		4	9	0	4	10	0		
+	#Date		4	11	0	4	12	0		
+	#Date		4	13	0	4	14	0		
+	#Date		4	15	0	4	16	0		
+	#Date		4	17	0	4	18	0		
+	#Date		4	19	0	4	20	0		
+	#Date		4	21	0	4	22	0		
+	#Date		4	23	0	4	23	59		
+	#Date		5	1	0	5	2	0		
+	#Date		5	3	0	5	4	0		
+	#Date		5	5	0	5	6	0		
+	#Date		5	7	0	5	8	0		
+	#Date		5	9	0	5	10	0		
+	#Date		5	11	0	5	12	0		
+	#Date		5	13	0	5	14	0		
+	#Date		5	15	0	5	16	0		
+	#Date		5	17	0	5	18	0		
+	#Date		5	19	0	5	20	0		
+	#Date		5	21	0	5	22	0		
+	#Date		5	23	0	5	23	59		
+	#NeedItem	30000682	1							
+	#ReturnMap	13	18600	35200						
+	#ExitMsgSec	20								
+	#ExitDelay	5								
+}										
+										
+// 중급 던전										
+$Dungeon										
+{										
+	#MapNum		61							
+	#Type		1							
+	#MinLevel	40								
+	#MaxLevel	60								
+	#Date		1	1	1	1	2	1		
+	#Date		1	3	1	1	4	1		
+	#Date		1	5	1	1	6	1		
+	#Date		1	7	1	1	8	1		
+	#Date		1	9	1	1	10	1		
+	#Date		1	11	1	1	12	1		
+	#Date		1	13	1	1	14	1		
+	#Date		1	15	1	1	16	1		
+	#Date		1	17	1	1	18	1		
+	#Date		1	19	1	1	20	1		
+	#Date		1	21	1	1	22	1		
+	#Date		1	23	1	1	23	59		
+	#Date		2	1	1	2	2	1		
+	#Date		2	3	1	2	4	1		
+	#Date		2	5	1	2	6	1		
+	#Date		2	7	1	2	8	1		
+	#Date		2	9	1	2	10	1		
+	#Date		2	11	1	2	12	1		
+	#Date		2	13	1	2	14	1		
+	#Date		2	15	1	2	16	1		
+	#Date		2	17	1	2	18	1		
+	#Date		2	19	1	2	20	1		
+	#Date		2	21	1	2	22	1		
+	#Date		2	23	1	2	23	59		
+	#Date		3	1	1	3	2	1		
+	#Date		3	3	1	3	4	1		
+	#Date		3	5	1	3	6	1		
+	#Date		3	7	1	3	8	1		
+	#Date		3	9	1	3	10	1		
+	#Date		3	11	1	3	12	1		
+	#Date		3	13	1	3	14	1		
+	#Date		3	15	1	3	16	1		
+	#Date		3	17	1	3	18	1		
+	#Date		3	19	1	3	20	1		
+	#Date		3	21	1	3	22	1		
+	#Date		3	23	1	3	23	59		
+	#Date		4	1	1	4	2	1		
+	#Date		4	3	1	4	4	1		
+	#Date		4	5	1	4	6	1		
+	#Date		4	7	1	4	8	1		
+	#Date		4	9	1	4	10	1		
+	#Date		4	11	1	4	12	1		
+	#Date		4	13	1	4	14	1		
+	#Date		4	15	1	4	16	1		
+	#Date		4	17	1	4	18	1		
+	#Date		4	19	1	4	20	1		
+	#Date		4	21	1	4	22	1		
+	#Date		4	23	1	4	23	59		
+	#Date		5	1	1	5	2	1		
+	#Date		5	3	1	5	4	1		
+	#Date		5	5	1	5	6	1		
+	#Date		5	7	1	5	8	1		
+	#Date		5	9	1	5	10	1		
+	#Date		5	11	1	5	12	1		
+	#Date		5	13	1	5	14	1		
+	#Date		5	15	1	5	16	1		
+	#Date		5	17	1	5	18	1		
+	#Date		5	19	1	5	20	1		
+	#Date		5	21	1	5	22	1		
+	#Date		5	23	1	5	23	59		
+	#NeedItem	30000683	1							
+	#ReturnMap	13	18600	35200						
+	#ExitMsgSec	5								
+	#ExitDelay	5								
+}										
+										
+// 고급 던전										
+$Dungeon										
+{										
+	#MapNum		62							
+	#Type		2							
+	#MinLevel	50								
+	#MaxLevel	70								
+	#Date		1	1	2	1	2	2		
+	#Date		1	3	2	1	4	2		
+	#Date		1	5	2	1	6	2		
+	#Date		1	7	2	1	8	2		
+	#Date		1	9	2	1	10	2		
+	#Date		1	11	2	1	12	2		
+	#Date		1	13	2	1	14	2		
+	#Date		1	15	2	1	16	2		
+	#Date		1	17	2	1	18	2		
+	#Date		1	19	2	1	20	2		
+	#Date		1	21	2	1	22	2		
+	#Date		1	23	2	1	23	59		
+	#Date		2	1	2	2	2	2		
+	#Date		2	3	2	2	4	2		
+	#Date		2	5	2	2	6	2		
+	#Date		2	7	2	2	8	2		
+	#Date		2	9	2	2	10	2		
+	#Date		2	11	2	2	12	2		
+	#Date		2	13	2	2	14	2		
+	#Date		2	15	2	2	16	2		
+	#Date		2	17	2	2	18	2		
+	#Date		2	19	2	2	20	2		
+	#Date		2	21	2	2	22	2		
+	#Date		2	23	2	2	23	59		
+	#Date		3	1	2	3	2	2		
+	#Date		3	3	2	3	4	2		
+	#Date		3	5	2	3	6	2		
+	#Date		3	7	2	3	8	2		
+	#Date		3	9	2	3	10	2		
+	#Date		3	11	2	3	12	2		
+	#Date		3	13	2	3	14	2		
+	#Date		3	15	2	3	16	2		
+	#Date		3	17	2	3	18	2		
+	#Date		3	19	2	3	20	2		
+	#Date		3	21	2	3	22	2		
+	#Date		3	23	2	3	23	59		
+	#Date		4	1	2	4	2	2		
+	#Date		4	3	2	4	4	2		
+	#Date		4	5	2	4	6	2		
+	#Date		4	7	2	4	8	2		
+	#Date		4	9	2	4	10	2		
+	#Date		4	11	2	4	12	2		
+	#Date		4	13	2	4	14	2		
+	#Date		4	15	2	4	16	2		
+	#Date		4	17	2	4	18	2		
+	#Date		4	19	2	4	20	2		
+	#Date		4	21	2	4	22	2		
+	#Date		4	23	2	4	23	59		
+	#Date		5	1	2	5	2	2		
+	#Date		5	3	2	5	4	2		
+	#Date		5	5	2	5	6	2		
+	#Date		5	7	2	5	8	2		
+	#Date		5	9	2	5	10	2		
+	#Date		5	11	2	5	12	2		
+	#Date		5	13	2	5	14	2		
+	#Date		5	15	2	5	16	2		
+	#Date		5	17	2	5	18	2		
+	#Date		5	19	2	5	20	2		
+	#Date		5	21	2	5	22	2		
+	#Date		5	23	2	5	23	59		
+	#NeedItem	30000684	1							
+	#ReturnMap	13	18600	35200						
+	#ExitMsgSec	5								
+	#ExitDelay	5								
+}

@@ -1,0 +1,3039 @@
+#WARP_LIST										
+// 	Index	MapNum	NPCIdx	Name	rad	curPosX	curPosZ	dstPosX	dstPosZ	InitActive
+#WARP	1001	114	31	House^sof^sMercy	308	7400	41400	7400	39400	0
+#WARP	1002	114	31	Temple^sEntrance^s	308	7400	40300	7400	42400	0
+#WARP	1003	114	31	Temple^sHall^sCorridor	308	7400	35200	7400	33200	0
+#WARP	1004	114	31	House^sof^sMercy	308	7400	34100	7400	36500	0
+#WARP	1005	114	31	Temple^sHall	308	7400	21700	7400	19700	0
+#WARP	1006	114	31	Temple^sHall^sCorridor	308	7400	20700	7400	22800	0
+#WARP	1007	114	31	House^sof^sPatience^sCorridor	308	7400	12500	7400	10200	0
+#WARP	1008	114	31	Temple^sHall	308	7400	11300	7400	13400	0
+#WARP	1009	114	31	House^sof^sPatience	308	16200	6600	16200	4500	0
+#WARP	1010	114	31	House^sof^sPatience^sCorridor	308	16200	5600	16200	7800	0
+#WARP	1011	114	31	House^sof^sAdversity	308	11700	16700	14900	16700	0
+#WARP	1012	114	31	Temple^sHall	308	13800	16600	10400	16600	0
+#WARP	1013	114	31	House^sof^sSuffering^sCorridor	308	22600	12600	22600	10100	0
+#WARP	1014	114	31	House^sof^sAdversity	308	22600	11600	22600	13900	0
+#WARP	1015	114	31	House^sof^sSuffering	308	26800	4200	29100	4200	0
+#WARP	1016	114	31	House^sof^sSuffering^sCorridor	308	27900	4200	25300	4200	0
+#WARP	1017	114	31	House^sof^sPain^sCorridor	308	30200	20600	30200	23200	0
+#WARP	1018	114	31	House^sof^sAdversity	308	30200	21700	30200	19400	0
+#WARP	1019	114	31	House^sof^sPain	308	20200	28700	17800	28700	0
+#WARP	1020	114	31	House^sof^sPain^sCorridor	308	19100	28700	21600	28700	0
+#WARP	1021	114	31	House^sof^sSilence^sCorridor	308	35700	16600	37900	16600	0
+#WARP	1022	114	31	House^sof^sAdversity	308	36700	16600	34600	16700	0
+#WARP	1023	114	31	House^sof^sWorship^sCorridor	308	46200	11100	46200	21100	0
+#WARP	1024	114	31	House^sof^sAdversity^sCorridor	308	46200	19800	46200	9800	0
+#WARP	1027	114	31	House^sof^sWorship	308	39000	28300	39000	29900	0
+#WARP	1028	114	31	House^sof^sWorship^sCorridor	308	39000	29000	39000	26800	0
+//???? ??? ? ?? ??? ??										
+#WARP	1029	114	31	House^sof^sSilence	308	7700	16500	46200	17100	0
+#WARP	1030	114	31	Temple^sHall	308	46200	17100	7700	16500	0
+//??????? ????? ?? ??? ??										
+#WARP	1031	114	31	House^sof^sWorship	308	23000	45300	39000	31700	0
+#WARP	1032	114	31	Temple^sEntrance	308	39300	42400	23000	49200	0
+#WARP_LIST_END										
+										
+#SWITCH_LIST										
+// 	Index	MapNum	Role	Name	rad	curPosX	curPosZ	InitActive		
+#SWITCH	5000	56	124	Greed^sStone	108	23000	43200	1		
+#SWITCH	5001	56	124	Toxic^sStone	108	4300	38700	1		
+#SWITCH	5002	56	124	Antidote^sStone	108	4300	36900	1		
+#SWITCH	5003	56	124	Compassion^sStone	108	9800	37800	1		
+#SWITCH	5004	56	124	Sad^sAnger^sStone	108	7700	15900	1		
+#SWITCH	5005	56	124	Adversity^sStone	108	7000	16500	1		
+#SWITCH	5006	56	124	Sad^sEnrage^sStone	108	7700	17100	1		
+#SWITCH	5007	56	124	Silent^sSign^sStone	108	8400	16500	1		
+#SWITCH	5008	56	124	Summon^sSuffering^sStone	108	16700	2400	1		
+#SWITCH	5009	56	124	Summon^sPain^sStone	108	14900	2400	1		
+#SWITCH	5010	56	124	Lonely^sDeath^sStone	108	30700	1500	1		
+#SWITCH	5011	56	124	Noisy^sDeath^sStone	108	30700	7500	1		
+#SWITCH	5012	56	124	Summon^sPain^sStone	108	14200	31400	1		
+#SWITCH	5013	56	124	Summon^sPain^sStone	108	14200	25800	1		
+#SWITCH	5014	56	124	Summon^sBattle^sStone	108	39000	22500	1		
+//16????? ????										
+#SWITCH	5015	56	124	SWITCH16	108	39000	23300	0		
+//???? ??? ??? ?? ???? ??? ???? ???										
+#SWITCH	5016	56	124	Summon^sDeath^sStone	108	43800	15400	1		
+//18,19????? ??? ?? ??? ??? ?? ???? ??? ???? ???										
+#SWITCH	5017	56	124	Silence^sof^sthe^sKnights	108	3700	16300	0		
+#SWITCH	5018	56	124	Patience^sof^sthe^sKnights	108	3700	16700	0		
+//20? ???? ??? ???? ???(????)										
+#SWITCH	5019	56	124	Suffering^sof^sthe^sKnights	108	33100	4600	0		
+//21~24? ???? ???? ???										
+#SWITCH	5020	56	124	Summon^sPain^sStone	108	19000	24500	1		
+#SWITCH	5021	56	124	Summon^sPain^sStone	108	16900	28000	1		
+#SWITCH	5022	56	124	Summon^sPain^sStone	108	16900	28900	1		
+#SWITCH	5023	56	124	Summon^sPain^sStone	108	19000	32800	1		
+//25? ???? ??? ???? ???(????)										
+#SWITCH	5024	56	124	Pain^sof^sthe^sKnights	108	17300	28400	0		
+//26? ???? ?????? ???										
+//27~30? ???? ??? ???										
+#SWITCH	5026	56	124	Purification^sStone	108	37300	39500	0		
+#SWITCH	5027	56	124	Purification^sStone	108	41300	39500	0		
+#SWITCH	5028	56	124	Purification^sStone	108	41300	35600	0		
+#SWITCH	5029	56	124	Purification^sStone	108	37300	35600	0		
+//31????? ?? ???? ??										
+//32????? ?? ??????? ??										
+#SWITCH	5032	56	124	Protection^sStone	108	39300	37800	0		
+#SWITCH	5033	56	124	Protection^sStone	108	37200	37700	0		
+#SWITCH	5034	56	124	Protection^sStone	108	41300	37700	0		
+//36번스위치는 보스 죽음지대로 사용										
+//37번스위치는 안전지대켜는스위치로 사용										
+//38번스위치는 안전지대 이펙트 붙이는 스위치로 사용										
+//39번스위치는 보스 보호막생성으로사용(2)										
+//40번스위치는 안전지대로 사용										
+										
+										
+#SWITCH_LIST_END										
+										
+										
+#MONSTER_LIST										
+//	difficulty	MobIndex	PosX	PosZ	Alias	GroupAlias	InitActive			
+//인던 자동생성 몬스터										
+//Entrance복도 시작										
+#MONSTER	1	656	23000	44900	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	1	655	23200	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	1	655	23200	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	1	655	22800	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	1	655	22800	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	1	656	21500	44600	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	1	655	21700	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	1	655	21700	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	1	655	21300	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	1	655	21300	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	1	656	24100	44600	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	1	655	24300	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	1	655	24300	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	1	655	23900	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	1	655	23900	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	1	656	17400	44600	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	1	655	17600	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	1	655	17600	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	1	655	17200	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	1	655	17200	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	1	656	14300	44600	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	1	655	14500	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	1	655	14500	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	1	655	14100	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	1	655	14100	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	1	656	9900	44600	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	1	655	10100	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	1	655	10100	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	1	655	9700	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	1	655	9700	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	1	643	23000	43800	[Entrance6]	[EntranceGroup5]	1			
+//1번Switch(탐욕의돌) 누르면 나오는 몬스터										
+#MONSTER	1	643	23000	44900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	654	22500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	655	22200	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	656	21900	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	654	23500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	655	23800	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	656	24100	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	654	23300	42900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	1	654	22700	42900	[Entrance7]	[EntranceGroup2]	0			
+//Entrance복도 끝										
+										
+//자비의방 시작										
+#MONSTER	1	654	5300	36900	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	1	655	5500	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	1	656	5500	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	1	655	5100	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	1	656	5100	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	1	654	5300	38700	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	1	655	5500	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	1	656	5500	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	1	655	5100	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	1	656	5100	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	1	654	3400	37800	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	1	655	3600	38000	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	1	656	3600	37600	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	1	655	3600	38500	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	1	656	3600	37100	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	1	654	6000	37700	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	1	655	6200	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	1	656	6200	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	1	655	5800	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	1	656	5800	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	1	654	9300	37200	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	1	655	9500	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	1	656	9500	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	1	655	9100	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	1	656	9100	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	1	654	9300	38100	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	1	655	9500	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	1	656	9500	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	1	655	9100	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	1	656	9100	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+//#MONSTER	1	654	7300	35900	[MercyRoom7]	[MercyRoomGroup6]	0			
+//#MONSTER	1	655	7500	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	1	656	7500	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	1	655	7100	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	1	656	7100	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//우측접근시 등장하는 몬스터										
+#MONSTER	1	643	5200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	1	643	5200	36800	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	1	643	5100	38600	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	6200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	6200	38100	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	6200	37300	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	5300	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	5600	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	5300	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	1	654	5600	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	6300	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	6300	37400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	6200	38300	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	4300	37200	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	4600	36700	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	4300	38400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	654	4600	38900	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	1	643	4700	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//좌측접근시 등장하는 몬스터										
+#MONSTER	1	654	9800	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	1	655	9500	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	1	656	9200	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	1	654	9200	38100	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	1	655	9200	37800	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	1	656	9200	37500	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	1	654	9200	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	1	655	9800	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	1	656	9500	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	1	654	10100	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	1	655	10100	37500	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	1	656	10100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	1	654	10100	38100	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	1	655	10100	38400	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	1	643	8100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	1	643	8100	38300	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	1	643	8100	37300	[MercyRoom13]	[MercyRoomGroup3]	0			
+										
+#MONSTER	1	643	7300	38600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	1	643	7300	36600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	1	643	6300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	1	643	8400	37700	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	1	643	7300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+//자비의방 끝										
+										
+//Mercy-LobbyWay 시작										
+#MONSTER	1	654	7400	30500	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	1	655	7600	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	1	656	7600	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	1	655	7200	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	1	656	7200	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	1	654	7400	28000	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	1	655	7600	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	1	656	7600	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	1	655	7200	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	1	656	7200	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	1	654	7400	24500	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	1	655	7600	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	1	656	7600	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	1	655	7200	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	1	656	7200	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+//Mercy-LobbyWay 끝										
+										
+//Lobby 시작										
+#MONSTER	1	654	7700	16500	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	1	655	7900	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	1	656	7900	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	1	655	7500	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	1	656	7500	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	1	654	5100	16600	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	1	655	5300	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	1	656	5300	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	1	655	4900	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	1	656	4900	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	1	654	10600	16600	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	1	655	10800	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	1	656	10800	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	1	655	10400	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	1	656	10400	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	1	654	7700	13900	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	1	655	7900	14100	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	1	656	7900	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	1	655	7500	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	1	656	7500	14100	[Lobby4]	[LobbyGroup12]	0			
+//Switch 5번 올리면 나오는 몬스터										
+#MONSTER	1	643	4800	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	644	5100	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	644	4500	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	644	5100	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	644	4500	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	655	4800	17200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	655	4800	15800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	655	5500	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	655	4100	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	1	656	6900	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	1	654	8500	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	1	655	7700	17300	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	1	656	7700	15700	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	1	643	10600	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	644	10900	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	644	10300	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	644	10900	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	644	10300	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	654	10600	17300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	654	10600	15900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	654	11300	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	654	9900	16600	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	1	656	6900	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	1	654	8500	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	1	655	7700	20200	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	1	656	7700	18600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	1	643	7500	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	644	7800	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	644	7200	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	644	7800	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	644	7200	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	656	7500	14200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	656	7500	12800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	656	8200	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	656	6800	13500	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	1	656	4000	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	1	654	5600	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	1	655	4800	17400	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	1	656	4800	15800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	1	643	8200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	1	643	7200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	1	643	7200	15800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	1	643	8200	15800	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	644	10300	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	654	11100	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	655	10700	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	656	10300	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	655	10700	16200	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	656	9900	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	654	11500	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	655	10700	17400	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	1	656	10700	15800	[Lobby8]	[LobbyGroup6]	0			
+//Switch 7번 올리면 나오는 몬스터										
+#MONSTER	1	643	7700	16500	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	1	644	7200	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	1	644	8100	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	1	644	7700	16000	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	1	644	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	654	8100	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	655	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	656	7300	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	655	7700	16100	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	656	6900	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	654	8500	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	655	7700	17300	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	1	656	7700	15700	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	1	644	10200	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	644	10200	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	644	10200	17400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	644	10200	15900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	644	10200	15400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	643	10500	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	655	10500	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	655	15000	15900	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	1	655	7700	19000	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	1	656	6900	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	1	654	8500	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	1	655	7700	20200	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	1	656	7700	18600	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	1	644	5200	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	644	5200	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	644	5200	15500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	644	5200	17000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	644	5200	17500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	643	4900	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	655	4900	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	655	4900	17000	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	1	655	4800	16200	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	1	656	4000	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	1	654	5600	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	1	655	4800	17400	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	1	656	4800	15800	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	1	644	7600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	644	7100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	644	6600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	644	8100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	644	8600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	643	7600	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	655	7100	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	1	655	8100	19600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	1	655	10700	16200	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	1	656	9900	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	1	654	11500	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	1	655	10700	17400	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	1	656	10700	15800	[Lobby12]	[LobbyGroup9]	0			
+//Lobby 끝										
+										
+//Lobby-PatienceWay 시작										
+//LobbyEntrance쪽 몬스터										
+#MONSTER	1	642	8000	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	655	8000	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	654	8000	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	642	8000	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	655	7700	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	654	7400	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	642	7100	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	655	7100	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	654	7100	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	642	7100	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	655	7400	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	1	654	7700	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+//Lobby-PatienceWay 중간 몬스터										
+#MONSTER	1	642	11400	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	655	11400	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	654	11400	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	642	11400	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	655	11100	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	654	10800	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	642	10500	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	655	10500	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	654	10500	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	642	10500	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	655	10800	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	1	654	11100	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+//인내의방쪽 몬스터										
+#MONSTER	1	642	16700	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	655	16700	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	654	16700	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	642	16700	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	655	16400	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	654	16100	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	642	15800	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	655	15800	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	654	15800	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	642	15800	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	655	16100	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	1	654	16400	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+//Switch 9번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	1	643	7600	8900	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	1	642	7800	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	1	642	7800	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	1	642	7400	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	1	642	7400	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	645	7400	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	642	7100	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	644	7100	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	645	7100	8800	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	642	7100	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	644	7400	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	1	645	7700	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//Switch 9번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	1	643	10900	8900	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	1	644	11100	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	1	644	11100	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	1	644	10700	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	1	644	10700	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	645	10800	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	642	10500	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	644	10500	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	645	10500	8800	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	642	10500	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	644	10800	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	1	645	11100	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//Switch 9번 올리면 나오는 인내의방쪽 몬스터										
+#MONSTER	1	643	16200	8900	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	1	645	16400	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	1	645	16400	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	1	645	16000	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	1	645	16000	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	645	16100	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	642	15800	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	644	15800	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	645	15800	8800	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	642	15800	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	644	16100	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	1	645	16400	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//Switch 10번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	1	643	13300	8600	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+#MONSTER	1	643	13300	9200	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	645	8000	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	642	8000	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	644	7700	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	645	7400	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	642	7100	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	644	7100	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	645	7100	8800	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	642	7100	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	644	7400	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	1	645	7700	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//Switch 10번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	1	643	9100	8600	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+#MONSTER	1	643	9100	9300	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	654	11400	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	642	11400	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	655	11100	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	654	10800	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	642	10500	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	655	10500	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	654	10500	8800	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	642	10500	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	655	10800	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	1	654	11100	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//Switch 10번 올리면 나오는 인내의방쪽 몬스터										
+//#MONSTER	1	642	16700	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	655	16700	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	654	16700	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	642	16700	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	655	16400	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	654	16100	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	642	15800	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	655	15800	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	654	15800	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	642	15800	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	655	16100	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	1	654	16400	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//Lobby-PatienceWay 끝										
+										
+//인내의방 시작										
+#MONSTER	1	642	15800	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	644	16000	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	655	16000	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	654	15600	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	655	15600	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	654	16000	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	642	15800	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	654	15600	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	642	15800	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	655	15400	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	655	16200	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	656	15800	3800	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	1	656	15800	3000	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+//죽이면 다른 몬스터 소환하게 하는 몬스터 4마리										
+#MONSTER	1	643	16300	2100	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	1	642	16500	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	1	643	15300	2000	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	1	644	15100	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 1그룹										
+#MONSTER	1	643	16300	2100	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	1	642	16500	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	1	642	15300	2000	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	1	644	15100	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 2그룹										
+#MONSTER	1	643	16100	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	1	642	16500	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	1	642	15600	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	1	644	15100	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+//인내의방 끝										
+										
+//Adversity의방 시작										
+#MONSTER	1	643	17200	16600	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	1	645	17400	16800	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	1	644	17400	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	1	645	17000	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	1	644	17000	16800	[Adversity1]	[AdversityGroup1]	0			
+										
+#MONSTER	1	643	19000	16800	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	1	645	19200	17000	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	1	644	19200	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	1	645	18800	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	1	644	18800	17000	[Adversity2]	[AdversityGroup1]	0			
+										
+#MONSTER	1	643	22600	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	642	22800	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	644	22800	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	645	22400	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	642	22400	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	644	22800	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	645	22600	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	642	22400	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	644	22600	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	645	22200	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	642	23000	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	644	22600	17200	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	1	645	22600	16400	[Adversity3]	[AdversityGroup3]	0			
+										
+#MONSTER	1	644	22600	14200	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	1	645	22800	14400	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	1	644	22800	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	1	645	22400	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	1	644	22400	14400	[Adversity4]	[AdversityGroup4]	0			
+										
+#MONSTER	1	643	24600	16900	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	1	645	24800	17100	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	1	644	24800	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	1	645	24400	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	1	644	24400	17100	[Adversity5]	[AdversityGroup5]	0			
+										
+#MONSTER	1	643	26700	16700	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	1	645	26900	16900	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	1	644	26900	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	1	645	26500	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	1	644	26500	16900	[Adversity6]	[AdversityGroup5]	0			
+										
+#MONSTER	1	643	30200	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	642	30400	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	644	30400	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	645	30000	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	642	30000	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	644	30400	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	645	30200	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	642	30000	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	644	30200	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	645	29800	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	642	30600	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	644	30200	17600	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	1	645	30200	16800	[Adversity7]	[AdversityGroup6]	0			
+										
+#MONSTER	1	644	30200	19200	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	1	645	30400	19400	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	1	644	30400	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	1	645	30000	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	1	644	30000	19400	[Adversity8]	[AdversityGroup7]	0			
+										
+#MONSTER	1	644	33600	16900	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	1	645	33800	17100	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	1	644	33800	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	1	645	33400	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	1	644	33400	17100	[Adversity8]	[AdversityGroup8]	0			
+//Adversity의 방 몬스터 다 잡으면 나오는 몬스터										
+#MONSTER	1	642	17200	16600	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	1	645	17400	16800	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	1	642	17400	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	1	645	17000	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	1	642	17000	16800	[Adversity9]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	19000	16800	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	1	645	19200	17000	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	1	642	19200	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	1	645	18800	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	1	642	18800	17000	[Adversity10]	[AdversityGroup2]	0			
+										
+//#MONSTER	1	647	22600	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22800	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	22800	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22400	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	22400	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22800	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	22600	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22400	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	22600	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22200	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	23000	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	642	22600	17200	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	1	645	22600	16400	[Adversity11]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	22600	14200	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	1	645	22800	14400	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	1	642	22800	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	1	645	22400	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	1	642	22400	14400	[Adversity12]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	24600	16900	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	1	645	24800	17100	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	1	642	24800	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	1	645	24400	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	1	642	24400	17100	[Adversity13]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	26700	16700	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	1	645	26900	16900	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	1	642	26900	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	1	645	26500	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	1	642	26500	16900	[Adversity14]	[AdversityGroup2]	0			
+										
+//#MONSTER	1	647	30200	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	30400	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30400	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	30000	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30000	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	30400	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30200	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	30000	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30200	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	29800	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30600	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	642	30200	17600	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	1	645	30200	16800	[Adversity15]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	30200	19200	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	645	30400	19400	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	642	30400	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	645	30000	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	642	30000	19400	[Adversity16]	[AdversityGroup2]	0			
+										
+#MONSTER	1	642	33600	16900	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	645	33800	17100	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	642	33800	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	645	33400	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	1	642	33400	17100	[Adversity16]	[AdversityGroup2]	0			
+//Adversity의방 끝										
+										
+//숨겨진 Silence의 방 시작										
+//Silence의 방 포탈 생성과 동시에 생성되는 몬스터										
+#MONSTER	1	655	47400	17800	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	1	656	47600	18000	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	1	655	47600	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	1	656	47200	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	1	655	47200	18000	[Silence1]	[SilenceGroup3]	0			
+//#MONSTER	1	655	47400	16600	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	1	656	47600	16800	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	1	655	47600	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	1	656	47200	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	1	655	47200	16800	[Silence2]	[SilenceGroup3]	0			
+#MONSTER	1	655	46200	16600	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	1	656	46400	16800	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	1	655	46400	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	1	656	46000	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	1	655	46000	16800	[Silence3]	[SilenceGroup4]	0			
+//#MONSTER	1	655	44900	16600	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	1	656	45100	16800	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	1	655	45100	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	1	656	44700	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	1	655	44700	16800	[Silence4]	[SilenceGroup3]	0			
+#MONSTER	1	643	45000	14200	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	1	642	45200	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	1	642	45200	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	1	644	44800	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	1	644	44800	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	1	643	47400	14200	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	1	642	47600	14400	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	1	642	47600	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	1	645	47200	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	1	645	47200	14400	[Silence10]	[SilenceGroup4]	0			
+										
+//#MONSTER	1	643	43800	14200	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	1	642	44000	14400	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	1	642	44000	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	1	645	43600	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	1	645	43600	14400	[Silence6]	[SilenceGroup1]	0			
+//#MONSTER	1	643	43800	13000	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	1	642	44000	13200	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	1	642	44000	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	1	644	43600	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	1	644	43600	13200	[Silence7]	[SilenceGroup1]	0			
+//#MONSTER	1	643	45000	13000	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	1	642	45200	13200	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	1	642	45200	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	1	645	44800	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	1	645	44800	13200	[Silence8]	[SilenceGroup1]	0			
+										
+//#MONSTER	1	643	48600	14200	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	1	642	48800	14400	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	1	642	48800	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	1	644	48400	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	1	644	48400	14400	[Silence9]	[SilenceGroup2]	0			
+//#MONSTER	1	643	47400	13000	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	1	642	47600	13200	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	1	642	47600	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	1	644	47200	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	1	644	47200	13200	[Silence11]	[SilenceGroup2]	0			
+//#MONSTER	1	643	48600	13000	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	1	642	48800	13200	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	1	642	48800	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	1	645	48400	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	1	645	48400	13200	[Silence12]	[SilenceGroup2]	0			
+//숨겨진 Silence의 방 시작										
+										
+//Adversity-Hardship복도 시작										
+//#MONSTER	1	642	22600	5800	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	1	644	22800	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	1	644	22800	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	1	644	22400	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	1	645	22400	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+										
+#MONSTER	1	642	24500	4200	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	1	644	24700	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	1	644	24700	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	1	644	24300	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	1	645	24300	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+//좌표밟으면 Group2 등장										
+#MONSTER	1	645	22700	4200	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	1	645	22900	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	1	645	22900	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	1	642	22500	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	1	642	22500	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+//Adversity-Hardship복도 끝										
+//Hardship의 방 시작										
+#MONSTER	1	645	30000	6900	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	1	642	30200	7100	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	1	645	30200	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	1	642	29800	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	1	643	29800	7100	[Hardship1]	[HardshipGroup1]	0			
+										
+#MONSTER	1	645	31500	6900	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	1	642	31700	7100	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	1	645	31700	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	1	642	31300	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	1	643	31300	7100	[Hardship2]	[HardshipGroup1]	0			
+										
+//#MONSTER	1	654	30200	5900	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30400	6100	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30400	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30000	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30000	6100	[Hardship3]	[HardshipGroup1]	0			
+										
+//#MONSTER	1	654	31100	5900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	655	31300	6100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	656	31300	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30900	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30900	6100	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	1	643	30600	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	642	30800	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	644	30800	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	645	30400	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	642	30400	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	644	30800	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	645	30600	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	642	30400	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	644	30600	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	645	30200	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	642	31000	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	644	30600	4900	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	1	645	30600	4100	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	1	645	31500	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	642	31700	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	645	31700	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	642	31300	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	643	31300	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	1	645	30000	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	642	30200	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	645	30200	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	642	29800	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	1	643	29800	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	1	654	31100	3100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	655	31300	3300	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	656	31300	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30900	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30900	3300	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	1	654	30200	3100	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30400	3300	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30400	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	1	655	30000	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	1	656	30000	3300	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	1	645	28700	1800	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	1	645	28900	2000	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	1	645	28900	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	1	642	28500	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	1	642	28500	2000	[Hardship6]	[HardshipGroup2]	0			
+										
+#MONSTER	1	645	27800	1800	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	28000	2000	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	28000	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	27600	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	27600	2000	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	1	645	28700	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	28900	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	28900	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	28500	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	28500	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	1	645	27600	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	27800	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	645	27800	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	27400	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	1	642	27400	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	1	643	30700	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	642	31000	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	644	30400	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	645	31000	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	642	30400	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	644	30700	6300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	645	30700	4900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	642	31400	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	1	644	30000	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	1	645	30300	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	1	642	31100	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	1	644	30700	6000	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	1	645	30700	5200	[Hardship8]	[HardshipGroup3]	0			
+										
+#MONSTER	1	643	30700	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	642	31000	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	644	30400	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	645	31000	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	642	30400	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	644	30700	4400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	645	30700	3000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	642	31400	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	1	644	30000	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	1	645	30300	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	1	642	31100	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	1	644	30700	4100	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	1	645	30700	3300	[Hardship9]	[HardshipGroup4]	0			
+//Hardship의 방 끝										
+//Adversity-Pain복도 시작										
+#MONSTER	1	645	30200	28700	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	1	645	30400	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	1	645	30400	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	1	642	30000	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	1	642	30000	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+										
+#MONSTER	1	645	25600	28700	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	1	645	25800	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	1	645	25800	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	1	642	25400	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	1	642	25400	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+//Adversity-Pain복도 끝										
+//고통의 방 시작										
+#MONSTER	1	643	15200	30800	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	645	15400	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	645	15400	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	642	15000	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	642	15000	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	643	15200	32000	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	645	15400	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	645	15400	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	642	15000	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	642	15000	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	1	656	18200	31700	[Switch24]	[PainGroup1]	0			
+#MONSTER	1	654	18400	31900	[Switch24]	[PainGroup1]	0			
+#MONSTER	1	655	18400	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	1	654	18000	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	1	655	18000	31900	[Switch24]	[PainGroup1]	0			
+//#MONSTER	1	656	17800	28400	[Switch22]	[PainGroup1]	0			
+//#MONSTER	1	654	18000	28600	[Switch22]	[PainGroup1]	0			
+//#MONSTER	1	655	18000	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	1	654	17600	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	1	655	17600	28600	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	656	17800	27400	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	654	18000	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	655	18000	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	654	17600	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	655	17600	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	1	656	17800	29400	[Switch23]	[PainGroup1]	0			
+#MONSTER	1	654	18000	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	1	655	18000	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	1	654	17600	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	1	655	17600	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	1	656	18300	25600	[Switch21]	[PainGroup1]	0			
+#MONSTER	1	654	18500	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	1	655	18500	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	1	654	18100	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	1	655	18100	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	1	643	14900	25400	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	645	15100	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	645	15100	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	642	14700	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	642	14700	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	643	14900	26300	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	645	15100	26500	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	645	15100	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	642	14700	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	1	642	14700	26500	[Switch14]	[PainGroup1]	0			
+										
+#MONSTER	1	643	16600	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	642	16800	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	644	16800	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	645	16400	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	642	16400	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	644	16800	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	645	16600	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	642	16400	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	644	16600	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	645	16200	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	642	17000	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	644	16600	26300	[Pain1]	[PainGroup2]	0			
+#MONSTER	1	645	16600	25500	[Pain1]	[PainGroup2]	0			
+										
+#MONSTER	1	643	16800	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	642	17000	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	644	17000	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	645	16600	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	642	16600	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	644	17000	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	645	16800	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	642	16600	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	644	16800	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	645	16400	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	642	17200	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	644	16800	31700	[Pain2]	[PainGroup2]	0			
+#MONSTER	1	645	16800	30900	[Pain2]	[PainGroup2]	0			
+//고통의 방 끝										
+//Adversity-Silence복도 시작										
+#MONSTER	1	645	38600	13900	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	1	645	38600	10400	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	1	645	38600	5400	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	38800	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	38400	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	1	645	42100	5400	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	42300	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	42300	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	41900	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	41900	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	1	645	46200	5300	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	46400	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	645	46400	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	46000	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	1	642	46000	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+//Adversity-Silence복도 끝										
+										
+//보스방 시작										
+#MONSTER	1	643	39300	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	1	643	40000	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	1	643	39700	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+										
+#MONSTER	1	645	40700	37600	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	1	645	40900	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	1	645	40900	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	1	642	40500	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	1	642	40500	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+										
+#MONSTER	1	645	37900	37600	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	1	645	38100	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	1	645	38100	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	1	642	37700	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	1	642	37700	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+										
+#MONSTER	1	643	39300	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	1	643	40000	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	1	643	39700	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+										
+#MONSTER	1	643	41600	39900	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41800	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41800	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41400	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41400	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+										
+#MONSTER	1	643	41600	35500	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41800	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41800	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41400	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	41400	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+										
+#MONSTER	1	643	37100	35500	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	37300	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	37300	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	36900	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	36900	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+										
+#MONSTER	1	643	37100	39800	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	37300	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	37300	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	36900	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	1	644	36900	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+										
+#MONSTER	1	643	35800	40500	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36000	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36000	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	35600	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	35600	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+										
+#MONSTER	1	643	36700	34700	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36900	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36900	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36500	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	36500	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+										
+#MONSTER	1	643	42400	35100	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42600	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42600	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42200	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42200	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+										
+#MONSTER	1	643	42400	40200	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42600	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42600	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42200	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	1	642	42200	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+										
+#MONSTER	1	644	39300	36800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	39900	37200	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	40200	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	39900	38800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	39300	39100	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	38700	38700	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	38500	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	1	644	38600	37300	[SummonsBoss13]	[SummonsBossGroup4]	0			
+										
+#MONSTER	1	642	39300	36800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	643	39900	37200	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	644	40200	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	642	39900	38800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	643	39300	39100	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	644	38700	38700	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	642	38500	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	1	643	38600	37300	[SummonsBoss14]	[SummonsBossGroup5]	0			
+										
+#MONSTER	1	642	39300	36800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	643	39900	37200	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	653	40200	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	642	39900	38800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	643	39300	39100	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	653	38700	38700	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	642	38500	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	1	643	38600	37300	[SummonsBoss15]	[SummonsBossGroup6]	0			
+										
+//2단계 몬스터										
+//Entrance복도 시작										
+#MONSTER	2	659	23000	44900	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	2	658	23200	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	2	658	23200	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	2	658	22800	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	2	658	22800	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	2	659	21500	44600	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	2	658	21700	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	2	658	21700	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	2	658	21300	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	2	658	21300	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	2	659	24100	44600	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	2	658	24300	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	2	658	24300	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	2	658	23900	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	2	658	23900	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	2	659	17400	44600	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	2	658	17600	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	2	658	17600	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	2	658	17200	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	2	658	17200	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	2	659	14300	44600	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	2	658	14500	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	2	658	14500	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	2	658	14100	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	2	658	14100	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	2	659	9900	44600	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	2	658	10100	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	2	658	10100	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	2	658	9700	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	2	658	9700	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	2	647	23000	43800	[Entrance6]	[EntranceGroup5]	1			
+//1번Switch(탐욕의돌) 누르면 나오는 몬스터										
+#MONSTER	2	647	23000	44900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	657	22500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	658	22200	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	659	21900	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	657	23500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	658	23800	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	659	24100	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	657	23300	42900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	2	657	22700	42900	[Entrance7]	[EntranceGroup2]	0			
+//Entrance복도 끝										
+										
+//자비의방 시작										
+#MONSTER	2	657	5300	36900	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	2	658	5500	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	2	659	5500	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	2	658	5100	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	2	659	5100	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	2	657	5300	38700	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	2	658	5500	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	2	659	5500	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	2	658	5100	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	2	659	5100	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	2	657	3400	37800	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	2	658	3600	38000	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	2	659	3600	37600	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	2	658	3600	38500	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	2	659	3600	37100	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	2	657	6000	37700	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	2	658	6200	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	2	659	6200	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	2	658	5800	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	2	659	5800	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	2	657	9300	37200	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	2	658	9500	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	2	659	9500	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	2	658	9100	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	2	659	9100	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	2	657	9300	38100	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	2	658	9500	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	2	659	9500	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	2	658	9100	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	2	659	9100	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+//#MONSTER	2	657	7300	35900	[MercyRoom7]	[MercyRoomGroup6]	0			
+//#MONSTER	2	658	7500	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	2	659	7500	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	2	658	7100	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	2	659	7100	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//우측접근시 등장하는 몬스터										
+#MONSTER	2	647	5200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	2	647	5200	36800	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	2	647	5100	38600	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	6200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	6200	38100	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	6200	37300	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	5300	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	5600	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	5300	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	2	657	5600	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	6300	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	6300	37400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	6200	38300	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	4300	37200	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	4600	36700	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	4300	38400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	657	4600	38900	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	2	647	4700	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//좌측접근시 등장하는 몬스터										
+#MONSTER	2	657	9800	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	2	658	9500	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	2	659	9200	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	2	657	9200	38100	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	2	658	9200	37800	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	2	659	9200	37500	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	2	657	9200	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	2	658	9800	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	2	659	9500	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	2	657	10100	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	2	658	10100	37500	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	2	659	10100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	2	657	10100	38100	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	2	658	10100	38400	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	2	647	8100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	2	647	8100	38300	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	2	647	8100	37300	[MercyRoom13]	[MercyRoomGroup3]	0			
+										
+#MONSTER	2	647	7300	38600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	2	647	7300	36600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	2	647	6300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	2	647	8400	37700	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	2	647	7300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+//자비의방 끝										
+										
+//Mercy-LobbyWay 시작										
+#MONSTER	2	657	7400	30500	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	2	658	7600	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	2	659	7600	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	2	658	7200	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	2	659	7200	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	2	657	7400	28000	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	2	658	7600	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	2	659	7600	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	2	658	7200	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	2	659	7200	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	2	657	7400	24500	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	2	658	7600	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	2	659	7600	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	2	658	7200	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	2	659	7200	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+//Mercy-LobbyWay 끝										
+										
+//Lobby 시작										
+#MONSTER	2	657	7700	16500	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	2	658	7900	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	2	659	7900	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	2	658	7500	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	2	659	7500	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	2	657	5100	16600	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	2	658	5300	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	2	659	5300	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	2	658	4900	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	2	659	4900	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	2	657	10600	16600	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	2	658	10800	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	2	659	10800	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	2	658	10400	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	2	659	10400	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	2	657	7700	13900	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	2	658	7900	14100	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	2	659	7900	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	2	658	7500	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	2	659	7500	14100	[Lobby4]	[LobbyGroup12]	0			
+//Switch 5번 올리면 나오는 몬스터										
+#MONSTER	2	647	4800	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	648	5100	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	648	4500	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	648	5100	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	648	4500	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	658	4800	17200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	658	4800	15800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	658	5500	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	658	4100	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	2	659	6900	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	2	657	8500	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	2	658	7700	17300	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	2	659	7700	15700	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	2	647	10600	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	648	10900	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	648	10300	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	648	10900	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	648	10300	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	657	10600	17300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	657	10600	15900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	657	11300	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	657	9900	16600	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	2	659	6900	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	2	657	8500	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	2	658	7700	20200	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	2	659	7700	18600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	2	647	7500	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	648	7800	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	648	7200	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	648	7800	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	648	7200	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	659	7500	14200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	659	7500	12800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	659	8200	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	659	6800	13500	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	2	659	4000	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	2	657	5600	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	2	658	4800	17400	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	2	659	4800	15800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	2	647	8200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	2	647	7200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	2	647	7200	15800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	2	647	8200	15800	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	648	10300	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	657	11100	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	658	10700	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	659	10300	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	658	10700	16200	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	659	9900	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	657	11500	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	658	10700	17400	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	2	659	10700	15800	[Lobby8]	[LobbyGroup6]	0			
+//Switch 7번 올리면 나오는 몬스터										
+#MONSTER	2	647	7700	16500	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	2	648	7200	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	2	648	8100	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	2	648	7700	16000	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	2	648	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	657	8100	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	658	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	659	7300	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	658	7700	16100	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	659	6900	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	657	8500	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	658	7700	17300	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	2	659	7700	15700	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	2	648	10200	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	648	10200	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	648	10200	17400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	648	10200	15900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	648	10200	15400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	647	10500	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	658	10500	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	658	15000	15900	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	2	658	7700	19000	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	2	659	6900	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	2	657	8500	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	2	658	7700	20200	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	2	659	7700	18600	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	2	648	5200	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	648	5200	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	648	5200	15500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	648	5200	17000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	648	5200	17500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	647	4900	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	658	4900	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	658	4900	17000	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	2	658	4800	16200	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	2	659	4000	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	2	657	5600	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	2	658	4800	17400	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	2	659	4800	15800	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	2	648	7600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	648	7100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	648	6600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	648	8100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	648	8600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	647	7600	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	658	7100	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	2	658	8100	19600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	2	658	10700	16200	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	2	659	9900	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	2	657	11500	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	2	658	10700	17400	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	2	659	10700	15800	[Lobby12]	[LobbyGroup9]	0			
+//Lobby 끝										
+										
+//Lobby-PatienceWay 시작										
+//LobbyEntrance쪽 몬스터										
+#MONSTER	2	646	8000	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	658	8000	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	657	8000	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	646	8000	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	658	7700	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	657	7400	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	646	7100	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	658	7100	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	657	7100	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	646	7100	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	658	7400	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	2	657	7700	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+//Lobby-PatienceWay 중간 몬스터										
+#MONSTER	2	646	11400	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	658	11400	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	657	11400	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	646	11400	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	658	11100	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	657	10800	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	646	10500	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	658	10500	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	657	10500	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	646	10500	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	658	10800	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	2	657	11100	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+//인내의방쪽 몬스터										
+#MONSTER	2	646	16700	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	658	16700	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	657	16700	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	646	16700	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	658	16400	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	657	16100	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	646	15800	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	658	15800	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	657	15800	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	646	15800	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	658	16100	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	2	657	16400	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+//Switch 9번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	2	647	7600	8900	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	2	646	7800	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	2	646	7800	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	2	646	7400	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	2	646	7400	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	649	7400	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	646	7100	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	648	7100	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	649	7100	8800	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	646	7100	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	648	7400	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	2	649	7700	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//Switch 9번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	2	647	10900	8900	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	2	648	11100	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	2	648	11100	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	2	648	10700	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	2	648	10700	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	649	10800	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	646	10500	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	648	10500	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	649	10500	8800	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	646	10500	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	648	10800	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	2	649	11100	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//Switch 9번 올리면 나오는 인내의방쪽 몬스터										
+#MONSTER	2	647	16200	8900	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	2	649	16400	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	2	649	16400	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	2	649	16000	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	2	649	16000	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	649	16100	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	646	15800	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	648	15800	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	649	15800	8800	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	646	15800	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	648	16100	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	2	649	16400	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//Switch 10번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	2	647	13300	8600	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+#MONSTER	2	647	13300	9200	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	649	8000	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	646	8000	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	648	7700	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	649	7400	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	646	7100	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	648	7100	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	649	7100	8800	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	646	7100	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	648	7400	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	2	649	7700	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//Switch 10번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	2	647	9100	8600	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+#MONSTER	2	647	9100	9300	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	657	11400	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	646	11400	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	658	11100	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	657	10800	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	646	10500	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	658	10500	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	657	10500	8800	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	646	10500	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	658	10800	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	2	657	11100	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//Switch 10번 올리면 나오는 인내의방쪽 몬스터										
+//#MONSTER	2	646	16700	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	658	16700	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	657	16700	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	646	16700	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	658	16400	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	657	16100	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	646	15800	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	658	15800	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	657	15800	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	646	15800	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	658	16100	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	2	657	16400	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//Lobby-PatienceWay 끝										
+										
+//인내의방 시작										
+#MONSTER	2	646	15800	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	648	16000	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	658	16000	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	657	15600	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	658	15600	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	657	16000	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	646	15800	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	657	15600	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	646	15800	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	658	15400	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	658	16200	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	659	15800	3800	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	2	659	15800	3000	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+//죽이면 다른 몬스터 소환하게 하는 몬스터 4마리										
+#MONSTER	2	647	16300	2100	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	2	646	16500	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	2	647	15300	2000	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	2	648	15100	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 1그룹										
+#MONSTER	2	647	16300	2100	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	2	646	16500	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	2	646	15300	2000	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	2	648	15100	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 2그룹										
+#MONSTER	2	647	16100	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	2	646	16500	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	2	646	15600	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	2	648	15100	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+//인내의방 끝										
+										
+//Adversity의방 시작										
+#MONSTER	2	647	17200	16600	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	2	649	17400	16800	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	2	648	17400	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	2	649	17000	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	2	648	17000	16800	[Adversity1]	[AdversityGroup1]	0			
+										
+#MONSTER	2	647	19000	16800	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	2	649	19200	17000	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	2	648	19200	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	2	649	18800	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	2	648	18800	17000	[Adversity2]	[AdversityGroup1]	0			
+										
+#MONSTER	2	647	22600	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	646	22800	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	648	22800	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	649	22400	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	646	22400	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	648	22800	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	649	22600	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	646	22400	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	648	22600	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	649	22200	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	646	23000	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	648	22600	17200	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	2	649	22600	16400	[Adversity3]	[AdversityGroup3]	0			
+										
+#MONSTER	2	648	22600	14200	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	2	649	22800	14400	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	2	648	22800	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	2	649	22400	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	2	648	22400	14400	[Adversity4]	[AdversityGroup4]	0			
+										
+#MONSTER	2	647	24600	16900	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	2	649	24800	17100	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	2	648	24800	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	2	649	24400	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	2	648	24400	17100	[Adversity5]	[AdversityGroup5]	0			
+										
+#MONSTER	2	647	26700	16700	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	2	649	26900	16900	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	2	648	26900	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	2	649	26500	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	2	648	26500	16900	[Adversity6]	[AdversityGroup5]	0			
+										
+#MONSTER	2	647	30200	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	646	30400	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	648	30400	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	649	30000	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	646	30000	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	648	30400	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	649	30200	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	646	30000	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	648	30200	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	649	29800	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	646	30600	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	648	30200	17600	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	2	649	30200	16800	[Adversity7]	[AdversityGroup6]	0			
+										
+#MONSTER	2	648	30200	19200	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	2	649	30400	19400	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	2	648	30400	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	2	649	30000	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	2	648	30000	19400	[Adversity8]	[AdversityGroup7]	0			
+										
+#MONSTER	2	648	33600	16900	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	2	649	33800	17100	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	2	648	33800	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	2	649	33400	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	2	648	33400	17100	[Adversity8]	[AdversityGroup8]	0			
+//Adversity의 방 몬스터 다 잡으면 나오는 몬스터										
+#MONSTER	2	646	17200	16600	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	2	649	17400	16800	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	2	646	17400	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	2	649	17000	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	2	646	17000	16800	[Adversity9]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	19000	16800	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	2	649	19200	17000	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	2	646	19200	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	2	649	18800	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	2	646	18800	17000	[Adversity10]	[AdversityGroup2]	0			
+										
+//#MONSTER	2	647	22600	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22800	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	22800	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22400	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	22400	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22800	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	22600	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22400	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	22600	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22200	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	23000	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	646	22600	17200	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	2	649	22600	16400	[Adversity11]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	22600	14200	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	2	649	22800	14400	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	2	646	22800	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	2	649	22400	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	2	646	22400	14400	[Adversity12]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	24600	16900	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	2	649	24800	17100	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	2	646	24800	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	2	649	24400	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	2	646	24400	17100	[Adversity13]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	26700	16700	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	2	649	26900	16900	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	2	646	26900	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	2	649	26500	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	2	646	26500	16900	[Adversity14]	[AdversityGroup2]	0			
+										
+//#MONSTER	2	647	30200	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	30400	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30400	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	30000	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30000	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	30400	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30200	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	30000	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30200	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	29800	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30600	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	646	30200	17600	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	2	649	30200	16800	[Adversity15]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	30200	19200	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	649	30400	19400	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	646	30400	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	649	30000	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	646	30000	19400	[Adversity16]	[AdversityGroup2]	0			
+										
+#MONSTER	2	646	33600	16900	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	649	33800	17100	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	646	33800	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	649	33400	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	2	646	33400	17100	[Adversity16]	[AdversityGroup2]	0			
+//Adversity의방 끝										
+										
+//숨겨진 Silence의 방 시작										
+//Silence의 방 포탈 생성과 동시에 생성되는 몬스터										
+#MONSTER	2	658	47400	17800	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	2	659	47600	18000	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	2	658	47600	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	2	659	47200	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	2	658	47200	18000	[Silence1]	[SilenceGroup3]	0			
+//#MONSTER	2	658	47400	16600	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	2	659	47600	16800	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	2	658	47600	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	2	659	47200	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	2	658	47200	16800	[Silence2]	[SilenceGroup3]	0			
+#MONSTER	2	658	46200	16600	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	2	659	46400	16800	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	2	658	46400	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	2	659	46000	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	2	658	46000	16800	[Silence3]	[SilenceGroup4]	0			
+//#MONSTER	2	658	44900	16600	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	2	659	45100	16800	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	2	658	45100	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	2	659	44700	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	2	658	44700	16800	[Silence4]	[SilenceGroup3]	0			
+#MONSTER	2	647	45000	14200	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	2	646	45200	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	2	646	45200	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	2	648	44800	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	2	648	44800	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	2	647	47400	14200	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	2	646	47600	14400	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	2	646	47600	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	2	649	47200	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	2	649	47200	14400	[Silence10]	[SilenceGroup4]	0			
+										
+//#MONSTER	2	647	43800	14200	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	2	646	44000	14400	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	2	646	44000	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	2	649	43600	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	2	649	43600	14400	[Silence6]	[SilenceGroup1]	0			
+//#MONSTER	2	647	43800	13000	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	2	646	44000	13200	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	2	646	44000	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	2	648	43600	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	2	648	43600	13200	[Silence7]	[SilenceGroup1]	0			
+//#MONSTER	2	647	45000	13000	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	2	646	45200	13200	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	2	646	45200	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	2	649	44800	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	2	649	44800	13200	[Silence8]	[SilenceGroup1]	0			
+										
+//#MONSTER	2	647	48600	14200	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	2	646	48800	14400	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	2	646	48800	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	2	648	48400	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	2	648	48400	14400	[Silence9]	[SilenceGroup2]	0			
+//#MONSTER	2	647	47400	13000	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	2	646	47600	13200	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	2	646	47600	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	2	648	47200	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	2	648	47200	13200	[Silence11]	[SilenceGroup2]	0			
+//#MONSTER	2	647	48600	13000	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	2	646	48800	13200	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	2	646	48800	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	2	649	48400	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	2	649	48400	13200	[Silence12]	[SilenceGroup2]	0			
+//숨겨진 Silence의 방 시작										
+										
+//Adversity-Hardship복도 시작										
+//#MONSTER	2	646	22600	5800	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	2	648	22800	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	2	648	22800	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	2	648	22400	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	2	649	22400	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+										
+#MONSTER	2	646	24500	4200	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	2	648	24700	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	2	648	24700	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	2	648	24300	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	2	649	24300	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+//좌표밟으면 Group2 등장										
+#MONSTER	2	649	22700	4200	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	2	649	22900	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	2	649	22900	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	2	646	22500	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	2	646	22500	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+//Adversity-Hardship복도 끝										
+//Hardship의 방 시작										
+#MONSTER	2	649	30000	6900	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	2	646	30200	7100	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	2	649	30200	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	2	646	29800	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	2	647	29800	7100	[Hardship1]	[HardshipGroup1]	0			
+										
+#MONSTER	2	649	31500	6900	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	2	646	31700	7100	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	2	649	31700	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	2	646	31300	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	2	647	31300	7100	[Hardship2]	[HardshipGroup1]	0			
+										
+//#MONSTER	2	657	30200	5900	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30400	6100	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30400	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30000	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30000	6100	[Hardship3]	[HardshipGroup1]	0			
+										
+//#MONSTER	2	657	31100	5900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	658	31300	6100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	659	31300	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30900	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30900	6100	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	2	647	30600	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	646	30800	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	648	30800	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	649	30400	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	646	30400	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	648	30800	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	649	30600	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	646	30400	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	648	30600	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	649	30200	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	646	31000	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	648	30600	4900	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	2	649	30600	4100	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	2	649	31500	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	646	31700	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	649	31700	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	646	31300	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	647	31300	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	2	649	30000	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	646	30200	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	649	30200	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	646	29800	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	2	647	29800	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	2	657	31100	3100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	658	31300	3300	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	659	31300	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30900	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30900	3300	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	2	657	30200	3100	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30400	3300	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30400	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	2	658	30000	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	2	659	30000	3300	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	2	649	28700	1800	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	2	649	28900	2000	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	2	649	28900	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	2	646	28500	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	2	646	28500	2000	[Hardship6]	[HardshipGroup2]	0			
+										
+#MONSTER	2	649	27800	1800	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	28000	2000	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	28000	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	27600	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	27600	2000	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	2	649	28700	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	28900	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	28900	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	28500	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	28500	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	2	649	27600	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	27800	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	649	27800	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	27400	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	2	646	27400	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	2	647	30700	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	646	31000	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	648	30400	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	649	31000	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	646	30400	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	648	30700	6300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	649	30700	4900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	646	31400	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	2	648	30000	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	2	649	30300	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	2	646	31100	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	2	648	30700	6000	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	2	649	30700	5200	[Hardship8]	[HardshipGroup3]	0			
+										
+#MONSTER	2	647	30700	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	646	31000	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	648	30400	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	649	31000	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	646	30400	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	648	30700	4400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	649	30700	3000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	646	31400	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	2	648	30000	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	2	649	30300	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	2	646	31100	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	2	648	30700	4100	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	2	649	30700	3300	[Hardship9]	[HardshipGroup4]	0			
+//Hardship의 방 끝										
+//Adversity-Pain복도 시작										
+#MONSTER	2	649	30200	28700	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	2	649	30400	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	2	649	30400	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	2	646	30000	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	2	646	30000	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+										
+#MONSTER	2	649	25600	28700	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	2	649	25800	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	2	649	25800	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	2	646	25400	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	2	646	25400	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+//Adversity-Pain복도 끝										
+//고통의 방 시작										
+#MONSTER	2	647	15200	30800	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	649	15400	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	649	15400	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	646	15000	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	646	15000	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	647	15200	32000	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	649	15400	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	649	15400	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	646	15000	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	646	15000	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	2	659	18200	31700	[Switch24]	[PainGroup1]	0			
+#MONSTER	2	657	18400	31900	[Switch24]	[PainGroup1]	0			
+#MONSTER	2	658	18400	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	2	657	18000	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	2	658	18000	31900	[Switch24]	[PainGroup1]	0			
+//#MONSTER	2	659	17800	28400	[Switch22]	[PainGroup1]	0			
+//#MONSTER	2	657	18000	28600	[Switch22]	[PainGroup1]	0			
+//#MONSTER	2	658	18000	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	2	657	17600	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	2	658	17600	28600	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	659	17800	27400	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	657	18000	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	658	18000	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	657	17600	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	658	17600	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	2	659	17800	29400	[Switch23]	[PainGroup1]	0			
+#MONSTER	2	657	18000	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	2	658	18000	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	2	657	17600	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	2	658	17600	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	2	659	18300	25600	[Switch21]	[PainGroup1]	0			
+#MONSTER	2	657	18500	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	2	658	18500	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	2	657	18100	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	2	658	18100	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	2	647	14900	25400	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	649	15100	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	649	15100	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	646	14700	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	646	14700	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	647	14900	26300	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	649	15100	26500	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	649	15100	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	646	14700	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	2	646	14700	26500	[Switch14]	[PainGroup1]	0			
+										
+#MONSTER	2	647	16600	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	646	16800	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	648	16800	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	649	16400	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	646	16400	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	648	16800	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	649	16600	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	646	16400	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	648	16600	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	649	16200	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	646	17000	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	648	16600	26300	[Pain1]	[PainGroup2]	0			
+#MONSTER	2	649	16600	25500	[Pain1]	[PainGroup2]	0			
+										
+#MONSTER	2	647	16800	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	646	17000	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	648	17000	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	649	16600	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	646	16600	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	648	17000	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	649	16800	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	646	16600	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	648	16800	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	649	16400	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	646	17200	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	648	16800	31700	[Pain2]	[PainGroup2]	0			
+#MONSTER	2	649	16800	30900	[Pain2]	[PainGroup2]	0			
+//고통의 방 끝										
+//Adversity-Silence복도 시작										
+#MONSTER	2	649	38600	13900	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	2	649	38600	10400	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	2	649	38600	5400	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	38800	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	38400	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	2	649	42100	5400	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	42300	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	42300	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	41900	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	41900	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	2	649	46200	5300	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	46400	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	649	46400	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	46000	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	2	646	46000	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+//Adversity-Silence복도 끝										
+										
+//보스방 시작										
+#MONSTER	2	647	39300	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	2	647	40000	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	2	647	39700	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+										
+#MONSTER	2	649	40700	37600	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	2	649	40900	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	2	649	40900	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	2	646	40500	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	2	646	40500	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+										
+#MONSTER	2	649	37900	37600	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	2	649	38100	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	2	649	38100	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	2	646	37700	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	2	646	37700	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+										
+#MONSTER	2	647	39300	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	2	647	40000	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	2	647	39700	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+										
+#MONSTER	2	647	41600	39900	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41800	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41800	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41400	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41400	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+										
+#MONSTER	2	647	41600	35500	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41800	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41800	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41400	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	41400	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+										
+#MONSTER	2	647	37100	35500	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	37300	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	37300	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	36900	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	36900	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+										
+#MONSTER	2	647	37100	39800	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	37300	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	37300	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	36900	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	2	648	36900	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+										
+#MONSTER	2	647	35800	40500	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36000	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36000	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	35600	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	35600	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+										
+#MONSTER	2	647	36700	34700	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36900	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36900	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36500	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	36500	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+										
+#MONSTER	2	647	42400	35100	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42600	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42600	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42200	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42200	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+										
+#MONSTER	2	647	42400	40200	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42600	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42600	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42200	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	2	646	42200	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+										
+#MONSTER	2	648	39300	36800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	39900	37200	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	40200	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	39900	38800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	39300	39100	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	38700	38700	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	38500	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	2	648	38600	37300	[SummonsBoss13]	[SummonsBossGroup4]	0			
+										
+#MONSTER	2	646	39300	36800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	647	39900	37200	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	648	40200	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	646	39900	38800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	647	39300	39100	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	648	38700	38700	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	646	38500	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	2	647	38600	37300	[SummonsBoss14]	[SummonsBossGroup5]	0			
+										
+#MONSTER	2	646	39300	36800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	647	39900	37200	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	653	40200	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	646	39900	38800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	647	39300	39100	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	653	38700	38700	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	646	38500	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	2	647	38600	37300	[SummonsBoss15]	[SummonsBossGroup6]	0			
+										
+//3단계 몬스터										
+//Entrance복도 시작										
+#MONSTER	3	662	23000	44900	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	3	661	23200	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	3	661	23200	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	3	661	22800	44700	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	3	661	22800	45100	[Entrance1]	[EntranceGroup6]	1			
+#MONSTER	3	662	21500	44600	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	3	661	21700	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	3	661	21700	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	3	661	21300	44400	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	3	661	21300	44800	[Entrance2]	[EntranceGroup1]	1			
+#MONSTER	3	662	24100	44600	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	3	661	24300	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	3	661	24300	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	3	661	23900	44400	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	3	661	23900	44800	[Entrance3]	[EntranceGroup7]	1			
+#MONSTER	3	662	17400	44600	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	3	661	17600	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	3	661	17600	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	3	661	17200	44400	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	3	661	17200	44800	[Entrance4]	[EntranceGroup3]	1			
+#MONSTER	3	662	14300	44600	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	3	661	14500	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	3	661	14500	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	3	661	14100	44400	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	3	661	14100	44800	[Entrance5]	[EntranceGroup4]	1			
+#MONSTER	3	662	9900	44600	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	3	661	10100	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	3	661	10100	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	3	661	9700	44400	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	3	661	9700	44800	[Entrance6]	[EntranceGroup5]	1			
+#MONSTER	3	651	23000	43800	[Entrance6]	[EntranceGroup5]	1			
+//1번Switch(탐욕의돌) 누르면 나오는 몬스터										
+#MONSTER	3	651	23000	44900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	660	22500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	661	22200	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	662	21900	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	660	23500	44800	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	661	23800	44300	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	662	24100	43600	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	660	23300	42900	[Entrance7]	[EntranceGroup2]	0			
+#MONSTER	3	660	22700	42900	[Entrance7]	[EntranceGroup2]	0			
+//Entrance복도 끝										
+										
+//자비의방 시작										
+#MONSTER	3	660	5300	36900	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	3	661	5500	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	3	662	5500	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	3	661	5100	36700	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	3	662	5100	37100	[MercyRoom1]	[MercyRoomGroup1]	0			
+#MONSTER	3	660	5300	38700	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	3	661	5500	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	3	662	5500	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	3	661	5100	38500	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	3	662	5100	38900	[MercyRoom2]	[MercyRoomGroup4]	0			
+#MONSTER	3	660	3400	37800	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	3	661	3600	38000	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	3	662	3600	37600	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	3	661	3600	38500	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	3	662	3600	37100	[MercyRoom3]	[MercyRoomGroup9]	0			
+#MONSTER	3	660	6000	37700	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	3	661	6200	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	3	662	6200	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	3	661	5800	37500	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	3	662	5800	37900	[MercyRoom4]	[MercyRoomGroup8]	0			
+#MONSTER	3	660	9300	37200	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	3	661	9500	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	3	662	9500	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	3	661	9100	37000	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	3	662	9100	37400	[MercyRoom5]	[MercyRoomGroup5]	0			
+#MONSTER	3	660	9300	38100	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	3	661	9500	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	3	662	9500	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	3	661	9100	37900	[MercyRoom6]	[MercyRoomGroup6]	0			
+#MONSTER	3	662	9100	38300	[MercyRoom6]	[MercyRoomGroup6]	0			
+//#MONSTER	3	660	7300	35900	[MercyRoom7]	[MercyRoomGroup6]	0			
+//#MONSTER	3	661	7500	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	3	662	7500	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	3	661	7100	35700	[MercyRoom7]	[MercyRoomGroup1]	0			
+//#MONSTER	3	662	7100	36100	[MercyRoom7]	[MercyRoomGroup1]	0			
+//우측접근시 등장하는 몬스터										
+#MONSTER	3	651	5200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	3	651	5200	36800	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	3	651	5100	38600	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	6200	37700	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	6200	38100	[MercyRoom8]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	6200	37300	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	5300	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	5600	36800	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	5300	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+#MONSTER	3	660	5600	38600	[MercyRoom9]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	6300	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	6300	37400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	6200	38300	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	4300	37200	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	4600	36700	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	4300	38400	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	660	4600	38900	[MercyRoom10]	[MercyRoomGroup2]	0			
+//#MONSTER	3	651	4700	37800	[MercyRoom10]	[MercyRoomGroup2]	0			
+//좌측접근시 등장하는 몬스터										
+#MONSTER	3	660	9800	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	3	661	9500	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	3	662	9200	38400	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	3	660	9200	38100	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	3	661	9200	37800	[MercyRoom11]	[MercyRoomGroup3]	0			
+#MONSTER	3	662	9200	37500	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	3	660	9200	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	3	661	9800	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	3	662	9500	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	3	660	10100	37200	[MercyRoom12]	[MercyRoomGroup3]	0			
+#MONSTER	3	661	10100	37500	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	3	662	10100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	3	660	10100	38100	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	3	661	10100	38400	[MercyRoom13]	[MercyRoomGroup3]	0			
+#MONSTER	3	651	8100	37800	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	3	651	8100	38300	[MercyRoom13]	[MercyRoomGroup3]	0			
+//#MONSTER	3	651	8100	37300	[MercyRoom13]	[MercyRoomGroup3]	0			
+										
+#MONSTER	3	651	7300	38600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	3	651	7300	36600	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	3	651	6300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	3	651	8400	37700	[MercyRoom14]	[MercyRoomGroup7]	0			
+#MONSTER	3	651	7300	37800	[MercyRoom14]	[MercyRoomGroup7]	0			
+//자비의방 끝										
+										
+//Mercy-LobbyWay 시작										
+#MONSTER	3	660	7400	30500	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	3	661	7600	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	3	662	7600	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	3	661	7200	30300	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	3	662	7200	30700	[Mercy-LobbyWay1]	[Mercy-LobbyWayGroup1]	0			
+#MONSTER	3	660	7400	28000	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	3	661	7600	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	3	662	7600	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	3	661	7200	27800	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	3	662	7200	28200	[Mercy-LobbyWay2]	[Mercy-LobbyWayGroup2]	0			
+#MONSTER	3	660	7400	24500	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	3	661	7600	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	3	662	7600	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	3	661	7200	24300	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+#MONSTER	3	662	7200	24700	[Mercy-LobbyWay3]	[Mercy-LobbyWayGroup3]	0			
+//Mercy-LobbyWay 끝										
+										
+//Lobby 시작										
+#MONSTER	3	660	7700	16500	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	3	661	7900	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	3	662	7900	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	3	661	7500	16300	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	3	662	7500	16700	[Lobby1]	[LobbyGroup1]	0			
+#MONSTER	3	660	5100	16600	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	3	661	5300	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	3	662	5300	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	3	661	4900	16400	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	3	662	4900	16800	[Lobby2]	[LobbyGroup10]	0			
+#MONSTER	3	660	10600	16600	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	3	661	10800	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	3	662	10800	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	3	661	10400	16400	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	3	662	10400	16800	[Lobby3]	[LobbyGroup11]	0			
+#MONSTER	3	660	7700	13900	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	3	661	7900	14100	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	3	662	7900	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	3	661	7500	13700	[Lobby4]	[LobbyGroup12]	0			
+#MONSTER	3	662	7500	14100	[Lobby4]	[LobbyGroup12]	0			
+//Switch 5번 올리면 나오는 몬스터										
+#MONSTER	3	651	4800	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	652	5100	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	652	4500	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	652	5100	16200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	652	4500	16800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	661	4800	17200	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	661	4800	15800	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	661	5500	16500	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	661	4100	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	3	662	6900	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	3	660	8500	16500	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	3	661	7700	17300	[Lobby5]	[LobbyGroup2]	0			
+//#MONSTER	3	662	7700	15700	[Lobby5]	[LobbyGroup2]	0			
+#MONSTER	3	651	10600	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	652	10900	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	652	10300	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	652	10900	16300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	652	10300	16900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	660	10600	17300	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	660	10600	15900	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	660	11300	16600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	660	9900	16600	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	3	662	6900	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	3	660	8500	19400	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	3	661	7700	20200	[Lobby6]	[LobbyGroup4]	0			
+//#MONSTER	3	662	7700	18600	[Lobby6]	[LobbyGroup4]	0			
+#MONSTER	3	651	7500	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	652	7800	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	652	7200	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	652	7800	13200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	652	7200	13800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	662	7500	14200	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	662	7500	12800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	662	8200	13500	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	662	6800	13500	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	3	662	4000	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	3	660	5600	16600	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	3	661	4800	17400	[Lobby7]	[LobbyGroup5]	0			
+//#MONSTER	3	662	4800	15800	[Lobby7]	[LobbyGroup5]	0			
+#MONSTER	3	651	8200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	3	651	7200	16800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	3	651	7200	15800	[Lobby8]	[LobbyGroup6]	0			
+#MONSTER	3	651	8200	15800	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	652	10300	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	660	11100	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	661	10700	17000	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	662	10300	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	661	10700	16200	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	662	9900	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	660	11500	16600	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	661	10700	17400	[Lobby8]	[LobbyGroup6]	0			
+//#MONSTER	3	662	10700	15800	[Lobby8]	[LobbyGroup6]	0			
+//Switch 7번 올리면 나오는 몬스터										
+#MONSTER	3	651	7700	16500	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	3	652	7200	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	3	652	8100	16400	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	3	652	7700	16000	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	3	652	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	660	8100	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	661	7700	16900	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	662	7300	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	661	7700	16100	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	662	6900	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	660	8500	16500	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	661	7700	17300	[Lobby9]	[LobbyGroup3]	0			
+//#MONSTER	3	662	7700	15700	[Lobby9]	[LobbyGroup3]	0			
+#MONSTER	3	652	10200	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	652	10200	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	652	10200	17400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	652	10200	15900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	652	10200	15400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	651	10500	16400	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	661	10500	16900	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	661	15000	15900	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	3	661	7700	19000	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	3	662	6900	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	3	660	8500	19400	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	3	661	7700	20200	[Lobby10]	[LobbyGroup7]	0			
+//#MONSTER	3	662	7700	18600	[Lobby10]	[LobbyGroup7]	0			
+#MONSTER	3	652	5200	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	652	5200	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	652	5200	15500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	652	5200	17000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	652	5200	17500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	651	4900	16500	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	661	4900	16000	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	661	4900	17000	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	3	661	4800	16200	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	3	662	4000	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	3	660	5600	16600	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	3	661	4800	17400	[Lobby11]	[LobbyGroup8]	0			
+//#MONSTER	3	662	4800	15800	[Lobby11]	[LobbyGroup8]	0			
+#MONSTER	3	652	7600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	652	7100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	652	6600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	652	8100	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	652	8600	19300	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	651	7600	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	661	7100	19600	[Lobby12]	[LobbyGroup9]	0			
+#MONSTER	3	661	8100	19600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	3	661	10700	16200	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	3	662	9900	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	3	660	11500	16600	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	3	661	10700	17400	[Lobby12]	[LobbyGroup9]	0			
+//#MONSTER	3	662	10700	15800	[Lobby12]	[LobbyGroup9]	0			
+//Lobby 끝										
+										
+//Lobby-PatienceWay 시작										
+//LobbyEntrance쪽 몬스터										
+#MONSTER	3	650	8000	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	661	8000	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	660	8000	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	650	8000	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	661	7700	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	660	7400	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	650	7100	9400	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	661	7100	9100	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	660	7100	8800	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	650	7100	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	661	7400	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+#MONSTER	3	660	7700	8500	[Lobby-PatienceWay1]	[Lobby-PatienceWayGroup1]	1			
+//Lobby-PatienceWay 중간 몬스터										
+#MONSTER	3	650	11400	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	661	11400	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	660	11400	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	650	11400	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	661	11100	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	660	10800	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	650	10500	9400	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	661	10500	9100	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	660	10500	8800	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	650	10500	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	661	10800	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+#MONSTER	3	660	11100	8500	[Lobby-PatienceWay2]	[Lobby-PatienceWayGroup2]	1			
+//인내의방쪽 몬스터										
+#MONSTER	3	650	16700	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	661	16700	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	660	16700	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	650	16700	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	661	16400	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	660	16100	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	650	15800	9400	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	661	15800	9100	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	660	15800	8800	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	650	15800	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	661	16100	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+#MONSTER	3	660	16400	8500	[Lobby-PatienceWay3]	[Lobby-PatienceWayGroup3]	1			
+//Switch 9번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	3	651	7600	8900	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	3	650	7800	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	3	650	7800	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	3	650	7400	8700	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+#MONSTER	3	650	7400	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	653	7400	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	650	7100	9400	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	652	7100	9100	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	653	7100	8800	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	650	7100	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	652	7400	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//#MONSTER	3	653	7700	8500	[Lobby-PatienceWay4]	[Switch9Group1]	0			
+//Switch 9번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	3	651	10900	8900	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	3	652	11100	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	3	652	11100	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	3	652	10700	8700	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+#MONSTER	3	652	10700	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	653	10800	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	650	10500	9400	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	652	10500	9100	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	653	10500	8800	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	650	10500	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	652	10800	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//#MONSTER	3	653	11100	8500	[Lobby-PatienceWay5]	[Switch9Group2]	0			
+//Switch 9번 올리면 나오는 인내의방쪽 몬스터										
+#MONSTER	3	651	16200	8900	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	3	653	16400	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	3	653	16400	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	3	653	16000	8700	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+#MONSTER	3	653	16000	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	653	16100	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	650	15800	9400	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	652	15800	9100	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	653	15800	8800	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	650	15800	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	652	16100	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//#MONSTER	3	653	16400	8500	[Lobby-PatienceWay6]	[Switch9Group3]	0			
+//Switch 10번 올리면 나오는 LobbyEntrance쪽 몬스터										
+#MONSTER	3	651	13300	8600	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+#MONSTER	3	651	13300	9200	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	653	8000	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	650	8000	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	652	7700	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	653	7400	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	650	7100	9400	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	652	7100	9100	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	653	7100	8800	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	650	7100	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	652	7400	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//#MONSTER	3	653	7700	8500	[Lobby-PatienceWay7]	[Switch10Group1]	0			
+//Switch 10번 올리면 나오는 중앙쪽 몬스터										
+#MONSTER	3	651	9100	8600	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+#MONSTER	3	651	9100	9300	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	660	11400	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	650	11400	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	661	11100	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	660	10800	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	650	10500	9400	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	661	10500	9100	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	660	10500	8800	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	650	10500	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	661	10800	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//#MONSTER	3	660	11100	8500	[Lobby-PatienceWay8]	[Switch10Group2]	0			
+//Switch 10번 올리면 나오는 인내의방쪽 몬스터										
+//#MONSTER	3	650	16700	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	661	16700	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	660	16700	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	650	16700	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	661	16400	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	660	16100	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	650	15800	9400	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	661	15800	9100	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	660	15800	8800	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	650	15800	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	661	16100	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//#MONSTER	3	660	16400	8500	[Lobby-PatienceWay9]	[Switch10Group3]	0			
+//Lobby-PatienceWay 끝										
+										
+//인내의방 시작										
+#MONSTER	3	650	15800	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	652	16000	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	661	16000	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	660	15600	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	661	15600	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	660	16000	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	650	15800	3600	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	660	15600	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	650	15800	3200	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	661	15400	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	661	16200	3400	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	662	15800	3800	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+#MONSTER	3	662	15800	3000	[PatienceRoom1]	[PatienceRoomGroup1]	0			
+//죽이면 다른 몬스터 소환하게 하는 몬스터 4마리										
+#MONSTER	3	651	16300	2100	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	3	650	16500	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	3	651	15300	2000	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+#MONSTER	3	652	15100	2400	[PatienceRoom2]	[PatienceRoomGroup2]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 1그룹										
+#MONSTER	3	651	16300	2100	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	3	650	16500	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	3	650	15300	2000	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+#MONSTER	3	652	15100	2400	[PatienceRoom3]	[PatienceRoomGroup3]	0			
+//[PatienceRoomGroup2]가 죽으면 생성되는 몬스터 2그룹										
+#MONSTER	3	651	16100	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	3	650	16500	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	3	650	15600	3600	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+#MONSTER	3	652	15100	3300	[PatienceRoom4]	[PatienceRoomGroup4]	0			
+//인내의방 끝										
+										
+//Adversity의방 시작										
+#MONSTER	3	651	17200	16600	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	3	653	17400	16800	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	3	652	17400	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	3	653	17000	16400	[Adversity1]	[AdversityGroup1]	0			
+#MONSTER	3	652	17000	16800	[Adversity1]	[AdversityGroup1]	0			
+										
+#MONSTER	3	651	19000	16800	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	3	653	19200	17000	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	3	652	19200	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	3	653	18800	16600	[Adversity2]	[AdversityGroup1]	0			
+#MONSTER	3	652	18800	17000	[Adversity2]	[AdversityGroup1]	0			
+										
+#MONSTER	3	651	22600	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	650	22800	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	652	22800	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	653	22400	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	650	22400	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	652	22800	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	653	22600	17000	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	650	22400	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	652	22600	16600	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	653	22200	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	650	23000	16800	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	652	22600	17200	[Adversity3]	[AdversityGroup3]	0			
+#MONSTER	3	653	22600	16400	[Adversity3]	[AdversityGroup3]	0			
+										
+#MONSTER	3	652	22600	14200	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	3	653	22800	14400	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	3	652	22800	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	3	653	22400	14000	[Adversity4]	[AdversityGroup4]	0			
+#MONSTER	3	652	22400	14400	[Adversity4]	[AdversityGroup4]	0			
+										
+#MONSTER	3	651	24600	16900	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	3	653	24800	17100	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	3	652	24800	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	3	653	24400	16700	[Adversity5]	[AdversityGroup5]	0			
+#MONSTER	3	652	24400	17100	[Adversity5]	[AdversityGroup5]	0			
+										
+#MONSTER	3	651	26700	16700	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	3	653	26900	16900	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	3	652	26900	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	3	653	26500	16500	[Adversity6]	[AdversityGroup5]	0			
+#MONSTER	3	652	26500	16900	[Adversity6]	[AdversityGroup5]	0			
+										
+#MONSTER	3	651	30200	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	650	30400	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	652	30400	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	653	30000	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	650	30000	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	652	30400	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	653	30200	17400	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	650	30000	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	652	30200	17000	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	653	29800	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	650	30600	17200	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	652	30200	17600	[Adversity7]	[AdversityGroup6]	0			
+#MONSTER	3	653	30200	16800	[Adversity7]	[AdversityGroup6]	0			
+										
+#MONSTER	3	652	30200	19200	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	3	653	30400	19400	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	3	652	30400	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	3	653	30000	19000	[Adversity8]	[AdversityGroup7]	0			
+#MONSTER	3	652	30000	19400	[Adversity8]	[AdversityGroup7]	0			
+										
+#MONSTER	3	652	33600	16900	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	3	653	33800	17100	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	3	652	33800	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	3	653	33400	16700	[Adversity8]	[AdversityGroup8]	0			
+#MONSTER	3	652	33400	17100	[Adversity8]	[AdversityGroup8]	0			
+//Adversity의 방 몬스터 다 잡으면 나오는 몬스터										
+#MONSTER	3	650	17200	16600	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	3	653	17400	16800	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	3	650	17400	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	3	653	17000	16400	[Adversity9]	[AdversityGroup2]	0			
+#MONSTER	3	650	17000	16800	[Adversity9]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	19000	16800	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	3	653	19200	17000	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	3	650	19200	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	3	653	18800	16600	[Adversity10]	[AdversityGroup2]	0			
+#MONSTER	3	650	18800	17000	[Adversity10]	[AdversityGroup2]	0			
+										
+//#MONSTER	3	647	22600	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22800	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	22800	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22400	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	22400	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22800	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	22600	17000	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22400	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	22600	16600	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22200	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	23000	16800	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	650	22600	17200	[Adversity11]	[AdversityGroup2]	0			
+//#MONSTER	3	653	22600	16400	[Adversity11]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	22600	14200	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	3	653	22800	14400	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	3	650	22800	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	3	653	22400	14000	[Adversity12]	[AdversityGroup2]	0			
+#MONSTER	3	650	22400	14400	[Adversity12]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	24600	16900	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	3	653	24800	17100	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	3	650	24800	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	3	653	24400	16700	[Adversity13]	[AdversityGroup2]	0			
+#MONSTER	3	650	24400	17100	[Adversity13]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	26700	16700	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	3	653	26900	16900	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	3	650	26900	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	3	653	26500	16500	[Adversity14]	[AdversityGroup2]	0			
+#MONSTER	3	650	26500	16900	[Adversity14]	[AdversityGroup2]	0			
+										
+//#MONSTER	3	647	30200	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	30400	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30400	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	30000	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30000	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	30400	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30200	17400	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	30000	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30200	17000	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	29800	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30600	17200	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	650	30200	17600	[Adversity15]	[AdversityGroup2]	0			
+//#MONSTER	3	653	30200	16800	[Adversity15]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	30200	19200	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	653	30400	19400	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	650	30400	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	653	30000	19000	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	650	30000	19400	[Adversity16]	[AdversityGroup2]	0			
+										
+#MONSTER	3	650	33600	16900	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	653	33800	17100	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	650	33800	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	653	33400	16700	[Adversity16]	[AdversityGroup2]	0			
+#MONSTER	3	650	33400	17100	[Adversity16]	[AdversityGroup2]	0			
+//Adversity의방 끝										
+										
+//숨겨진 Silence의 방 시작										
+//Silence의 방 포탈 생성과 동시에 생성되는 몬스터										
+#MONSTER	3	661	47400	17800	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	3	662	47600	18000	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	3	661	47600	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	3	662	47200	17600	[Silence1]	[SilenceGroup3]	0			
+#MONSTER	3	661	47200	18000	[Silence1]	[SilenceGroup3]	0			
+//#MONSTER	3	661	47400	16600	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	3	662	47600	16800	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	3	661	47600	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	3	662	47200	16400	[Silence2]	[SilenceGroup3]	0			
+//#MONSTER	3	661	47200	16800	[Silence2]	[SilenceGroup3]	0			
+#MONSTER	3	661	46200	16600	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	3	662	46400	16800	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	3	661	46400	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	3	662	46000	16400	[Silence3]	[SilenceGroup4]	0			
+#MONSTER	3	661	46000	16800	[Silence3]	[SilenceGroup4]	0			
+//#MONSTER	3	661	44900	16600	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	3	662	45100	16800	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	3	661	45100	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	3	662	44700	16400	[Silence4]	[SilenceGroup3]	0			
+//#MONSTER	3	661	44700	16800	[Silence4]	[SilenceGroup3]	0			
+#MONSTER	3	651	45000	14200	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	3	650	45200	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	3	650	45200	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	3	652	44800	14000	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	3	652	44800	14400	[Silence5]	[SilenceGroup3]	0			
+#MONSTER	3	651	47400	14200	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	3	650	47600	14400	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	3	650	47600	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	3	653	47200	14000	[Silence10]	[SilenceGroup4]	0			
+#MONSTER	3	653	47200	14400	[Silence10]	[SilenceGroup4]	0			
+										
+//#MONSTER	3	651	43800	14200	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	3	650	44000	14400	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	3	650	44000	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	3	653	43600	14000	[Silence6]	[SilenceGroup1]	0			
+#MONSTER	3	653	43600	14400	[Silence6]	[SilenceGroup1]	0			
+//#MONSTER	3	651	43800	13000	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	3	650	44000	13200	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	3	650	44000	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	3	652	43600	12800	[Silence7]	[SilenceGroup1]	0			
+#MONSTER	3	652	43600	13200	[Silence7]	[SilenceGroup1]	0			
+//#MONSTER	3	651	45000	13000	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	3	650	45200	13200	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	3	650	45200	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	3	653	44800	12800	[Silence8]	[SilenceGroup1]	0			
+#MONSTER	3	653	44800	13200	[Silence8]	[SilenceGroup1]	0			
+										
+//#MONSTER	3	651	48600	14200	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	3	650	48800	14400	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	3	650	48800	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	3	652	48400	14000	[Silence9]	[SilenceGroup2]	0			
+#MONSTER	3	652	48400	14400	[Silence9]	[SilenceGroup2]	0			
+//#MONSTER	3	651	47400	13000	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	3	650	47600	13200	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	3	650	47600	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	3	652	47200	12800	[Silence11]	[SilenceGroup2]	0			
+#MONSTER	3	652	47200	13200	[Silence11]	[SilenceGroup2]	0			
+//#MONSTER	3	651	48600	13000	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	3	650	48800	13200	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	3	650	48800	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	3	653	48400	12800	[Silence12]	[SilenceGroup2]	0			
+#MONSTER	3	653	48400	13200	[Silence12]	[SilenceGroup2]	0			
+//숨겨진 Silence의 방 시작										
+										
+//Adversity-Hardship복도 시작										
+//#MONSTER	3	650	22600	5800	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	3	652	22800	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	3	652	22800	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	3	652	22400	5600	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+//#MONSTER	3	653	22400	6000	[Adversity-Hardship1]	[Adversity-HardshipGroup1]	0			
+										
+#MONSTER	3	650	24500	4200	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	3	652	24700	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	3	652	24700	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	3	652	24300	4000	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+#MONSTER	3	653	24300	4400	[Adversity-Hardship2]	[Adversity-HardshipGroup3]	0			
+//좌표밟으면 Group2 등장										
+#MONSTER	3	653	22700	4200	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	3	653	22900	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	3	653	22900	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	3	650	22500	4000	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+#MONSTER	3	650	22500	4400	[Adversity-Hardship3]	[Adversity-HardshipGroup2]	0			
+//Adversity-Hardship복도 끝										
+//Hardship의 방 시작										
+#MONSTER	3	653	30000	6900	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	3	650	30200	7100	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	3	653	30200	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	3	650	29800	6700	[Hardship1]	[HardshipGroup1]	0			
+#MONSTER	3	651	29800	7100	[Hardship1]	[HardshipGroup1]	0			
+										
+#MONSTER	3	653	31500	6900	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	3	650	31700	7100	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	3	653	31700	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	3	650	31300	6700	[Hardship2]	[HardshipGroup1]	0			
+#MONSTER	3	651	31300	7100	[Hardship2]	[HardshipGroup1]	0			
+										
+//#MONSTER	3	660	30200	5900	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30400	6100	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30400	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30000	5700	[Hardship3]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30000	6100	[Hardship3]	[HardshipGroup1]	0			
+										
+//#MONSTER	3	660	31100	5900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	661	31300	6100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	662	31300	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30900	5700	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30900	6100	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	3	651	30600	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	650	30800	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	652	30800	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	653	30400	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	650	30400	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	652	30800	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	653	30600	4700	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	650	30400	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	652	30600	4300	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	653	30200	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	650	31000	4500	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	652	30600	4900	[Hardship5]	[HardshipGroup1]	0			
+#MONSTER	3	653	30600	4100	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	3	653	31500	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	650	31700	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	653	31700	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	650	31300	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	651	31300	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+#MONSTER	3	653	30000	2200	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	650	30200	2400	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	653	30200	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	650	29800	2000	[Hardship4]	[HardshipGroup1]	0			
+#MONSTER	3	651	29800	2400	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	3	660	31100	3100	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	661	31300	3300	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	662	31300	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30900	2900	[Hardship4]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30900	3300	[Hardship4]	[HardshipGroup1]	0			
+										
+//#MONSTER	3	660	30200	3100	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30400	3300	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30400	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	3	661	30000	2900	[Hardship5]	[HardshipGroup1]	0			
+//#MONSTER	3	662	30000	3300	[Hardship5]	[HardshipGroup1]	0			
+										
+#MONSTER	3	653	28700	1800	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	3	653	28900	2000	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	3	653	28900	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	3	650	28500	1600	[Hardship6]	[HardshipGroup2]	0			
+#MONSTER	3	650	28500	2000	[Hardship6]	[HardshipGroup2]	0			
+										
+#MONSTER	3	653	27800	1800	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	28000	2000	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	28000	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	27600	1600	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	27600	2000	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	3	653	28700	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	28900	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	28900	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	28500	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	28500	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	3	653	27600	7300	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	27800	7500	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	653	27800	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	27400	7100	[Hardship7]	[HardshipGroup2]	0			
+#MONSTER	3	650	27400	7500	[Hardship7]	[HardshipGroup2]	0			
+										
+#MONSTER	3	651	30700	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	650	31000	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	652	30400	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	653	31000	5300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	650	30400	5900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	652	30700	6300	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	653	30700	4900	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	650	31400	5600	[Hardship8]	[HardshipGroup3]	0			
+#MONSTER	3	652	30000	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	3	653	30300	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	3	650	31100	5600	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	3	652	30700	6000	[Hardship8]	[HardshipGroup3]	0			
+//#MONSTER	3	653	30700	5200	[Hardship8]	[HardshipGroup3]	0			
+										
+#MONSTER	3	651	30700	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	650	31000	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	652	30400	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	653	31000	3400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	650	30400	4000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	652	30700	4400	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	653	30700	3000	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	650	31400	3700	[Hardship9]	[HardshipGroup4]	0			
+#MONSTER	3	652	30000	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	3	653	30300	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	3	650	31100	3700	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	3	652	30700	4100	[Hardship9]	[HardshipGroup4]	0			
+//#MONSTER	3	653	30700	3300	[Hardship9]	[HardshipGroup4]	0			
+//Hardship의 방 끝										
+//Adversity-Pain복도 시작										
+#MONSTER	3	653	30200	28700	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	3	653	30400	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	3	653	30400	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	3	650	30000	28500	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+#MONSTER	3	650	30000	28900	[Adversity-Pain1]	[Adversity-PainGroup1]	0			
+										
+#MONSTER	3	653	25600	28700	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	3	653	25800	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	3	653	25800	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	3	650	25400	28500	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+#MONSTER	3	650	25400	28900	[Adversity-Pain2]	[Adversity-PainGroup1]	0			
+//Adversity-Pain복도 끝										
+//고통의 방 시작										
+#MONSTER	3	651	15200	30800	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	653	15400	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	653	15400	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	650	15000	30600	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	650	15000	31000	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	651	15200	32000	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	653	15400	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	653	15400	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	650	15000	31800	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	650	15000	32200	[Switch13]	[PainGroup1]	0			
+#MONSTER	3	662	18200	31700	[Switch24]	[PainGroup1]	0			
+#MONSTER	3	660	18400	31900	[Switch24]	[PainGroup1]	0			
+#MONSTER	3	661	18400	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	3	660	18000	31500	[Switch24]	[PainGroup1]	0			
+#MONSTER	3	661	18000	31900	[Switch24]	[PainGroup1]	0			
+//#MONSTER	3	662	17800	28400	[Switch22]	[PainGroup1]	0			
+//#MONSTER	3	660	18000	28600	[Switch22]	[PainGroup1]	0			
+//#MONSTER	3	661	18000	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	3	660	17600	28200	[Switch22]	[PainGroup1]	0			
+//#MONSTER	3	661	17600	28600	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	662	17800	27400	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	660	18000	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	661	18000	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	660	17600	27200	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	661	17600	27600	[Switch22]	[PainGroup1]	0			
+#MONSTER	3	662	17800	29400	[Switch23]	[PainGroup1]	0			
+#MONSTER	3	660	18000	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	3	661	18000	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	3	660	17600	29200	[Switch23]	[PainGroup1]	0			
+#MONSTER	3	661	17600	29600	[Switch23]	[PainGroup1]	0			
+#MONSTER	3	662	18300	25600	[Switch21]	[PainGroup1]	0			
+#MONSTER	3	660	18500	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	3	661	18500	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	3	660	18100	25400	[Switch21]	[PainGroup1]	0			
+#MONSTER	3	661	18100	25800	[Switch21]	[PainGroup1]	0			
+#MONSTER	3	651	14900	25400	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	653	15100	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	653	15100	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	650	14700	25200	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	650	14700	25600	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	651	14900	26300	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	653	15100	26500	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	653	15100	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	650	14700	26100	[Switch14]	[PainGroup1]	0			
+#MONSTER	3	650	14700	26500	[Switch14]	[PainGroup1]	0			
+										
+#MONSTER	3	651	16600	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	650	16800	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	652	16800	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	653	16400	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	650	16400	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	652	16800	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	653	16600	26100	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	650	16400	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	652	16600	25700	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	653	16200	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	650	17000	25900	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	652	16600	26300	[Pain1]	[PainGroup2]	0			
+#MONSTER	3	653	16600	25500	[Pain1]	[PainGroup2]	0			
+										
+#MONSTER	3	651	16800	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	650	17000	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	652	17000	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	653	16600	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	650	16600	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	652	17000	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	653	16800	31500	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	650	16600	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	652	16800	31100	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	653	16400	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	650	17200	31300	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	652	16800	31700	[Pain2]	[PainGroup2]	0			
+#MONSTER	3	653	16800	30900	[Pain2]	[PainGroup2]	0			
+//고통의 방 끝										
+//Adversity-Silence복도 시작										
+#MONSTER	3	653	38600	13900	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	13700	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	14100	[Adversity-Silence1]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	3	653	38600	10400	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	10200	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	10600	[Adversity-Silence2]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	3	653	38600	5400	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	38800	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	5200	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	38400	5600	[Adversity-Silence3]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	3	653	42100	5400	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	42300	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	42300	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	41900	5200	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	41900	5600	[Adversity-Silence4]	[Adversity-SilenceGroup1]	0			
+										
+#MONSTER	3	653	46200	5300	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	46400	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	653	46400	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	46000	5100	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+#MONSTER	3	650	46000	5500	[Adversity-Silence5]	[Adversity-SilenceGroup1]	0			
+//Adversity-Silence복도 끝										
+										
+//보스방 시작										
+#MONSTER	3	651	39300	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	3	651	40000	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+//#MONSTER	3	651	39700	39300	[SummonsBoss1]	[SummonsBossGroup1]	0			
+										
+#MONSTER	3	653	40700	37600	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	3	653	40900	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	3	653	40900	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	3	650	40500	37400	[SummonsBoss2]	[SummonsBossGroup1]	0			
+#MONSTER	3	650	40500	37800	[SummonsBoss2]	[SummonsBossGroup1]	0			
+										
+#MONSTER	3	653	37900	37600	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	3	653	38100	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	3	653	38100	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	3	650	37700	37400	[SummonsBoss3]	[SummonsBossGroup1]	0			
+#MONSTER	3	650	37700	37800	[SummonsBoss3]	[SummonsBossGroup1]	0			
+										
+#MONSTER	3	651	39300	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	3	651	40000	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+//#MONSTER	3	651	39700	35700	[SummonsBoss4]	[SummonsBossGroup1]	0			
+										
+#MONSTER	3	651	41600	39900	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41800	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41800	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41400	39700	[SummonsBoss5]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41400	40100	[SummonsBoss5]	[SummonsBossGroup2]	0			
+										
+#MONSTER	3	651	41600	35500	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41800	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41800	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41400	35300	[SummonsBoss6]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	41400	35700	[SummonsBoss6]	[SummonsBossGroup2]	0			
+										
+#MONSTER	3	651	37100	35500	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	37300	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	37300	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	36900	35300	[SummonsBoss7]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	36900	35700	[SummonsBoss7]	[SummonsBossGroup2]	0			
+										
+#MONSTER	3	651	37100	39800	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	37300	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	37300	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	36900	39600	[SummonsBoss8]	[SummonsBossGroup2]	0			
+#MONSTER	3	652	36900	40000	[SummonsBoss8]	[SummonsBossGroup2]	0			
+										
+#MONSTER	3	651	35800	40500	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36000	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36000	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	35600	40300	[SummonsBoss9]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	35600	40700	[SummonsBoss9]	[SummonsBossGroup3]	0			
+										
+#MONSTER	3	651	36700	34700	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36900	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36900	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36500	34500	[SummonsBoss10]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	36500	34900	[SummonsBoss10]	[SummonsBossGroup3]	0			
+										
+#MONSTER	3	651	42400	35100	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42600	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42600	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42200	34900	[SummonsBoss11]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42200	35300	[SummonsBoss11]	[SummonsBossGroup3]	0			
+										
+#MONSTER	3	651	42400	40200	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42600	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42600	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42200	40000	[SummonsBoss12]	[SummonsBossGroup3]	0			
+#MONSTER	3	650	42200	40400	[SummonsBoss12]	[SummonsBossGroup3]	0			
+										
+#MONSTER	3	652	39300	36800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	39900	37200	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	40200	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	39900	38800	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	39300	39100	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	38700	38700	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	38500	38000	[SummonsBoss13]	[SummonsBossGroup4]	0			
+#MONSTER	3	652	38600	37300	[SummonsBoss13]	[SummonsBossGroup4]	0			
+										
+#MONSTER	3	650	39300	36800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	651	39900	37200	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	652	40200	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	650	39900	38800	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	651	39300	39100	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	652	38700	38700	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	650	38500	38000	[SummonsBoss14]	[SummonsBossGroup5]	0			
+#MONSTER	3	651	38600	37300	[SummonsBoss14]	[SummonsBossGroup5]	0			
+										
+#MONSTER	3	650	39300	36800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	651	39900	37200	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	653	40200	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	650	39900	38800	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	651	39300	39100	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	653	38700	38700	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	650	38500	38000	[SummonsBoss15]	[SummonsBossGroup6]	0			
+#MONSTER	3	651	38600	37300	[SummonsBoss15]	[SummonsBossGroup6]	0			
+										
+#MONSTER_LIST_END

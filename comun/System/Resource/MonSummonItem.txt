@@ -1,0 +1,418 @@
+#FORBIDDENMAP 20														
+#FORBIDDENMAP 52														
+#FORBIDDENMAP 22														
+#FORBIDDENMAP 2														
+#FORBIDDENMAP 42														
+#FORBIDDENMAP 29														
+#FORBIDDENMAP 25														
+#FORBIDDENMAP 19														
+#FORBIDDENMAP 51														
+#FORBIDDENMAP 94														
+#FORBIDDENMAP 91														
+#FORBIDDENMAP 92														
+#FORBIDDENMAP 93														
+#FORBIDDENMAP 81														
+#FORBIDDENMAP 82
+#FORBIDDENMAP 83
+#FORBIDDENMAP 84
+#FORBIDDENMAP 94
+#FORBIDDENMAP 14
+#FORBIDDENMAP 15
+#FORBIDDENMAP 28	
+#FORBIDDENMAP 3												
+														
+#GROUP 0				@@ Lv1 ~ 20										
+{														
+	@@ 주의 항상 BOSS를 먼저 기록해야 함.													
+	#BOSS	82		100	@인덱스		@보스출현확률(100%=1000000)							
+	#BOSS	83		100										
+	#BOSS	267		10										
+	#BOSS	261		10										
+														
+	#NORMAL	3		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	18		0										
+	#NORMAL	2		0										
+	#NORMAL	21		0										
+	#NORMAL	7		0										
+	#NORMAL	25		0										
+	#NORMAL	23		0										
+	#NORMAL	1		0										
+	#NORMAL	27		0										
+	#NORMAL	22		0										
+	#NORMAL	5		0										
+	#NORMAL	8		0										
+	#NORMAL	29		0										
+	#NORMAL	31		0										
+	#NORMAL	19		0										
+	#NORMAL	68		0										
+	#NORMAL	6		0										
+	#NORMAL	41		0										
+	#NORMAL	48		0										
+	#NORMAL	49		0										
+	#NORMAL	33		0										
+	#NORMAL	67		0										
+	#NORMAL	128		0										
+	#NORMAL	130		0										
+	#NORMAL	129		0										
+	#NORMAL	131		0										
+	#NORMAL	132		0										
+	#NORMAL	111		0										
+	#NORMAL	112		0										
+	#NORMAL	113		0										
+}														
+														
+#GROUP 1				@@ Lv21 ~ 40										
+{														
+	#BOSS	82		200										
+	#BOSS	83		200										
+	#BOSS	267		20										
+	#BOSS	261		20										
+														
+	#NORMAL	42		0		@인덱스		@확률-일반몹은 입력안함						
+	#NORMAL	84		0										
+	#NORMAL	4		0										
+	#NORMAL	34		0										
+	#NORMAL	15		0										
+	#NORMAL	9		0										
+	#NORMAL	14		0										
+	#NORMAL	45		0										
+	#NORMAL	12		0										
+	#NORMAL	24		0										
+	#NORMAL	53		0										
+	#NORMAL	52		0										
+	#NORMAL	85		0										
+	#NORMAL	11		0										
+	#NORMAL	50		0										
+	#NORMAL	54		0										
+	#NORMAL	10		0										
+	#NORMAL	26		0										
+	#NORMAL	55		0										
+	#NORMAL	155		0										
+	#NORMAL	51		0										
+	#NORMAL	157		0										
+	#NORMAL	56		0										
+	#NORMAL	156		0										
+	#NORMAL	57		0										
+	#NORMAL	154		0										
+	#NORMAL	58		0										
+	#NORMAL	158		0										
+	#NORMAL	32		0										
+	#NORMAL	114		0										
+	#NORMAL	115		0										
+	#NORMAL	116		0										
+	#NORMAL	133		0										
+	#NORMAL	135		0										
+	#NORMAL	136		0										
+	#NORMAL	137		0										
+	#NORMAL	134		0										
+	#NORMAL	138		0										
+	#NORMAL	139		0										
+	#NORMAL	141		0										
+	#NORMAL	140		0										
+	#NORMAL	118		0										
+	#NORMAL	117		0										
+}														
+														
+#GROUP 2				@@ Lv41 ~ 60										
+{														
+	#BOSS	82		500										
+	#BOSS	83		500										
+	#BOSS	267		50										
+	#BOSS	261		50										
+														
+	#NORMAL	43		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	44		0										
+	#NORMAL	159		0										
+	#NORMAL	30		0										
+	#NORMAL	160		0										
+	#NORMAL	60		0										
+	#NORMAL	161		0										
+	#NORMAL	59		0										
+	#NORMAL	162		0										
+	#NORMAL	163		0										
+	#NORMAL	38		0										
+	#NORMAL	77		0										
+	#NORMAL	17		0										
+	#NORMAL	39		0										
+	#NORMAL	96		0										
+	#NORMAL	13		0										
+	#NORMAL	92		0										
+	#NORMAL	87		0										
+	#NORMAL	46		0										
+	#NORMAL	285		0										
+	#NORMAL	37		0										
+	#NORMAL	61		0										
+	#NORMAL	93		0										
+	#NORMAL	94		0										
+	#NORMAL	254		0										
+	#NORMAL	286		0										
+	#NORMAL	20		0										
+	#NORMAL	62		0										
+	#NORMAL	97		0										
+	#NORMAL	255		0										
+	#NORMAL	95		0										
+	#NORMAL	99		0										
+	#NORMAL	35		0										
+	#NORMAL	98		0										
+	#NORMAL	100		0										
+	#NORMAL	256		0										
+	#NORMAL	119		0										
+	#NORMAL	142		0										
+	#NORMAL	120		0										
+	#NORMAL	121		0										
+	#NORMAL	143		0										
+	#NORMAL	144		0										
+	#NORMAL	122		0										
+	#NORMAL	145		0										
+	#NORMAL	146		0										
+	#NORMAL	148		0										
+	#NORMAL	147		0										
+	#NORMAL	149		0										
+	#NORMAL	126		0										
+}														
+														
+#GROUP 3				@@ Lv61 ~ 80										
+{														
+	#BOSS	82		1000										
+	#BOSS	83		1000										
+	#BOSS	267		100										
+	#BOSS	261		100										
+														
+														
+	#NORMAL	65		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	76		0										
+	#NORMAL	108		0										
+	#NORMAL	257		0										
+	#NORMAL	101		0										
+	#NORMAL	253		0										
+	#NORMAL	258		0										
+	#NORMAL	66		0										
+	#NORMAL	78		0										
+	#NORMAL	109		0										
+	#NORMAL	36		0										
+	#NORMAL	79		0										
+	#NORMAL	16		0										
+	#NORMAL	102		0										
+	#NORMAL	249		0										
+	#NORMAL	40		0										
+	#NORMAL	63		0										
+	#NORMAL	103		0										
+	#NORMAL	88		0										
+	#NORMAL	28		0										
+	#NORMAL	64		0										
+	#NORMAL	89		0										
+	#NORMAL	104		0										
+	#NORMAL	110		0										
+	#NORMAL	105		0										
+	#NORMAL	252		0										
+	#NORMAL	90		0										
+	#NORMAL	259		0										
+	#NORMAL	251		0										
+	#NORMAL	91		0										
+	#NORMAL	250		0										
+	#NORMAL	260		0										
+	#NORMAL	70		0										
+	#NORMAL	125		0										
+	#NORMAL	123		0										
+	#NORMAL	150		0										
+	#NORMAL	124		0										
+	#NORMAL	151		0										
+	#NORMAL	152		0										
+	#NORMAL	153		0										
+}														
+														
+#GROUP 4				@@ Lv81 ~ 100										
+{														
+	#BOSS	82		5000										
+	#BOSS	83		5000										
+	#BOSS	267		500										
+	#BOSS	261		500										
+														
+	#NORMAL	71		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	273		0										
+	#NORMAL	73		0										
+	#NORMAL	271		0										
+	#NORMAL	274		0										
+	#NORMAL	74		0										
+	#NORMAL	272		0										
+	#NORMAL	276		0										
+	#NORMAL	275		0										
+	#NORMAL	277		0										
+	#NORMAL	278		0										
+	#NORMAL	279		0										
+	#NORMAL	281		0										
+	#NORMAL	284		0										
+	#NORMAL	283		0										
+	#NORMAL	287		0										
+	#NORMAL	288		0										
+	#NORMAL	289		0										
+	#NORMAL	290		0										
+	#NORMAL	335		0										
+	#NORMAL	291		0										
+	#NORMAL	292		0										
+	#NORMAL	320		0										
+	#NORMAL	321		0										
+	#NORMAL	293		0										
+	#NORMAL	322		0										
+	#NORMAL	294		0										
+	#NORMAL	265		0										
+	#NORMAL	268		0										
+	#NORMAL	269		0										
+	#NORMAL	270		0										
+	#NORMAL	266		0										
+	#NORMAL	264		0										
+	#NORMAL	330		0										
+}														
+														
+#GROUP 5				@@ Lv101 ~ 120										
+{														
+	#BOSS	82		7000										
+	#BOSS	83		7000										
+	#BOSS	267		700										
+	#BOSS	261		700										
+														
+	#NORMAL	295		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	296		0										
+	#NORMAL	297		0										
+	#NORMAL	298		0										
+	#NORMAL	331		0										
+	#NORMAL	350		0										
+	#NORMAL	337		0										
+	#NORMAL	345		0										
+	#NORMAL	338		0										
+	#NORMAL	349		0										
+	#NORMAL	327		0										
+	#NORMAL	336		0										
+	#NORMAL	348		0										
+	#NORMAL	325		0										
+	#NORMAL	341		0										
+	#NORMAL	347		0										
+	#NORMAL	299		0										
+	#NORMAL	332		0										
+	#NORMAL	326		0										
+	#NORMAL	333		0										
+	#NORMAL	343		0										
+	#NORMAL	340		0										
+	#NORMAL	342		0										
+	#NORMAL	351		0										
+	#NORMAL	334		0										
+	#NORMAL	344		0										
+	#NORMAL	323		0										
+	#NORMAL	329		0										
+	#NORMAL	346		0										
+	#NORMAL	339		0										
+	#NORMAL	350		0										
+}														
+														
+#GROUP 6				@@ Lv121 ~ 140										
+{														
+	#BOSS	82		9000										
+	#BOSS	83		9000										
+	#BOSS	267		900										
+	#BOSS	261		900										
+														
+	#NORMAL	324		0	@인덱스		@확률-일반몹은 입력안함							
+	#NORMAL	328		0										
+}														
+														
+#GROUP 7				@@ Lv141 ~ 150										
+{														
+	#BOSS	82		10000										
+	#BOSS	83		10000										
+	#BOSS	267		1000										
+	#BOSS	261		1000										
+														
+	#NORMAL	324		0										
+	#NORMAL	328		0	@인덱스		@확률-일반몹은 입력안함							
+}														
+														
+#GROUP 8				@@ 크리스마스 트리(테스트 대나무)										
+{														
+	#NOTFORBIDDENMAP	1	@전맵 사용가능 1											
+	#DIETIME		60000	@소멸시간(ms)										
+														
+	#BOSS	406		500000										
+														
+	#NORMAL	405		0	@인덱스		@확률-일반몹은 입력안함							
+}														
+														
+#GROUP 9				@@ 눈사람 (테스트 표지판)										
+{														
+	#NOTFORBIDDENMAP	1	@전맵 사용가능 1											
+	#DIETIME		60000	@소멸시간(ms)										
+														
+	#NORMAL	407		0	@인덱스		@확률-일반몹은 입력안함							
+}														
+														
+#GROUP 10				@@타린투스저급										
+{														
+	#DIETIME		900000	@소멸시간(ms)										
+	#NORMAL	799		0	@인덱스		@확률-일반몹은 입력안함							
+}														
+														
+#GROUP 11				@@ 타린투스중급											
+{														
+	#DIETIME		900000	@소멸시간(ms)										
+	#NORMAL	800		0	@인덱스		@확률-일반몹은 입력안함							
+}														
+														
+#GROUP 12				@@타린투스고급											
+{														
+	#DIETIME		900000	@소멸시간(ms)										
+	#NORMAL	801		0	@인덱스		@확률-일반몹은 입력안함							
+}
+#GROUP 13				@@ New Year' Beast LV20
+{
+	#DIETIME		180000	@소멸시간(ms)
+	#NORMAL	804		0	@인덱스		@확률-일반몹은 입력안함							
+}
+#GROUP 14				@@ New Year' Beast LV40
+{
+	#DIETIME		180000	@소멸시간(ms)
+	#NORMAL	805		0	@인덱스		@확률-일반몹은 입력안함	
+}
+#GROUP 15				@@ New Year' Beast LV60
+{
+	#DIETIME		180000	@소멸시간(ms)
+	#NORMAL	806		0	@인덱스		@확률-일반몹은 입력안함	
+}
+#GROUP 16				@@ New Year' Beast LV80
+{
+	#DIETIME		180000	@소멸시간(ms)
+	#NORMAL	807		0	@인덱스		@확률-일반몹은 입력안함	
+}
+#GROUP 17				@@ New Year' Beast LV110
+{
+	#DIETIME		180000	@소멸시간(ms)
+	#NORMAL	808		0	@인덱스		@확률-일반몹은 입력안함	
+}
+#GROUP 18				@@ 마왕 소환서 - 45			
+{							
+	#DIETIME		60000	@소멸시간(ms)			
+	#NORMAL	419		0	@인덱스		@확률-일반몹은 입력안함
+}														
+#GROUP 19				@@ 마왕 소환서 - 60			
+{							
+	#DIETIME		60000	@소멸시간(ms)			
+	#NORMAL	420		0	@인덱스		@확률-일반몹은 입력안함
+}													
+#GROUP 20				@@ 마왕 소환서 - 75			
+{							
+	#DIETIME		60000	@소멸시간(ms)			
+	#NORMAL	421		0	@인덱스		@확률-일반몹은 입력안함
+}						
+#GROUP 21				@@ 마왕 소환서 - 90			
+{							
+	#DIETIME		60000	@소멸시간(ms)			
+	#NORMAL	422		0	@인덱스		@확률-일반몹은 입력안함
+}							
+#GROUP 22				@@ 마왕 소환서 - 105			
+{							
+	#DIETIME		60000	@소멸시간(ms)			
+	#NORMAL	423		0	@인덱스		@확률-일반몹은 입력안함
+}
+#GROUP 30				@@ 대만몹 아모달 소환서 
+{
+	#DIETIME		60000	@소멸시간(ms)
+	#NORMAL	1231		0	@인덱스		@확률-일반몹은 입력안함
+}

@@ -1,0 +1,95 @@
+$CHANNELDLG
+{
+	#ID 		CHA_CHANNELDLG
+	#POSITION 320 190 432 274 560 402
+	#SETWH	160 220
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 160 37
+	#AUTOCLOSE	0
+	#ALPHA	240
+	
+	$STATIC  @상단(30픽셀)                                          
+        {
+		#POINT 		0 0 160 39                        
+		#BASICIMAGE	( 3		0 932 160 971 ) 
+	}
+	$STATIC  @중단(2픽셀-170픽셀)                                        
+        {
+		#POINT 		0 39 160 2                       
+		#BASICIMAGE	( 3		0 972 160 974 ) 
+		#SCALE 1 105
+	}
+	$STATIC  @하단(20픽셀)                                         
+        {
+		#POINT 		0 249 160 20                       
+		#BASICIMAGE	( 3		0 978 160 998 ) 
+	}
+	$STATIC  @서브박스 상단(10픽셀)                                      
+        {
+		#POINT 		5 45 150 10                       
+		#BASICIMAGE	( 3		0 902 149 912 ) 
+	}
+	$STATIC  @서브박스 중단(140픽셀)                                      
+        {
+		#POINT 		5 55 150 2                       
+		#BASICIMAGE	( 3		0 913 149 915 ) 
+		#SCALE 1 85
+	}
+	$STATIC  @서브박스 하단(10픽셀)                                      
+        {
+		#POINT 		5 225 150 10                       
+		#BASICIMAGE	( 3		0 919 149 929 ) 
+	}
+	$STATIC 
+	{
+		#POINT		0 8 160 12 
+		#FGCOLOR	255 255 255
+		#TEXT		103
+		#TEXTALIGN	2
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$LISTCTRL
+	{
+		#ID			CHA_CHANNELLIST
+		#POINT			8 25 130 210
+		#CREATE			2
+		#COLS			2
+		#ROWS			10
+		#HEADIMAGE		( 150	0 0 0 0 )
+		@#BODYIMAGE		( 0	0 0 0 0 )
+		#HEADHEIGHT		23
+		#BODYHEIGHT		18
+		#INSERTCOLUMN		0	20000	100
+		#INSERTCOLUMN		1	20000	50
+		#COLUMNCOLOR		10 10 10 255 255 255
+		#MIDDELIMAGE		( 4 		597 300 742 319 )
+		@#LISTSCALE		1 1
+	}
+	$BTN
+	{
+		#ID		CHA_CONNNECTOK
+		#FUNC		CHA_DlgBtnFunc
+		#POINT		13 240 64 23 
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXT 	17 255 255 255 255 255 0 255 255 0
+	}
+	$BTN
+	{
+		#ID		CHA_CONNNECTCANCEL
+		#FUNC		CHA_DlgBtnFunc
+		#POINT		83 240 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXT 	12 255 255 255 255 255 0 255 255 0
+	}
+}

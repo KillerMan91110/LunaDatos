@@ -1,0 +1,1166 @@
+@@월드맵 고고싱===========================================================						
+$WorldMapDlg						
+{						
+	#ID			WORLDMAP_DLG		
+	#FUNC		WorldMapDlgFunc			
+	#POSITION 0 0 100 70 100 50					
+	#SETWH	800 572				
+	#BASICIMAGE	( 177		0 0 799 571 )		
+	#ACTIVE 	0				
+	#MOVEABLE	1				
+	#CAPTIONRECT	0 0 800 572	
+	#SCALE_WITH_COMPONENT 1 1	
+	#VALIDXY 	0 0				
+	#AUTOCLOSE	1				
+	#ALPHA 255					
+						
+	$BTN @창닫기 버튼
+	{
+		#ID 		CMI_CLOSEBTN
+		#POINT 		765 10 33 21
+		#BASICIMAGE ( 9	939 448 971 468 )
+		#OVERIMAGE	( 9	939 476 971 496 )
+		#PRESSIMAGE	( 9	939 503 971 527 )
+	}						
+	$STATIC @ 현재위치 바탕
+	{
+		#POINT	221 435 330 1
+		#BASICIMAGE	( 178	396 537 751 610 )
+		#SCALE 1 1
+		#ALPHA 130
+	} 	
+	
+@ 지도 버튼 ==================================================================================						
+	$BTN @ 고원지대 이미지					
+	{					
+		#COMPONENT_ID	882			
+		#POINT 		11 69 170 141		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	433 806 610 948 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 177	433 806 610 948 )		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 고원지대 텍스트					
+	{					
+		#COMPONENT_ID	881			
+		#POINT 		85 125 0 0
+		#IMAGE_RGBA	150 150 150 150				
+		#BASICIMAGE 	( 177	977 566 1014 578 )		
+		#OVERIMAGE		( 178	201 724 275 746 )	
+		#PRESSIMAGE 	( 177	977 566 1014 578 )		
+	}					
+						
+	$BTN @ 에르피스인의 유적지 이미지					
+	{					
+		#COMPONENT_ID	732			
+		#POINT 		158 84 133 67		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	105 811 235 877 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	330 407 467 494 )
+		#VALIDXY_BTN_ANIIMG	1 -15		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 에르피스인의 유적지 텍스트					
+	{					
+		#COMPONENT_ID	731			
+		#POINT 		240 115 0 0		
+		#BASICIMAGE 	( 177	807 534 884 546 )		
+		#OVERIMAGE		( 178	201 660 360 681 )	
+		#PRESSIMAGE 	( 177	887 534 964 546 )		
+	}					
+	$BTN @ 사헬지대 이미지					
+	{					
+		#COMPONENT_ID	712			
+		#POINT 		197 131 113 71		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	887 699 999 769 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	120 408 237 495 )
+		#VALIDXY_BTN_ANIIMG	-3 -16		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 사헬지대 텍스트 이미지					
+	{					
+		#COMPONENT_ID	711			
+		#POINT 		240 155 0 0		
+		#BASICIMAGE 	( 177	807 551 844 563 )		
+		#OVERIMAGE		( 178	201 615 273 638 )	
+		#PRESSIMAGE 	( 177	890 551 927 563 )		
+	}					
+	$BTN @ 파라수스의 오아이스 이미지					
+	{					
+		#COMPONENT_ID	722			
+		#POINT 		144 132 93 56		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	0 812 92 898 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	236 408 330 479 )
+		#VALIDXY_BTN_ANIIMG	-1 -15			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 파라수스의 오아시스 텍스트 이미지					
+	{					
+		#COMPONENT_ID	721			
+		#POINT 		144 163 0 0		
+		#BASICIMAGE 	( 177	939 291 1016 302 )		
+		#OVERIMAGE		( 178	201 681 361 702 )	
+		#PRESSIMAGE 	( 177	939 307 1016 318 )		
+	}					
+	$BTN @ 용암지대 이미지					
+	{					
+		#COMPONENT_ID	882			
+		#POINT 		96 168 185 129		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	258 811 430 939 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 177	258 811 430 939 )		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 용암지대  텍스트 이미지					
+	{					
+		#COMPONENT_ID	881			
+		#POINT 		172 230 0 0	
+		#IMAGE_RGBA	150 150 150 150			
+		#BASICIMAGE 	( 177	975 550 1013 563 )		
+		#OVERIMAGE		( 178	201 702 276 724 )	
+		#PRESSIMAGE 	( 177	975 550 1013 563 )		
+	}					
+	$BTN @ 네라항구  이미지					
+	{					
+		#COMPONENT_ID	552			
+		#POINT 		246 163 86 98		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	801 703 888 796 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	25 407 120 549 )
+		#VALIDXY_BTN_ANIIMG	-1 -17			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 네라항구  텍스트 이미지					
+	{					
+		#COMPONENT_ID	551			
+		#VALIDXY	0 0		
+		#POINT 		265 207 0 0		
+		#BASICIMAGE 	( 177	960 197 999 209 )		
+		#OVERIMAGE		( 178	25 964 101 986 )	
+		#PRESSIMAGE 	( 177	960 212 999 224 )		
+	}					
+	$BTN @ 네라성마을  이미지					
+	{					
+		#COMPONENT_ID	522			
+		#POINT 		282 182 86 105		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	510 699 590 811 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	865 214 948 338 )
+		#VALIDXY_BTN_ANIIMG	-1 -16			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 네라성마을  텍스트 이미지					
+	{					
+		#COMPONENT_ID	521			
+		#VALIDXY	0 0		
+		#POINT 		305 264 0 0		
+		#BASICIMAGE 	( 177	960 323 1007 336 )		
+		#OVERIMAGE		( 178	201 548 293 570 )	
+		#PRESSIMAGE 	( 177	960 339 1007 352 )		
+	}					
+	$BTN @ 거대한 정원  이미지					
+	{					
+		#COMPONENT_ID	532			
+		#POINT 		182 251 119 107		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	683 699 801 811 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	741 214 866 384 )
+		#VALIDXY_BTN_ANIIMG	-3 -15			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 거대한 정원  텍스트 이미지					
+	{					
+		#COMPONENT_ID	531			
+		#VALIDXY	0 0			
+		#POINT 		220 306 0 0		
+		#BASICIMAGE 	( 177	807 568 853 580 )		
+		#OVERIMAGE		( 178	25 986 119 1007 )	
+		#PRESSIMAGE 	( 177	889 568 935 580 )		
+	}					
+				
+	$BTN @ 페어리계곡  이미지					
+	{					
+		#COMPONENT_ID	512			
+		#POINT 		345 229 72 90		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	440 701 509 811 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	564 214 639 346 )
+		#VALIDXY_BTN_ANIIMG	-3 -15		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 페어리계곡  텍스트 이미지					
+	{					
+		#COMPONENT_ID	511			
+		#VALIDXY	0 0			
+		#POINT 		350 229 0 0		
+		#BASICIMAGE 	( 177	807 182 854 194 )		
+		#OVERIMAGE		( 178	25 877 119 899 )	
+		#PRESSIMAGE 	( 177	889 182 936 194 )		
+	}					
+	$BTN @ 바람소리협곡  이미지					
+	{					
+		#COMPONENT_ID	322			
+		#POINT 		384 240 80 80		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	194 699 274 781 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	315 214 399 303 )
+		#VALIDXY_BTN_ANIIMG	-1 -16			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 바람소리협곡  텍스트 이미지					
+	{					
+		#COMPONENT_ID	321			
+		#VALIDXY	0 0			
+		#POINT 		394 275 0 0
+		#BASICIMAGE 	( 177	807 197 862 210 )		
+		#OVERIMAGE		( 178	25 921 134 942 )	
+		#PRESSIMAGE 	( 177	889 197 944 210 )		
+	}	
+	$BTN @ 바람소리동굴 1층 					
+	{					
+		#COMPONENT_ID	332			
+		#POINT 		551 305 94 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 바람소리동굴 1층 텍스트				
+	{					
+		#COMPONENT_ID	331			
+		#VALIDXY	0 0			
+		#POINT 		421 238 0 0	
+		#IMAGE_RGBA	144 255 101 150			
+		#BASICIMAGE 	( 177	890 516 943 528 )		
+		#OVERIMAGE		( 177	890 516 943 528 )	
+		#PRESSIMAGE 	( 177	890 516 943 528 )		
+	}	
+	$BTN @ 바람소리동굴 2층 					
+	{					
+		#COMPONENT_ID	342			
+		#POINT 		551 305 94 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 바람소리동굴 2층 텍스트				
+	{					
+		#COMPONENT_ID	341			
+		#VALIDXY	0 0			
+		#POINT 		421 238 0 0	
+		#IMAGE_RGBA	144 255 101 150			
+		#BASICIMAGE 	( 177	890 516 943 528 )		
+		#OVERIMAGE		( 177	890 516 943 528 )	
+		#PRESSIMAGE 	( 177	890 516 943 528 )		
+	}			
+	$BTN @ 유령나무늪  이미지					
+	{					
+		#COMPONENT_ID	412			
+		#POINT 		328 307 95 53		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	274 699 368 755 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	398 214 501 329 )
+		#VALIDXY_BTN_ANIIMG	2 -15			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 유령나무늪  텍스트 이미지					
+	{					
+		#COMPONENT_ID	411			
+		#VALIDXY	0 0			
+		#POINT 		338 337 0 0		
+		#BASICIMAGE 	( 177	807 165 853 178 )		
+		#OVERIMAGE		( 178	25 702 119 724 )	
+		#PRESSIMAGE 	( 177	889 165 936 178 )		
+	}					
+	$BTN @ 바람소리 협곡 입구  이미지					
+	{					
+		#COMPONENT_ID	312			
+		#POINT 		408 270 84 67		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	110 699 193 768 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	207 215 315 328 )
+		#VALIDXY_BTN_ANIIMG	-4 -16			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 바람소리 협곡 입구  텍스트 이미지					
+	{					
+		#COMPONENT_ID	311			
+		#VALIDXY	0 0			
+		#POINT 		420 307 0 0		
+		#BASICIMAGE 	( 177	807 213 845 236 )		
+		#OVERIMAGE		( 178	201 899 272 942 )	
+		#PRESSIMAGE 	( 177	888 213 928 236 )		
+	}					
+	$BTN @ 키에라의 늪  이미지					
+	{					
+		#COMPONENT_ID	422			
+		#POINT 		401 367 72 51		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	369 699 438 752 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	500 213 566 289 )
+		#VALIDXY_BTN_ANIIMG	-2 -14		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 키에라의 늪  텍스트 이미지					
+	{					
+		#COMPONENT_ID	421			
+		#VALIDXY	0 0			
+		#POINT 		401 367 0 0		
+		#BASICIMAGE 	( 177	807 240 853 252 )		
+		#OVERIMAGE		( 178	25 681 119 702 )	
+		#PRESSIMAGE 	( 177	890 240 936 252 )		
+	}					
+	$BTN @ 붉은머리 오크전진기지  이미지					
+	{					
+		#COMPONENT_ID	142			
+		#POINT 		456 291 106 69		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	657 595 763 666 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	678 37 807 144 )
+		#VALIDXY_BTN_ANIIMG	-21 -10			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 붉은머리 오크전진기지  텍스트 이미지					
+	{					
+		#COMPONENT_ID	141			
+		#VALIDXY	0 0			
+		#POINT 		490 345 0 0		
+		#BASICIMAGE 	( 177	807 487 861 510 )		
+		#OVERIMAGE		( 178	201 855 310 896 )	
+		#PRESSIMAGE 	( 177	889 487 944 510 )		
+	}					
+	$BTN @ 무릎나무숲 벌목지  이미지					
+	{					
+		#COMPONENT_ID	132			
+		#POINT 		460 245 86 54		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	571 595 656 649 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	585 37 678 108 )
+		#VALIDXY_BTN_ANIIMG	-3 -18			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 무릎나무숲 벌목지  텍스트 이미지					
+	{					
+		#COMPONENT_ID	131			
+		#VALIDXY	0 0			
+		#POINT 		465 275 0 0		
+		#BASICIMAGE 	( 177	807 387 879 400 )		
+		#OVERIMAGE		( 178	25 833 172 855 )	
+		#PRESSIMAGE 	( 177	890 387 962 400 )		
+	}					
+	$BTN @ 무릎나무숲 입구  이미지					
+	{					
+		#COMPONENT_ID	152			
+		#POINT 		527 250 69 64		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	502 595 570 660 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	508 37 586 118 )
+		#VALIDXY_BTN_ANIIMG	-5 -19			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 무릎나무숲 입구  텍스트 이미지					
+	{					
+		#COMPONENT_ID	151			
+		#VALIDXY	0 0			
+		#POINT 		530 245 0 0		
+		#BASICIMAGE 	( 177	807 369 871 382 )		
+		#OVERIMAGE		( 178	25 855 156 877 )	
+		#PRESSIMAGE 	( 177	890 369 954 382 )		
+	}					
+	$BTN @ 자칸디아마을 이미지					
+	{					
+		#COMPONENT_ID	222			
+		#POINT 		551 305 94 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	345 595 438 654 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	343 37 438 145 )
+		#VALIDXY_BTN_ANIIMG	1 -12			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 자칸디아마을  텍스트 이미지					
+	{					
+		#COMPONENT_ID	221			
+		#VALIDXY	0 0			
+		#POINT 		561 330 0 0		
+		#BASICIMAGE 	( 177	807 352 862 365 )		
+		#OVERIMAGE		( 178	25 811 134 833 )	
+		#PRESSIMAGE 	( 177	890 352 945 365 )		
+	}	
+	$BTN @ 철광석광산1층 					
+	{					
+		#COMPONENT_ID	162			
+		#POINT 		551 305 94 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 철광석광산1층 텍스트				
+	{					
+		#COMPONENT_ID	161			
+		#VALIDXY	0 0			
+		#POINT 		622 350 0 0	
+		#IMAGE_RGBA	144 255 101 150			
+		#BASICIMAGE 	( 177	960 182 1004 193 )		
+		#OVERIMAGE		( 177	960 182 1004 193 )	
+		#PRESSIMAGE 	( 177	960 182 1004 193 )		
+	}	
+	$BTN @ 철광석광산2층 					
+	{					
+		#COMPONENT_ID	172			
+		#POINT 		551 305 94 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 철광석광산2층 텍스트				
+	{					
+		#COMPONENT_ID	171			
+		#VALIDXY	0 0			
+		#POINT 		622 350 0 0	
+		#IMAGE_RGBA	144 255 101 150			
+		#BASICIMAGE 	( 177	960 182 1004 193 )		
+		#OVERIMAGE		( 177	960 182 1004 193 )	
+		#PRESSIMAGE 	( 177	960 182 1004 193 )		
+	}							
+	$BTN @ 타린투스 이미지					
+	{					
+		#COMPONENT_ID	232			
+		#POINT 		580 234 64 83		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	439 595 501 680 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	437 37 508 136 )
+		#VALIDXY_BTN_ANIIMG	-4 -21			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 타린투스  텍스트 이미지					
+	{					
+		#COMPONENT_ID	231			
+		#VALIDXY	0 0		
+		#POINT 		600 275 0 0		
+		#BASICIMAGE 	( 177	807 307 844 318 )		
+		#OVERIMAGE		( 178	25 790 98 811 )	
+		#PRESSIMAGE 	( 177	890 307 928 318 )		
+	}					
+	$BTN @ 자칸디아 전초기지 이미지					
+	{					
+		#COMPONENT_ID	272			
+		#POINT 		620 278 71 62		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	274 595 344 656 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	270 37 344 139 )
+		#VALIDXY_BTN_ANIIMG	-2 -20			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 자칸디아 전초기지  텍스트 이미지					
+	{					
+		#COMPONENT_ID	271			
+		#VALIDXY	0 0			
+		#POINT 		650 310 0 0		
+		#BASICIMAGE 	( 177	807 323 845 347 )		
+		#OVERIMAGE		( 178	201 768 272 808 )	
+		#PRESSIMAGE 	( 177	890 323 928 347 )		
+	}					
+	$BTN @ 창공의 탑  이미지					
+	{					
+		#COMPONENT_ID	212			
+		#POINT 		627 228 79 64		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	194 595 274 655 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	201 37 271 116 )
+		#VALIDXY_BTN_ANIIMG	-2 -20			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 창공의 탑  텍스트 이미지					
+	{					
+		#COMPONENT_ID	211			
+		#POINT 		665 245 0 0		
+		#VALIDXY	0 0			
+		#BASICIMAGE 	( 177	807 289 845 303 )		
+		#OVERIMAGE		( 178	25 660 103 681 )	
+		#PRESSIMAGE 	( 177	890 289 928 303 )		
+		#SCALE	1 1			
+	}					
+	$BTN @ 알케르 항구  이미지					
+	{					
+		#COMPONENT_ID	202			
+		#POINT 		612 176 100 64		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	89 595 193 657 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	120 37 202 111 )
+		#VALIDXY_BTN_ANIIMG	-2 -13			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 알케르항구  텍스트 이미지					
+	{					
+		#COMPONENT_ID	201			
+		#POINT 		652 176 0 0		
+		#VALIDXY	0 0			
+		#BASICIMAGE 	( 177	807 272 853 285 )		
+		#OVERIMAGE		( 178	25 767 119 790 )
+		#PRESSIMAGE 	( 177	890	272 936 285 )
+		}					
+	$BTN @ 알케르 평원  이미지					
+	{					
+		#COMPONENT_ID	192		
+		#POINT 		542 173 90 68		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	0 595 89 663 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	25 36 119 120 )
+		#VALIDXY_BTN_ANIIMG	-1 -18	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 알케르 평원  텍스트 이미지					
+	{					
+		#COMPONENT_ID	191			
+		#VALIDXY	0 0			
+		#POINT 		542 173 0 0		
+		#BASICIMAGE 	( 177	807 256 868 269 )		
+		#OVERIMAGE		( 178	25 724 151 746 )
+		#PRESSIMAGE 	( 177	890	256 951 269 )		
+	}					
+	$BTN @ 몽블랑 선착장  이미지					
+	{					
+		#COMPONENT_ID	252			
+		#POINT 		612 392 79 106		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	764 595 843 699 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	807 37 891 180 )
+		#VALIDXY_BTN_ANIIMG	-1 -16			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 몽블랑 선착장  텍스트 이미지					
+	{					
+		#COMPONENT_ID	251			
+		#VALIDXY	0 0			
+		#POINT 		620 435 0 0		
+		#BASICIMAGE 	( 177	807 423 860 435 )		
+		#OVERIMAGE		( 178	201 942 310 964 )
+		#PRESSIMAGE 	( 177	890	423 943 435 )		
+	}					
+	$BTN @ 메마른 가젤폭포  이미지					
+	{					
+		#COMPONENT_ID	262			
+		#POINT 		651 375 112 56		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	843 595 952 650 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	890 37 1013 111 )
+		#VALIDXY_BTN_ANIIMG	-9 -16			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 메마른 가젤폭포  텍스트 이미지					
+	{					
+		#COMPONENT_ID	261			
+		#VALIDXY	0 0			
+		#POINT 		650 375 0 0		
+		#BASICIMAGE 	( 177	807 405 869 416 )		
+		#OVERIMAGE		( 178	25 615 151 638 )
+		#PRESSIMAGE 	( 177	890	405 952 416 )		
+	}					
+	$BTN @ 죽음의섬 다크포탈  이미지					
+	{					
+		#COMPONENT_ID	282			
+		#POINT 		670 408 110 112		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	1 699 110 811 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	26 215 140 347 )
+		#VALIDXY_BTN_ANIIMG	-5 -14			
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 죽음의섬 다크포탈  텍스트 이미지					
+	{					
+		#COMPONENT_ID	281			
+		#VALIDXY	0 0			
+		#POINT 		700 458 0 0		
+		#BASICIMAGE 	( 177	808 441 845 464 )		
+		#OVERIMAGE		( 178	201 811 277 855 )	
+		#PRESSIMAGE 	( 177	890 441 927 464 )		
+	}					
+	$BTN @ 적막한 협곡  이미지					
+	{					
+		#COMPONENT_ID	962			
+		#POINT 		567 454 65 50		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	953 594 1020 646 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	140 215 207 292 )	
+		#VALIDXY_BTN_ANIIMG	-1 -17		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 적막한 협곡  텍스트 이미지					
+	{					
+		#COMPONENT_ID	961			
+		#VALIDXY	0 0			
+		#POINT 		567 454 0 0		
+		#BASICIMAGE 	( 177	807 470 853 481 )		
+		#OVERIMAGE		( 178	25 638 119 659 )	
+		#PRESSIMAGE 	( 177	889 470 935 481 )		
+	}					
+	$BTN @ 얼음지역  이미지					
+	{					
+		#POINT 		393 30 172 149		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	657 812 830 963 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 177	657 812 830 963 )		
+		#ALPHA 240				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 얼음지역  텍스트 이미지					
+	{					
+		#POINT 		433 120 0 0	
+		#IMAGE_RGBA	150 150 150 150				
+		#BASICIMAGE 	( 177	972 459 1009 470 )		
+		#OVERIMAGE		( 178	201 746 275 767 )	
+		#PRESSIMAGE 	( 177	972 459 1009 470 )		
+	}					
+						
+@@=================================텍스트 위치만 있는것========================================
+	$BTN @ 난파선	이미지	
+	{					
+		#COMPONENT_ID	572			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 난파선  텍스트 이미지					
+	{					
+		#COMPONENT_ID	571			
+		#VALIDXY	0 0			
+		#POINT 		331 160 0 0	
+		#IMAGE_RGBA	137 159 255 150			
+		#BASICIMAGE 	( 177	984 535 1012 548 )		
+		#OVERIMAGE		( 177	984 535 1012 548 )	
+		#PRESSIMAGE 	( 177	984 535 1012 548 )		
+	}
+	$BTN @ 탐욕의 사원	이미지	
+	{					
+		#COMPONENT_ID	562			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 탐욕의 사원  텍스트 이미지					
+	{					
+		#COMPONENT_ID	561			
+		#VALIDXY	0 0			
+		#POINT 		292 330 0 0	
+		#IMAGE_RGBA	137 159 255 150		
+		#BASICIMAGE 	( 177	966 521 1012 533 )		
+	}
+	$BTN @ 정령의 숲	이미지	
+	{					
+		#COMPONENT_ID	642			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 정령의 숲  텍스트 이미지					
+	{					
+		#COMPONENT_ID	641			
+		#VALIDXY	0 0			
+		#POINT 		597 292 0 0	
+		#IMAGE_RGBA	137 159 255 150		
+		#BASICIMAGE 	( 177	972 423 1010 435 )		
+	}	
+	$BTN @ 죽음의 탑	이미지	
+	{					
+		#COMPONENT_ID	632			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 죽음의 탑  텍스트 이미지					
+	{					
+		#COMPONENT_ID	631			
+		#VALIDXY	0 0			
+		#POINT 		657 272 0 0	
+		#IMAGE_RGBA	137 159 255 150			
+		#BASICIMAGE 	( 177	972 489 1009 500 )		
+	}
+	$BTN @ 드래고니언 신전1층	이미지	
+	{					
+		#COMPONENT_ID	742			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 드래고니언 신전 1층  텍스트 이미지					
+	{					
+		#COMPONENT_ID	741			
+		#VALIDXY	0 0			
+		#POINT 		196 93 0 0	
+		#IMAGE_RGBA	144 255 101 150	
+		#BASICIMAGE 	( 177	961 241 1022 254 )		
+
+	}
+	$BTN @ 드래고니언 신전2층	이미지	
+	{					
+		#COMPONENT_ID	752			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 드래고니언 신전 2층  텍스트 이미지					
+	{					
+		#COMPONENT_ID	751			
+		#VALIDXY	0 0			
+		#POINT 		196 93 0 0
+		#IMAGE_RGBA	144 255 101 150	
+		#BASICIMAGE 	( 177	961 241 1022 254 )		
+
+	}
+	$BTN @ 수정제국	이미지	
+	{					
+		#COMPONENT_ID	652			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 수정제국  텍스트 이미지					
+	{					
+		#COMPONENT_ID	651			
+		#VALIDXY	0 0			
+		#POINT 		475 200 0 0	
+		#IMAGE_RGBA	137 159 255 150			
+		#BASICIMAGE 	( 177	961 443 1012 455 )		
+		#OVERIMAGE		( 177	961 443 1012 455 )	
+		#PRESSIMAGE 	( 177	961 443 1012 455 )		
+	}
+	$BTN @ 마력의 탑	이미지	
+	{					
+		#COMPONENT_ID	602			
+		#POINT 		0 0 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )	
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 마력의 탑  텍스트 이미지					
+	{					
+		#COMPONENT_ID	601			
+		#VALIDXY	0 0			
+		#POINT 		489 261 0 0	
+		#IMAGE_RGBA	137 159 255 150			
+		#BASICIMAGE 	( 177	973 473 1009 485 )		
+		
+	}
+	$BTN @ 알케르 농장	
+	{					
+		#COMPONENT_ID	22			
+		#POINT 		612 176 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 알케르 농장					
+	{					
+		#COMPONENT_ID	21			
+		#POINT 		0 0 0 0		
+	}
+
+	$BTN @ 네라 농장	
+	{					
+		#COMPONENT_ID	32			
+		#POINT 		282 182 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 네라 농장					
+	{					
+		#COMPONENT_ID	31			
+		#POINT 		0 0 0 0		
+	}	
+
+	$BTN @ 일그러진 균열	
+	{					
+		#COMPONENT_ID	292			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 일그러진 균열					
+	{					
+		#COMPONENT_ID	291			
+		#POINT 		0 0 0 0		
+	}
+
+	$BTN @ 공성전 내성 루센지역	
+	{					
+		#COMPONENT_ID	812			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 공성전 내성 루센지역						
+	{					
+		#COMPONENT_ID	811			
+		#POINT 		0 0 0 0		
+	}
+	$BTN @ 공성전 내성 지하수로
+	{					
+		#COMPONENT_ID	822			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 공성전 내성 지하수로					
+	{					
+		#COMPONENT_ID	821			
+		#POINT 		0 0 0 0		
+	}
+	$BTN @ 공성전 내성 제뷘지역	
+	{					
+		#COMPONENT_ID	832			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 공성전 내성 제뷘지역						
+	{					
+		#COMPONENT_ID	831			
+		#POINT 		0 0 0 0		
+	}
+	$BTN @ 공성전 길드던전	
+	{					
+		#COMPONENT_ID	842			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 공성전 길드 던전						
+	{					
+		#COMPONENT_ID	841			
+		#POINT 		0 0 0 0		
+	}	
+	$BTN @ 데이트던전 공동묘지	
+	{					
+		#COMPONENT_ID	912			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 데이트던전 공동묘지						
+	{					
+		#COMPONENT_ID	911			
+		#POINT 		0 0 0 0		
+	}
+	$BTN @ 데이트던전 부서진 저택	
+	{					
+		#COMPONENT_ID	922			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 데이트던전 부서진 저택						
+	{					
+		#COMPONENT_ID	921			
+		#POINT 		0 0 0 0		
+	}
+	$BTN @ 데이트던전 어두운 동굴
+	{					
+		#COMPONENT_ID	932			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 데이트던전 어두운동굴					
+	{					
+		#COMPONENT_ID	931			
+		#POINT 		0 0 0 0		
+	}	
+	$BTN @ 데이트던전 과자동산
+	{					
+		#COMPONENT_ID	972			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 데이트던전 과자동산					
+	{					
+		#COMPONENT_ID	971			
+		#POINT 		0 0 0 0		
+	}	
+	$BTN @ 길드 토너먼트
+	{					
+		#COMPONENT_ID	942			
+		#POINT 		670 408 0 0		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 0 0 0 0 0 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 0 0 0 0 0 )
+		#VALIDXY_BTN_ANIIMG	-2 -13
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}					
+	$BTN @ 길드 토너먼트					
+	{					
+		#COMPONENT_ID	941			
+		#POINT 		0 0 0 0		
+	}
+	$STATIC @ 위치 텍스트
+	{
+		#COMPONENT_ID	9999
+		#POINT		215 445 355 74 
+		#FGCOLOR	255 230 200
+		#TEXT		1491
+		#TEXTXY			0 15
+		#TEXTALIGN 		2 
+		#FONTIDX		7
+		#SHADOW		5					@ BOOL 변수
+		#SHADOWCOLOR	70 60 0				@ 그림자 RGB값
+		#SHADOWTEXTXY	2 2
+	}
+	$BTN	@ 포인터 애니메이션			
+	{					
+		#COMPONENT_ID	999			
+		#ADD_BTN_ANIIMG	( 177	814 122 834 155 )		
+		#ADD_BTN_ANIIMG	( 177	843 122 863 155 )		
+		#ADD_BTN_ANIIMG	( 177	875 122 895 155 )		
+		#ADD_BTN_ANIIMG	( 177	906 122 926 155 )
+		#ADD_BTN_ANIIMG	( 177	906 122 926 155 )
+		#ADD_BTN_ANIIMG	( 177	906 122 926 155 )
+		#ADD_BTN_ANIIMG	( 177	875 122 895 155 )
+		#ADD_BTN_ANIIMG	( 177	843 122 863 155 )
+		#ADD_BTN_ANIIMG	( 177	814 122 834 155 )
+		#ADD_BTN_ANIIMG	( 177	814 122 834 155 )
+		#ADD_BTN_ANIIMG	( 177	814 122 834 155 )		
+		#ACTIVE_BTN_ANIIMG 	1			
+		#BTN_ANIIMG_FRAMETIME	450		
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2	
+		#ALPHA 230		
+	}
+
+	$BTN @ 기사단의 묘지  이미지					
+	{					
+		#COMPONENT_ID	542			
+		#POINT 		276 275 92 59		
+		#BASICIMAGE 	( 0 0 0 0 0 )			
+		#OVERIMAGE		( 177	591 699 681 766 )	
+		#PRESSIMAGE 	( 0 0 0 0 0 )			
+		#ADD_BTN_ANIIMG	( 178	639 214 742 312 )
+		#VALIDXY_BTN_ANIIMG	-3 -9		
+		#ALPHA 255				
+		#FUNC		WorldMapDlgFunc		
+		#BTN_MOUSE_EVT_USE_IMG_ALPHA 2				
+	}	
+	$BTN @ 기사단의 묘지  텍스트 이미지					
+	{					
+		#COMPONENT_ID	541			
+		#VALIDXY	0 0			
+		#POINT 		286 295 0 0		
+		#BASICIMAGE 	( 177	960 258 1018 269 )		
+		#OVERIMAGE		( 178	25 942 144 964 )	
+		#PRESSIMAGE 	( 177	960 274 1018 285 )		
+	}
+@	$STATIC @ 현재위치(고정텍스트)
+@	{
+@
+@		#POINT		115 473 238 0 
+@		#FGCOLOR	200 190 172
+@		#TEXT		1532
+@		#FONTIDX	1
+@		#SHADOW		5					@ BOOL 변수
+@		#SHADOWCOLOR	70 60 0				@ 그림자 RGB값
+@		#SHADOWTEXTXY	2 2
+@	}	
+}

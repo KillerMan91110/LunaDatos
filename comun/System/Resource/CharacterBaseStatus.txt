@@ -1,0 +1,68 @@
+Human
+{
+	Fighter
+	{
+		str = 75
+		dex = 55
+		vit = 70
+		int = 30
+		wis = 35
+	}
+	
+	Rogue
+	{
+		str = 60
+		dex = 70
+		vit = 60
+		int = 35
+		wis = 40
+	}
+	
+	Mage
+	{
+		str = 40
+		dex = 35
+		vit = 55
+		int = 65
+		wis = 70
+	}
+}
+
+Elf
+{
+	Fighter
+	{
+		str = 65
+		dex = 60
+		vit = 65
+		int = 35
+		wis = 40
+	}
+	
+	Rogue
+	{
+		str = 55
+		dex = 75
+		vit = 55
+		int = 40
+		wis = 40
+	}
+	
+	Mage
+	{
+		str = 35
+		dex = 40
+		vit = 45
+		int = 70
+		wis = 75
+	}
+}
+
+Devil
+{
+	str = 60
+	dex = 40
+	vit = 45
+	int = 60
+	wis = 60
+}

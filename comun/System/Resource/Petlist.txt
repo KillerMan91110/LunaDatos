@@ -1,0 +1,119 @@
+1001	Kiwi	pet001.chx	0	700	1	0
+1002	Cherry	pet002.chx	0	700	1	0
+1003	Blueberry	pet003.chx	0	700	1	0
+1004	Orange	pet004.chx	0	700	1	0
+1005	Grape	pet005.chx	0	700	1	0
+1006	Cotton^sSheep	pet006.chx	0	700	2	0
+1007	Pixie^sDragon	pet007.chx	0	700	2	0
+1008	Land^sTurtle	pet008.chx	0	700	2	0
+1009	Chester^sCheetah	Pet_cheetos.chx	0	700	2	0
+1010	Stone^sGolem^sJr.	pet009.chx	0	700	2	13001012
+1011	Kruz's^sFavored^sKatar	pet010.chx	0	700	0	13001018
+1012	Roboto^sRoller^sJr.	pet011.chx	0	700	0	13001000
+1013	Salamander	pet_siege01.chx	0	700	2	13004980
+1014	Green^sSnake	pet_siege02.chx	0	700	0	13004981
+1015	Mandragora	pet_siege03.chx	0	700	2	13004982
+1016	Hornet	pet_siege04.chx	0	700	0	13004983
+1017	Cast^sIron^sHaunted^sArmor	pet_armormonster_A.chx	0	700	2	13000995	-0.593
+1018	Gold^sHaunted^sArmor	pet_armormonster_B.chx	0	700	2	13000995	-0.593
+1019	Onyx^sHaunted^sArmor	pet_armormonster_C.chx	0	700	2	13000995	-0.593
+1020	Gypsy^sHedgehog	pet_hedgehog_A.chx	0	700	2	0
+1021	Preppy^sHedgehog	pet_hedgehog_B.chx	0	700	2	0
+1022	Noxious^sGhost	pet_poisonballoon_A.chx	0	700	0	0	-0.44
+1023	Ammonia^sGhost	pet_poisonballoon_B.chx	0	700	0	0	-0.44
+1024	Yellow^sLadybug	pet_ladybug_A.chx	0	700	2	0
+1025	Purple^sLadybug	pet_ladybug_B.chx	0	700	2	0
+1026	Flowery^sMimic^sJr	pet_mimic_A.chx	0	700	0	0
+1027	Poison^sMimi^sJr	pet_mimic_B.chx	0	700	0	0
+1028	Light^sBlue^sShadow^sJr	pet_shadow_A.chx	0	700	0	0	-0.101
+1029	Red^sShadowJr	pet_shadow_B.chx	0	700	0	0	-0.101
+1030	Skull^sHelmed^sSkeleton	pet_skeleton_A.chx	0	700	2	0
+1031	Black^sHooded^sSkeleton	pet_skeleton_B.chx	0	700	2	0
+1032	Starry^sEyed^sSlime^sJr	pet_slime_A.chx	0	700	0	0
+1033	Dizzy^sGlasses^sSlime^sJr	pet_slime_B.chx	0	700	0	0
+1034	Cursed^sBrown^sArmor	pet_demon_A.chx	0	700	2	0
+1035	Cursed^sBlack^sArmor	pet_demon_B.chx	0	700	2	0
+1036	Blue^sCobra^sJr	pet_cobra_A.chx	0	700	0	0
+1037	Red^sCobra^sJr	pet_cobra_B.chx	0	700	0	0
+1038	Plantis^sPrincess^sJr	pet_plantis_A.chx	0	700	2	0
+1039	Plantis^sQueen^sJr	pet_plantis_B.chx	0	700	2	0
+1040	Red^sPolka^sDot^sWiggler	pet_woodsnake_A.chx	0	700	0	13001012 0.3
+1041	Purple^sPolka^sDot^sWiggler	pet_woodsnake_B.chx	0	700	0	13001012 0.3
+1042	Green^sPolka^sDot^sWiggler	pet_woodsnake_C.chx	0	700	0	13001012 0.3
+1043	Green^sWinged^sMantis	pet_machinemantis_A.chx	0	700	0	13001014
+1044	Pink^sWinged^sMantis	pet_machinemantis_B.chx	0	700	0	13001014
+1045	Blue^sWinged^sMantis	pet_machinemantis_C.chx	0	700	0	13001014
+1046	Purple^sBright^sEyed^sYetti	pet_monster_A.chx	0	700	2	13000990	-0.7
+1047	Teal^sClosed^sEyed^sYetti	pet_monster_B.chx	0	700	2	13000990	-0.7
+1048	Pink^sSmug^sEyed^sYetti	pet_monster_C.chx	0	700	2	13000990	-0.7
+1049	Formal^sPengi	pet_penguin_A.chx	0	700	2	13001020
+1050	Red^sFormal^sPengi	pet_penguin_B.chx	0	700	2	13001020
+1051	Yellow^sFormal^sPengi	pet_penguin_C.chx	0	700	2	13001020
+1052	Luna^sStrawberry^sPop	pet_can_A.chx	0	700	2	13001010
+1053	Luna^sBlueberry^sPop	pet_can_B.chx	0	700	2	13001010
+1054	Luna^sLicorice^sPop	pet_can_C.chx	0	700	2	13001010
+1055	Chrome^sMecha-Crabby	pet_machinecrab_A.chx	0	700	0	13001008
+1056	Crimson^sMecha-Crabby	pet_machinecrab_B.chx	0	700	0	13001008
+1057	Digital^sMecha-Crabby	pet_machinecrab_C.chx	0	700	0	13001008
+1058	Nemo^sDori	pet_woodendoll_A.chx	0	700	0	13001000 0.3
+1059	Triang^sDori	pet_woodendoll_B.chx	0	700	0	13001000 0.3
+1060	Dori^sDori	pet_woodendoll_C.chx	0	700	0	13001000 0.3
+1061	Yellow^sMecha-Butterfly	pet_machinebutterfly_A.chx	0	700	0	13001020
+1062	Red^sMecha-Butterfly	pet_machinebutterfly_B.chx	0	700	0	13001020
+1063	Blue^sMecha-Butterfly	pet_machinebutterfly_C.chx	0	700	0	13001020
+1064	Pink^sWinged^sFluff	pet_magicthing_A.chx	0	700	0	13001000
+1065	Purple^sWinged^sFluff	pet_magicthing_B.chx	0	700	0	13001000
+1066	Teal^sWinged^sFluff	pet_magicthing_C.chx	0	700	0	13001000
+1067	Harpy^sJr	pet_Pet012.chx	0	700	2	13001000
+1068	Cannon^sRocker	pet013.chx	0	700	0	13001000
+1069	Pet^sof^sAra	Pet_wolf.chx	0	700	2	0
+1070	Copper^sGold^sFeathers	pet_magicthing_d.chx	0	700	0	0
+1071	Octopus	pet_octopus.chx	0	700	0	0
+1072	Ticia	pet017_qol.chx	0	700	2	62000372	0.5	5	2	62000213
+1073	Watner	pet_machinemantis_a_2th.chx	0	700	0	62000373	0	6	1	62000203
+1074	Kissling	pet_machinemantis_B_2th.chx	0	700	0	62000374	0	6	1	62000204
+1075	Greesman	pet_machinemantis_C_2th.chx	0	700	0	62000375	0	6	2	62000205
+1076	Wonkyu	pet_octopus_2th.chx	0	700	0	62000376	0	6	2	62000211
+1077	Mesai	pet_woodendoll_A_2th.chx	0	700	0	62000377	1.2	6	1	62000214
+1078	Herald	pet_woodendoll_B_2th.chx	0	700	0	62000378	1.2	6	1	62000215
+1079	Schuresman	pet_woodendoll_C_2th.chx	0	700	0	62000379	1.2	6	3	62000216
+1080	Chicjember	pet_woodsnake_A_2th.chx	0	700	0	62000380	1.417	6	1	62000206
+1081	Berricjember	pet_woodsnake_B_2th.chx	0	700	0	62000381	1.417	6	2	62000212
+1082	Greekjember	pet_woodsnake_C_2th.chx	0	700	0	62000382	1.417	6	2	62000213
+1083	Heloa	pet_shadow_B_2th.chx	0	700	0	62000383	-0.067	6	2	62000207
+1084	Eloa	pet_shadow_A_2th.chx	0	700	0	62000384	-0.067	6	2	62000208
+1085	Alice	pet015_2th.chx	0	700	2	62000385	0	6	2	62000209
+1086	Freea	pet003_2th.chx	0	700	2	62000386	0.5	6	1	62000210
+1087	Honeybutter	pet_siege04_2th.chx	0	700	0	62000387	-0.2	6	2	62000217
+1088	Crabber	pet_machinecrab_A_2th.chx	0	700	0	62000388	0	7	1	62000214
+1089	Crapiyan	pet_machinecrab_B_2th.chx	0	700	0	62000389	0	7	1	62000215
+1090	Craterble	pet_machinecrab_C_2th.chx	0	700	0	62000390	0	7	3	62000216
+1091	Violet	pet_plantis_A_2th.chx	0	700	2	62000391	0	7	2	62000211
+1092	Scund	pet_skeleton_A_2th.chx	0	700	2	62000392	0	7	2	62000205
+1093	Skila	pet_skeleton_B_2th.chx	0	700	2	62000393	0	7	1	62000206
+1094	Meras	pet_poisonballoon_A_2th.chx	0	700	0	62000394	-0.435	7	2	62000207
+1095	Mejoff	pet_poisonballoon_B_2th.chx	0	700	0	62000395	-0.435	7	2	62000208
+1096	Dochigochi	pet_hedgehog_A_2th.chx	0	700	2	62000396	0	7	1	62000203
+1097	Dochirok	pet_hedgehog_B_2th.chx	0	700	2	62000397	0	7	1	62000204
+1098	Eeira	pet013_2th.chx	0	700	2	62000398	0	7	2	62000213
+1099	Sanche	pet025_2th.chx	0	700	2	62000399	1	7	2	62000209
+1100	Bery	pet_wcat01_2th.chx	0	700	2	62000400	1	7	1	62000210
+1101	Amoris	Pet001_2th.chx	0	700	2	62000401	1	7	2	62000212
+1102	Dominian	Pet_siege01_2th.chx	0	700	2	62000402	1	7	2	62000217
+1103	Kuri	pet_armormonster_A_2th.chx	0	700	2	62000403	-0.396	8	3	62000216
+1104	Kerry	pet_armormonster_B_2th.chx	0	700	2	62000404	-0.396	8	2	62000217
+1105	Royal^sBaicon	pet_wolf_2th.chx	0	700	2	62000405	0	8	1	62000215
+1106	Punthoro	pet_monster_A_2th.chx	0	700	2	62000406	-0.486	8	1	62000204
+1107	Tingthoro	pet_monster_B_2th.chx	0	700	2	62000407	-0.486	8	2	62000205
+1108	Kanthoro	pet_monster_C_2th.chx	0	700	2	62000408	-0.486	8	1	62000206
+1109	Violeta	pet_plantis_B_2th.chx	0	700	2	62000409	0	8	2	62000211
+1110	Kinnai	pet_demon_a_2th.chx	0	700	2	62000410	0	8	1	62000203
+1111	Sennai	pet_demon_B_2th.chx	0	700	2	62000411	0	8	2	62000207
+1112	Jangsingo	pet026_2th.chx	0	700	2	62000412	0.5	8	2	62000208
+1113	Cheeto	Pet_cheetos_2th.chx	0	700	2	62000413	0	8	2	62000209
+1114	Ginsengman	pet_siege03_2th.chx	0	700	2	62000414	0	8	1	62000210
+1115	Hoya	pet_wcat01_c_2th.chx	0	700	2	62000415	0.8	8	2	62000212
+1116	Soro	pet005_2th.chx	0	700	2	62000416	-0.2	8	1	62000214
+1117	Talintus	boss_tarintus_pet_qol.chx	0	700	2	62000416	-0.921	6	2	62000218
+1118	Talintus	boss_tarintus_pet_qol.chx	0	700	2	62000416	-0.911	7	2	62000219
+1119	Talintus	boss_tarintus_pet_qol.chx	0	700	2	62000416	-0.901	8	2	62000220

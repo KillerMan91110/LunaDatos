@@ -1,0 +1,2011 @@
+0	[Talk] Proceed
+1	[Shop] Use
+2	[Quest] Proceed
+3	Ok, I will pick it up for sure.
+4	Receive the item
+5	All right, I will do it.
+6	Accept the Quest
+7	I will handle it!
+8	It is a piece of cake.
+9	Quest Complete
+10	First Mission
+11	Real Combat Training
+12	Ready for Travel
+13	Fragment of the Continent
+14	Patrol Search
+15	Twin Brother
+16	Mother's Keepsake
+17	Patrol Mission
+18	Greeting Letter
+19	Farm Damage
+20	Missing Brother
+21	Trace of Battle
+22	Sad News
+23	Grave Keeper
+24	Tristan's Sword
+25	Scary Bear
+26	Goblin Hunting
+27	Superior Goblin
+28	Bloody Revenge
+29	Storage Center Defense
+30	Material Supply
+31	Farm Village
+32	Ferocious Golem
+33	[Repeatable] Eradicate Zombies
+34	Farm Defense
+35	Unseal
+36	Missing Person
+37	Orc's Rebel
+38	Search for Egg
+39	Remove the Alpha
+40	Orc Chief Elder
+41	Trainer Kuanoi
+42	[Repeatable] Collect Orc Weapons
+43	Harpy Feather
+44	Document Delivery
+45	Predator Gargoyle
+46	Wand of Shaman
+47	Reply Letter Delivery
+48	Dark Zombies
+49	Defeat Succubus
+50	Hunt for Skeleton
+51	Collect Bones
+52	Deliver Hafreban's news
+53	Receive the Necklace
+54	Hand over the Necklace
+55	Pick up the Sword
+56	Hand over the Sword
+57	Hunt for Shadow
+58	Battle Not Yet Ended
+59	[1st Class Change] Fighter - Guard
+60	[Guard Class Change] Guard Class Change
+61	[1st Class Change] Fighter - Warrior
+62	[Warrior Class Change] Warrior Class Change
+63	[1st Class Change] Rogue - Voyager
+64	[Voyager Class Change] Voyager Class Change
+65	[1st Class Change] Rogue - Ruffian
+66	[Ruffian Class Change] Ruffian Class Change
+67	[1st Class Change] Mage - Cleric
+68	[1st Class Change] Mage - Wizard
+69	[Wizard Class Change] Wizard Class Change
+70	[Guard Class Change] Supply Materials for Expeditionary Force
+71	[Guard Class Change] Support Zakandia
+72	[Warrior Class Change] Memories of Old Soldier
+73	[Warrior Class Change] Recommendation of Old Soldier
+74	[Warrior Class Change] Old Man Comforting Souls
+75	[Warrior Class Change] Regard of Old Soldiers
+76	[Voyager Class Change] Trace of Starseeker
+77	[Voyager Class Change] Sign of Starseeker
+78	[Voyager Class Change] Proof of Starseeker
+79	[Ruffian  Class Change] Request Content
+80	[Ruffian  Class Change] Request Complete
+81	[Cleric Class Change] Meaning of Abilities
+82	[Cleric Class Change] Cleric Class Change
+83	[Cleric Class Change] Good Abilities
+84	[Cleric Class Change] Enlightenment
+85	[Wizard Class Change] Alpha Goblin
+86	[Wizard Class Change] Evaluation Result
+87	Learn Skill
+88	[Guild] Create
+89	[Guild] Disband
+90	[Family] Create
+91	[Family] Disband
+92	Continue with the Quest
+93	[Individual] Use Storage
+94	[Individual] Add Storage
+95	Aid Combat
+96	Collect Information
+97	Class Master
+98	Good Neighbor
+99	Deliver Gear
+100	Meet Guild Manager
+101	Collect Weapon Materials
+102	Deliver New Weapon
+103	Teddy Bear
+104	Study Spore
+105	Deliver Armor
+106	Deliver Elenshar's Words
+107	Hand over Carapace
+108	Receive Weapon
+109	Hand over the Weapon
+110	Say you will find it for sure.
+111	Give back the Teddy Bear
+112	Hand over Fungus Spore
+113	Food Deficiency
+114	Hand over the Food Bag
+115	[Repeatable] Subjugate Leopards
+116	[Repeatable] Subjugate Gnolls
+117	[Repeatable] Subjugate Kobolds
+118	[Repeatable] Subjugate Lizardmen
+119	Request of Kobold
+120	Receive Axe
+121	Protect Patrol
+122	Hand over the Ball
+123	Hand over the Axe
+124	Dwarven Tool
+125	Deliver Tool Box
+126	Find the Geologist
+127	Floating Gemstone
+128	Restoration Work
+129	Cleanup
+130	Hand over the Tool Box
+131	Hand over the Floating Gemstone
+132	Receive the Tool Box
+133	Receive the Floating Gemstone
+134	Deliver Food
+135	Receive the Food Bag
+136	Clue of Contamination
+137	Deliver Kardon's Words
+138	Kardon's Words
+139	[Repeatable] Rest for Souls
+140	Reputation Recovery
+141	Delivery Service
+142	Woman's Greed
+143	Lost Herb Bag
+144	Alfred's Letter
+145	Base Defense Strategy
+146	Hoe Delivery
+147	Sweeping the Hoard of Goblins
+148	Herbal Supplements
+149	Farouk's Reply
+150	Find the Purse
+151	Hand over the Purse
+152	Deliver the Item from Pama Satron
+153	Receive the Leather Bundle
+154	Hand over the Leather Bundle
+155	Bring the Pristine Reddish Tail
+156	Show Iron Golem's Hair
+157	Say that you will bring back the Bag
+158	Hand over the Herb Bag
+159	Receive the Letter
+160	Hand over the Letter
+161	Say that you will handle it
+162	Hand over the Wands
+163	Hand over the Hoes
+164	Help Freer
+165	Say that you cleaned up the area
+166	Hand over the First Aid Herb
+167	Receive the Hoes
+168	Receive the First Aid Herb
+169	The Unforgettable Taste
+170	Secure Ore Supply Route
+171	[Repeatable] Stolen Iron Ore
+172	Roaring Black Bear
+173	Robbed Armor
+174	Handkerchief for Reconciliation
+175	[Special Repetition] Resource Supply and Demand
+176	Clumping Hair for Revenge
+177	Request of Drocus 1
+178	[Repeatable] Louis Lua's Request
+179	Request of Drocus 2
+180	Bring some Bread
+181	Hand over the Bread
+182	Get some Bread
+183	Bring back the lost Iron Ore
+184	Hand over the lost Iron Ore
+185	Capture the Bear
+186	Hand over the Solid Armor
+187	Find Handkerchief
+188	Deliver Handkerchief
+189	Enter the Iron Ore Mine
+190	Receive the Food Basket
+191	Deliver Ore Fragment
+192	Say yes
+193	Receive the Pristine Reddish Tail
+194	Get the Honey Jar
+195	Draw the Weapon
+196	Get the Egg
+197	Hand over the Enigmatic Egg
+198	Find the Goblin King's Sword
+199	Hand over the Goblin King's Sword
+200	Evil Golem's Horn
+201	Farm Cleanup
+202	Main Cause of Contamination
+203	Farm Intruder (1/4)
+204	Magical Creature
+205	Experiment Report Delivery 
+206	Farm Manager
+207	Cause of the Sound
+208	Dragon's Test
+209	Tool for Unsealing
+210	Unsealing Work
+211	Tarintus' Resurrection
+212	Hard Training
+213	Break Evil Golem's Horn
+214	Hand over Evil Golem's Horn
+215	Deliver Fertilizer
+216	Hand over the Fertilizer
+217	Help Pesia
+218	Bring Golem's Core
+219	Deliver Golem's Core
+220	Deliver Report
+221	Hand over Report
+222	Help Welter Obren
+223	Find the source of the sound
+224	This seems to be the source of the sound
+225	Listen to the Story
+226	Next
+227	Say you can do it by yourself
+228	Get your skills approved
+229	Hand over the items you've brought
+230	Listen to the story about unsealing
+231	Bring materials for the tool
+232	Gain the power of Hook of Death
+233	Dash to Tarintus
+234	Inform this to High Priestess Luna
+235	Inform of Tarintus's Resurrection
+236	Go find Equpos
+237	Ask for training
+238	[Resident Registration] Register
+239	Issue ID Card
+240	Find Celerian
+241	Travel Guide
+242	Go find Farouk
+243	Behave as if you are bored
+244	Secure Trade Route
+245	Find Marche
+246	Help Marche
+247	[Tutorial] Create a Family
+248	Ask how to create a family
+249	Ask for Help
+250	I am traveling
+251	Of course
+252	Defeat the Goblin Big Boss
+253	Eliminate the Goblin King
+254	History of the Continent (1/2)
+255	Meet the three races
+256	Listen about the human race
+257	Listen about the elven race
+258	Listen about the dwarven race
+259	Receive armor materials through air
+260	Help Boucheron
+261	Bring more Leather
+262	Decline the request
+263	Hand over the Kobold Leather
+264	Defend the Outpost
+265	Move to the Zakandia Outpost
+266	Hand over the Introduction Letter
+267	Head to Zakandia
+268	Deployed to Zakandia
+269	Ask about the Current Situation in Zakandia
+270	Trouble in Tarintus
+271	Go to Tarintus
+272	Talk about Drocus
+273	Investigate Tarintus
+274	Start hunting
+275	Confirm the completion of hunting
+276	Keep listening
+277	Listen to the request
+278	Bring the ingredient
+279	Hand over the Mandrake Extract
+280	Taste it
+281	Ask what ingredient is used
+282	Obtain Bear's Sole
+283	Deliver Bear's Sole
+284	Receive Food
+285	Hand over the Food
+286	Ask how it tastes
+287	Tell Equpos' story
+288	Leave the place
+289	Help Equpos
+290	Acquire the Crystal of Flame
+291	Show the Crystal of Flame
+292	Find Boucheron
+293	Wait until crafting is finished
+294	Receive the Necklace
+295	Hand over the Necklace
+296	Stare at Equpos with eyes half-closed
+297	Look at Equpos with a much delighted heart
+298	Ask where you can get the fruit
+299	Find Dina
+300	Go hunt Giant Eyebat
+301	Keep watching
+302	Something is wrong. Run!
+303	Go capture Gargoyle
+304	Hand over the Think Think Fruit
+305	Tell what has been going on
+306	Subjugate Orcs
+307	Tell the progress of Orc subjugation
+308	Obtain an Orc's Axe
+309	Hand over the Orc's Axe
+310	Beginning of Training
+311	Healthful Ingredients
+312	Final Ingredient
+313	Nutritious Homemade Meal of Love
+314	Reward as a Bait
+315	Dementia Prevention
+316	Subjugate Orcs
+317	Collect Orc's Weapon
+318	Mutated Armor Study
+319	Monster Weapon Study
+320	Orc Vanguards
+321	Orc Alliance
+322	Lizardman's Revenge
+323	Andorna's Note
+324	Protect Habitat
+325	The Beauty's Order for Item
+326	Hand over the Mutated Leather
+327	Hand over Lamia's Tears
+328	Hand over the Deodorant
+329	Get the Weapon
+330	Ask what happened
+331	Go block marching Orcs
+332	Go meet Andorna
+333	Introduce yourself
+334	Help Andorna
+335	Inform of the investigation result
+336	Report the result
+337	Ask how things are going
+338	Find Andorna's Note
+339	Hand over the Note
+340	Help Lachukippa
+341	Calm down Lachukippa
+342	They mainly reside in the Moon Blind Forest area.
+343	Accept Tasartia's request
+344	Hand over the Mirror
+345	Help Farouk
+346	Go hunt Stone Golem
+347	Tell about the situation
+348	Receive Stone
+349	Show the Floating Stone you have
+350	Trust Boucheron and hand over the Floating Stone
+351	Get a Thin Iron Plate
+352	Hand over the Thin Iron Plate
+353	Bring Mimic's Soul
+354	Connect the Balloon and Floating Stone
+355	Disappear slowly
+356	Take out the Floating Stone
+357	Shake your head
+358	Listen carefully
+359	Bring it in a Hurry
+360	Hand over Eyebat's Wings
+361	Receive the Wings
+362	Something I received from Farouk?
+363	Quickly hand over the Floating Stone 
+364	Get Zombie's Bones
+365	Hand over Zombie's Bones
+366	Upset
+367	Find back the Potion
+368	Hand over the Potion
+369	I will gladly be the vanguard
+370	Receive Secret Document
+371	Accept the Request
+372	Notify the completion of the mission
+373	Find Mirka
+374	Go Subjugate Predator Gargoyle
+375	Calm down Mirka
+376	Ask for other information
+377	Listen to Mirka's Plan
+378	Gladly take the initiative for it
+379	Find Heromech
+380	Deliver Floating Stone
+381	Fly, Aircraft!
+382	Rediscovery of Soul
+383	Toward Blue Sky
+384	Tierre's Gift
+385	Ask in detail
+386	Retrieve Potion
+387	Get ready for advance
+388	Start the counterattack
+389	Gargoyle Reinforcement
+390	Orc Elites
+391	Orc Alliance Head
+392	Chaotic Battlefield
+393	Dispel Sorcery
+394	Final Battle
+395	Join the Operation
+396	Attack the Orc Military Headquarters
+397	Meet Dubachanta
+398	Learn how to defend against sorcery
+399	Recover Black Floating Stone
+400	Hand over the Black Floating Stone
+401	Find Wiff
+402	Complete your mission
+403	Find High Priestess Luna
+404	Hear about Nera
+405	Give a hand to Nera
+406	New steps, Nera
+407	[2nd Class Change] Fighter - Infantryman
+408	Choose the path of Infantryman
+409	Take off to start the test
+410	Go find the Certificate
+411	Search in Orc's Corpse
+412	Hand over the Certificate
+413	Hand over the Recommendation Letter
+414	[Guild] Use Storage
+415	[2nd Class Change] Fighter - Mercenary
+416	[2nd Class Change] Fighter - Swordsman
+417	[2nd Class Change] Rogue - Archer
+418	[2nd Class Change] Rogue - Thief
+419	[2nd Class Change] Elf Rogue - Scout
+420	[2nd Class Change] Mage - Priest
+421	[2nd Class Change] Mage - Sorcerer
+422	[2nd Class Change] Mage - Monk
+423	Choose the path of Mercenary
+424	Go meet Revert
+425	Receive weapon
+426	Nod your head
+427	Take the next test
+428	Receive the Certificate
+429	Choose the path of Swordsman
+430	Hand over Lizardman's Fang
+431	Finish conversation
+432	Go find a map by yourself
+433	Choose the path of Priest
+434	Relax for now
+435	Hand over the Bead and Listen to the story
+436	Hand over the Bead
+437	Nice to hear that
+438	Hand over the Material
+439	Hand over the Combination Book
+440	Receive the Bead
+441	Choose the path of Sorcerer
+442	Receive a Staff
+443	I will never give up.
+444	Help Dubachanta
+445	Hand over the Magic Book
+446	Hand over the Force Stone
+447	Is there anything wrong?
+448	Bring Harpy's Feather
+449	Hand over the Harpy's Feather
+450	Receive a Recommendation Letter
+451	Hand over Lamia's Scale
+452	Choose the path of Monk
+453	Say no problem
+454	Hand over the Wand
+455	You dropped it...?
+456	Is Certificate absolutely necessary?
+457	Choose the path of Archer
+458	Receive pieces of Paper
+459	Ask what to do now
+460	Something's off...
+461	I fell for it...
+462	Take off to complete the mission
+463	Receive the Certificate
+464	Choose the path of Thief
+465	A tricky exam?
+466	Receive a Dagger
+467	Hand over the Bag
+468	What is it?
+469	Oh, it is just personal stuff...
+470	Feel much relieved
+471	Choose the path of Scout
+472	Receive a Bow
+473	Hand over the Wing Claw
+474	Put down the Sword of Orc Berserker
+475	Listen very carefully
+476	Straighten up your shoulders
+477	Crisis of Merchant Union
+478	New Trade Goods
+479	Lost Key
+480	Threat of the Giant
+481	Suspicious Training
+482	Dangerous Experiment Materials
+483	Elixir of Curse Lifting
+484	Let Forest Run
+485	Visit the Merchant Union
+486	Tell about Tasartia
+487	Accept the deal
+488	Hand over the item you brought
+489	Bring more Feathers
+490	Quit the deal
+491	Calm down Baschma
+492	Find the Key
+493	Hand over the Key
+494	???
+495	Use the Key
+496	Search inside the Chest
+497	Read the Message
+498	.......
+499	Read the Letter
+500	Read writings on the bottom
+501	Read writings on the left of the Chest
+502	Read writings on the cover of the Chest
+503	Open the Book
+504	Turn the page
+505	Something is off...
+506	Take off for now
+507	Hand over the Red Feather
+508	Fine... Accept the Request
+509	Hand over the Material
+510	Hand over Basilisk's Blood
+511	What in the world happened?
+512	Tell about Andorna
+513	Tell what has happened
+514	Ask how to detoxify
+515	Ask the name of the Herb
+516	Go get the Herb
+517	Feed the Herb
+518	Wait and see
+519	Help Forest
+520	Find a stranger
+521	 ¡æ Register the Guild Mark
+522	 ¡æ Level up the Guild
+523	[Farm] Listen to an Explanation
+524	(Farm) Distribution Conditions
+525	(Farm) Distribution
+526	(Farm) Management
+527	(Farm) Sales
+528	Hand over the Certificate
+529	History of the Continent (2/2)
+530	Listen to an explanation about Farmland
+531	Manage the Farm Structure
+532	Listen to an explanation about the Vegetable Garden
+533	Listen to an explanation about the Livestock Barn
+534	How to use the Vegetable Garden
+535	How to acquire Seeds
+536	How to raise Crops
+537	How to harvest Crops
+538	How to upgrade the Vegetable Garden
+539	How to use the Livestock Barn
+540	How to get Eggs/Baby Animals
+541	How to breed Livestock
+542	How to gather in Livestock
+543	How to upgrade the Livestock Barn
+544	Upgrade a Vegetable Garden
+545	Upgrade a Livestock Barn
+546	Upgrade a Fence
+547	Upgrade a House
+548	Upgrade a Storage
+549	How to get to Alker Farm
+550	[Party] Threat on Alker
+551	Yes, I will keep that in mind.
+552	[Party] In Sky Tower
+553	Leave it to me!
+554	[Party] Ominous Energy
+555	Glad that I helped.
+556	I think I've seen it before too.
+557	Hmm... I got it.
+558	Here is the Crystal of Magical Power.
+559	Regarding the source of the sound you've mentioned before...
+560	Source of the Sound
+561	Read it through
+562	Haha, thank you.
+563	Oh, you didn't have to...
+564	[Repeatable] Support Tarintus
+565	[Party] Lingering Threat 2
+566	[Party] Lingering Threat 3
+567	[Party] Lingering Threat 4
+568	Message from Wisdom
+569	Safety Secured from Bear (1/2)
+570	Safety Secured from Bear (2/2)
+571	Safety Secured from Eyebat (1/2)
+572	Safety Secured from Eyebat (2/2)
+573	Trade Goods Supply and Demand
+574	Statue of Basilisk
+575	Statue of Harpy
+576	Statue of Griffon
+577	Oh, of course!
+578	 ¡æ Register an Alliance Mark
+579	Wow, really!
+580	Mineral Sample
+581	Unknown Vein
+582	Temple of War
+583	Excavated Relics
+584	Study Fusion Monster
+585	Broken Power Engine
+586	Bring the complete Slate close
+587	Put your hand inside and stir
+588	Examine the Chest
+589	Hand over the Power Engine Component
+590	Hand over Fusion Monster Sample 1
+591	Hand over Fusion Monster Sample 2
+592	Hand over Fusion Monster Sample 3
+593	Receive the Sword requested by Wiff
+594	Receive the Blunt requested by Wiff
+595	Receive the Axe requested by Wiff
+596	Exchange Mineral for Fighter Armor Material
+597	Exchange Mineral for Rogue Armor Material
+598	Exchange Mineral for Mage Armor Material
+599	Helping Hand
+600	Regional Exploration
+601	Relics in Temple
+602	Request of High Elf
+603	Wondrous Magical Power
+604	The Pioneer
+605	Tragedy of Merchant Union
+606	Here are the supplies
+607	Say that you need a Scripture of High Priest Cruz
+608	Say that you need a Scripture of High Priestess Tenia
+609	Say that you need a Scripture of High Priest Zephyr
+610	[Cash] Use Storage
+611	[3rd Class Change] Fighter - Phalanx
+612	[3rd Class Change] Fighter - Knight
+613	[3rd Class Change] Fighter - Gladiator
+614	[3rd Class Change] Fighter - Rune Knight
+615	[3rd Class Change] Rogue - Ranger
+616	[3rd Class Change] Rogue - Treasure Hunter
+617	[3rd Class Change] Rogue - Assassin
+618	[3rd Class Change] Rogue - Rune Walker
+619	[3rd Class Change] Mage - Bishop
+620	[3rd Class Change] Mage - Warlock
+621	[3rd Class Change] Mage - Inquirer
+622	[3rd Class Change] Mage - Elemental Master
+623	[Grade C] Orc Warrior Hunting
+624	[Grade C] Orc Archer Hunting
+625	[Grade C] Striped Lizardman Hunting
+626	[Grade C] Mutated Lizardman Hunting
+627	[Grade B] Lamia Hunting
+628	[Grade B] Outpost Orc Warrior Hunting
+629	[Grade B] Orc Shaman Subjugation Hunting
+630	[Grade B] Harpy Hunting
+631	[Grade B] Predator Gargoyle Hunting
+632	[Grade B] License Acquired
+633	Join the Subjugation Campaign
+634	[Grade C] License Acquired
+635	[Grade B] Huge Reptile
+636	[Grade B] Half-beast of Triple Speed
+637	[Grade B] Ferocious Beast
+638	[Grade B] Threat of Giant
+639	[Grade B] Autistic Giant
+640	[Grade B] Wind of Blade
+641	[Grade B] Tyrant in the Sky
+642	[Grade B] Cyclops
+643	[Grade B] Cyclops of Monster Roar
+644	[Grade B] Isolated Giant
+645	[Grade B] Enraged Cyclops
+646	[Grade B] Immortal Army
+647	[Grade B] Living Corpse
+648	[Grade B] Immortal Warrior
+649	[Grade B] Death Knight
+650	[Grade B] Devil Seduction
+651	[Grade A] License Acquired
+652	Expedition Rescue
+653	Ecological Study
+654	Survivor Rescue
+655	Shadow in Darkness
+656	Corrupted Blaze
+657	Artificial Creature
+658	Here is the first-aid kit
+659	Here are the supplies
+660	[Party] Insufficient Minerals
+661	Mine Occupied
+662	[Party] Revenge of Mercenary
+663	[Party] The End of Revenge
+664	[Grade A] Old Trap
+665	[Grade A] Evil Phantom
+666	[Grade A] Powerful Magical Beast
+667	[Grade A] Blue Marauder
+668	[Grade A] Cannibal Group
+669	[Grade A] Troll Destroyer
+670	[Grade A] Reigning Group
+671	[Grade A] Threat in the Cave
+672	Master Hunter
+673	Poison Kills Poison
+674	Sap of Strange Plant
+675	Elixir Study
+676	Elixir Craft
+677	[Repeatable] Dangerous Seed
+678	[Repeatable] Huge Spider
+679	Wild Eyes
+680	Wandering Dead
+681	Rotting Corpse
+682	Cursed Dead
+683	Infinite Despair
+684	Legion of Death
+685	Immortal King
+686	Conspiracy of Tarintus
+687	Tell about Luna
+688	Participate in the sealing mission against Tarintus
+689	Go to the hideout of Tarintus
+690	Sealing Evil Dragon
+691	Pay management fee
+692	Get married
+693	Get divorced by mutual agreement
+694	Divorce unilaterally
+695	Ruined Village
+696	New Game
+697	Muddy Creature
+698	[Repeatable] Variants Study
+699	Spider Raid
+700	Seductive Hand
+701	Kierra's Minion
+702	Queen's Mirror
+703	Kierra's Phantom
+704	Hecklers
+705	Repair Work
+706	Repair Work Materials
+707	Noise Pollution
+708	Chest Hunting
+709	Certificate of Qualification
+710	Still Not Enough
+711	[Party] 1st Qualification Test
+712	[Party] 2nd Qualification Test
+713	3rd Qualification Test
+714	[Party] Final Qualification Test
+715	[Party] Contact Black Widows
+716	[Party] Bandit Den
+717	[Party] Infiltration into Bandits
+718	[Party] Secret Documents
+719	Collector
+720	Rare Material
+721	Gourmet's Selection
+722	Competitor
+723	Request of Melina
+724	[Party] Subjugate Giants
+725	[Party] Hill of Tears
+726	[Repeatable] Collect Loot
+727	Request of Loose
+728	[Party] Creepy Cyclops
+729	[Party] Rampant Ground
+730	[Repeatable] Evidence of Subjugation
+731	Livestock Management
+732	[Fishing Point] Exchange
+733	About Guild Tournament
+734	 ¡æ Register for the Tournament
+735	 ¡æ Edit the participants list
+736	 ¡æ Check the Tournament fixture list
+737	 ¡æ Go to the Tournament Arena
+738	Receive Tournament rewards
+739	Say that you've found a path for you
+740	Hand over Certificate of Hero
+741	[Class Change] New Power
+742	[Class Change] Find Clue
+743	[Class Change] A Single Sword
+744	[Class Change] 1st Fragment of Legacy
+745	[Class Change] 2nd Fragment of Legacy
+746	[Class Change] 3rd Fragment of Legacy
+747	[Class Change] Certificate of Hero
+748	[4th Class Change] Fighter - Paladin
+749	[4th Class Change] Fighter - Crusader
+750	[4th Class Change] Fighter - Destroyer
+751	[4th Class Change] Fighter - Sword Master
+752	[4th Class Change] Fighter - Magnus
+753	[4th Class Change] Rogue - Sniper
+754	[4th Class Change] Rogue - Entrapper
+755	[4th Class Change] Rogue - Blade Taker
+756	[4th Class Change] Rogue - Temper Master
+757	[4th Class Change] Mage - Cardinal
+758	[4th Class Change] Mage - Soul Arbiter
+759	[4th Class Change] Mage - Grand Master
+760	[4th Class Change] Mage - Rune Master
+761	[4th Class Change] Fighter - Panzer
+762	[4th Class Change] Mage - Necromancer
+763	[4th Class Change] Rogue - Arch Ranger
+764	Wonder of Floating Stone
+765	Girl's Heart
+766	Look at her with a smile
+767	Ask about Date Dungeon
+768	Say that you will save it
+769	Hand it over
+770	Ask about Combination
+771	Say that you brought it combined
+772	Turn it over
+773	Quit
+774	Receive Stimulant
+775	Move to other region
+776	[Event] Trick or Treat!
+777	(Growl) Give me some candies or I will eat you!
+778	1. Sun. 8:00 AM
+779	2. Wed. 9:00 PM
+780	3. Fri. 7:00 PM
+781	1. Eh Interactive
+782	2. Yay Interactive
+783	3. Heeya Interactive
+784	1. Treated as a princess
+785	2. Treated normally
+786	3. Treated like a man
+787	1. Alker Harbor
+788	2. Nera Castletown
+789	3. Tarintus
+790	Receive Candy
+791	Say cheer up
+792	Gift from Sage
+793	Thank you.
+794	Gamble
+795	Item Rent
+796	At the request of Wisy...
+797	Told ya I brought it here...
+798	Fishing isn't Easy
+799	Three minnows!
+800	Let's fish more
+801	Three crucian carps!
+802	Skillful Fisherman
+803	Three Carps!
+804	Training Heckler
+805	Harpy Queen
+806	Bone Cavalier
+807	Grappler
+808	Rusty Trent
+809	Sellaim
+810	Fairy Queen
+811	[Guard] Class Change
+812	[Warrior] Class Change
+813	[Voyager] Class Change
+814	[Ruffian ] Class Change
+815	[Cleric] Class Change
+816	[Wizard] Class Change
+817	[Infantryman] Class Change
+818	[Swordsman] Class Change
+819	[Mercenary] Class Change
+820	[Archer] Class Change
+821	[Thief] Class Change
+822	[Scout] Class Change
+823	[Priest] Class Change
+824	[Sorcerer] Class Change
+825	[Monk] Class Change
+826	[Phalanx] Class Change
+827	[Knight] Class Change
+828	[Gladiator] Class Change
+829	[Rune Knight] Class Change
+830	[Ranger] Class Change
+831	[Treasure Hunter] Class Change
+832	[Assassin] Class Change
+833	[Rune Walker] Class Change
+834	[Bishop] Class Change
+835	[Warlock] Class Change
+836	[Inquirer] Class Change
+837	[Elemental Master] Class Change
+838	[Paladin] Class Change
+839	[Panzer] Class Change
+840	[Crusader] Class Change
+841	[Destroyer] Class Change
+842	[Sword Master] Class Change
+843	[Magnus] Class Change
+844	[Sniper] Class Change
+845	[Entrapper] Class Change
+846	[Blade Taker] Class Change
+847	[Temper Master] Class Change
+848	[Arch Ranger] Class Change
+849	[Cardinal] Class Change
+850	[Soul Arbiter] Class Change
+851	[Grand Master] Class Change 
+852	[Necromancer] Class Change
+853	[Rune Master] Class Change
+854	I will bring it to you.
+855	This is the seed you asked for
+856	[Repeatable] Mutated Seed
+857	I will help you
+858	This is the wing you asked for
+859	[Repeatable] Wing of Fairy
+860	Well... I've got nothing else to do. All right
+861	This is the bandana you asked for
+862	[Repeatable] Bandana of Black Widows
+863	Yes. I will bring it to you
+864	This is the shell you asked for
+865	[Repeatable] Hard Shell 
+866	I will get it for you
+867	Hand over the Horn
+868	[Repeatable] Horn of Origin
+869	Of course I will
+870	Hand over the Nose Ring
+871	[Repeatable] Nose Ring of Centaur
+872	I will finish them soon!
+873	I swept them, but there seems to be more
+874	[Event] Contaminated Dream World
+875	[Event] Evidence of Fellowship
+876	What is an Avatar?
+877	Listen to an explanation about Avatar
+878	Research Data
+879	Request for Fungus Faun Subjugation
+880	Request for Ghost Flower Subjugation
+881	What is a Skill?
+882	 ¡æ How to fight
+883	 ¡æ How to use a skill
+884	Study Slime substances
+885	Request for Red Turtle Subjugation
+886	[House] Create
+887	 ¡æ Move to My House
+888	Participate in the Cheetos Experiment
+889	Supply Food
+890	Exterminate Eyebats
+891	Hard Blow to a Flock of Gargoyles
+892	I Like Fishing
+893	I Love Fishing
+894	Addicted to Fishing
+895	Join the Event
+896	Secret Experiment inside the Dungeon
+897	[Repeatable] Huge Reptile
+898	[Repeatable] Half-beast of Triple Speed
+899	[Repeatable] Ferocious Beast
+900	[Repeatable] Threat of Giant
+901	[Repeatable] Autistic Giant
+902	[Repeatable] Wind of Blade
+903	[Repeatable] Tyrant in the Sky
+904	[Repeatable] Cyclops
+905	[Repeatable] Cyclops of Monster Roar
+906	[Repeatable] Isolated Giant
+907	[Repeatable] Enraged Cyclops
+908	[Repeatable] Immortal Army
+909	[Repeatable] Living Corpse
+910	[Repeatable] Immortal Warrior
+911	[Repeatable] Death Knight
+912	[Repeatable] Devil Seduction
+1000	Request of Kasha
+1001	Collecting Kit of Kasha
+1002	[Repeatable] Bounty Hunting
+1003	Chaos
+1004	Subjugate Ungoliants
+1005	Repair Farm
+1006	[Repeatable] Repair Farm
+1007	Can't do it alone
+1008	[Repeatable] Can't Do It Alone
+1009	Superior Glue
+1010	[Repeatable] Superior Glue
+1011	Charm
+1012	[Repeatable] Charm
+1013	[Party] For Raid Prevention!
+1014	Luna's Memo
+1015	[Repeatable] Luna's Memo
+1016	[Party] A Conspiracy Group Behind?
+1017	So bothersome!
+1018	[Repeatable] So bothersome!
+1019	[Party] Earning Pocket Money
+1020	[Party] What are you?
+1021	[Party] Ghost Tree
+1022	[Party] Bone Cavalier of Abyss
+1023	Request of Hunter's Union
+1024	[Repeatable] Request of Hunter's Union
+1025	Request of Hunter's Union 2
+1026	[Repeatable] Request of Hunter's Union 2
+1027	[1st Class Change] Demon - Combatant
+1028	[2nd Class Change] Demon - Expert
+1029	[3rd Class Change] Demon - Master
+1030	[4th Class Change] Demon - Abyss Lord
+1031	Fragment of Memories
+1032	Rogue Union
+1033	Clue?
+1034	Help from Merchant Union
+1035	Help from Merchant Union 2
+1036	Know When to Stop
+1037	Materials for Omni-tool
+1038	Old Book
+1039	Strong Grudging Element
+1040	Secret of Merchant Union
+1041	Distorted Truth
+1042	Request of Navid
+1043	Request of Navid 2
+1044	Request of Navid 3
+1045	Request of Navid 4
+1046	Request of Navid 5
+1047	Fortune is Blind
+1048	The Finishing Stroke?
+1049	Curse Lift
+1050	Tears of Spirit
+1051	True Identity of Gaie Pope
+1052	To Nera Castle
+1053	Challenge of Guild
+1054	Secret Challenge of Guild
+1055	Beginning of Adventure
+1056	Desolate Ravine
+1057	Protection of Demon Lord
+1058	High Priestess Luna
+1059	The 1st Training
+1060	The 2nd Training
+1061	The 3rd Training
+1062	The 4th Training
+1063	To Blueland 
+1064	Bear Hunting
+1065	Orc Droving
+1066	Tent Repair
+1067	Gargoyle's Claw
+1068	Alpha Bear
+1069	Alpha Golem
+1070	Alpha Gargoyle
+1071	Gift from Equpos
+1072	Patrol
+1073	Prerequisites
+1074	[Repeatable] Lava Golem's Core
+1075	Dina's Reward
+1076	Camp Protection
+1077	Food Protection
+1078	Canyon Entrance
+1079	[Party] Cockatrice
+1080	[Party] Jenev
+1081	[Party] Griffon King
+1082	[Party] Intrusion of Giant
+1083	Campsite Protection
+1084	How Dare You!
+1085	Target of Revenge
+1086	Bloody Revenge
+1087	Real or Fake
+1088	Thoughts in Vain
+1089	Creepy Critters
+1090	Get Out of My Sight!
+1091	[Party] Predator in the Cave
+1092	[Party] Cannibal in the Cave
+1093	Manage Board
+1094	[Party] Cave Blockade
+1095	[Party] Stinky Ones
+1096	[Party] Awful Ones
+1097	[Party] Evidence of Cleanup
+1098	Troublemakers
+1099	Threatening Presence
+1100	Gate of Darkness
+1101	[Party] Subjugate Macas
+1102	[Party] Subjugate Dobeik
+1103	[Party] Subjugate Kirinas
+1104	[Party] Deep inside Cave
+1105	[Party] Protection for Whom
+1106	[Party] Troll Threat
+1107	[Party] Leader of the Trolls
+1108	Deadly Poison Study 1
+1109	Deadly Poison Study 2
+1110	Deadly Poison Study 3
+1111	Deadly Poison Study 4
+1112	Magical Creature Study
+1113	Collect Samples
+1114	[Party] Tight Security
+1115	[Party] End of Cave
+1116	Counteragent Experiment
+1117	A Little Bit More Samples
+1118	For the Completion of Study
+1119	Another Possibility
+1120	Mutants
+1121	New Sample
+1122	Ruins Cleanup
+1123	Contaminated Ground
+1124	Energy of Magical Beast
+1125	Conspiracy of Kierra
+1126	Brood Subjugation 1
+1127	Evidence of Revenge 1
+1128	Brood Subjugation 2
+1129	Certificate of Queen
+1130	Evidence of Revenge 2
+1131	[Daily] Special Dish
+1132	[Daily] Predator Gargoyle
+1133	[Daily] Subjugate Basilisk
+1134	[Daily] Supply of Goods 1
+1135	[Daily] Supply of Goods 2
+1136	[Daily] Supply of Goods 3
+1137	[Daily] Subjugate Cockatrice
+1138	[Daily] Subjugate Jenev
+1139	[Daily] Subjugate Piori
+1140	[Daily] Request of Gourmet 1
+1141	[Daily] Request of Gourmet 2
+1142	[Daily] Request of Gourmet 3
+1143	[Daily] Subjugate Tarantula
+1144	[Daily] Subjugate Shadow
+1145	[Daily] Resentful Shadow
+1146	[Daily] Subjugate Ogre
+1147	[Daily] Subjugate Troll Warrior
+1148	[Daily] Subjugate Ogre Warrior
+1149	[Daily] Supply of Goods 4
+1150	[Daily] Supply of Goods 5
+1151	[Daily] Supply of Goods 6
+1152	[Daily] Ogre Butcher
+1153	[Daily] Troll Shaman
+1154	[Daily] Troll Escort
+1155	[Daily] Request of Gourmet 4
+1156	[Daily] Request of Gourmet 5
+1157	[Daily] Request of Gourmet 6
+1158	[Daily] Captain Lizardman
+1159	[Daily] Dark Gnoll
+1160	[Daily] Sorrowful Lamia
+1161	[Daily] Pegasus
+1162	[Daily] Centaur
+1163	[Daily] Subjugate Trent
+1164	[Daily] Supply Delivery 1
+1165	[Daily] Supply Delivery 2
+1166	[Daily] Supply Delivery 3
+1167	[Daily] Subjugate Black Widows 1
+1168	[Daily] Subjugate Black Widows 2
+1169	[Daily] Spatial Rift 1
+1170	[Daily] Spatial Rift 2
+1171	[Daily] Spatial Rift 3
+1172	[Daily] Spatial Rift 4
+1173	[Daily] Aid Supply 1
+1174	[Daily] Aid Supply 2
+1175	[Daily] Aid Supply 3
+1176	[Daily] Support Nera Harbor 1
+1177	[Daily] Support Nera Harbor 2
+1178	[Daily] Support Nera Harbor 3
+1179	[Daily] Garden of Castellan 1
+1180	[Daily] Garden of Castellan 2
+1181	[Daily] Garden of Castellan 3
+1182	[Daily] Rare Item Collector 1
+1183	[Daily] Rare Item Collector 2
+1184	[Daily] Rare Item Collector 3
+1185	[Daily] Mutated Insect Study 1
+1186	[Daily] Mutated Insect Study 2
+1187	[Daily] Mutated Insect Study 3
+1188	[Daily] Support Knightage 1
+1189	[Daily] Support Knightage 2
+1190	[Daily] Support Knightage 3
+1191	[Daily] Support Knightage 4
+1192	[Daily] Investigate the Magical Tower (Easy)
+1193	[Daily] Investigate the Magical Tower (Normal)
+1194	[Daily] Investigate the Magical Tower (Hard)
+1195	[Daily] Unidentified (Easy)
+1196	[Daily] Unidentified (Normal)
+1197	[Daily] Unidentified (Hard)
+1198	[Daily] Crashed Aircraft (Easy)
+1199	[Daily] Crashed Aircraft (Normal)
+1200	[Daily] Crashed Aircraft (Hard)
+1201	[Daily] Vindictive Ghost of Captain (Easy)
+1202	[Daily] Vindictive Ghost of Captain (Normal)
+1203	[Daily] Vindictive Ghost of Captain (Hard)
+1204	[Daily] Cursed Temple (Easy)
+1205	[Daily] Cursed Temple (Normal)
+1206	[Daily] Cursed Temple (Hard)
+1207	[Daily] Specter of Knight (Easy)
+1208	[Daily] Specter of Knight (Normal)
+1209	[Daily] Specter of Knight (Hard)
+1264	What is that?
+1265	Mission in the Ruined Village
+1266	Mission in the Ruined Village 2
+1267	Errand for Ariel
+1268	In Need of Good Sleep
+1269	Hunter's Blood
+1270	Pollen Allergy
+1271	Wanting to Fly
+1272	Enough with Singing!
+1273	Rough Skin
+1274	Hot Weather
+1275	Rough Skin 2
+1276	Answer to the Question?
+1277	Cheesy Man
+1278	Seri's Tears 
+1279	Seri's Tears 2
+1280	Two is Better Than One
+1281	We Are All Friends 
+1282	Clear Elimination
+1283	Wanting It So Bad
+1284	Wanting It So Bad 2
+1285	Open the note and show it
+1286	Attach the note received from Tania
+1287	Open the note and show it
+1288	No. You should work on your stuff!
+1289	Okay. I will challenge for it
+1290	You want to step back to avoid this person's runny nose
+1291	Somebody is singing weird songs
+1292	Tell the person to stop singing
+1293	I left because I didn't want to hear it
+1294	I can hardly remember that
+1295	You will also hear it in your dream
+1296	?! I have no clue
+1297	Somebody asked me to say hello to you
+1298	I just dropped by
+1299	Seri told me that she would introduce me to her friend
+1300	You think you are irrelevant
+1301	My mom sent me
+1302	She wants an Alker salad
+1303	Where is the location?
+1304	No! The Wrecked Ship is very interesting
+1305	I will deal with the Poison Balloon
+1306	They are always like that, but I'll go and check
+1307	I taught them a little lesson
+1308	That's nothing much...
+1309	Meriel asked me about the horse...
+1310	Curse of Black Widows
+1311	Curse of Black Widows 2
+1312	To the Unknown Place 
+1313	To the Unknown Place 2
+1314	Elf in the Wrecked Ship 
+1315	Wrecked Ship Madness
+1316	Poison Gas in the Wrecked Ship 
+1317	[Party] Monsters in the Wrecked Ship 
+1318	Prelude of Darkness 
+1319	Wrecked Ship Madness 2
+1320	[Party] Monsters in the Wrecked Ship 2
+1321	Owner of the Wrecked Ship 
+1322	True Owner of the Wrecked Ship 
+1323	I Miss You, My Friend 
+1324	Bard's Tears 
+1325	Bard's Tears 2
+1326	Woman's Revenge
+1327	Meriel's Revenge 
+1328	Bounty Hunter 
+1329	[Party] He Makes Me Happy 
+1330	Fun Class 
+1331	This isn't a conception dream, is it?
+1332	How about bringing the weapon to her?
+1333	What! I don't want to do the same thing!
+1334	Consider them as weirdos
+1335	Birth of Life
+1336	Everyone, Shush!
+1337	Urgent Thesis
+1338	Where Is The Teddy Bear?
+1339	[Party] Master Hunter
+1340	Clean Finish 
+1341	Oath of Brotherhood
+1342	Oath of Brotherhood 2
+1343	Uninvited Guest to the Swamp 
+1344	Where is my Storage Key?
+1345	I also would like to go to the port
+1346	It is a bit scary, but worth going
+1347	I will sign for it!
+1348	Request of Ariel 
+1349	Request of Ariel 2
+1350	Pain in the Butt 
+1351	Truth about Crown
+1352	[Party] Truth about Crown 2
+1353	[Party] Illustrated Book of Monsters 
+1354	Back to Castle Nera
+1355	I can easily handle it!
+1356	Nera Harbor Death Insurance 
+1357	Try it again!
+1358	Another Path 
+1359	Voice of Nera Harbor
+1360	Wild Plain
+1361	Wrecked Aircraft
+1362	Visit to Huge Garden 
+1363	Creature in Wonderland
+1364	[Repeatable] Transparent Wings
+1365	Blown Dream of Aircraft 
+1366	Pirates at the Dock
+1367	Cold-blooded 
+1368	Cold-blooded 2
+1369	Shining Dryad 
+1370	Frozen Heart Fragment
+1371	[Party] Hideout of Harbor Bandits 
+1372	Darn You Mosquitoes!
+1373	Dazzling Farewell
+1374	I don't know much
+1375	Umm... No reply letter was received. Probably too busy to write a reply letter
+1376	I saw it around here...
+1377	[Party] Story of Pirates 2
+1378	His voice
+1379	Be Nice When You Have Any Chance
+1380	Take Off Silently When Leaving
+1381	His Voice 2
+1382	Charming Hair
+1383	Charming Hair 2
+1384	Sassy Girl
+1385	[Repeatable] Cure-all
+1386	Serious Advice
+1387	Preferential Acceptance
+1388	Splendid Wings 
+1457	Story of Blue Beard
+1458	Sharp-edged Dagger?
+1459	[Party] Hideout of Harbor Bandit 2
+1460	Another Blue Beard
+1461	Gabriel Referred Me To You
+1462	Faded Pirate Necklace
+1463	Faded Pirate Necklace 2
+1464	The End of Beard Pirates
+1465	[Party] Darn You Mosquitoes 2
+1466	[Repeatable] (Party) Quiet Wetland Garden
+1467	Outlaw in the Garden
+1468	Blue Beard Pirate Captain
+1469	Lost Anchor
+1470	Lost Anchor 2
+1471	Smiley Black Beard
+1472	[Party] Story of Pirates
+1473	Friendship Divided Into Two
+1480	[Party] My Song
+1481	Story of John
+1482	Story of Paul
+1483	Story of George
+1484	Story of Ringo
+1485	[Party] Truth about John
+1486	[Party] Truth about George
+1487	[Party] My Song 2
+1488	Whereabouts of Necklace
+1489	[Party] Sad Story
+1490	Hidden Poison
+1491	Hidden Poison 2
+1492	New Region
+1493	New Monster
+1494	[Party] Sad Story 2
+1495	New Monster 2
+1496	[Party] Sad Story 3
+1497	Bloody Vow
+1498	Bloody Vow 2
+1499	Silent Weep
+1500	Memories Far Away Now
+1501	Ghost in the Wrecked Ship (Beginner)
+1502	Minion of the Magical Tower (Easy)
+1503	Secret of the Magical Tower (Easy)
+1504	Minion of the Magical Tower (Normal)
+1505	Secret of the Magical Tower (Normal)
+1506	Minion of the Magical Tower (Hard)
+1507	Secret of the Magical Tower (Hard)
+1508	I defeated them
+1509	Secret of the Magical Tower 2 (Advanced)
+1510	Minion in the Wrecked Ship (Beginner)
+1511	Secret of the Wrecked Ship (Beginner)
+1512	Ghost in the Wrecked Ship (Intermediate)
+1513	Minion in the Wrecked Ship (Intermediate)
+1514	Secret of the Wrecked Ship (Intermediate)
+1515	Ghost in the Wrecked Ship (Advanced)
+1516	Minion in the Wrecked Ship (Advanced)
+1517	Secret of the Wrecked Ship (Advanced)
+1518	Temple of Greed (Beginner)
+1519	Fearful Temple of Greed (Beginner)
+1520	Secret of Temple (Beginner)
+1521	Temple of Greed (Intermediate)
+1522	Fearful Temple of Greed (Intermediate)
+1523	Secret of Temple (Intermediate)
+1524	Temple of Greed (Advanced)
+1525	Fearful Temple of Greed (Advanced)
+1526	Secret of Temple (Advanced)
+1527	Help me with my barbecue party
+1528	I will help you
+1529	I will get it for you right away. Just wait a while
+1530	[Repeatable] Counterattack of Dryad
+1531	[Repeatable] Flower in Hair?
+1532	[Repeatable] (Party) Valuable Research Data
+1533	[Repeatable] (Party) Depressing Cry!?
+1534	[Repeatable] Study at Nera Harbor
+1535	[Repeatable] Study at the Cemetery
+1536	[Daily] Identity of Spirit Forest (Normal)
+1537	[Daily] Identity of Spirit Forest (Hard)
+1538	[Daily] Investigate Tower of the Dead (Easy)
+1539	[Daily] Investigate Tower of the Dead (Normal)
+1540	[Daily] Investigate Tower of the Dead (Hard)
+1541	[Daily] Devil [High Priest of Death] (Beginner)
+1542	[Daily] Devil [High Priest of Death] (Intermediate)
+1543	[Daily] Devil [High Priest of Death] (Advanced)
+1544	I'm curious about it, too. Okay, I will be back.
+1545	Yup, I was going to go there anyway. I will investigate it for you
+1546	Of course! No adventurer should miss such a chance
+1547	All right, let's learn it together
+1548	Yes, that's what I'll do
+1549	Yes, I got it
+1550	I will try it!
+1551	So only the level and mastery need to be satisfied, right?
+1552	Yes, I got it. 40 bowls of Stew, right?
+1553	20 Smoked Fish and 20 Simple Soups... That's a lot. You will have to wait long
+1554	It will take some time. I will try to make them quick
+1555	Am I a third-rate chef?
+1556	[Tutorial] Cook (1/3)
+1557	[Tutorial] Cook (2/3)
+1558	[Tutorial] Cook (3/3)
+1559	[Repeatable] Cooking Upgrade 1
+1560	[Repeatable] Cooking Upgrade 2
+1561	[Repeatable] Cooking Upgrade 3
+1562	[Repeatable] Essential Dish! 1
+1563	[Repeatable] Essential Dish! 2
+1564	[Repeatable] Utensils Indeed Matter... 1
+1565	[Repeatable] Utensils Indeed Matter... 2
+1566	Yes, I am practicing it very hard.
+1567	Okay. 20 beef jerky, right?
+1568	Of course. Now this is part of my life
+1569	Of course I will apply for it. But what kind of dish is it?
+1570	Okay, 20 seasoned raw carps, right?
+1571	You will get them pretty soon
+1572	Any other condition?
+1573	Yes, I got it
+1574	Okay. Lv.1 Seed is fine, right?
+1575	Yes. Just 1 Turtleland, right?
+1576	Family Farm
+1577	About Farm
+1578	Farm Tax
+1579	About Seed
+1580	About Livestock
+1581	About Farm Reward
+1582	Livestock Reward
+1583	High Level Seed
+1584	Another Livestock
+1585	Best Farmer
+1586	I Raise Livestock
+1587	Build My House 1
+1588	Build My House 2
+1589	Enter House
+1590	Decorate House
+1591	Install Furniture
+1592	Change Material
+1593	Blessing of Goddess
+5000	I want to buy enchanting items
+5001	What are the benefits of enchantment?
+5002	How do I enchant?
+5003	What is an Enchant Scroll of Protection?
+5004	I want to buy gear for use in a dungeon
+5005	What is the difference between Normal Field and Dungeon?
+5006	What is inside a dungeon? And how do I get there?
+5007	I want to buy items
+5008	Where do I get Tickets?
+5009	How do I go for a date matching?
+5010	How is it different from the previous date matching?
+5011	I want to buy some recovery and buff items
+5012	I want to buy some items for disassembling or combining
+5013	How did combination change?
+5014	How did disassembly change?
+5100	  ¡æ  Where to Learn Cooking
+5101	  ¡æ Simple Explanation about Cooking
+5102	  ¡æ How to Cook
+5103	  ¡æ Effects of Cooking
+5104	Characteristics of Demons
+5105	Skill System of Demons
+5106	Where is Desolate Canyon?
+5107	What kind of occupations do demons have?
+5200	Buy Gear
+5201	What is Limited Dungeon?
+5202	How do I get to the Magical Tower?
+5203	Buy Pet / Pet Items
+5204	What has been changed for pets?
+5205	How do I use a pet?
+5206	Is my pet dead?
+5300	How do I create a house?
+5301	I want to buy housing items
+5302	How do I arrange things in the house?
+5303	What is a decoration point?
+5304	Can I lie or sit on furniture?
+5305	I would like to buy vehicle items
+5306	Is a ride for one person?
+5307	What's the difference between portable and fixed types?
+6000	CBT Limited Edition
+6001	I am a Chef! (cooking)
+6002	Farm life is fun (Farm)
+6003	Visit Continent
+6004	Sincere Friend (Pet)
+6005	Home Sweet Home (Housing)
+6006	Joy of Cooking 2 (Cooking)
+6007	Joy of Cooking 1 (Cooking)
+6008	Bear Leather Cover
+6009	Yes, I found it.
+6010	Hand over the items you brought
+6011	Has something disappeared?
+6012	Right! Too many bugs.
+6013	[Event] Cause of Abnormality
+6014	[Event] [Repeatable] Cause of Abnormality
+6015	[Event] Developers Out of Contact
+6016	[Event] [Repeatable] Developers Out of Contact
+6017	[Event] Giant Boss Bug
+6018	[Event] [Repeatable] Giant Boss Bug
+6019	[Event] One More Chance Given In Life
+6020	[Shop] Use
+6021	[Shop] Use
+6022	[Mission] Destroy Crystal Empire (Beginner)
+6023	I can easily handle it!
+6024	[Mission] Destroy Crystal Empire (Advanced)
+6025	Investigate Desert Area
+6026	The sage has sent me over to help you
+6027	Investigation With Monster 1
+6028	I think I can help you
+6029	Cactus, right? Sure
+6030	Investigation With Monster 2
+6031	Yes. For sure. That's why I came
+6032	Yes. But... Is there anything you want to ask?
+6033	Hahaha. All right. I will hunt 50 for now
+6034	Violent Condor
+6035	Endless Flock of Condors
+6036	Fine. Are you sure 100 is enough!?
+6037	Investigate Espyrian Site
+6038	Yes. That's correct.
+6039	Okay. It is an easy job for me
+6040	Investigate Espyrian Life
+6041	Yes. I will do it
+6042	Direction of Dragonian Tomb Investigation
+6043	Dragonian Tomb Investigation
+6044	Whatever will help with the investigation, I will do¡¦
+6045	Existence of Dragonian
+6046	If Dragonians are still alive... That's big trouble. Anything else happened?
+6047	[Party] Dragonian!!!
+6048	I will try it! It will earn me a good reputation on the side
+6049	Report on Dragonian
+6050	(Quite ambitious...) Okay. Understood
+6051	Wolf Howling Night and Day
+6052	Yes. I will do it. 50 will be enough?
+6053	[Repeatable] Wolf Howling Night and Day
+6054	Making Profit Out of Ant Sap
+6055	You will make better money alone
+6056	All right then. I need money too
+6057	[Repeatable] Making Profit Out of Ant Sap
+6058	Hahaha. Okay!  50 will be enough, right?
+6059	Ant Sap
+6060	Yes. Sure. 60 will be collected pretty soon
+6061	Tyranny of Desert Bandit
+6062	Okay. All right
+6063	Research Report
+6064	Yes. What should we do?
+6065	[5th Class Change] Fighter - Lord
+6066	[Class Change] Alien Being
+6067	[5th Class Change] Fighter - Death Knight
+6068	[Class Change] Legendary Death Knight
+6069	[5th Class Change] Fighter - Arch Templar
+6070	[Class Change] Honorable Knight
+6071	[5th Class Change] Rogue - Soul Eye
+6072	[Class Change] Sharpshooter
+6073	[5th Class Change] Rogue - Blood Stalker
+6074	[Class Change] Infectious Disease Master
+6075	[5th Class Change] Rogue - Arch Breezer
+6076	[Class Change] Expert Hand Technician
+6077	[5th Class Change] Mage - Saint
+6078	[Class Change] The One Known To All
+6079	[5th Class Change] Mage - Dark Archon
+6080	[Class Change] Unidentified Warlock
+6081	[5th Class Change] Mage - Arch Celebrant
+6082	[Class Change] Scholar's Path
+6083	[5th Class Change] Demon - Tyrant
+6084	[5th Class Change] Legendary Tyrant
+6085	What? Now is the time for what?
+6086	Yes. I want to be a great knight
+6087	Qualification?
+6088	I am ready
+6089	Yes. Please send me
+6090	I am qualified to be a great Lord!
+6091	Gladly!
+6092	You will cooperate?
+6093	I want more power
+6094	Death knight?
+6095	All right
+6096	I exist to protect somebody
+6097	Who is that?
+6098	Right. I will go back to where I came from
+6099	I know everything!
+6100	Soul Eye?
+6101	What? What did you say?
+6102	Calm... Calm down
+6103	A-all right
+6104	(Flinch)
+6105	What do you mean by "more power"?
+6106	Tell me why you are here
+6107	What do you want me to do?
+6108	Who are you?
+6109	Rumor?
+6110	Please explain in detail
+6111	It's okay
+6112	How did you know I was coming?
+6113	A different person?
+6114	It's a little uncomfortable to hear it from you, Priestess Luna
+6115	I have no interest in saving a life
+6116	Then what is it?
+6117	How did you know that?
+6118	Yes, a little bit
+6119	[Gear] Dragonian Armor
+6120	What kind of materials do you need?
+6121	Yes. You can make it if I get them for you, right?
+6122	[Gear] Dragonian Boots
+6123	[Gear] Dragonian Gloves
+6124	I will get them for you
+6125	[Gear] Dragonian Helmet
+6126	Dexter? Yes, I got it
+6127	The Initial Choice
+6128	[Event] Receive Green Leaf
+6129	[Event] Receive Bamboo Stem
+6130	[Event] Receive Glit
+6131	Overthrow Giant Bamboo!
+6132	Conqueror of Giant Bamboo
+6133	Get Rid of Golden Bamboo!
+6134	Golden Bamboo Soon to be Broken
+6135	Geographical Research Report
+6136	Report Without Content
+6137	Birthday Party
+6138	Halloween Party
+6139	Exchange
+6140	Receive Moonlight Chest of the Qing Dynasty
+6141	Yes. Where is the family manager now?
+6142	Yes
+6143	Importance of ID Card
+6144	War Preparation
+6145	[Tutorial] Use Points
+6146	Yes, I will
+6147	[Tutorial] Learn Skills
+6148	Start War
+6149	[Tutorial] Enchant (1/2)
+6150	[Tutorial] Enchant (2/2)
+6151	Happy New Year
+6152	Greetings
+6153	Yes! I like it
+6154	Recruiting Heroes to Hunt For New Year's Day Monster
+6155	I will hunt for the New Year's Day Monster!
+6156	LV.5 UP EVENT!
+6157	LV.10 UP EVENT!
+6158	LV.15 UP EVENT!
+6159	LV.20 UP EVENT!
+6160	LV.25 UP EVENT!
+6161	LV.30 UP EVENT!
+6162	LV.30 UP EVENT!
+6163	Farm Intruder (2/4)
+6164	Farm Intruder (3/4)
+6165	Farm Intruder (4/4)
+6166	[Repeatable] Orc Subjugation Campaign
+6167	Secure Safety from Orc
+6168	Secure Safety from Gargoyle (1/2)
+6169	Secure Safety from Gargoyle (2/2)
+6170	Secure Safety from Golem
+6171	[Repeatable] (Grade C) Orc Warrior Hunting
+6172	[Repeatable] (Grade C) Orc Archer Hunting
+6173	[Repeatable] (Grade C) Striped Lizardman Hunting
+6174	[Repeatable] (Grade C) Mutated Lizardman Hunting
+6175	[Repeatable] (Grade B) Lamia Hunting
+6176	[Repeatable] (Grade B) Outpost Orc Warrior Hunting
+6177	[Repeatable] (Grade B) Outpost Orc Shaman Hunting
+6178	[Repeatable] (Grade B) Harpy Hunting
+6179	[Repeatable] (Grade B) Predator Gargoyle Hunting
+6180	Hand over the Pristine Reddish Tail
+6181	Mine in Crisis
+6182	Help Mine
+6183	3rd Class Change of Demon - Expert
+6184	[Daily] Investigate the Tower of Death (Easy)
+6185	[Daily] Tower of Death - Elite (Easy)
+6186	[Daily] Priest of Death (Easy)
+6187	[Daily] Investigate the Tower of Death (Normal)
+6188	[Daily] Tower of Death - Elite (Normal)
+6189	[Daily] Priest of Death (Normal)
+6190	[Daily] Investigate the Tower of Death (Hard)
+6191	[Daily] Tower of Death - Elite (Hard)
+6192	[Daily] Priest of Death (Hard)
+6193	[Daily] Investigate the Tower of Death (TOP)
+6194	[Daily] Tower of Death - Elite (TOP)
+6195	[Daily] Priest of Death (TOP)
+6196	I'm also curious... I'll go too.
+6197	*Nod your head*
+6198	I was going to go anyway, so I might as well.
+6199	[Daily] The truth about the Spirit Forest (Easy)
+6200	[Daily] Spirit Forest - Elite (Easy)
+6201	[Daily] Arch-Lich (Easy)
+6202	[Daily] The truth about the Spirit Forest (Normal)
+6203	[Daily] Spirit Forest - Elite (Normal)
+6204	[Daily] Arch-Lich (Normal)
+6205	[Daily] The truth about the Spirit Forest (Hard)
+6206	[Daily] Spirit Forest - Elite (Hard)
+6207	[Daily] Arch-Lich (Hard)
+6208	[Daily] The truth about the Spirit Forest (TOP)
+6209	[Daily] Spirit Forest - Elite (TOP)
+6210	[Daily] Arch-Lich (TOP)
+6211	Leave it to me.
+6212	Of course.
+6213	Sure. I'll find out.
+6214	[Daily] The lost Shipwreck (Easy)
+6215	[Daily] Shipwreck - Elite (Easy)
+6216	[Daily] Captain Barcia (Easy)
+6217	[Daily] The lost Shipwreck (Normal)
+6218	[Daily] Shipwreck - Elite (Normal)
+6219	[Daily] Captain Barcia (Normal)
+6220	[Daily] The lost Shipwreck (Hard)
+6221	[Daily] Shipwreck - Elite (Hard)
+6222	[Daily] Captain Barcia (Hard)
+6223	[Daily] The lost Shipwreck (TOP)
+6224	[Daily] Shipwreck - Elite (TOP)
+6225	[Daily] Captain Barcia (TOP)
+6226	Interesting. I know.
+6227	I see. Good!
+6228	Nod your head.
+6229	Yes, I will.
+6230	Using Coupons
+6231	[Daily] Minor of the tower of power (easy)
+6232	Nod your head.
+6233	I've been treating it.
+6234	[Daily] Secret of Magic Tower (Easy)
+6235	Nod your head.
+6236	I've been treating it.
+7000	[Change to be Warrior]
+7001	Become Warrior
+7002	[Change to be Voyager]
+7003	Become Voyager
+7004	[Change to be Ruffian]
+7005	Become Ruffian
+7006	[Change to be Cleric]
+7007	Become Cleric
+7008	[Change to be Wizard]
+7009	Become Wizard
+7010	[Change to be Infantryman]
+7011	Become Infantryman
+7012	[Change to be Mercenary]
+7013	Become Mercenary
+7014	[Change to be Swordsman]
+7015	Become Swordsman
+7016	[Change to be Priest]
+7017	Become Priest
+7018	[Change to be Sorcerer]
+7019	Become Sorcerer
+7020	[Change to be Monk]
+7021	Become Monk
+7022	[Change to be Archer]
+7023	Become Archer
+7024	[Change to be Thief]
+7025	Become Thief
+7026	[Change to be Scout]
+7027	Become Scout
+7028	[Change to be Guard]
+7029	Become Guard
+7030	[Change to be Phalanx]
+7031	Become Phalanx
+7032	[Change to be Knight]
+7033	Become Knight
+7034	[Change to be Gladiator]
+7035	Become Gladiator
+7036	[Change to be Rune Knight]
+7037	Become Rune Knight
+7038	[Change to be Ranger]
+7039	Become Ranger
+7040	[Change to be Treasure Hunter]
+7041	Become Treasure Hunter
+7042	[Change to be Assassin]
+7043	Become Assassin
+7044	[Change to be Rune Walker]
+7045	Become Rune Walker
+7046	[Change to be Bishop]
+7047	Become Bishop
+7048	[Change to be Warlock]
+7049	Become Warlock
+7050	[Change to be Inquirer]
+7051	Become Inquirer
+7052	[Change to be Elemental Master]
+7053	Become Elemental Master
+7054	[Change to be Paladin]
+7055	Become Paladin
+7056	[Change to be Crusader]
+7057	Become Crusader
+7058	[Change to be Destroyer]
+7059	Become Destroyer
+7060	[Change to be Sword Master]
+7061	Become Sword Master
+7062	[Change to be Magnus]
+7063	Become Magnus
+7064	[Change to be Sniper]
+7065	Become Sniper
+7066	[Change to be Blade Taker]
+7067	Become Blade Taker
+7068	[Change to be Templar Master]
+7069	Become Templar Master
+7070	[Change to be Cardinal]
+7071	Become Cardinal
+7072	[Change to be Soul Arbiter]
+7073	Become Soul Arbiter
+7074	[Change to be Grand Mastter]
+7075	Become Grand Mastter
+7076	[Change to be Rune Master]
+7077	Become Rune Master
+7078	[Change to be Panzer]
+7079	Become Panzer
+7080	[Change to be Necromancer]
+7081	Become Necromancer
+7082	[Change to be Arch Ranger]
+7083	Become Arch Ranger
+7084	[Change to be Entrapper]
+7085	Become Entrapper
+7086	[Change to be Combatant]
+7087	Become Combatant
+7088	[Change to be Expert]
+7089	Become Expert
+7090	[Change to be Master]
+7091	Become Master
+7092	[Change to be Expand Road]
+7093	Become Expand Road
+7094	[Change to be Lord]
+7095	Become Lord
+7096	[Change to be Death Knight]
+7097	Become Death Knight
+7098	[Change to be Arch Templar]
+7099	Become Arch Templar
+7100	[Change to be Soul Eye]
+7101	Become Soul Eye
+7102	[Change to be Blood Stalker]
+7103	Become Blood Stalker
+7104	[Change to be Arch Breezer]
+7105	Become Arch Breezer
+7106	[Change to be Saint]
+7107	Become Saint
+7108	[Change to be Dark Archon]
+7109	Become Dark Archon
+7110	[Change to be Arch Celebrant]
+7111	Become Arch Celebrant
+7112	[Change to be Tyrant]
+7113	Become Tyrant
+30108	Receive the weapon
+30009	Quest completed
+30562	Thank you
+30107	Hand over the turtle shells
+30797	Here it is...
+30594	Receive the mace
+30245	Visit Marche
+30250	Say that you are starting your adventure
+30003	Continue on your way
+30008	No problem
+30007	Just trust me~!
+30010	[Quest] Rien's Advice
+30011	[Quest] Battle Training
+30012	[Quest] Preparations For Your Journey
+30059	[Guard Job Change] Duty of The Detachment
+30070	[Guard Job Change] Needy Knights
+30071	[Guard Job Change] Support Zakandia
+30249	[Quest] Request for Help
+30240	Visit Celerian
+30135	Receive the bag of food
+30016	[Quest] A Mother's Legacy
+30247	[Quest] Family Values
+30770	Ask about compounding
+30771	Tell that I've compounded
+30276	Continue listening to the story
+30263	Hand over the lizardman leather
+30167	Receive the hoe
+30061	[Warrior Job Change] A Legendary Soldier
+30062	[Warrior Job Change] Becoming a Warrior
+30072	[Warrior Job Change] An Old Soldier's Memory
+30075	[Warrior Job Change] An Old Soldier's Admiration
+30099	[Quest] Equipment Delivery
+30100	[Quest] Meeting With The Guild Manager
+30125	[Quest] Dwarf's Tools
+30146	[Quest] Special Delivery
+30259	[Quest] Blacksmith's Burden
+30112	Hand over the Fungus spores
+30018	[Quest] Safety Report
+30595	Receive the ax
+30014	[Quest] Search Patrol
+30229	Hand over the items
+30067	[Cleric Job Change] The Fearful Ability
+30068	[Wizard Job Change] Admission Examination
+30069	[Wizard Job Change] Becoming a Wizard
+30096	[Quest] Collecting Information
+30097	[Quest] Class Master
+30144	[Linkage][Quest] Alfred's Letter
+30149	[Linkage][Quest] Farouk's Reply
+30768	Tell that I'll find
+30769	Hand Over
+30766	Stare at
+30110	Say you will find it
+30111	Hand over the teddy bear
+30005	Yes, I will do it
+30563	It was no problem...
+30793	Thank you
+30688	Agree to banish Tarintus
+30013	[Quest] A Broken Piece of the Continent
+30081	[Cleric Job Change] The Purposeful Ability
+30082	[Cleric Job Change] Becoming a Cleric
+30687	Deliver Luna's message
+30060	[Guard Job Change] Becoming a Guard
+30098	[Quest] Good Neighbor
+30106	Hand over the armor
+30063	[Voyager Job Change] Seeking Stars
+30064	[Voyager Job Change] Becoming a Voyager
+30065	[Ruffian Job Change] A Request From The Union
+30066	[Ruffian Job Change] Becoming a Ruffian
+30593	Receive the sword
+30017	[Quest] Patrol's mission
+30076	[Voyager Job Change] Traces of The Star Seekers
+30136	[Linkage][Quest] Evidence of Corruption
+30121	[Linkage][Quest] Protecting the Patrol Party
+30264	[Linkage][Quest] Protecting the Outpost
+30182	Obtain the bread
+30114	Hand over the bag of food
+30019	[Quest] Kobold Menace
+30266	Hand over the letter of introduction
+30161	Agree to help
+30162	Hand over the Goblin Patriarch staves
+30020	[Quest] The Missing Brother
+30021	[Quest] Traces of Battle
+30022	[Quest] Delivering Sad News
+30085	[Wizard Job Change] Goblin Unity
+30086	[Wizard Job Change] Examination Results
+30145	[Linkage][Quest] Defensive Measures
+30268	[Linkage][Quest] Destination: Zakandia
+30150	Find the money pouch
+30151	Hand over the money pouch
+30152	Bring the item from Pama Satron
+30154	Hand over the bundle of leather
+30140	[Quest] Credit Recovery
+30141	[Quest] Memorial Service
+30168	Receive the medicinal herbs
+30157	Say that you will find the herb pouch
+30158	Hand over the herb pouch
+30143	[Quest] Smarter Than the Average Bear
+30148	[Quest] Herbal Supplement
+30704	[Quest] Goblin Invaders
+30155	Agree to find the red leopard tail
+30156	Hand over the red leopard tail
+30025	[Quest] Bears! The Number 1 Threat!
+30083	[Cleric Job Change] The Moral Ability
+30084	[Cleric Job Change] Becoming a Cleric
+30142	[Quest] Lady's Greed
+30378	Offer to help
+30498	Nod your head
+30153	Receive the bundle of leather
+30074	[Warrior Job Change] Soothing the Spirits
+30139	[Repeatable][Quest] Spiritual Rest
+30164	Help Preier
+30165	Report that the mission is complete
+30166	Hand over the medicinal herbs
+30077	[Voyager Job Change] Signs of the Star Seekers
+30078	[Voyager Job Change] Proof of The Star Seekers
+30147	[Linkage][Quest] Hunting Goblin Archers
+30252	[Linkage][Quest] Hunting Goblin Guards
+30253	[Linkage][Quest] Hunting Goblin Patriarchs
+30557	I'm ready to help!
+30330	Ask what is happening
+30163	Hand over the hoe
+30026	[Quest] Goblin Wrangling
+30027	[Quest] Goblin Rodeo
+30079	[Ruffian Job Change] The Content of the Request
+30080	[Ruffian Job Change] Request Complete
+30028	[Quest] Dethroning the Goblin King
+30559	Request help finding Tarintus again
+30513	Talk about the situation
+30215	Deliver the fertilizer
+30004	Receive the object
+30248	Ask about the creation of a family
+30361	Receive the angel wings
+30244	[Quest] Securing a Trade Route
+30120	Receive the ax
+30180	Find the bread
+30119	[Linkage][Quest] Kobold's Request
+30131	Hand over the ore of floating stone
+30124	[Quest] Dwarf's Tools
+30126	[Quest] The Missing Geologist
+30128	[Quest] Recovery Work
+30133	Receive the floating stone.
+30137	Deliver Kardon's call for help
+30127	[Quest] The Missing Geologist
+30138	[Quest] Recovery Work
+30129	[Quest] Pest Control
+30183	Find the stolen iron ore
+30184	Hand over the stolen iron ore
+30385	Next
+30170	[Linkage][Quest] Securing The Trade Route
+30171	[Linkage][Quest] Stolen Ore
+30414	Access guild storage
+30185	Offer to eliminate the bears
+30172	[Quest] Black Bear's Roar
+30199	Hand over Goblin King's sword
+30269	Ask about the condition of Zakandia
+30195	Hand over the jars of honey
+30186	Hand over the strong armor
+30173	[Linkage][Quest] Stolen Armor
+30177	[Quest] Silly Old Bear
+30179	[Quest] The Sword of Kings
+30197	Hand over the enigmatic eggs
+30187	Find the handkerchief
+30188	Hand over the handkerchief
+30174	[Quest] Handkerchief of Reconciliation
+30178	[Repeatable][Quest] Louis Lua's Request
+30196	Find the eggs
+30198	Find Goblin King's sword
+30194	Find the jars of honey
+30527	Abandoning a farm
+30551	Yes, I will keep it in mind
+30459	Ask what to do
+30555	I'm glad that I could help
+30558	Hand over the magical crystals
+30561	Read the contents
+30564	[Party][Quest] Continuing Threat: Kuikui
+30588	Open the chest
+30689	Travel to the Distorted Crack
+30732	Fishing Point Exchange
+30796	By Seulki's request
+30775	Move to Other Place
+30876	[Quest] Avatar
+30881	[Quest] What are skills?
+30447	Is there a problem...?
+30366	Burst into anger
+31308	Sure, that's it..
+30857	I'll help you.
+30553	Agree to help
+31296	Huh!? Maybe I don't know..
+31304	No! Broken too heungmirowoyo shipwrecks.
+31307	Sonbwajueoteoyo very little.
+31305	I'm going to church.
+31303	Where is it?
+31306	I'll come along.
+31508	And has been treated.
+30002	Quest
+30001	Trading
+40000	I took care of it
+40001	Hand over the items
+40002	Accept the quest
+40010	[Repeatable][Quest] The Gate Of Alker Bounty
+40011	[Repeatable][Quest] Ruins Of Draconian Bounty
+40012	[Repeatable][Quest] Zakandia Outpost Bounty
+40013	[Repeatable][Quest] Zakandia Bounty
+40014	[Repeatable][Quest] Tarintus Bounty
+40015	[Quest] Black Gargoyle Hunt
+40016	[Repeatable][Quest] Moon Blind Forest Bounty
+40017	[Repeatable][Quest] Haunted Mine 1F Bounty
+40018	[Repeatable][Quest] Moon Blind Swamp Bounty
+40019	[Repeatable][Quest] Red Orc Outpost Bounty
+40020	[Repeatable][Quest] Haunted Mine 2F Bounty
+40021	[Quest] Adum Hunt
+40022	[Repeatable][Quest] The Way To The Howling Ravine Bounty
+40023	[Quest] Damak Hunt
+40024	[Quest] Gathering Ramune Trophy
+40025	[Repeatable][Quest] Mont Blanc Port Bounty
+40026	[Repeatable][Quest] Howling Ravine Bounty
+40027	[Repeatable][Quest] Ghost Tree Swamp Bounty
+40028	[Quest] Makas Hunt
+40029	[Quest] Gathering Kilanas Trophy
+40030	[Repeatable][Quest] Dryed Gazell Fall Bounty
+40031	[Quest] Dumaka Hunt
+40032	[Repeatable][Quest] Howling Cave 1F Bounty
+40033	[Repeatable][Quest] Howling Cave 2F Bounty
+40034	[Quest] Desert Thief King Hunt
+40035	[Quest] Dobeik Hunt
+40036	[Repeatable][Quest] Lair Of Kierra Bounty
+40037	[Repeatable][Quest] The Valley Of Fairy Bounty
+40038	[Repeatable][Quest] The Great Garden Bounty
+40039	[Repeatable][Quest] A Harbor Of Nera Bounty
+40040	[Quest] Bigfoot Hunt
+40041	[Quest] Gathering Minoaxe Trophy
+40042	[Quest] Clearing Guild Camp
+40043	[Repeatable][Quest] Guild Camp Bounty
+40044	[Quest] Blood Scorpion Hunt
+40045	[Quest] Gathering Cloned Harpy Queen Feather
+40046	[Quest] Clearing Twisted Land
+40047	[Repeatable][Quest] Twisted Land Bounty
+40048	[Quest] Native Witch Doctor King Hunt
+40049	[Quest] Demon Ranger Hunt
+40050	[Quest] Gathering Demon Warrior Badge
+40051	[Quest] Clearing Granite Region
+40052	[Quest] Gathering Tochau Trophy
+40053	[Repeatable][Quest] Granite Region Bounty

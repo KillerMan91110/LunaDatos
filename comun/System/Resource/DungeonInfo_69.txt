@@ -1,0 +1,8 @@
+#WARP_LIST										
+#WARP_LIST_END										
+																
+#MONSTER_LIST										
+	#REGEN_FILE_EASY Monster_69_Easy.bin
+	#REGEN_FILE_NORMAL Monster_69_Normal.bin
+	#REGEN_FILE_HARD Monster_69_Hard.bin
+#MONSTER_LIST_END

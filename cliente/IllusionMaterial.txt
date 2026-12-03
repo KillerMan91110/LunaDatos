@@ -1,0 +1,2 @@
+1	arrow_red.tga		255 255 255 255		ADDITIVE
+2	arrow_blue.tga		255 255 255 255		ADDITIVE

@@ -1,0 +1,4 @@
+1 system/resource/Summon1
+2 system/resource/Summon2
+3 system/resource/Summon3
+4 system/resource/Summon4

@@ -1,0 +1,413 @@
+//	buttonID = 201	 (지역 이름)
+//	imageButtonID = 202 (지도 이미지)
+
+CurrentMapInfo
+{
+	staticID = 9999
+}
+
+Pointer
+{
+	buttonID = 999
+}
+// 알케르항구
+Map
+{
+	num = 20
+	buttonID = 201	
+	imageButtonID = 202
+	pointerPos = 635 176
+}
+// 알케르 평원
+Map
+{
+	num = 19
+	buttonID = 191	
+	imageButtonID = 192
+	pointerPos = 600 183
+}
+// 창공의 탑
+Map
+{
+	num = 21
+	buttonID = 211	
+	imageButtonID = 212
+	pointerPos = 652 211
+}
+// 자칸디아 전초기지
+Map
+{
+	num = 27
+	buttonID = 271	
+	imageButtonID = 272
+	pointerPos = 645 259
+}
+// 타린투스
+Map
+{
+	num = 23
+	buttonID = 231	
+	imageButtonID = 232
+	pointerPos = 605 240
+}
+// 자칸디아마을
+Map
+{
+	num = 22
+	buttonID = 221	
+	imageButtonID = 222
+	pointerPos = 580 300
+}
+// 무릎나무 숲 입구
+Map
+{
+	num = 15
+	buttonID = 151	
+	imageButtonID = 152
+	pointerPos = 556 260
+}
+// 무릎나무 숲 벌목지
+Map
+{
+	num = 13
+	buttonID = 131	
+	imageButtonID = 132
+	pointerPos = 490 233
+}
+// 붉은머리 오크 전진기지
+Map
+{
+	num = 14
+	buttonID = 141	
+	imageButtonID = 142
+	pointerPos = 500 310
+}
+// 키에라의 늪
+Map
+{
+	num = 42
+	buttonID = 421	
+	imageButtonID = 422
+	pointerPos = 426 348
+}
+// 바람소리협곡 입구
+Map
+{
+	num = 31
+	buttonID = 311	
+	imageButtonID = 312
+	pointerPos = 440 267
+}
+// 유령나무 늪
+Map
+{
+	num = 41
+	buttonID = 411	
+	imageButtonID = 412
+	pointerPos = 390 290
+}
+// 바람소리 협곡
+Map
+{
+	num = 32
+	buttonID = 321	
+	imageButtonID = 322
+	pointerPos = 410 242
+}
+// 페어리 계곡
+Map
+{
+	num = 51
+	buttonID = 511	
+	imageButtonID = 512
+	pointerPos = 368 245
+}
+// 기사단 묘지
+Map
+{
+	num = 54
+	buttonID = 541	
+	imageButtonID = 542
+	pointerPos = 314 272
+}
+// 거대한 정원
+Map
+{
+	num = 53
+	buttonID = 531	
+	imageButtonID = 532
+	pointerPos = 234 288
+}
+// 네라성 마을
+Map
+{
+	num = 52
+	buttonID = 521	
+	imageButtonID = 522
+	pointerPos = 313 230
+}
+// 네라 항구
+Map
+{
+	num = 55
+	buttonID = 551	
+	imageButtonID = 552
+	pointerPos = 273 170
+}
+// 파라수스의 오아시스
+Map
+{
+	num = 72
+	buttonID = 721	
+	imageButtonID = 722
+	pointerPos = 173 133
+}
+// 사헬지대
+Map
+{
+	num = 71
+	buttonID = 711	
+	imageButtonID = 712
+	pointerPos = 260 124
+}
+// 에르피스인의 유적지
+Map
+{
+	num = 73
+	buttonID = 731	
+	imageButtonID = 732
+	pointerPos = 232 100
+}
+// 몽블랑 선착장
+Map
+{
+	num = 25
+	buttonID = 251	
+	imageButtonID = 252
+	pointerPos = 650 400
+}
+// 메마른 가젤 폭포
+Map
+{
+	num = 26
+	buttonID = 261	
+	imageButtonID = 262
+	pointerPos = 680 350
+}
+// 다크 포탈
+Map
+{
+	num = 28
+	buttonID = 281	
+	imageButtonID = 282
+	pointerPos = 694 427
+}
+// 적막한 협곡
+Map
+{
+	num = 96
+	buttonID = 961	
+	imageButtonID = 962
+	pointerPos = 590 431
+}
+// 철광석광산 1층
+Map
+{
+	num = 16
+	buttonID = 161	
+	imageButtonID = 162
+	pointerPos = 607 339
+}
+// 철광석광산 2층
+Map
+{
+	num = 17
+	buttonID = 171	
+	imageButtonID = 172
+	pointerPos = 607 339
+}
+// 바람소리동굴  1층
+Map
+{
+	num = 33
+	buttonID = 331	
+	imageButtonID = 332
+	pointerPos = 402 233
+}
+// 바람소리동굴  2층
+Map
+{
+	num = 34
+	buttonID = 341	
+	imageButtonID = 342
+	pointerPos = 402 233
+}
+// 난파선
+Map
+{
+	num = 57
+	buttonID = 571	
+	imageButtonID = 572
+	pointerPos = 304 148
+}
+
+// 탐욕의 사원
+Map
+{
+	num = 56
+	buttonID = 561	
+	imageButtonID = 562
+	pointerPos = 281 324
+}
+// 정령의 숲
+Map
+{
+	num = 64
+	buttonID = 641	
+	imageButtonID = 642
+	pointerPos = 580 280
+}
+// 죽음의 탑
+Map
+{
+	num = 63
+	buttonID = 631	
+	imageButtonID = 632
+	pointerPos = 645 255
+}
+// 드래고니언 1층
+Map
+{
+	num = 74
+	buttonID = 741	
+	imageButtonID = 742
+	pointerPos = 182 82
+}
+// 드래고니언 2층
+Map
+{
+	num = 75
+	buttonID = 751	
+	imageButtonID = 752
+	pointerPos = 182 82
+}
+// 고대 수정제국
+Map
+{
+	num = 65
+	buttonID = 651	
+	imageButtonID = 652
+	pointerPos = 457 188
+}
+// 마력의 탑
+Map
+{
+	num = 60
+	buttonID = 601	
+	imageButtonID = 602
+	pointerPos = 472 240
+}
+// 알케르 농장
+Map
+{
+	num = 2
+	buttonID = 21	
+	imageButtonID = 22
+	pointerPos = 635 176
+}
+// 네라 농장
+Map
+{
+	num = 3
+	buttonID = 31	
+	imageButtonID = 32
+	pointerPos = 313 230
+}
+// 일그러진 균열
+Map
+{
+	num = 29
+	buttonID = 291	
+	imageButtonID = 292
+	pointerPos = 694 427
+}
+// 공성전 내성 루쉔지역
+Map
+{
+	num = 81
+	buttonID = 811	
+	imageButtonID = 812
+	pointerPos = 313 230
+}
+// 공성전 내성 지하수로지역
+Map
+{
+	num = 82
+	buttonID = 821	
+	imageButtonID = 822
+	pointerPos = 313 230
+}
+// 공성전 내성 제뷘지역
+Map
+{
+	num = 83
+	buttonID = 831	
+	imageButtonID = 832
+	pointerPos = 313 230
+}
+// 공성전 길드 던전
+Map
+{
+	num = 84
+	buttonID = 841	
+	imageButtonID = 842
+	pointerPos = 313 230
+}
+// 데이트 던전 공동묘지
+Map
+{
+	num = 91
+	buttonID = 911	
+	imageButtonID = 912
+	pointerPos = 313 230
+}
+// 데이트 던전 부서진 저택
+Map
+{
+	num = 92
+	buttonID = 921	
+	imageButtonID = 922
+	pointerPos = 313 230
+}
+// 데이트 던전 어두운 동굴
+Map
+{
+	num = 93
+	buttonID = 931	
+	imageButtonID = 932
+	pointerPos = 313 230
+}
+// 데이트 던전 과자 동산
+Map
+{
+	num = 97
+	buttonID = 971	
+	imageButtonID = 972
+	pointerPos = 313 230
+}
+// 길드 토너먼트
+Map
+{
+	num = 94
+	buttonID = 941	
+	imageButtonID = 942
+	pointerPos = 313 230
+}
+// 길드 토너먼트
+Map
+{
+	num = 69
+	buttonID = 941	
+	imageButtonID = 942
+	pointerPos = 313 230
+}

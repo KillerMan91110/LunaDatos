@@ -1,0 +1,7 @@
+# estado de la última compilación (es de cada PC)
+.estado.json
+*.lunadatos_nuevo
+# historial y caché del editor de tiendas (git ya guarda el historial)
+herramientas/editor-tiendas/historial/
+herramientas/editor-tiendas/cache/
+__pycache__/

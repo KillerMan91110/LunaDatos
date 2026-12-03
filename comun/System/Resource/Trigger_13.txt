@@ -1,0 +1,45 @@
+//와수여왕 설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [Timat]
+	{
+		event = kill
+		victimMonsterKind = 142
+		random < 1 (1000)
+	}	
+	action
+	{
+		actionType = createTrigger
+		name = [WaSuQueen]
+		positionType = victimObject
+	}	
+}
+Trigger, [WaSuQueen]
+{
+	condition, [wasu]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1229
+		positionType = savedPosition
+		target = condition
+		conditionAlias = [wasu]
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		positionType = savedPosition 
+		effectAddToMap = 1
+		//target = condition
+		//conditionAlias = [wasu]
+	}
+}

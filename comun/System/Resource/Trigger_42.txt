@@ -1,0 +1,147 @@
+//강드소아 설정
+Trigger, map
+{	
+	action
+	{					
+		actionType = createTrigger				
+		name = [start]		
+	}
+}	
+Trigger, [start]
+{
+	condition, [tarantula]
+	{
+		event = kill
+		victimMonsterKind =	250
+		//random < 10 (100)
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [mudman]
+	}
+}
+Trigger, [mudman]
+{
+	condition, [mud]
+	{
+		event = kill
+		victimMonsterKind =	260
+		//random < 1 (100)
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [captain]				
+	}
+}
+Trigger, [captain]
+{	
+	condition, [cap]
+	{
+		event = kill
+		victimMonsterKind =	70
+		//random < 1 (100)
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [kang]			
+	}
+}
+Trigger, [kang]
+{	
+	condition, [kan]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.1]
+		monsterkind = 1233
+		pos_x = 410
+		pos_z = 160
+		target = condition
+		conditionAlias = [kan]
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 410
+		pos_z = 160
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [kangdelete]			
+	}
+}
+Trigger, [kangdelete]
+{
+	condition, [chat]
+	{
+		elapsedSecond > 30
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [kangdelete2]		
+	}
+	action
+	{
+		actionType = monsterChat
+		target = condition
+		conditionAlias = [chat]
+		monsterSpeech = 3511
+	}
+}	
+Trigger, [kangdelete2]
+{
+	condition, [kangtimer]
+	{
+		objectkind = monster
+		Monsterkind = 1233
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.1]
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [kangdeley]		
+	}	
+}
+Trigger, [kangdeley]
+{
+	condition
+	{
+		event = kill
+		victimMonsterKind =	1233		
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [kangdeley2]		
+	}
+}
+Trigger, [kangdeley2]
+{
+	condition
+	{
+		elapsedSecond > 10800
+	}
+	//3h 
+	action
+	{			
+		actionType = createTrigger				
+		name = [start]		
+	}
+}	

@@ -1,0 +1,88 @@
+$MONSTERMETERDLG
+{
+	#ID 		MONSTERMETER_DLG
+	#POSITION 	640 192 865 192 1120 192
+	#SETWH	20 10
+	#ACTIVE 	1	
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 0 0
+	#FUNC		MONSTERMETER_DlgFunc	
+	$STATIC			@박스
+	{
+		#POINT		0 0 0 0
+		#BASICIMAGE 	( 3		648 829 790 883 )
+		#ALPHA		0
+	}	
+@@	$PUSHUPBTN @경과시간 TEXT이미지
+@@	{
+@@		#POINT		5 4 22 22
+@@		#TEXTXY		0 4
+@@		#TOOLTIPIMAGE 	( 4            6 222 10 226 )
+@@		#TOOLTIPMSG 	498
+@@		#TOOLTIPCOL 	255 255 255
+@@	}	
+	$STATIC			@경과 시간 ID
+	{
+		#ID		MONSTERMETER_DLG_PLAYTIME
+		#POINT		135 8 0 0
+	}
+@@	$PUSHUPBTN @킬수 TEXT 이미지
+@@	{
+@@		#POINT		5 26 22 22
+@@		#TEXTXY		0 4
+@@		#TOOLTIPIMAGE 	( 4            6 222 10 226 )
+@@		#TOOLTIPMSG 	499
+@@		#TOOLTIPCOL 	255 255 255
+@@	}
+	$STATIC			@킬수 ID
+	{
+		#ID		MONSTERMETER_DLG_KILLMONNUM
+		#POINT		135 30 0 0
+	}
+	$DLG
+	{
+		#ID 		MONSTERMETER_DLG_GIFT_DLG
+		#POSITION 	0 0 0 0 0 0
+		#ACTIVE 	0
+		$PUSHUPBTN @로그인 이미지
+		{
+			#POINT		6 53 22 22
+			#BASICIMAGE  	( 2		301 74 337 110 )	
+			#OVERIMAGE  	( 2		301 74 337 110 )
+			#PRESSIMAGE	( 2		301 74 337 110 )		
+			#TOOLTIPIMAGE 	( 4            6 222 10 226 )
+			#TOOLTIPMSG 	925
+			#TOOLTIPCOL 	255 255 255
+			#SCALE 0.7 0.7
+		}
+		$STATIC			@콜론1
+		{
+			#POINT		71 57 6 12
+			#BASICIMAGE 	( 2		338 0 344 12 )
+			#ALPHA		255
+			#SCALE 1.0 1.0
+		}
+		$STATIC			@콜론2
+		{
+			#POINT		104 57 6 12
+			#BASICIMAGE 	( 2		338 0 344 12 )
+			#ALPHA		255
+			#SCALE 1.0 1.0
+		}
+		$STATIC			@로그인 시간 시간표시 ID1
+		{
+			#ID		MONSTERMETER_DLG_GIFTTIME1
+			#POINT		135 55 0 0
+		}
+		$STATIC			@로그인 시간 시간표시 ID2
+		{
+			#ID		MONSTERMETER_DLG_GIFTTIME2
+			#POINT		103 55 0 0
+		}
+		$STATIC			@로그인 시간 시간표시 ID3
+		{
+			#ID		MONSTERMETER_DLG_GIFTTIME3
+			#POINT		70 55 0 0
+		}
+	}
+}

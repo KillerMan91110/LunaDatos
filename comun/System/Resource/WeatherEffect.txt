@@ -1,0 +1,207 @@
+//낙옆
+Weather = leaf_fall
+{
+	// Effect Render 유효 거리
+	distance = 1300
+	
+	// 생성, Render, 제거 시간 설정(1/1000초)
+	createTime = 300 //생성 시간
+	renderTime = 10000 //그리는 시간
+	deleteTime = 900  //사라지는 시간
+	
+	// effect File Name
+	file = leaf_fall.chx
+	
+	// Effect EngineObject 생성 개수
+	maxEffectCnt = 100 //총갯수
+	
+	/* 회전값(0~360 ro Random or Player or Camera)	
+		0~360 	= 고정된 회전값 사용
+		Random 	= 0~360으로 Random하게 회전
+		Player 	= Player가 바라보는 방향으로 회전
+		Camera 	= Camera가 바라보는 방향으로 회전
+	*/
+	rotate = random
+	
+	// 생성 위치(camera or player, 기본값 = Camera)
+	createPosition = Camera
+	
+	// 생성 거리(생성위치로부터의 createPosition 대상이 바라보는 방향으로의 상대거리)
+	createDistance = 1500
+	
+	// 생성시 Random한 범위
+	createRange = 50 ~ 700
+
+	
+	// 크기 조정범위
+	scaleRange = 0.5 ~ 1.2
+	
+	// 생성 Delay(1/1000초)
+	createDelay = 10
+}
+//나뭇잎
+Weather = leaf
+{
+	// Effect Render 유효 거리
+	distance = 1300
+	
+	// 생성, Render, 제거 시간 설정(1/1000초)
+	createTime = 300 //생성 시간
+	renderTime = 10000 //그리는 시간
+	deleteTime = 900  //사라지는 시간
+	
+	// effect File Name
+	file = leaf.chx
+	
+	// Effect EngineObject 생성 개수
+	maxEffectCnt = 100 //총갯수
+	
+	/* 회전값(0~360 ro Random or Player or Camera)	
+		0~360 	= 고정된 회전값 사용
+		Random 	= 0~360으로 Random하게 회전
+		Player 	= Player가 바라보는 방향으로 회전
+		Camera 	= Camera가 바라보는 방향으로 회전
+	*/
+	rotate = random
+	
+	// 생성 위치(camera or player, 기본값 = Camera)
+	createPosition = Camera
+	
+	// 생성 거리(생성위치로부터의 createPosition 대상이 바라보는 방향으로의 상대거리)
+	createDistance = 1500
+	
+	// 생성시 Random한 범위
+	createRange = 50 ~ 700
+
+	
+	// 크기 조정범위
+	scaleRange = 0.5 ~ 1.2
+	
+	// 생성 Delay(1/1000초)
+	createDelay = 10
+}
+//수정제국 눈 효과
+Weather = snow
+{
+	// Effect Render 유효 거리
+	distance = 1300
+	
+	// 생성, Render, 제거 시간 설정(1/1000초)
+	createTime = 300 //생성 시간
+	renderTime = 10000 //그리는 시간
+	deleteTime = 900  //사라지는 시간
+	
+	// effect File Name
+	file = snow01.chx
+	
+	// Effect EngineObject 생성 개수
+	maxEffectCnt = 100 //총갯수
+	
+	/* 회전값(0~360 ro Random or Player or Camera)	
+		0~360 	= 고정된 회전값 사용
+		Random 	= 0~360으로 Random하게 회전
+		Player 	= Player가 바라보는 방향으로 회전
+		Camera 	= Camera가 바라보는 방향으로 회전
+	*/
+	rotate = random
+	
+	// 생성 위치(camera or player, 기본값 = Camera)
+	createPosition = Camera
+	
+	// 생성 거리(생성위치로부터의 createPosition 대상이 바라보는 방향으로의 상대거리)
+	createDistance = 1500
+	
+	// 생성시 Random한 범위
+	createRange = 50 ~ 700
+
+	
+	// 크기 조정범위
+	scaleRange = 0.5 ~ 1.2
+	
+	// 생성 Delay(1/1000초)
+	createDelay = 10
+}
+//꽃잎
+Weather = flower
+{
+	// Effect Render 유효 거리
+	distance = 1300
+	
+	// 생성, Render, 제거 시간 설정(1/1000초)
+	createTime = 300 //생성 시간
+	renderTime = 10000 //그리는 시간
+	deleteTime = 900  //사라지는 시간
+	
+	// effect File Name
+	file = flower.chx
+	
+	// Effect EngineObject 생성 개수
+	maxEffectCnt = 100 //총갯수
+	
+	/* 회전값(0~360 ro Random or Player or Camera)	
+		0~360 	= 고정된 회전값 사용
+		Random 	= 0~360으로 Random하게 회전
+		Player 	= Player가 바라보는 방향으로 회전
+		Camera 	= Camera가 바라보는 방향으로 회전
+	*/
+	rotate = random
+	
+	// 생성 위치(camera or player, 기본값 = Camera)
+	createPosition = Camera
+	
+	// 생성 거리(생성위치로부터의 createPosition 대상이 바라보는 방향으로의 상대거리)
+	createDistance = 1500
+	
+	// 생성시 Random한 범위
+	createRange = 50 ~ 700
+
+	
+	// 크기 조정범위
+	scaleRange = 0.5 ~ 1.2
+	
+	// 생성 Delay(1/1000초)
+	createDelay = 10
+}
+Weather = Foggy
+{
+	distance = 100
+	
+	createTime = 300
+	renderTime = 10000
+	deleteTime = 300
+	
+	file = fog.chx
+	
+	maxEffectCnt = 5
+	
+	rotate = Player
+	
+	createPosition = Player
+
+	createDistance = 200
+}
+//정령의 숲 정령 효과
+Weather = Spirit
+{
+	distance = 600
+	
+	createTime = 150
+	renderTime = 10000
+	deleteTime = 1000
+	
+	file = Spirit01.chr
+	
+	maxEffectCnt = 40
+	
+	rotate = random
+	
+	createPosition = camera
+
+	createDistance = 1500
+	
+	createRange = 50 ~ 600
+	
+	scaleRange = 0.7 ~ 3.5
+	
+	createDelay = 10
+}

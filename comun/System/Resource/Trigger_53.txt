@@ -1,0 +1,121 @@
+//산조부라스 설정
+//작업자 : 김정현
+//수정일 : 11/7/8
+
+
+Trigger, map
+{	
+	info
+	{
+		loop = true
+	}
+	condition, [geo]
+	{
+		event = kill
+		victimMonsterKind = 337	
+		random < 1 (100)
+	}	
+	action
+	{
+		actionType = putNotice
+		text = "I can feel gold!"
+		target = condition
+		conditionAlias = [geo]
+	}
+	action
+	{					
+		actionType = createTrigger				
+		name = [pal]
+		positionType = victimObject		
+	}
+}
+Trigger, [pal]
+{
+	info
+	{
+		loop = true
+	}	
+	condition, [pal]
+	{
+		event = kill
+		victimMonsterKind = 336	
+		random < 1 (100)
+	}	
+	action
+	{
+		actionType = createTrigger				
+		name = [ring]
+		positionType = victimObject		
+	}
+}
+Trigger, [ring]
+{
+	info
+	{
+		loop = true
+	}
+	condition, [ring]
+	{
+		event = kill
+		victimMonsterKind = 338
+		random < 1 (100)
+	}	
+	action
+	{
+		actionType = createTrigger				
+		name = [jon]
+		positionType = victimObject		
+	}	
+}
+Trigger, [jon]
+{
+	info
+	{
+		loop = true
+	}
+	condition, [jon]
+	{
+		event = kill
+		checkcount = 5
+		victimMonsterKind = 327
+		random < 1 (100)
+	}
+	action
+	{
+		actionType = createTrigger				
+		name = [boss]
+		positionType = victimObject		
+	}	
+}
+Trigger, [boss]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1235
+		pos_x = 44
+		pos_z = 443
+			
+	}
+	action
+	{
+		actionType = putNotice
+		text = "San minor Ras has spawned!"
+		target = condition
+		conditionAlias = [geo]
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 44
+		pos_z = 443			
+		conditionAlias = [jon]	
+	}
+}

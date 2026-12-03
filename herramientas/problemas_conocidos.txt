@@ -1,0 +1,67 @@
+# Problemas que ya venían del juego original: el validador no los cuenta como error.
+npctipo|630|196	comun/System/Resource/StaticNpc.txt línea 295: el NPC 630 usa el tipo 196, que no existe en NpcList
+quest-npc|497|120	comun/System/Resource/QuestScript.txt línea 12529: la misión 497 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|498|120	comun/System/Resource/QuestScript.txt línea 12543: la misión 498 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|499|120	comun/System/Resource/QuestScript.txt línea 12557: la misión 499 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|500|120	comun/System/Resource/QuestScript.txt línea 12571: la misión 500 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|501|120	comun/System/Resource/QuestScript.txt línea 12585: la misión 501 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|502|120	comun/System/Resource/QuestScript.txt línea 12599: la misión 502 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|503|120	comun/System/Resource/QuestScript.txt línea 12614: la misión 503 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|504|120	comun/System/Resource/QuestScript.txt línea 12629: la misión 504 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|505|120	comun/System/Resource/QuestScript.txt línea 12644: la misión 505 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|506|120	comun/System/Resource/QuestScript.txt línea 12659: la misión 506 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|507|120	comun/System/Resource/QuestScript.txt línea 12674: la misión 507 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|508|120	comun/System/Resource/QuestScript.txt línea 12689: la misión 508 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|509|120	comun/System/Resource/QuestScript.txt línea 12704: la misión 509 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|510|120	comun/System/Resource/QuestScript.txt línea 12719: la misión 510 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|511|120	comun/System/Resource/QuestScript.txt línea 12734: la misión 511 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|512|120	comun/System/Resource/QuestScript.txt línea 12750: la misión 512 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|513|120	comun/System/Resource/QuestScript.txt línea 12766: la misión 513 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|514|120	comun/System/Resource/QuestScript.txt línea 12782: la misión 514 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|515|120	comun/System/Resource/QuestScript.txt línea 12798: la misión 515 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|516|120	comun/System/Resource/QuestScript.txt línea 12814: la misión 516 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|517|120	comun/System/Resource/QuestScript.txt línea 12830: la misión 517 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|518|120	comun/System/Resource/QuestScript.txt línea 12846: la misión 518 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|519|120	comun/System/Resource/QuestScript.txt línea 12862: la misión 519 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|520|120	comun/System/Resource/QuestScript.txt línea 12878: la misión 520 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|521|120	comun/System/Resource/QuestScript.txt línea 12894: la misión 521 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|522|120	comun/System/Resource/QuestScript.txt línea 12910: la misión 522 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|523|120	comun/System/Resource/QuestScript.txt línea 12926: la misión 523 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|524|120	comun/System/Resource/QuestScript.txt línea 12944: la misión 524 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|525|120	comun/System/Resource/QuestScript.txt línea 12962: la misión 525 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|526|120	comun/System/Resource/QuestScript.txt línea 12980: la misión 526 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|527|120	comun/System/Resource/QuestScript.txt línea 12998: la misión 527 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|528|120	comun/System/Resource/QuestScript.txt línea 13016: la misión 528 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|529|120	comun/System/Resource/QuestScript.txt línea 13034: la misión 529 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|530|120	comun/System/Resource/QuestScript.txt línea 13051: la misión 530 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|531|120	comun/System/Resource/QuestScript.txt línea 13068: la misión 531 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|532|120	comun/System/Resource/QuestScript.txt línea 13085: la misión 532 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|533|120	comun/System/Resource/QuestScript.txt línea 13102: la misión 533 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|534|120	comun/System/Resource/QuestScript.txt línea 13119: la misión 534 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|535|120	comun/System/Resource/QuestScript.txt línea 13136: la misión 535 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|536|120	comun/System/Resource/QuestScript.txt línea 13153: la misión 536 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|537|120	comun/System/Resource/QuestScript.txt línea 13170: la misión 537 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|538|120	comun/System/Resource/QuestScript.txt línea 13187: la misión 538 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|539|120	comun/System/Resource/QuestScript.txt línea 13204: la misión 539 pide hablar con el NPC 120, que no está en StaticNpc ni en QuestNpcList
+quest-npc|574|199	comun/System/Resource/QuestScript.txt línea 13760: la misión 574 pide hablar con el NPC 199, que no está en StaticNpc ni en QuestNpcList
+quest-npc|585|199	comun/System/Resource/QuestScript.txt línea 13794: la misión 585 pide hablar con el NPC 199, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|304	comun/System/Resource/QuestScript.txt línea 13923: la misión 600 pide hablar con el NPC 304, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|305	comun/System/Resource/QuestScript.txt línea 13934: la misión 600 pide hablar con el NPC 305, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|306	comun/System/Resource/QuestScript.txt línea 13945: la misión 600 pide hablar con el NPC 306, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|307	comun/System/Resource/QuestScript.txt línea 13956: la misión 600 pide hablar con el NPC 307, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|308	comun/System/Resource/QuestScript.txt línea 13967: la misión 600 pide hablar con el NPC 308, que no está en StaticNpc ni en QuestNpcList
+quest-npc|600|309	comun/System/Resource/QuestScript.txt línea 13978: la misión 600 pide hablar con el NPC 309, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|310	comun/System/Resource/QuestScript.txt línea 13993: la misión 601 pide hablar con el NPC 310, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|311	comun/System/Resource/QuestScript.txt línea 14006: la misión 601 pide hablar con el NPC 311, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|312	comun/System/Resource/QuestScript.txt línea 14019: la misión 601 pide hablar con el NPC 312, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|313	comun/System/Resource/QuestScript.txt línea 14031: la misión 601 pide hablar con el NPC 313, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|314	comun/System/Resource/QuestScript.txt línea 14043: la misión 601 pide hablar con el NPC 314, que no está en StaticNpc ni en QuestNpcList
+quest-npc|601|315	comun/System/Resource/QuestScript.txt línea 14055: la misión 601 pide hablar con el NPC 315, que no está en StaticNpc ni en QuestNpcList
+quest-npc|989|302	comun/System/Resource/QuestScript.txt línea 21263: la misión 989 pide hablar con el NPC 302, que no está en StaticNpc ni en QuestNpcList
+quest-npc|989|303	comun/System/Resource/QuestScript.txt línea 21269: la misión 989 pide hablar con el NPC 303, que no está en StaticNpc ni en QuestNpcList
+repetido|comun/System/Resource/MonsterList.txt|1249	comun/System/Resource/MonsterList.txt: el id 1249 está repetido (líneas 1249 y 1320)
+repetido|comun/System/Resource/MonsterList.txt|1250	comun/System/Resource/MonsterList.txt: el id 1250 está repetido (líneas 1250 y 1321)
+repetido|comun/System/Resource/MonsterList.txt|1251	comun/System/Resource/MonsterList.txt: el id 1251 está repetido (líneas 1251 y 1322)
+repetido|comun/System/Resource/MonsterList.txt|1252	comun/System/Resource/MonsterList.txt: el id 1252 está repetido (líneas 1252 y 1323)
+repetido|comun/System/Resource/MonsterList.txt|1253	comun/System/Resource/MonsterList.txt: el id 1253 está repetido (líneas 1253 y 1324)
+repetido|comun/System/Resource/MonsterList.txt|1254	comun/System/Resource/MonsterList.txt: el id 1254 está repetido (líneas 1254 y 1325)

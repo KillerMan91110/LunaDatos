@@ -1,0 +1,9 @@
+0							
+$Group  1						
+{							
+	#MAXOBJECT	1					
+	#GROUPNAME	∫¿¿ŒºÆ					
+	#PROPERTY	0					
+	#ADDCONDITION	1	0.1	5000	0	10	
+	#ADD	32	1000243	496	19000	19000	1
+}

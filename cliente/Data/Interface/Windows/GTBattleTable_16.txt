@@ -1,0 +1,632 @@
+$GTBATTLETABLE_16
+{
+	#POSITION	24 32 144 107 257 215
+	#SETWH		755 522
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 618 31
+	#VALIDXY	0 0
+	#ALPHA		240
+	#AUTOCLOSE	1
+	#ID 		GTBATTLETABLE_16
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+
+	$STATIC @@메인-1
+	{
+		#POINT		0 0 755 35
+		#BASICIMAGE	( 9	0 175 754 213 )
+		#ALPHA 240
+	}
+	$STATIC @@메인-2
+	{
+		#POINT		0 -201 755 481
+		#BASICIMAGE	( 9	0 214 754 216 )
+		#SCALE		1 476
+		#ALPHA 240
+	}
+	$STATIC @@메인-3
+	{
+		#POINT		0 513 755 9
+		#BASICIMAGE	( 9	0 217 754 226 )
+		#ALPHA 240
+	}
+	$STATIC @@서브창-1
+	{
+		#POINT		15 52 724 9
+		#BASICIMAGE	( 9	0 229 723 237 )
+		#ALPHA 240
+	}  
+	$STATIC @@서브창-2
+	{
+		#POINT		15 60 724 430
+		#BASICIMAGE	( 9	0 239 723 240 )
+		#SCALE		1 850
+		#ALPHA 240
+	}
+	$STATIC @@서브창-3
+	{
+		#POINT		15 485 724 7
+		#BASICIMAGE	( 9	0 241 723 247 )
+		#ALPHA 240
+	}
+@@--------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 4강전 부분 (세로)
+	{
+		#POINT		222 168 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	15.35
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 4강전 부분 (세로)
+	{
+		#POINT		525 168 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	15.35
+		#ALPHA 240
+	}
+@@--------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 8강 위 1(세로)
+	{
+		#POINT		149 112 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	7
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 8강 위 1(세로)
+	{
+		#POINT		598 112 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	7
+		#ALPHA 240
+	}
+@@---------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 8강 아래 1(세로)
+	{
+		#POINT		149 338 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	7
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 8강 아래 1(세로)
+	{
+		#POINT		598 338 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	7
+		#ALPHA 240
+	}
+@@----------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 16강 위 1(세로)
+	{
+		#POINT		83 85 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 16강 위 1(세로)
+	{
+		#POINT		665 85 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+@@-----------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 16강 위에서 두번째 아래(세로)
+	{
+		#POINT		83 196 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 16강 위에서 두번째 아래(세로)
+	{
+		#POINT		665 196 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+@@-----------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 16강 위에서 세번째 아래(세로)
+	{
+		#POINT		83 311 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 16강 위에서 세번째 아래(세로)
+	{
+		#POINT		665 311 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+@@----------------------------------------------------------------
+	$STATIC @@ 왼: 짝대기 - 16강 위에서 네번째 아래(세로)
+	{
+		#POINT		83 420 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 - 16강 위에서 네번째 아래(세로)
+	{
+		#POINT		665 420 3 14
+		#BASICIMAGE	( 3	39 275 42 289 )
+		#SCALE		1 	2.5
+		#ALPHA 240
+	}
+@@------------------------------------------------------------
+	$STATIC @@ 왼쪽: 짝대기 -1(가로)
+	{
+		#POINT		83 103 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 왼쪽: 짝대기 -2(가로)
+	{
+		#POINT		83 214 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 왼쪽: 짝대기 -3(가로)
+	{
+		#POINT		83 328 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 왼쪽: 짝대기 -4(가로)
+	{
+		#POINT		83 436 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+@@------------------------------------------------------------
+	$STATIC @@ 오른쪽: 짝대기 -1(가로)
+	{
+		#POINT		648 103 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 -2(가로)
+	{
+		#POINT		648 211 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 -3(가로)
+	{
+		#POINT		648 328 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 -4(가로)
+	{
+		#POINT		648 436 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.2 	1.5
+		#ALPHA 240
+	}
+@@-------------------------------------------------------------
+	$STATIC @@ 왼쪽: 짝대기 -4강전-1(가로)
+	{
+		#POINT		150 158 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.4 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 왼쪽: 짝대기 -4강전-2(가로)
+	{
+		#POINT		150 383 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.4 	1.5
+		#ALPHA 240
+	}
+@@--------------------------------------------------------------
+	$STATIC @@ 오른쪽: 짝대기 -4강전-1(가로)
+	{
+		#POINT		578 158 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.4 	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 -4강전-2(가로)
+	{
+		#POINT		578 383 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		1.4 	1.5
+		#ALPHA 240
+	}
+@@-------------------------------------------------------------
+	$STATIC @@ 왼쪽: 짝대기 -결승-1(가로)
+	{
+		#POINT		222 273 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		2.2	1.5
+		#ALPHA 240
+	}
+	$STATIC @@ 오른쪽: 짝대기 -결승-2(가로)
+	{
+		#POINT		496 273 17 3
+		#BASICIMAGE	( 3	45 275 61 277 )
+		#SCALE		2 	1.5
+		#ALPHA 240
+	}
+@@==============================================================
+	$STATIC @@창 제목
+	{
+		#POINT		15 10 0 0
+		#TEXT		1014
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-1(왼쪽1번째)
+	{
+		#ID		GT_BTN_16_1
+		#POINT		33 69 103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-2(왼쪽2번째)
+	{
+		#ID		GT_BTN_16_2
+		#POINT		33 119	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-3(왼쪽3번째)
+	{
+		#ID		GT_BTN_16_3
+		#POINT		33 179	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-4(왼쪽4번째)
+	{
+		#ID		GT_BTN_16_4
+		#POINT		33 230	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-5(왼쪽5번째)
+	{
+		#ID		GT_BTN_16_5
+		#POINT		33 293	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-6(왼쪽6번째)
+	{
+		#ID		GT_BTN_16_6
+		#POINT		33 345	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-7(왼쪽7번째)
+	{
+		#ID		GT_BTN_16_7
+		#POINT		33 402	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-8(왼쪽8번째)
+	{
+		#ID		GT_BTN_16_8
+		#POINT		33 454	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-9(왼: 2-1번째)
+	{
+		#ID		GT_BTN_8_1
+		#POINT		99 95	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-10(왼: 2-2번째)
+	{
+		#ID		GT_BTN_8_2
+		#POINT		99 206	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-11(왼: 2-3번째)
+	{
+		#ID		GT_BTN_8_3
+		#POINT		99 320	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-12(왼: 2-4번째)
+	{
+		#ID		GT_BTN_8_4
+		#POINT		99 428	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-13(왼: 2-5번째)
+	{
+		#ID		GT_BTN_4_2
+		#POINT		172 376	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-14(왼: 2-6번째)
+	{
+		#ID		GT_BTN_4_1
+		#POINT		172 150	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-15(왼: 결승전)
+	{
+		#ID		GT_BTN_2_1
+		#POINT		255 265 103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-16(오른쪽: 1번째)
+	{
+		#ID		GT_BTN_16_9
+		#POINT		615 69	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-17(오른쪽: 2번째)
+	{
+		#ID		GT_BTN_16_10
+		#POINT		615 119	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-18(오른쪽: 3번째)
+	{
+		#ID		GT_BTN_16_11
+		#POINT		615 178	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-19(오른쪽: 4번째)
+	{
+		#ID		GT_BTN_16_12
+		#POINT		615 229	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-20(오른쪽: 5번째)
+	{
+		#ID		GT_BTN_16_13
+		#POINT		615 293	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-21(오른쪽: 6번째)
+	{
+		#ID		GT_BTN_16_14
+		#POINT		615 343	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-22(오른쪽: 7번째)
+	{
+		#ID		GT_BTN_16_15
+		#POINT		615 403	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-23(오른쪽: 8번째)
+	{
+		#ID		GT_BTN_16_16
+		#POINT		615 453	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-24(오른쪽: 2-1번째)
+	{
+		#ID		GT_BTN_8_5
+		#POINT		550 94	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-25(오른쪽: 2-2번째)
+	{
+		#ID		GT_BTN_8_6
+		#POINT		550 204	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-26(오른쪽: 2-3번째)
+	{
+		#ID		GT_BTN_8_7
+		#POINT		550 320	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-27(오른쪽: 2-4번째)
+	{
+		#ID		GT_BTN_8_8
+		#POINT		550 427	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-28(오른쪽: 2-5번째)
+	{
+		#ID		GT_BTN_4_3
+		#POINT		476 150	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-29(오른쪽: 2-6번째)
+	{
+		#ID		GT_BTN_4_4
+		#POINT		476 375	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 이름표 일반-30(오른쪽: 결승전)
+	{
+		#ID		GT_BTN_2_2
+		#POINT		395 265	103 19
+		#BASICIMAGE	( 3	664 770 766 788 )
+		#OVERIMAGE	( 3	664 770 766 788 )
+		#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@대진표 최종 우승(가운데)
+	{
+		#ID		GT_BTN_1_1
+		#POINT		303 175	147 66
+		#BASICIMAGE	( 3	877 96 1023 162 )
+		#OVERIMAGE	( 3	877 96 1023 162 )
+		#PRESSIMAGE	( 3	877 96 1023 162 )
+		#TEXTXY		0 37
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$PUSHUPBTN @@ 진행상태알림
+	{
+		#ID		GT_BTN_PROCESS
+		#POINT		532 496 84 23
+		#BASICIMAGE	( 3	664 770 766 788 )
+		@#OVERIMAGE	( 3	664 770 766 788 )
+		@#PRESSIMAGE	( 3	664 789 766 808 )
+		#TEXTXY		0 4
+		#SCALE		2	1
+		#TEXTALIGN 	2
+		#ALPHA 		240
+	}
+	$BTN @X버튼
+	{
+		#ID		CMI_CLOSEBTN
+		#POINT		717 8 24 25
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+}

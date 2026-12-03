@@ -1,0 +1,16 @@
+#MOTIONID	0
+#STANDRATE 	20 	@기본IDLE2 가 선택될 확률 0 ~ 100
+
+#STAND	3
+{
+	@기본IDLE, 기본IDLE2, 전투IDLE	chx파일에 등록된 순서
+	#MOTION	7 1 2
+}
+#WALK	1
+{
+	#MOTION	3
+}
+#RUN	1
+{
+	#MOTION	4
+}

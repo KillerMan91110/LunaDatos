@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de tiendas</title>
+<style>
+:root{--fondo:#15110c;--panel:#2a2016;--panel2:#3a2c1d;--borde:#8a6a3a;--oro:#e8c36a;--texto:#f1e6cf;--tenue:#b8a582;--malo:#e06a5a;--bien:#7fc97a;--casilla:#1d1710}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#2b2117,var(--fondo) 70%);color:var(--texto);font:14px/1.4 "Segoe UI",Tahoma,sans-serif;min-height:100vh}
+button,input,select{font:inherit;color:inherit}
+button{background:linear-gradient(#6b4f2a,#45321b);border:1px solid var(--borde);border-radius:4px;padding:5px 12px;cursor:pointer;color:var(--texto)}
+button:hover{filter:brightness(1.2)} button:disabled{opacity:.45;cursor:default;filter:none}
+button.malo{background:linear-gradient(#7a2e24,#4d1b15)} button.bien{background:linear-gradient(#3f6a2c,#27431b)}
+input,select{background:#120e09;border:1px solid #5c4627;border-radius:3px;padding:4px 6px;width:100%}
+input:focus,select:focus{outline:1px solid var(--oro)}
+label{display:block;color:var(--tenue);font-size:12px;margin:6px 0 2px}
+header{display:flex;gap:10px;align-items:center;padding:10px 16px;border-bottom:1px solid #4a3920;background:#1b150f;flex-wrap:wrap}
+header h1{font-size:18px;margin:0 12px 0 0;color:var(--oro);letter-spacing:.5px}
+#estado{font-size:12px;color:var(--tenue);margin-left:auto}
+#estado b{color:var(--oro)}
+main{display:grid;grid-template-columns:270px auto 330px;gap:16px;padding:16px;align-items:start}
+@media (max-width:1100px){main{grid-template-columns:1fr}}
+.marco{background:linear-gradient(var(--panel2),var(--panel));border:2px solid var(--borde);border-radius:6px;box-shadow:0 0 0 1px #000,0 6px 18px #0008}
+.marco h2{margin:0;padding:8px 12px;font-size:15px;color:var(--oro);border-bottom:1px solid #5c4627;text-shadow:1px 1px #000}
+#lista{max-height:calc(100vh - 150px);overflow:auto;padding:6px}
+#lista .mapa{color:var(--oro);font-size:12px;margin:10px 4px 3px;text-transform:uppercase;letter-spacing:.5px}
+#lista .t{padding:5px 8px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+#lista .t:hover{background:#ffffff12} #lista .t.sel{background:#e8c36a33;outline:1px solid var(--oro)}
+#lista .t small{color:var(--tenue)} .aviso{color:#f0a64a}
+/* ventana de tienda (como la del juego) */
+#tienda{width:min(100%,410px);margin:0 auto}
+#tienda .cab{padding:10px 14px 6px;border-bottom:1px solid #5c4627}
+#tienda .nombre{font-size:18px;color:#fff;text-shadow:1px 1px 2px #000;font-weight:600}
+#tienda .lugar{color:var(--tenue);font-size:12px}
+#pestanas{display:flex;gap:4px;padding:10px 12px 0;flex-wrap:wrap}
+#pestanas button{padding:3px 0;width:50px;border-radius:4px 4px 0 0;background:linear-gradient(#3e2f1d,#2a2014);font-weight:600}
+#pestanas button.act{background:linear-gradient(#a57d3c,#6b4f2a);color:#fff}
+#pestanas button.mas{width:32px}
+#rejilla{display:grid;grid-template-columns:repeat(6,58px);gap:4px;padding:10px 12px;background:#0e0b07;margin:0 12px;border:1px solid #5c4627;justify-content:center}
+.casilla{width:58px;height:58px;background:var(--casilla);border:1px solid #4b3a22;border-radius:3px;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+.casilla:hover{border-color:var(--oro)} .casilla.sel{outline:2px solid var(--oro);outline-offset:-1px}
+.casilla.sobre{background:#e8c36a33}
+.casilla img{width:50px;height:50px;image-rendering:auto;pointer-events:none}
+.casilla.vacia::after{content:"+";color:#5c4627;font-size:22px}
+.casilla .num{position:absolute;left:2px;top:0;font-size:9px;color:#6d5734}
+#tienda .pie{display:flex;gap:6px;padding:10px 12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#extra{color:#f0a64a;font-size:12px;padding:0 14px}
+/* panel derecho */
+.cuerpo{padding:10px 12px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#det-icono{width:72px;height:72px;background:var(--casilla);border:1px solid var(--borde);border-radius:4px;display:flex;align-items:center;justify-content:center;flex:none}
+#det-icono img{width:64px;height:64px}
+.cabdet{display:flex;gap:10px;align-items:center}
+#det-nombre{font-weight:600;color:#fff}
+.nota{font-size:12px;color:var(--tenue);margin-top:6px}
+.botones{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#resultados{max-height:180px;overflow:auto;margin-top:4px}
+#resultados div{display:flex;gap:6px;align-items:center;padding:2px 4px;cursor:pointer;border-radius:3px}
+#resultados div:hover{background:#ffffff14} #resultados img{width:24px;height:24px}
+.sep{border-top:1px solid #5c4627;margin:12px 0}
+#tip{position:fixed;pointer-events:none;background:#0c0906ee;border:1px solid var(--borde);padding:6px 9px;border-radius:4px;font-size:12px;display:none;z-index:50;max-width:260px}
+#tip b{color:var(--oro)}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#20180f;border:1px solid var(--oro);padding:8px 16px;border-radius:5px;display:none;z-index:60;max-width:90vw}
+#toast.error{border-color:var(--malo);color:#ffd0c8}
+dialog{background:var(--panel);color:var(--texto);border:2px solid var(--borde);border-radius:6px;padding:0;max-width:min(92vw,720px)}
+dialog::backdrop{background:#000a}
+dialog .cuerpo{max-height:75vh;overflow:auto}
+#iconos{display:grid;grid-template-columns:repeat(auto-fill,46px);gap:4px}
+#iconos div{width:46px;height:46px;background:var(--casilla);border:1px solid #4b3a22;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+#iconos div:hover{border-color:var(--oro)} #iconos img{width:40px;height:40px}
+#iconos span{position:absolute;bottom:0;right:2px;font-size:9px;color:var(--tenue)}
+#hist div{padding:4px 0;border-bottom:1px solid #3d2f1d;font-size:13px}
+ul{padding-left:18px;margin:6px 0} li{margin:4px 0}
+.chk{display:flex;gap:6px;align-items:center;color:var(--tenue);font-size:13px;margin-top:8px}.chk input{width:auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>Editor de tiendas</h1>
+  <button id="b-nueva">+ Nueva tienda</button>
+  <button id="b-deshacer">↶ Deshacer</button>
+  <button id="b-hist">Historial</button>
+  <button id="b-ayuda">Ayuda</button>
+  <span id="estado"></span>
+</header>
+<main>
+  <section class="marco">
+    <h2>Tiendas</h2>
+    <div class="cuerpo" style="padding-bottom:0"><input id="filtro" placeholder="Buscar tienda, mapa o número…"></div>
+    <div id="lista"></div>
+  </section>
+
+  <section>
+    <div id="tienda" class="marco">
+      <div class="cab">
+        <div class="nombre" id="t-nombre">—</div>
+        <div class="lugar" id="t-lugar"></div>
+      </div>
+      <div id="pestanas"></div>
+      <div style="height:8px"></div>
+      <div id="rejilla"></div>
+      <div id="extra"></div>
+      <div class="pie">
+        <span class="nota" id="t-cuenta"></span>
+        <button class="malo" id="b-borrar-pest">Quitar pestaña</button>
+      </div>
+    </div>
+    <div class="marco" style="width:min(100%,410px);margin:16px auto 0">
+      <h2>NPC y posición</h2>
+      <div class="cuerpo">
+        <div id="npc-aviso" class="nota aviso"></div>
+        <label>Nombre del NPC</label><input id="n-nombre">
+        <div class="fila">
+          <div><label>Mapa</label><select id="n-mapa"></select></div>
+          <div><label>Tipo de NPC (aspecto)</label><select id="n-tipo"></select></div>
+        </div>
+        <div class="fila">
+          <div><label>X (como en el minimapa)</label><input id="n-x" type="number" step="0.01"></div>
+          <div><label>Y (como en el minimapa)</label><input id="n-z" type="number" step="0.01"></div>
+        </div>
+        <div class="fila">
+          <div><label>Giro (grados)</label><input id="n-giro" type="number" min="0" max="359"></div>
+          <div><label>Número (enlace tienda↔NPC)</label><input id="n-uid" disabled></div>
+        </div>
+        <div class="botones">
+          <button class="bien" id="b-npc">Guardar NPC</button>
+          <button class="malo" id="b-borrar-tienda">Borrar tienda</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marco">
+    <h2 id="d-titulo">Objeto</h2>
+    <div class="cuerpo" id="detalle">
+      <p class="nota">Haz clic en una casilla de la tienda. Las vacías sirven para añadir un objeto nuevo.</p>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg-iconos"><h2 style="margin:0;padding:8px 12px;color:var(--oro)">Elegir icono</h2>
+  <div class="cuerpo">
+    <div class="fila"><input id="ic-ir" type="number" placeholder="Ir al icono nº…"><div class="botones" style="margin:0"><button id="ic-ant">◀</button><button id="ic-sig">▶</button><button id="ic-cerrar">Cerrar</button></div></div>
+    <p class="nota" id="ic-pag"></p><div id="iconos"></div>
+  </div></dialog>
+
+<dialog id="dlg-nueva"><h2 style="margin:0;padding:8px 12px;color:var(--oro)">Nueva tienda</h2>
+  <div class="cuerpo" style="width:min(92vw,460px)">
+    <label>Nombre del NPC</label><input id="nv-nombre" placeholder="Ej.: Comerciante de pociones">
+    <div class="fila">
+      <div><label>Mapa</label><select id="nv-mapa"></select></div>
+      <div><label>Tipo de NPC (aspecto)</label><select id="nv-tipo"></select></div>
+    </div>
+    <div class="fila">
+      <div><label>X (minimapa)</label><input id="nv-x" type="number" step="0.01"></div>
+      <div><label>Y (minimapa)</label><input id="nv-z" type="number" step="0.01"></div>
+    </div>
+    <div class="fila">
+      <div><label>Giro (grados)</label><input id="nv-giro" type="number" value="0"></div>
+      <div><label>Número (libre)</label><input id="nv-uid" type="number"></div>
+    </div>
+    <label class="chk"><input type="checkbox" id="nv-copiar"> Copiar los objetos de la tienda abierta</label>
+    <p class="nota">Las coordenadas son las del minimapa del juego (se guardan ×100). Párate donde quieras el NPC y copia las del minimapa.</p>
+    <div class="botones"><button class="bien" id="nv-crear">Crear</button><button id="nv-cancelar">Cancelar</button></div>
+  </div></dialog>
+
+<dialog id="dlg-texto"><h2 style="margin:0;padding:8px 12px;color:var(--oro)" id="tx-titulo"></h2>
+  <div class="cuerpo" id="tx-cuerpo" style="width:min(92vw,600px)"></div>
+  <div class="botones" style="padding:0 12px 12px"><button onclick="this.closest('dialog').close()">Cerrar</button></div></dialog>
+
+<div id="tip"></div><div id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = n => Number(n || 0).toLocaleString('es');
+let D = null, tienda = null, pest = 1, casilla = -1, objetos = {}, arrastre = -1;
+
+async function api(ruta, datos) {
+  const r = await fetch(ruta, datos ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(datos)} : {});
+  const j = await r.json().catch(() => ({error:'respuesta no válida'}));
+  if (!r.ok || j.error) throw new Error(j.error || r.statusText);
+  return j;
+}
+function aviso(t, error) { const e = $('#toast'); e.textContent = t; e.className = error ? 'error' : ''; e.style.display = 'block'; clearTimeout(aviso.t); aviso.t = setTimeout(() => e.style.display = 'none', error ? 6000 : 3500); }
+const icono = n => n ? `<img src="/icono/${n}.png" onerror="this.style.visibility='hidden'" alt="">` : '';
+const nombreMapa = m => D.mapas[m] ? `${D.mapas[m]} (${m})` : `Mapa ${m}`;
+
+async function cargar(uidSel) {
+  D = await api('/api/datos');
+  pintarEstado(D.estado);
+  if (D.n_item_malas) aviso(`⚠ ItemList.bin tiene ${D.n_item_malas} fila(s) con un número de valores distinto de 65 (p. ej. objeto ${D.item_malas[0][0]}: ${D.item_malas[0][1]}). El juego descuadra los objetos que van detrás: salen con "?" y pueden crashear al comprarlos.`, true);
+  const opMapas = Object.keys(D.mapas).map(Number).concat(D.tiendas.map(t => t.mapa)).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b)
+    .map(m => `<option value="${m}">${esc(nombreMapa(m))}</option>`).join('');
+  $('#n-mapa').innerHTML = opMapas; $('#nv-mapa').innerHTML = opMapas;
+  const opTipos = D.npc_tipos.map(n => `<option value="${n.tipo}">${n.trabajo === 1 ? '🛒 ' : ''}${n.tipo} · ${esc(n.nombre)}</option>`).join('');
+  $('#n-tipo').innerHTML = opTipos; $('#nv-tipo').innerHTML = opTipos;
+  pintarLista();
+  const t = D.tiendas.find(t => t.uid === (uidSel ?? tienda?.uid)) || D.tiendas[0];
+  if (t) await abrir(t.uid, true);
+}
+function pintarEstado(e) {
+  const partes = [];
+  partes.push(e.mapas > 0 ? `<b>${e.mapas}</b> servidor(es) de mapa encendidos` : 'servidores de mapa apagados');
+  partes.push(e.cliente ? 'cliente <b>abierto</b>' : 'cliente cerrado');
+  $('#estado').innerHTML = partes.join(' · ') + ((e.mapas > 0 || e.cliente) ? ' — los cambios se ven al reiniciarlos' : '');
+}
+function pintarLista() {
+  const f = $('#filtro').value.trim().toLowerCase();
+  const grupos = {};
+  for (const t of D.tiendas) {
+    const txt = `${t.nombre} ${t.uid} ${nombreMapa(t.mapa)}`.toLowerCase();
+    if (f && !txt.includes(f)) continue;
+    (grupos[t.mapa] ||= []).push(t);
+  }
+  $('#lista').innerHTML = Object.keys(grupos).map(Number).sort((a, b) => a - b).map(m =>
+    `<div class="mapa">${esc(nombreMapa(m))}</div>` + grupos[m].map(t =>
+      `<div class="t ${tienda && t.uid === tienda.uid ? 'sel' : ''}" data-uid="${t.uid}"><span>${esc(t.nombre || 'Tienda ' + t.uid)}${t.tiene_npc ? '' : ' <span class="aviso" title="Sin NPC en StaticNpc">⚠</span>'}</span><small>#${t.uid}</small></div>`).join('')
+  ).join('') || '<p class="nota">Nada encontrado.</p>';
+}
+async function abrir(uid, mantenerPest) {
+  tienda = structuredClone(D.tiendas.find(t => t.uid === uid));
+  const tabs = Object.keys(tienda.pestanas).map(Number);
+  if (!mantenerPest || !tabs.includes(pest)) pest = Math.min(...tabs);
+  casilla = -1;
+  const ids = [...new Set(Object.values(tienda.pestanas).flat().filter(Boolean))].filter(i => !objetos[i]);
+  if (ids.length) Object.assign(objetos, await api('/api/objetos?ids=' + ids.join(',')));
+  pintarLista(); pintarTienda(); pintarNpc(); pintarDetalle();
+}
+function pintarTienda() {
+  $('#t-nombre').textContent = tienda.nombre || 'Tienda ' + tienda.uid;
+  $('#t-lugar').innerHTML = `${esc(nombreMapa(tienda.mapa))} · X ${(tienda.x / 100).toFixed(0)}, Y ${(tienda.z / 100).toFixed(0)} · nº ${tienda.uid}` +
+    (tienda.tiene_npc ? '' : ' · <span class="aviso">sin NPC en el mapa</span>');
+  const tabs = Object.keys(tienda.pestanas).map(Number).sort((a, b) => a - b);
+  $('#pestanas').innerHTML = tabs.map(k => `<button class="${k === pest ? 'act' : ''}" data-p="${k}">${k}</button>`).join('') +
+    (tabs.length < D.max_pestanas ? `<button class="mas" id="b-mas" title="Añadir pestaña">+</button>` : '');
+  const ids = tienda.pestanas[pest] || [];
+  let h = '';
+  for (let i = 0; i < D.casillas; i++) {
+    const v = ids[i] || 0, o = objetos[v];
+    h += `<div class="casilla ${v ? '' : 'vacia'} ${i === casilla ? 'sel' : ''}" data-i="${i}" draggable="${v ? 'true' : 'false'}"><span class="num">${i + 1}</span>${v ? icono(o?.icono) : ''}</div>`;
+  }
+  $('#rejilla').innerHTML = h;
+  const sobran = ids.slice(D.casillas).filter(Boolean).length;
+  $('#extra').textContent = sobran ? `⚠ Esta pestaña tiene ${sobran} objeto(s) más allá de la casilla 36: el juego no los muestra.` : '';
+  const total = Object.values(tienda.pestanas).flat().filter(Boolean).length;
+  $('#t-cuenta').textContent = `${ids.slice(0, D.casillas).filter(Boolean).length}/36 en esta pestaña · ${total} en total`;
+  $('#b-borrar-pest').disabled = tabs.length <= 1;
+}
+function pintarNpc() {
+  $('#npc-aviso').textContent = tienda.tiene_npc ? '' : 'Esta tienda no tiene un NPC en StaticNpc.bin con su número en este mapa (se abre desde otro sitio, p. ej. un NPC móvil o un objeto). Si guardas aquí se crea uno.';
+  $('#n-nombre').value = tienda.nombre; $('#n-mapa').value = tienda.mapa; $('#n-tipo').value = tienda.tipo;
+  $('#n-x').value = tienda.x / 100; $('#n-z').value = tienda.z / 100; $('#n-giro').value = tienda.giro; $('#n-uid').value = tienda.uid;
+}
+function pintarDetalle(idProv) {
+  if (casilla < 0) { $('#d-titulo').textContent = 'Objeto'; $('#detalle').innerHTML = '<p class="nota">Haz clic en una casilla de la tienda. Las vacías sirven para añadir un objeto nuevo. Puedes arrastrar objetos entre casillas.</p>'; return; }
+  const actual = (tienda.pestanas[pest] || [])[casilla] || 0;
+  const id = idProv ?? actual, o = objetos[id];
+  $('#d-titulo').textContent = `Pestaña ${pest} · casilla ${casilla + 1}` + (actual ? '' : ' (vacía)');
+  $('#detalle').innerHTML = `
+    <div class="cabdet"><div id="det-icono">${o ? icono(o.icono) : ''}</div>
+      <div><div id="det-nombre">${o ? esc(o.nombre) : (id ? '<span class="aviso">No existe ese objeto</span>' : 'Sin objeto')}</div><div class="nota">${o ? 'ID ' + o.id : ''}</div></div></div>
+    <label>ID del objeto</label><input id="d-id" type="number" value="${id || ''}" placeholder="Escribe un ID…">
+    <label>…o busca por nombre</label><input id="d-buscar" placeholder="Ej.: potion, sword…"><div id="resultados"></div>
+    ${o ? `<div class="sep"></div>
+    <div class="fila"><div><label>Precio de compra (lo que paga el jugador)</label><input id="d-compra" type="number" min="0" value="${o.compra}"></div>
+    <div><label>Precio de venta (lo que recibe al vender)</label><input id="d-venta" type="number" min="0" value="${o.venta}"></div></div>
+    <label>Icono</label><div class="fila"><input id="d-icono" type="number" min="0" value="${o.icono}"><button id="d-elegir">Elegir icono…</button></div>
+    <p class="nota">Precio e icono son del objeto (ItemList.bin): cambian en todas las tiendas y en el inventario.</p>` : ''}
+    <div class="botones">
+      <button class="bien" id="d-guardar" ${o ? '' : 'disabled'}>Guardar</button>
+      <button class="malo" id="d-eliminar" ${actual ? '' : 'disabled'}>Eliminar de la tienda</button>
+    </div>`;
+  let t;
+  $('#d-id').oninput = e => { clearTimeout(t); t = setTimeout(() => traer(Number(e.target.value) || 0), 350); };
+  $('#d-buscar').oninput = e => { clearTimeout(t); t = setTimeout(() => buscar(e.target.value), 300); };
+  if (o) {
+    $('#d-icono').oninput = e => { $('#det-icono').innerHTML = icono(Number(e.target.value)); };
+    $('#d-elegir').onclick = () => abrirIconos(Number($('#d-icono').value) || 1);
+  }
+  $('#d-guardar').onclick = guardarCasilla;
+  $('#d-eliminar').onclick = eliminarCasilla;
+}
+async function traer(id) {
+  if (id && !objetos[id]) { try { objetos[id] = await api('/api/objeto/' + id); } catch { } }
+  pintarDetalle(id);
+  $('#d-id').focus(); const v = $('#d-id').value; $('#d-id').value = ''; $('#d-id').value = v;
+}
+async function buscar(q) {
+  if (!q.trim()) { $('#resultados').innerHTML = ''; return; }
+  const r = await api('/api/buscar?q=' + encodeURIComponent(q));
+  r.forEach(o => objetos[o.id] = o);
+  $('#resultados').innerHTML = r.map(o => `<div data-id="${o.id}">${icono(o.icono)}<span>${esc(o.nombre)}</span><small class="nota" style="margin:0 0 0 auto">${o.id}</small></div>`).join('') || '<p class="nota">Nada.</p>';
+  $('#resultados').onclick = e => { const d = e.target.closest('[data-id]'); if (d) pintarDetalle(Number(d.dataset.id)); };
+}
+async function guardarTienda(desc, conNpc) {
+  const r = await api('/api/tienda', {uid: tienda.uid, mapa: tienda.mapa, tipo: tienda.tipo, nombre: tienda.nombre, x: tienda.x, z: tienda.z, giro: tienda.giro, pestanas: tienda.pestanas, con_npc: conNpc});
+  aviso(desc || r.desc);
+  const uid = tienda.uid, c = casilla; await cargar(uid); casilla = c; pintarTienda(); pintarDetalle();
+}
+async function guardarCasilla() {
+  try {
+    const id = Number($('#d-id').value) || 0, o = objetos[id];
+    if (!o) throw new Error('Ese objeto no existe');
+    const compra = Number($('#d-compra').value), venta = Number($('#d-venta').value), ic = Number($('#d-icono').value);
+    if (compra !== o.compra || venta !== o.venta || ic !== o.icono) {
+      if (!confirm(`Vas a cambiar el precio/icono de "${o.nombre}" en TODO el juego (todas las tiendas y el inventario). ¿Seguir?`)) return;
+      await api('/api/objeto', {id, compra, venta, icono: ic});
+      Object.assign(o, {compra, venta, icono: ic});
+    }
+    const ids = tienda.pestanas[pest];
+    if (ids[casilla] !== id) { ids[casilla] = id; await guardarTienda(`Guardado: ${o.nombre} en pestaña ${pest}, casilla ${casilla + 1}`); }
+    else { aviso('Guardado'); pintarTienda(); pintarDetalle(); }
+  } catch (e) { aviso(e.message, true); }
+}
+async function eliminarCasilla() {
+  try {
+    const ids = tienda.pestanas[pest], o = objetos[ids[casilla]];
+    ids[casilla] = 0; await guardarTienda(`Eliminado ${o ? o.nombre : ''} de la tienda`);
+  } catch (e) { aviso(e.message, true); }
+}
+// ---- iconos ----
+let icDesde = 0;
+async function abrirIconos(cerca) {
+  const r = await api('/api/iconos?desde=0&n=1'); icTotal = r.total;
+  icDesde = Math.max(0, Math.floor((cerca - 1) / 120) * 120); await paginaIconos(); $('#dlg-iconos').showModal();
+}
+let icTotal = 0, icLista = [];
+async function paginaIconos() {
+  const r = await api(`/api/iconos?desde=${icDesde}&n=120`); icTotal = r.total; icLista = r.iconos;
+  $('#ic-pag').textContent = `Iconos ${icDesde + 1}–${icDesde + r.iconos.length} de ${r.total}`;
+  $('#iconos').innerHTML = r.iconos.map(n => `<div data-n="${n}" title="Icono ${n}">${icono(n)}<span>${n}</span></div>`).join('');
+}
+$('#iconos').onclick = e => { const d = e.target.closest('[data-n]'); if (!d) return; $('#d-icono').value = d.dataset.n; $('#det-icono').innerHTML = icono(Number(d.dataset.n)); $('#dlg-iconos').close(); };
+$('#ic-ant').onclick = () => { icDesde = Math.max(0, icDesde - 120); paginaIconos(); };
+$('#ic-sig').onclick = () => { if (icDesde + 120 < icTotal) { icDesde += 120; paginaIconos(); } };
+$('#ic-cerrar').onclick = () => $('#dlg-iconos').close();
+$('#ic-ir').onchange = async e => { const n = Number(e.target.value); const r = await api('/api/iconos?desde=0&n=100000'); const i = r.iconos.findIndex(x => x >= n); icDesde = Math.max(0, Math.floor(Math.max(i, 0) / 120) * 120); paginaIconos(); };
+// ---- eventos de la tienda ----
+$('#lista').onclick = e => { const d = e.target.closest('[data-uid]'); if (d) abrir(Number(d.dataset.uid)); };
+$('#filtro').oninput = pintarLista;
+$('#pestanas').onclick = e => {
+  if (e.target.id === 'b-mas') {
+    const libres = []; for (let k = 1; k <= D.max_pestanas; k++) if (!tienda.pestanas[k]) libres.push(k);
+    pest = libres[0]; tienda.pestanas[pest] = Array(D.casillas).fill(0); casilla = 0;
+    aviso(`Pestaña ${pest} añadida: pon un objeto y guarda para que quede guardada`); pintarTienda(); pintarDetalle(); return;
+  }
+  const b = e.target.closest('[data-p]'); if (b) { pest = Number(b.dataset.p); casilla = -1; pintarTienda(); pintarDetalle(); }
+};
+$('#b-borrar-pest').onclick = async () => {
+  const tiene = (tienda.pestanas[pest] || []).filter(Boolean).length;
+  if (!confirm(`¿Quitar la pestaña ${pest}${tiene ? ` y sus ${tiene} objetos` : ''}?`)) return;
+  delete tienda.pestanas[pest]; casilla = -1;
+  try { await guardarTienda(`Pestaña ${pest} quitada`); } catch (e) { aviso(e.message, true); }
+};
+const rej = $('#rejilla');
+rej.onclick = e => { const c = e.target.closest('.casilla'); if (!c) return; casilla = Number(c.dataset.i); pintarTienda(); pintarDetalle(); };
+rej.onmousemove = e => {
+  const c = e.target.closest('.casilla'), tip = $('#tip');
+  const v = c && (tienda.pestanas[pest] || [])[Number(c.dataset.i)], o = v && objetos[v];
+  if (!o) { tip.style.display = 'none'; return; }
+  tip.innerHTML = `<b>${esc(o.nombre)}</b><br>ID ${o.id}<br>Compra: ${fmt(o.compra)} · Venta: ${fmt(o.venta)}`;
+  tip.style.display = 'block'; tip.style.left = Math.min(e.clientX + 14, innerWidth - 270) + 'px'; tip.style.top = (e.clientY + 14) + 'px';
+};
+rej.onmouseleave = () => $('#tip').style.display = 'none';
+rej.ondragstart = e => { arrastre = Number(e.target.closest('.casilla').dataset.i); $('#tip').style.display = 'none'; };
+rej.ondragover = e => { const c = e.target.closest('.casilla'); if (c) { e.preventDefault(); document.querySelectorAll('.sobre').forEach(x => x.classList.remove('sobre')); c.classList.add('sobre'); } };
+rej.ondrop = async e => {
+  e.preventDefault(); const c = e.target.closest('.casilla'); if (!c || arrastre < 0) return;
+  const a = arrastre, b = Number(c.dataset.i); arrastre = -1; if (a === b) { pintarTienda(); return; }
+  const ids = tienda.pestanas[pest]; [ids[a], ids[b]] = [ids[b], ids[a]]; casilla = b;
+  try { await guardarTienda(`Movido a la casilla ${b + 1}`); } catch (er) { aviso(er.message, true); }
+};
+// ---- NPC ----
+$('#b-npc').onclick = async () => {
+  Object.assign(tienda, {nombre: $('#n-nombre').value.trim(), mapa: Number($('#n-mapa').value), tipo: Number($('#n-tipo').value),
+    x: Math.round(Number($('#n-x').value) * 100), z: Math.round(Number($('#n-z').value) * 100), giro: Number($('#n-giro').value) || 0});
+  if (!tienda.nombre) return aviso('Ponle un nombre al NPC', true);
+  try { await guardarTienda('NPC guardado', true); } catch (e) { aviso(e.message, true); }
+};
+$('#b-borrar-tienda').onclick = async () => {
+  if (!confirm(`¿Borrar la tienda nº ${tienda.uid} (${tienda.nombre})${tienda.tiene_npc ? ' y su NPC del mapa' : ''}? Se puede deshacer con "Deshacer".`)) return;
+  try { const r = await api('/api/borrar_tienda', {uid: tienda.uid, con_npc: tienda.tiene_npc}); aviso(r.desc); tienda = null; await cargar(); } catch (e) { aviso(e.message, true); }
+};
+// ---- nueva tienda ----
+$('#b-nueva').onclick = () => {
+  $('#nv-uid').value = D.uid_libre; $('#nv-mapa').value = tienda?.mapa ?? ''; const m = D.npc_tipos.find(n => n.trabajo === 1); if (m) $('#nv-tipo').value = m.tipo;
+  $('#dlg-nueva').showModal();
+};
+$('#nv-cancelar').onclick = () => $('#dlg-nueva').close();
+$('#nv-crear').onclick = async () => {
+  const uid = Number($('#nv-uid').value), nombre = $('#nv-nombre').value.trim();
+  if (!nombre) return aviso('Ponle un nombre al NPC', true);
+  if (!uid || uid > 65535) return aviso('Número no válido (1–65535)', true);
+  if (D.tiendas.some(t => t.uid === uid)) return aviso('Ese número ya es de otra tienda', true);
+  const pestanas = $('#nv-copiar').checked && tienda ? structuredClone(tienda.pestanas) : {1: Array(D.casillas).fill(0)};
+  try {
+    await api('/api/tienda', {uid, nombre, mapa: Number($('#nv-mapa').value), tipo: Number($('#nv-tipo').value), x: Math.round(Number($('#nv-x').value) * 100),
+      z: Math.round(Number($('#nv-z').value) * 100), giro: Number($('#nv-giro').value) || 0, pestanas, con_npc: true});
+    $('#dlg-nueva').close(); aviso('Tienda creada: añade sus objetos'); pest = 1; await cargar(uid);
+  } catch (e) { aviso(e.message, true); }
+};
+// ---- deshacer, historial, ayuda ----
+$('#b-deshacer').onclick = async () => {
+  const h = await api('/api/historial'); if (!h.length) return aviso('No hay nada que deshacer', true);
+  if (!confirm(`¿Deshacer "${h[0].desc}" (${h[0].hora})?`)) return;
+  try { const r = await api('/api/deshacer', {}); objetos = {}; aviso('Deshecho: ' + r.desc); await cargar(); } catch (e) { aviso(e.message, true); }
+};
+function texto(t, h) { $('#tx-titulo').textContent = t; $('#tx-cuerpo').innerHTML = h; $('#dlg-texto').showModal(); }
+$('#b-hist').onclick = async () => { const h = await api('/api/historial'); texto('Historial', '<div id="hist">' + (h.map(x => `<div><span class="nota">${x.hora}</span> — ${esc(x.desc)}</div>`).join('') || '<p class="nota">Sin cambios todavía.</p>') + '</div>'); };
+$('#b-ayuda').onclick = () => texto('Cómo funciona y recomendaciones', `<ul>
+<li><b>Dónde se guarda:</b> en los archivos del juego (no hay base de datos de tiendas): <code>Dealitem.bin</code> (objetos de cada pestaña), <code>StaticNpc.bin</code> (NPC y su posición) e <code>ItemList.bin</code> (precio e icono). Se escriben a la vez en el servidor, en ClientePrueba y en datos-qol.</li>
+<li><b>Para verlo en el juego:</b> reinicia los servidores de mapa y el cliente. Los dos leen estos archivos al arrancar.</li>
+<li><b>Precio e icono son del objeto</b>, no de la tienda: si cambias el precio de una poción cambia en todas las tiendas.</li>
+<li><b>Coordenadas:</b> pon las del minimapa (el archivo guarda ×100). Lo más fácil: ve al sitio en el juego y copia las del minimapa.</li>
+<li><b>El número</b> enlaza la tienda con su NPC; usa uno libre (el editor te propone uno a partir de 9000).</li>
+<li><b>Tiendas con ⚠:</b> no tienen NPC en StaticNpc.bin; se abren desde otro sitio (NPC que se mueven, eventos, objetos). Guardar el NPC les crea uno fijo.</li>
+<li><b>Pestañas:</b> hasta 6 (la ventana del juego ya está preparada para 6) y 36 casillas cada una. Las pestañas vacías no se muestran en el juego.</li>
+<li><b>Copias de seguridad:</b> cada guardado guarda los archivos anteriores en <code>historial\\</code>; "Deshacer" vuelve atrás paso a paso.</li>
+<li><b>Consejo:</b> los clientes de los jugadores necesitan los mismos <code>Dealitem.bin</code> e <code>ItemList.bin</code>; si no, verán otros objetos o precios. Incluye estos archivos en el parche.</li>
+</ul>`);
+setInterval(async () => { try { pintarEstado(await api('/api/estado')); } catch { } }, 15000);
+cargar().catch(e => aviso('No pude cargar los datos: ' + e.message, true));
+</script>
+</body>
+</html>

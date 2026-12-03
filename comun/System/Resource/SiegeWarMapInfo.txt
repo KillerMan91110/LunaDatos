@@ -1,0 +1,7 @@
+// WarfareType 0 = 마을, 1 = 지하, 2 = 제뷘, 3 = 루센
+// SiegeType MapType WarfareType PosX PosZ
+0	52	0	0	0	0
+0	81	3	20300	13700	0
+0	82	1	0	0	0
+0	83	2	20300	13700	0
+END

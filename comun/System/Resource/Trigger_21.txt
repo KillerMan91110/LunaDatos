@@ -1,0 +1,48 @@
+//³î¼ö·É ¼³Á¤
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [Brashi]
+	{
+		event = kill
+		victimMonsterKind = 111
+		random < 5 (1000)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "Executed Action1"
+		target = condition
+		conditionAlias = [Brashi]
+	}*/
+	action
+	{
+		actionType = createTrigger
+		name = [Gnoll]
+		positionType = victimObject
+	}
+}
+Trigger, [Gnoll]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1226
+		positionType = savedPosition
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+       	positionType = savedPosition 
+		effectAddToMap = 1		
+	}
+}

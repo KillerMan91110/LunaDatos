@@ -1,0 +1,143 @@
+//@작업: 김정현
+//@수정 : 11/7/7
+
+//아모달 설정
+Trigger, player
+{
+info
+	{
+		loop = true
+	}
+	condition
+	{
+		event = kill
+		victimMonsterKind = 97
+		random < 10 (100)
+	}
+	action
+	{
+		actionType = buff
+		//target = channelplayer
+		// Buff_List.bin의 Index
+		skillIndex = 183502
+		//buffRandomAngleRange = 30
+		
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [buffitem]		
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [moveto]		
+	}
+}
+Trigger, player
+{
+	info
+	{
+		loop = true
+	}
+	condition, [MagicalGiant]
+	{
+		event = kill
+		victimMonsterKind = 98
+		random < 10 (100)
+	}
+	action
+	{
+		actionType = buff
+		//target = channelplayer
+		// Buff_List.bin의 Index
+		skillIndex = 183502
+		//buffRandomAngleRange = 30		
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [moveto]		
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [buffitem]		
+	}
+}
+Trigger, [moveto]
+{
+	condition									
+	{									
+		elapsedSecond > 2								
+	}	
+	action									
+	{									
+		actionType = CameraFilterMove								
+		//target = player							
+		cameraFilterIndex = 5								
+		cameraFilterNoRepeat = true								
+		cameraFilterFadeIn = true								
+		cameraFilterFadeTime = 1000								
+		pos_x = 397
+		pos_z = 188							
+	}	
+}
+
+//버프 걸린후...
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [A]
+	{
+		hasBuff = 183502
+		event = kill
+		victimMonsterKind = 94
+		//random < 90 (100)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "get1"
+		target = condition
+		conditionAlias = [giantbuff]
+	}*/	
+	action
+    {
+       	actionType = getItem
+    	itemIndex = 21001944
+     	itemDropRate = 300
+     	itemQuantity = 1
+		target = condition
+		conditionAlias = [A]		
+    }
+	action
+	{
+		actionType = createTrigger
+		name = [buffdelete]		
+	}
+}
+Trigger, [buffdelete]
+{
+	info
+	{
+		loop = true
+	}
+	condition, [giantdelete]
+	{		
+		event = kill
+		victimMonsterKind = 1231
+		//random < 90 (100)
+	}
+	action
+	{
+		actionType = removebuff
+		//target = channelplayer
+		// Buff_List.bin의 Index
+		skillIndex = 183502
+		//buffRandomAngleRange = 30
+	}
+}

@@ -1,0 +1,313 @@
+$CHANGECLASSDLG
+{
+	#POSITION 380 80 476 160 615 240
+	#SETWH	200 361
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	7 7 200 35
+	#ALPHA	240
+	#AUTOCLOSE	1
+	#ID			CHANGE_CLASS_DLG	
+	#FUNC		ChangeClassDlgFunc
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	
+@@@@@@@@@@@@@@@@@@@@@@@@@@@여기부터 직업초기화 아이템
+	$STATIC  @상단                                          
+        {
+		#POINT 		0 0 200 39                        
+		#BASICIMAGE	( 3		161 906 361 945 )
+	}
+	$STATIC  @중단
+        {
+		#POINT 		0 39 200 200
+		#BASICIMAGE	( 3		161 946 361 950 ) 
+		#SCALE 1 50
+	}
+	$STATIC  @하단
+        {
+		#POINT 		0 239 200 25
+		#BASICIMAGE	( 3		161 952 361 977 ) 
+	}
+	
+	
+	$STATIC  @서브박스 상단-1(10픽셀)                                      
+        {
+		#POINT 		8 45 10 10                       
+		#BASICIMAGE	( 3		0 902 10 912 ) 
+	}
+	$STATIC  @서브박스 상단-2(10픽셀)                                      
+    {
+		#POINT 		18 45 165 10                       
+		#BASICIMAGE	( 3		10 902 15 912 )
+		#SCALE 33 1
+	}
+	$STATIC  @서브박스 상단-3(10픽셀)                                      
+    {
+		#POINT 		183 45 10 10                       
+		#BASICIMAGE	( 3		140 902 149 912 ) 
+	}
+	
+	$STATIC  @서브박스 중단-1(140픽셀)                                      
+        {
+		#POINT 		8 55 10 2                       
+		#BASICIMAGE	( 3		0 913 10 915 ) 
+		#SCALE 1 85
+	}
+	$STATIC  @서브박스 중단-2(140픽셀)                                      
+        {
+		#POINT 		18 55 165 2                       
+		#BASICIMAGE	( 3		10 913 15 915 ) 
+		#SCALE 33 85
+	}
+	$STATIC  @서브박스 중단-3(140픽셀)                                      
+        {
+		#POINT 		183 55 10 2                       
+		#BASICIMAGE	( 3		140 913 149 915 ) 
+		#SCALE 1 85
+	}
+	
+	$STATIC  @서브박스 하단-1(10픽셀)                                      
+        {
+		#POINT 		8 225 10 10                       
+		#BASICIMAGE	( 3		0 919 10 929 ) 
+	}
+	$STATIC  @서브박스 하단-2(10픽셀)                                      
+        {
+		#POINT 		18 225 165 10                       
+		#BASICIMAGE	( 3		10 919 15 929 )
+		#SCALE 33 1
+	}
+	$STATIC  @서브박스 하단-3(10픽셀)                                      
+        {
+		#POINT 		183 225 10 10                       
+		#BASICIMAGE	( 3		140 919 149 929 ) 
+	}
+	
+	$STATIC  @1차 직업 창
+        {
+		#POINT 		85 54 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC  @2차 직업 창
+        {
+		#POINT 		85 84 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC  @3차 직업 창
+        {
+		#POINT 		85 114 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC  @4차 직업 창
+        {
+		#POINT 		85 144 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC  @5차 직업 창
+        {
+		#POINT 		85 174 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC  @6차 직업 창
+        {
+		#POINT 		85 204 80 17
+		#BASICIMAGE	( 4 	716 382 796 399 )
+	}
+	$STATIC @타이틀
+	{
+		#POINT		100 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1447
+		#TEXTALIGN	2
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+	$BTN @변경버튼----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_BTN_SUBMIT
+		#FUNC		ChangeClassDlgFunc
+		#POINT		33 236 64 23 
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXT 	1448 255 255 255 255 255 0 255 255 0
+	}
+	$BTN @취소버튼----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_BTN_CANCEL		
+		#FUNC		ChangeClassDlgFunc		
+		#POINT		103 236 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXT 	12 255 255 255 255 255 0 255 255 0
+	}
+
+	$STATIC @1차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_1ST
+		#POINT			5 50 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @2차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_2ND
+		#POINT			5 80 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @3차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_3RD		
+		@#FUNC		
+		#POINT			5 110 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @4차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_4TH	
+		@#FUNC		
+		#POINT			5 140 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @5차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_5TH		
+		@#FUNC		
+		#POINT			5 170 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @6차 직업----------------------------------------★
+	{
+		#ID			CHANGE_CLASS_STATIC_6TH		
+		@#FUNC		
+		#POINT			5 200 0 0 
+		#FGCOLOR		255 255 255
+		@#TEXT			1446
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	
+	$STATIC  @1차 직업명----------------------------------------★
+    {
+		#ID			CHANGE_CLASS_FIX_1ST		
+		#POINT 		85 51 80 17
+		#FGCOLOR		255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$COMBOBOX		 @6차 직업명----------------------------------------★
+	{
+		#ID				CHANGE_CLASS_COMBOBOX_6TH		
+		#FUNC		ChangeClassDlgFunc		
+		#POINT			85 201 110 22
+		#ALPHA 255
+		#COMBOTEXTCOLOR		255 255 255
+		#LISTSCALE	1 1 
+		#INITCOMBOLIST	80 20 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 3 	16 875 93 892 ) 19
+		#SELECTCOMBOINDEX 0
+		$PUSHUPBTN
+		{
+			#POINT	81 4 16 15
+			#BASICIMAGE	( 4		496 50 512 65 )
+			#PRESSIMAGE	( 4		496 66 512 81 )
+		}	
+	}
+	$COMBOBOX		 @5차 직업명----------------------------------------★
+	{
+		#ID				CHANGE_CLASS_COMBOBOX_5TH		
+		#FUNC		ChangeClassDlgFunc		
+		#POINT			85 171 110 22
+		#ALPHA 255
+		#COMBOTEXTCOLOR		0 255 255
+		#LISTSCALE	1 1 
+		#INITCOMBOLIST	80 20 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 3 	16 875 93 892 ) 19
+		#SELECTCOMBOINDEX 0
+		$PUSHUPBTN
+		{
+			#POINT	81 4 16 15
+			#BASICIMAGE	( 4		496 50 512 65 )
+			#PRESSIMAGE	( 4		496 66 512 81 )
+		}	
+	}
+	$COMBOBOX		 @4차 직업명----------------------------------------★
+	{
+		#ID				CHANGE_CLASS_COMBOBOX_4TH	
+		#FUNC		ChangeClassDlgFunc		
+		#POINT			85 141 110 22
+		#ALPHA 255
+		#COMBOTEXTCOLOR		255 255 255
+		#LISTSCALE	1 1 
+		#INITCOMBOLIST	80 20 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 3 	16 875 93 892 ) 19
+		#SELECTCOMBOINDEX 0
+		$PUSHUPBTN
+		{
+			#POINT	81 4 16 15
+			#BASICIMAGE	( 4		496 50 512 65 )
+			#PRESSIMAGE	( 4		496 66 512 81 )
+		}	
+	}
+	$COMBOBOX		 @3차 직업명----------------------------------------★
+	{
+		#ID				CHANGE_CLASS_COMBOBOX_3RD	
+		#FUNC		ChangeClassDlgFunc		
+		#POINT			85 111 110 22
+		#ALPHA 255
+		#COMBOTEXTCOLOR		255 255 255
+		#LISTSCALE	1 1 
+		#INITCOMBOLIST	80 20 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 3 	16 875 93 892 ) 19
+		#SELECTCOMBOINDEX 0
+		$PUSHUPBTN
+		{
+			#POINT	81 4 16 15
+			#BASICIMAGE	( 4		496 50 512 65 )
+			#PRESSIMAGE	( 4		496 66 512 81 )
+		}	
+	}
+	$COMBOBOX	 @2차 직업명----------------------------------------★
+	{
+		#ID				CHANGE_CLASS_COMBOBOX_2ND
+		#FUNC		ChangeClassDlgFunc		
+		#POINT			85 81 110 22
+		#COMBOTEXTCOLOR		255 255 255
+		#LISTSCALE	1 1 
+		#INITCOMBOLIST	80 20 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 4 	30 680 107 697 ) 19 ( 3 	16 875 93 892 ) 19
+		#ALPHA 255
+		#SELECTCOMBOINDEX 0
+		$PUSHUPBTN
+		{
+			#POINT	81 4 16 15
+			#BASICIMAGE	( 4		496 50 512 65 )
+			#PRESSIMAGE	( 4		496 66 512 81 )
+		}	
+	}
+}

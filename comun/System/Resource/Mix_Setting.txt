@@ -1,0 +1,159 @@
+// 070907 문의: 웅주
+// 조합 시스템 관련 설정 사항
+
+// 무기/갑옷 종류에 따라 적용될 수치 타입을 결정한다.
+rate
+{
+	// 여기에 없는 키워드는 반드시 프로그래머와 상담 후 추가되어야 함
+	sword
+	{
+		// 합이 반드시 100이 되어야함. 그렇지 않을 경우 결과를 보장할 수 없음
+		strength	= 30%
+		intelligence	= 5%
+		dexterity	= 30%
+		wisdom		= 5%
+		vitality		= 30%
+	}
+	
+	axe
+	{
+		strength	= 35%
+		intelligence	= 5%
+		dexterity	= 25%
+		wisdom		= 5%
+		vitality		= 30%
+	}
+	
+	mace
+	{
+		strength	= 30%
+		intelligence	= 5%
+		dexterity	= 25%
+		wisdom		= 5%
+		vitality		= 35%
+	}
+	
+	dagger
+	{
+		strength	= 25%
+		intelligence	= 5%
+		dexterity	= 40%
+		wisdom		= 5%
+		vitality		= 25%
+	}
+	dual_weapon
+	{
+		strength	= 20%
+		intelligence	= 20%
+		dexterity	= 20%
+		wisdom		= 20%
+		vitality		= 20%
+	}
+	
+	bow
+	{
+		strength	= 30%
+		intelligence	= 5%
+		dexterity	= 30%
+		wisdom		= 5%
+		vitality		= 30%
+	}
+
+	gun
+	{
+		strength	= 30%
+		intelligence	= 5%
+		dexterity	= 30%
+		wisdom		= 5%
+		vitality		= 30%
+	}
+	
+	staff
+	{
+		strength	= 1%
+		intelligence	= 39%
+		dexterity	= 1%
+		wisdom		= 34%
+		vitality		= 25%
+	}
+
+	robe
+	{
+		strength	= 2%
+		intelligence	= 41%
+		dexterity	= 2%
+		wisdom		= 35%
+		vitality		= 20%
+	}
+
+	light_armor
+	{
+		strength	= 27%
+		intelligence	= 3%
+		dexterity	= 35%
+		wisdom		= 2%
+		vitality		= 33%
+	}
+
+	heavy_armor
+	{
+		strength	= 33%
+		intelligence	= 2%
+		dexterity	= 23%
+		wisdom		= 2%
+		vitality		= 40%
+	}
+	fishingPole
+	{
+		strength	= 20%
+		intelligence	= 20%
+		dexterity	= 20%
+		wisdom		= 20%
+		vitality		= 20%
+	}
+	cookUtil
+	{
+		strength	= 10%
+		intelligence	= 30%
+		dexterity	= 10%
+		wisdom		= 30%
+		vitality		= 20%
+	}
+	
+}
+
+// 아이템 착용 제한 레벨에 따라 부여할 수치
+value
+{
+	// 값이 부여될 레벨 범위
+	level =	1~19
+	{
+		// range: 값을 부여할 범위
+		range = 1 ~ 7
+	}
+	
+	level = 20 ~ 39
+	{
+		range = 5 ~ 14		
+	}
+	
+	level = 40 ~ 74
+	{
+		range = 10 ~ 21
+	}
+	
+	level = 75 ~ 104
+	{
+		range = 15 ~ 28
+	}
+	
+	level = 105 ~ 144
+	{
+		range = 20 ~ 35
+	}
+	
+	level = 145 ~ 150
+	{
+		range = 25 ~ 42
+	}
+}

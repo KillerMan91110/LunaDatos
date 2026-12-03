@@ -1,0 +1,99 @@
+//시와나 설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [pix]
+	{
+		event = kill
+		checkcount = 50
+		victimMonsterKind =	275
+		random < 5 (1000)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = 2475
+		target = condition
+		conditionAlias = [pix]
+	}*/
+	action
+	{					
+		actionType = createTrigger				
+		name = [pixi]		
+	}
+}
+Trigger, [pixi]
+{	
+	condition, [kill]
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.1]
+		monsterkind = 1240
+		pos_x = 450
+		pos_z = 450
+		target = condition
+		conditionAlias = [kill]
+	}
+	action
+	{
+		actionType = putNotice
+		text = 2474
+		target = condition
+		conditionAlias = [kill]
+	}
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 450
+		pos_z = 450
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [siwadelete]			
+	}	
+}
+Trigger, [siwadelete]
+{
+	condition, [chat]
+	{
+		elapsedSecond > 600
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [siwadelete2]		
+	}
+	action
+	{
+		actionType = monsterChat
+		target = condition
+		conditionAlias = [chat]
+		monsterSpeech = 3511
+	}
+}	
+Trigger, [siwadelete2]
+{
+	condition, [siwatimer]
+	{
+		objectkind = monster
+		Monsterkind = 1240
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.1]
+	}	
+}

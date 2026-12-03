@@ -1,0 +1,1255 @@
+$CONSIGNMENTDLG
+{
+	#ID 		CONSIGNMENT_DLG
+	#POSITION 100 100 100 100 100 100
+	#SETWH 720 360
+	#CAPTIONRECT	0 0 680 37
+	#AUTOCLOSE	1
+	#ACTIVE		0
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	0
+	#MOVEABLE	1
+	#ALPHA 		240
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+
+@@=====================판매대행등록 UI 시작
+
+@@=====================백그라운드
+	$STATIC @@====전체 백 좌측
+	{	
+		#POINT		0 0 260 37
+		#BASICIMAGE	( 3		261 0 300 360 )
+		#SCALE 1 0.95
+		#ALPHA 240
+	}
+	$STATIC @@====전체 백 중간
+	{	
+		#POINT		39 0 260 37
+		#BASICIMAGE	( 3		300 0 301 360 )
+		#SCALE 460 0.95
+		#ALPHA 240
+	}
+	$STATIC @@====전체 백 우측
+	{	
+		#POINT		499 0 260 37
+		#BASICIMAGE	( 3		300 0 521 360 )
+		#SCALE 1 0.95
+		#ALPHA 240
+	}
+	
+	$STATIC @@====검색필터 상
+	{	
+		#POINT		11 62 260 37
+		#BASICIMAGE	( 3		361 944 593 959 )
+		#SCALE 0.79 1
+		#ALPHA 240
+	}
+	$STATIC @@====검색필터 중
+	{	
+		#POINT		11 77 260 37
+		#BASICIMAGE	( 3		361 960 593 961 )
+		#SCALE 0.79 243
+		#ALPHA 240
+	}
+	$STATIC @@====검색필터 하
+	{	
+		#POINT		11 320 260 37
+		#BASICIMAGE	( 3		361 966 593 976 )
+		#SCALE 0.79 1
+		#ALPHA 240
+	}
+
+	$STATIC @@====검색리스트 상
+	{	
+		#POINT		202 62 260 37
+		#BASICIMAGE	( 3		361 944 593 959 )
+		#SCALE 2.21 1
+		#ALPHA 240
+	}
+	$STATIC @@====검색리스트 중
+	{	
+		#POINT		202 77 260 37
+		#BASICIMAGE	( 3		361 960 593 961 )
+		#SCALE 2.21 213
+		#ALPHA 240
+	}
+	$STATIC @@====검색리스트 하
+	{	
+		#POINT		202 290 260 37
+		#BASICIMAGE	( 3		361 966 593 976 )
+		#SCALE 2.21 1
+		#ALPHA 240
+	}
+	$STATIC @@====스크롤바 백그라운드
+	{	
+	
+		#POINT		690 62 260 37
+		#BASICIMAGE	( 3		1008 203 1024 349 )
+		#SCALE 1 1.63
+		#ALPHA 240
+	}
+	$STATIC @@====아이템명 칼럼
+	{	
+	@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_ITEMNAME
+		#POINT		204 62 240 23
+		#FGCOLOR	255 255 255
+		#TEXT		1414
+		#TEXTALIGN 	2
+		#BASICIMAGE	( 9		578 593 819 616 )
+		#ALPHA 170
+	}
+	$STATIC @@====레벨 칼럼
+	{	
+	@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_ITEMLEVEL
+		#POINT		446 62 38 23
+		#FGCOLOR	255 255 255
+		#TEXT		1415
+		#TEXTALIGN 	1
+		#BASICIMAGE	( 9		402 448 444 471 )
+		#ALPHA 170
+	}
+	$STATIC @@====마감시한 칼럼
+	{
+	@@=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_REG_REMAINTIME
+		#POINT		489 62 38 23
+		#FGCOLOR	255 255 255
+		#TEXT		1443
+		#TEXTALIGN 	0
+		#BASICIMAGE	( 9		402 448 444 471 )
+		#SCALE 1.36 1 
+		#ALPHA 170
+	}
+		
+	$STATIC @@====판매금액 칼럼
+	{
+	@@=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_REG_PRICE
+		#POINT		547 62 98 23
+		#FGCOLOR	255 255 255
+		#TEXT		1437
+		#TEXTALIGN 	2
+		#BASICIMAGE	( 9		812 162 911 185 )
+		#ALPHA 170
+	}
+	$STATIC @@====취소칼럼
+	{
+	@@=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_REG_CANCEL
+		#POINT		647 62 38 23
+		#FGCOLOR	255 255 255
+		#TEXT		1444
+		#TEXTALIGN 	0
+		#BASICIMAGE	( 9		402 448 444 471 )
+		#ALPHA 170
+	}
+
+	$STATIC @@====아이콘 간격라인1
+	{	
+		#POINT		206 127 98 23
+		#BASICIMAGE	( 9		448 756 486 798 )
+		#SCALE 12.7 1
+		#ALPHA 240
+	}
+	$STATIC @@====아이콘 간격라인2
+	{	
+		#POINT		206 211 98 23
+		#BASICIMAGE	( 9		448 756 486 798 )
+		#SCALE 12.7 1
+		#ALPHA 240
+	}
+
+	$STATIC  @@==============필터묶음백그라운드(상)
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_FILTER_BG_TOP
+		#POINT		17 70 260 37
+		#BASICIMAGE	( 3	820 997 966 1007 )
+		#SCALE 1.15 1
+		#ALPHA 240
+	}
+	$STATIC  @@==============필터묶음백그라운드(중)
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_FILTER_BG_MIDDLE
+		#POINT		17 80 260 37
+		#BASICIMAGE	( 3	820 1008 966 1009 )
+		#SCALE 1.15 76
+		#ALPHA 240
+	}
+	$STATIC  @@==============필터묶음백그라운드(하)
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_FILTER_BG_BOTTOM
+		#POINT		17 156 260 37
+		#BASICIMAGE	( 3	820 1014 966 1023 )
+		#SCALE 1.15 1
+		#ALPHA 240
+	}
+
+	
+	$STATIC  @@==============총금액 백그라운드
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_REG_TOTALPRICE_BG
+		#POINT		71 141 95 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC @총금액 출력
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TOTALPRICE
+		#POINT		71 139 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC  @@==============보증금 백그라운드
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_DEPOSIT_BG
+		#POINT		71 170 95 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC @보증금 출력
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_DEPOSIT
+		#POINT		71 168 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+
+	$STATIC  @@==============수수료 백그라운드
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_REG_COMMISSION_BG
+		#POINT		71 192 95 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC @수수료 출력
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_COMMISSION
+		#POINT		71 190 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC  @@==============가진돈 백그라운드
+	{
+		#POINT		75 248 95 20
+		#BASICIMAGE	( 4		712 976 822 992 )
+		#ALPHA 240
+	}
+	$STATIC @가진돈 출력
+	{
+		#ID		CONSIGNMENT_HAVEMONEY
+		#POINT		75 245 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC  @@==============달라마크2
+	{	
+		#POINT		61 248 260 37
+		#BASICIMAGE	( 4		392 282 410 299 )
+		#ALPHA 240
+	}
+
+	$STATIC @@ 아이콘
+	{ 
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_ICON
+		#POINT 26 78 38 38
+		#BASICIMAGE ( 3		986 585 1024 623 )
+		#ALPHA	150
+	}
+	$STATIC  @@==============판매금액라인
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_PRICELINE
+		#POINT		70 99 110 17
+		#BASICIMAGE	( 4		712 994 822 1011 )
+		#ALPHA 240
+	}
+	$STATIC  @@==============달라마크1
+	{	
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_DOLLAR1
+		#POINT		65 99 10 10
+		#BASICIMAGE	( 4		392 282 410 299 )
+		#ALPHA 240
+	}
+
+@@============================텍스트
+	$STATIC @@검색룰 설명텍스트
+	{
+		#POINT		205 40 0 0 
+		#FGCOLOR	255 255 100
+		#TEXT		1476
+	}
+	$STATIC @@판매대행
+	{
+		#POINT		10 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1434
+	}
+	$STATIC @@낱개금액
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TEXT1
+		#POINT		68 75 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1452
+	}
+	$STATIC @@총 금액
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TEXT2
+		#POINT		68 117 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1453
+	}
+	$STATIC @@보증금
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TEXT3
+		#POINT		25 168 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1440
+	}
+	$STATIC @@수수료
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TEXT4
+		#POINT		25 190 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1441
+	}
+	$STATIC @@소지금액
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_TEXT4
+		#POINT		10 245 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1471
+	}
+
+@@===========================탭버튼
+	$PUSHUPBTN @아이템검색탭
+	{
+		#ID		CONSIGNMENT_PUSHBTN_BUY
+		#POINT 		18 43 71 23
+		#BASICIMAGE 	( 4		506 565 586 584 )
+		#PRESSIMAGE 	( 4		506 585 586 604 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	1
+		#BTNTEXT	1412 255 255 255 255 255 0 255 255 0
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+	$PUSHUPBTN @아이템등록탭
+	{
+		#ID		CONSIGNMENT_PUSHBTN_REGIST
+		#POINT 		100 43 71 23
+		#BASICIMAGE 	( 4		506 565 586 584 )
+		#PRESSIMAGE 	( 4		506 585 586 604 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	1
+		#BTNTEXT	1413 255 255 255 255 255 0 255 255 0
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+	$ICONDLG	@아이템올리는곳
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_ICONDLG
+		#POINT			26 78 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	
+	$LISTDLG @ 스크롤바
+	{
+		#ID			CONSIGNMENT_REG_ITEMLIST
+		#POINT			244 97 465 220
+		#ACTIVE			1
+		#SHOWSCROLL		1
+		#MIDDLENUM		5
+		#MINMAXMIDDLENUM	1 5
+		#TEXTRECT		8 4 220 220
+		#LISTMAXLINE	10
+		#LINEHEIGHT		42
+		#AUTOSCROLL		0
+		#USE_TOPROW_CHANGE	1
+		@@ 스크롤하려면 아래이미지 추가
+		#TOPIMAGE		( 4		0 0 0 0 ) 20
+		#MIDDELIMAGE	( 4		0 0 0 0 ) 40
+		#DOWNIMAGE		( 4		0 0 0 0 ) 20
+		#LISTOVERIMAGE	( 4 	0 0 0 0 )	
+		#FUNC			ConsignmentDlgFunc
+		$BTN			@채팅창 스크롤바 상단 버튼
+		{
+			#POINT		446 -35 16 16
+			#BASICIMAGE ( 4		887 592 903 608 )
+			#OVERIMAGE  ( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}
+		$BTN			@채팅창 스크롤바 하단 버튼
+		{
+			#POINT		446 187 16 16
+			#BASICIMAGE ( 4		887 609 903 625 )
+			#OVERIMAGE  ( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}
+		$GUAGEBAR		@채팅창 스크롤바 게이지바
+		{
+			#POINT			445 -19 14 206 @수치바꿈 필요
+			#INITGUAGEBAR		206 1
+			#GUAGEMINVALUE		0
+			#GUAGEMAXVALUE		206
+			#GUAGECURVALUE		0
+			$BTN
+			{
+				#POINT		1 0 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_REG_ITEMLIST_LV	
+						
+		#POINT			450 99 0 250
+		#LINEHEIGHT		42
+                	#MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 340 250		
+		#LISTMAXLINE		100		
+	}					
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_REG_ITEMLIST_TIME	
+						
+		#POINT			500 99 0 250	
+		#LINEHEIGHT		42
+               	 	#MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 340 250		
+		#LISTMAXLINE		100		
+	}
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_REG_ITEMLIST_PRICE	
+						
+		#POINT			535 99 0 250
+		#LINEHEIGHT		42
+               	 	#MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 340 250
+		#LISTMAXLINE		100		
+	}
+
+	$BTN @@=======등록버튼
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGIST_BTN
+		#POINT 	27 274 148 49
+		#BASICIMAGE 	( 9		0 919 149 968 )
+		#OVERIMAGE	( 9		150 919 299 968 )
+		#PRESSIMAGE 	( 9		0 969 149 1017 )
+		#TEXTXY			0 15
+		#TEXTALIGN 		2 
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1442 255 255 255 255 255 0 255 255 0
+		#FONTIDX		7
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+
+@@========================닫기 버튼
+	$BTN
+	{
+		#ID		CONSIGNMENT_BTN_CLOSE
+		#POINT 		685 6 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+		#FUNC		ConsignmentDlgFunc
+	}
+
+@@========================도움말 버튼
+	$BTN
+	{
+		#ID		CONSIGNMENT_BTN_HELP
+		#POINT 		691 41 16 17
+		#BASICIMAGE 	( 4	32 23 48 40 )
+		#OVERIMAGE	( 4	49 23 64 40 )
+		#PRESSIMAGE	( 4	66 23 82 40 )
+		#FUNC		ConsignmentDlgFunc
+	}
+
+
+	$EDITBOX @@========== 낱개금액  에디트박스		
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_UNITPRICE
+		#POINT		100 99 80 17
+		#EDITSIZE	80 80
+		#LIMITBYTES	16
+		#TEXTCOLOR	10 10 10 0 140 140 
+		#CARETCOLOR	255 0 0
+		#TEXTOFFSET	3 5 3
+		#ALPHA 		80
+		#TEXTALIGN 	1 
+		#SCALE 1 1
+	}
+	$BTN @ 취소 버튼1
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_CANCEL1_BTN
+		#POINT 		652 94 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$BTN @ 취소 버튼2
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_CANCEL2_BTN
+		#POINT 		652 136 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$BTN @ 취소 버튼3
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_CANCEL3_BTN
+		#POINT 		652 178 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+	$BTN @ 취소 버튼4
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_CANCEL4_BTN
+		#POINT 		652 220 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+	$BTN @ 취소 버튼5
+	{
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_REG_CANCEL5_BTN
+		#POINT 		652 262 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+	$ICONDLG	@리스트 아이템 아이콘1
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGISTED_ICON1
+		#POINT			210 87 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘2
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGISTED_ICON2
+		#POINT			210 129 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘3
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGISTED_ICON3
+		#POINT			210 171 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘4
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGISTED_ICON4
+		#POINT			210 213 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘5
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_REG_REGISTED_ICON5
+		#POINT			210 255 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+
+
+//=====================판매대행 구입 샘플 시작
+
+//=====================백그라운드	
+	$STATIC  //==============검색창
+	{	
+	//=================================	#ID 탭누르면 삭제할 부분	
+		#ID		CONSIGNMENT_BUY_SEARCH_BG
+		#POINT		19 70 260 37
+		#BASICIMAGE	( 4	156 449 357 468 )
+		#SCALE 0.63 1
+		#ALPHA 240
+	}
+	$STATIC  //==============필터묶음백그라운드(상)
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_FILTER_BG_TOP
+		#POINT		17 96 260 37
+		#BASICIMAGE	( 3	820 997 966 1007 )
+		#SCALE 1.15 1
+		#ALPHA 240
+	}
+	$STATIC  //==============필터묶음백그라운드(중)
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_FILTER_BG_MIDDLE
+		#POINT		17 106 260 37
+		#BASICIMAGE	( 3	820 1008 966 1009 )
+		#SCALE 1.15 101
+		#ALPHA 240
+	}
+	$STATIC  //==============필터묶음백그라운드(하)
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_FILTER_BG_BOTTOM
+		#POINT		17 207 260 37
+		#BASICIMAGE	( 3	820 1014 966 1023 )
+		#SCALE 1.15 1
+		#ALPHA 240
+	}
+	$STATIC //====판매자 칼럼
+	{
+		#ID		CONSIGNMENT_BUY_SELLER_BG
+		#POINT		489 62 98 23
+		#BASICIMAGE	( 9		812 162 911 185 )
+		#ALPHA 170
+	}
+	$STATIC  //==============카테고리1 백그라운드
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_CATEGORY1_BG
+		#POINT		40 110 49 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC  //==============카테고리2 백그라운드
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_CATEGORY2_BG
+		#POINT		40 135 49 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC  //==============등급 백그라운드
+	{	
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_RAREITEM_BG
+		#POINT		40 160 49 20
+		#BASICIMAGE	( 4	865 714 974 732 )
+		#ALPHA 240
+	}
+	$STATIC // 레벨 범위 앞
+	{ 
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_LEVELMIN_BG
+		#POINT	95 185 30 20
+		#BASICIMAGE ( 4		832 524 859 543 )
+		#ALPHA	240
+	}
+	$STATIC // 레벨 범위 뒤
+	{ 
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_LEVELMAX_BG
+		#POINT	138 185 30 20
+		#BASICIMAGE ( 4		832 524 859 543 )
+		#ALPHA	240
+	}
+
+//============================텍스트
+	$STATIC //판매자 텍스트
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_TEXT1
+		#POINT		516 62 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1417
+	}
+	$STATIC //레벨 ~ 
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_TEXT2
+		#POINT		37 182 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1432
+	}
+	$BTN //=======아이템명 버튼
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_SORTNAME_BTN
+		#POINT 		204 62 240 23
+		#BASICIMAGE 	( 9		578 593 819 616 )
+		#OVERIMAGE	( 9		578 593 819 616 )
+		#PRESSIMAGE 	( 9		578 593 819 616 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXTANI	0 0
+		#BTNTEXT	1414 255 255 255 255 255 255 255 255 255
+		#FONTIDX	0
+		#ALPHA 170
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$BTN //=======레벨 버튼
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_SORTLEVEL_BTN
+		#POINT 	446 62 38 23
+		#BASICIMAGE 	( 9		402 448 444 471 )
+		#OVERIMAGE	( 9		402 472 444 495 )
+		#PRESSIMAGE 	( 9		402 496 444 519 )
+		#TEXTXY			6 6
+		#TEXTALIGN 		0
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1472 255 230 20 255 255 255 255 255 255
+		#FONTIDX		0
+		#ALPHA 170
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$BTN //=======금액 버튼
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_SORTPRICE_BTN
+		#POINT 	589 62 98 23
+		#BASICIMAGE 	( 9		812 162 911 185 )
+		#OVERIMAGE	( 9		812 186 911 209 )
+		#PRESSIMAGE 	( 9		812 210 911 233 )
+		#TEXTXY			0 6
+		#TEXTALIGN 		2
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1474 255 230 20 255 255 255 255 255 255
+		#FONTIDX		0
+		#ALPHA 170
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$LISTDLG @ 스크롤바
+	{
+		#ID			CONSIGNMENT_BUY_ITEMLIST
+		#POINT			244 97 465 220
+		#SHOWSCROLL		1
+		#MIDDLENUM		5
+		#MINMAXMIDDLENUM	1 5
+		#TEXTRECT		8 4 220 220
+		#LISTMAXLINE	10
+		#LINEHEIGHT		42
+		#AUTOSCROLL		0
+		#USE_TOPROW_CHANGE	1
+		@@ 스크롤하려면 아래이미지 추가
+		#TOPIMAGE		( 4		0 0 0 0 ) 20
+		#MIDDELIMAGE	( 4		0 0 0 0 ) 40
+		#DOWNIMAGE		( 4		0 0 0 0 ) 20
+		#LISTOVERIMAGE	( 4 	0 0 0 0 )	
+		#FUNC			ConsignmentDlgFunc
+		$BTN			@채팅창 스크롤바 상단 버튼
+		{
+			#POINT		446 -35 16 16
+			#BASICIMAGE         ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}
+		$BTN			@채팅창 스크롤바 하단 버튼
+		{
+			#POINT		446 187 16 16
+			#BASICIMAGE         ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}
+		$GUAGEBAR		1@채팅창 스크롤바 게이지바
+		{
+			#POINT			445 -19 14 206 @수치바꿈 필요
+			#INITGUAGEBAR		206 1
+			#GUAGEMINVALUE		0
+			#GUAGEMAXVALUE		206
+			#GUAGECURVALUE		0
+			$BTN
+			{
+				#POINT		1 0 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+	
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_BUY_ITEMLIST_LV
+						
+		#POINT			450 99 0 230
+		#LINEHEIGHT		42
+        #MIDDLENUM		0				
+		#TEXTRECT 	 	12 0 340 230
+		#LISTMAXLINE		100		
+	}					
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_BUY_ITEMLIST_SELLER
+						
+		#POINT			490 99 0 230	
+		#LINEHEIGHT		42
+        #MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 340 250
+		#LISTMAXLINE		100		
+	}
+	$LISTDLG   					
+	{					
+		#ID 			CONSIGNMENT_BUY_ITEMLIST_PRICE
+						
+		#POINT			590 99 0 230
+		#LINEHEIGHT		42
+        #MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 340 250
+		#LISTMAXLINE		100		
+	}
+
+	$BTN //=======구입 버튼
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_BUY_BTN
+		#POINT 		27 274 148 49
+		#BASICIMAGE 	( 9		0 919 149 968 )
+		#OVERIMAGE	( 9		150 919 299 968 )
+		#PRESSIMAGE 	( 9		0 969 149 1017 )
+		#TEXTXY			0 15
+		#TEXTALIGN 		2 
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1418 255 255 255 255 255 0 255 255 0
+		#FONTIDX		7
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+
+/============= 검색 버튼
+	$BTN 
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_SEARCH_BTN
+		#POINT 	150 69 35 23
+		#BASICIMAGE 	( 4		709 853 744 876 )
+		#OVERIMAGE	( 4		709 877 744 900 )
+		#PRESSIMAGE 	( 4		709 901 744 924 )
+		#TEXTXY			0 6
+		#TEXTALIGN 		2
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1189 255 255 255 255 255 0 255 255 0
+		#FONTIDX		0
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+	$EDITBOX //=============검색에디트박스
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_SEARCH_EDT
+		#POINT 		19 70 125 19
+		#EDITSIZE	125 26
+		#TEXTXY		0 0
+		#TEXTCOLOR	100 50 10 100 50 10
+		#ACTIVE		1
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	0 0 0
+	}
+
+		$BTN @ 필터 초기화 버튼
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_RESET_BTN
+		#POINT 		110 221 75 23
+		#BASICIMAGE	( 4		746 853 821 877 )
+		#OVERIMAGE 	( 4		746 877 821 901 )
+		#PRESSIMAGE 	( 4		746 901 821 925 )
+		#TEXTXY		0 6
+		#TEXTALIGN	2
+		#BTNTEXT	1433 255 255 255 255 255 0 255 255 0
+		#FUNC		ConsignmentDlgFunc
+	}
+
+	$EDITBOX //============레벨범위 앞
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_LEVELMIN_EDT
+		#POINT		95 185 30 20
+		#EDITSIZE	25 18
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+	}
+	$EDITBOX //==============레벨범위 뒤
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_LEVELMAX_EDT
+		#POINT		138 185 30 20
+		#EDITSIZE	25 18
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+	}
+
+	$COMBOBOX // 등급 카테고리
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_RAREITEM_CMB
+		#POINT		40 158 120 19
+		#COMBOTEXTCOLOR	255 255 255
+		#LISTSCALE	1 1
+		#INITCOMBOLIST	96 6 ( 4	865 714 974 732 ) 18 ( 4	865 714 974 732 ) 17 ( 4	865 714 974 732 ) 1 ( 4	713 976 820 993 ) 
+		#ALPHA 255
+
+		#SELECTCOMBOINDEX 0		
+		$PUSHUPBTN
+		{
+			#POINT 		109 3 13 10
+			#BASICIMAGE         ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}
+		#ADDSTRING	1470	255 255 255 
+		#ADDSTRING	1427	255 255 255 	
+		#ADDSTRING	1428	255 255 255
+		#ADDSTRING	1429	255 255 255 	
+		#ADDSTRING	1430	255 255 255
+		#ADDSTRING	1431	255 255 255
+	}
+	$LISTDLG   @카테고리2
+	{
+		#ID 			CONSIGNMENT_BUY_CATEGORY2_LIST
+		#POINT			40 135 120 19
+		#ACTIVE			1
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	1 8
+		#TEXTRECT 	 	5 3 220 123
+		#LISTMAXLINE		100
+		#TOPIMAGE		( 4	865 714 974 732 ) 0
+		#MIDDELIMAGE	( 4	865 714 974 732 ) 15
+		#DOWNIMAGE		( 0	0 0 0 0 ) 9
+		#LISTOVERIMAGE	( 4	713 976 820 993 )		
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		#ALPHA 255
+		$PUSHUPBTN
+		{
+			#POINT	109 0 16 16
+			#BASICIMAGE     	( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+			#ACTIVE	1
+		}
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		109 1 15 90
+			#BASICIMAGE	( 3		993 917 1008 985 )
+			#SCALE	1 1.75	
+			#INITGUAGEBAR 	107 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	107
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 14 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+		$BTN   @up버튼
+		{
+			#POINT		109 0 13 11
+			#BASICIMAGE    	 ( 4		904 609 920 625 )
+			#OVERIMAGE     	( 4		904 609 920 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		109 103 13 11
+			#BASICIMAGE    	 ( 0	0 0 0 0)
+			#OVERIMAGE     	( 0	0 0 0 0 )
+			#PRESSIMAGE	( 0	0 0 0 0 )
+		}		
+	}
+	$LISTDLG   @카테고리1
+	{
+		#ID 			CONSIGNMENT_BUY_CATEGORY1_LIST
+		#POINT			40 109 120 19
+		#ACTIVE			1
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	1 8
+		#TEXTRECT 	 	5 3 220 123
+		#LISTMAXLINE		100
+		#TOPIMAGE		( 4	865 714 974 732 ) 0
+		#MIDDELIMAGE	( 4	865 714 974 732 ) 15
+		#DOWNIMAGE		( 0	0 0 0 0 ) 9
+		#LISTOVERIMAGE	( 4	713 976 820 993 )	
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		#FUNC			ConsignmentDlgFunc
+		#ALPHA 255
+		$PUSHUPBTN
+		{
+			#POINT	109 0 16 16
+			#BASICIMAGE    	 ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+			#ACTIVE	1
+		}
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		109 1 15 90
+			#BASICIMAGE	( 3		993 917 1008 985 )
+			#SCALE	1 1.75	
+			#INITGUAGEBAR 	107 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	107
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 14 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+		$BTN   @up버튼
+		{
+			#POINT		109 0 13 11
+			#BASICIMAGE    	 ( 4		904 609 920 625 )
+			#OVERIMAGE     	( 4		904 609 920 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		109 103 13 11
+			#BASICIMAGE    	 ( 0	0 0 0 0)
+			#OVERIMAGE     	( 0	0 0 0 0 )
+			#PRESSIMAGE	( 0	0 0 0 0 )
+		}		
+	}
+
+@@ ================== 검색시 리스트 목록배경 및 리스트
+
+	$LISTDLG   @검색목록
+	{
+		#ID 			CONSIGNMENT_BUY_KEYWORD
+		#POINT			15 95 220 130
+		#ACTIVE			1
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	1 8
+		#TEXTRECT 	 	5 3 220 130
+		#LISTMAXLINE		100
+		#TOPIMAGE		( 0	0 0 0 0 ) 0
+		#MIDDELIMAGE	( 0	0 0 0 0 ) 15
+		#DOWNIMAGE		( 0	0 0 0 0 ) 9
+		#LISTOVERIMAGE	( 4	10 230 160 245 )	
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		#FUNC			ConsignmentDlgFunc
+		#ALPHA 255
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		154 1 15 90
+			#BASICIMAGE	( 3		993 917 1008 985 )
+			#SCALE	1 1.75	
+			#INITGUAGEBAR 	88 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	88
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 15 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+		$BTN   @up버튼
+		{
+			#POINT		154 0 13 11
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		154 105 13 11
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+	}
+	$ICONDLG	@리스트 아이템 아이콘1
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_BUY_LIST_ICON1
+		#POINT			210 87 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘2
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_BUY_LIST_ICON2
+		#POINT			210 129 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘3
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_BUY_LIST_ICON3
+		#POINT			210 171 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘4
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_BUY_LIST_ICON4
+		#POINT			210 213 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONDLG	@리스트 아이템 아이콘5
+	{
+		//=================================	#ID 탭누르면 삭제할 부분
+		#ID			CONSIGNMENT_BUY_LIST_ICON5
+		#POINT			210 255 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+
+	$STATIC @@ 페이지 백그라운드상단
+	{ 
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_PAGE_BG_TOP
+		#POINT 400 312 246 15
+		#BASICIMAGE ( 3		333 661 517 670 )
+		#SCALE 0.5 1
+		#ALPHA	150
+	}
+	$STATIC @@ 페이지 백그라운드하단
+	{ 
+		@@=================================	#ID 탭누르면 삭제할 부분
+		#ID		CONSIGNMENT_BUY_PAGE_BG_BOTTOM
+		#POINT 400 321 246 15
+		#BASICIMAGE ( 3		333 673 517 680 )
+		#SCALE 0.5 1
+		#ALPHA	150
+	}
+	$STATIC @현재 페이지 출력
+	{
+		#ID		CONSIGNMENT_BUY_PAGE_PRINT
+		#POINT		368 309 95 20
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+@@============= 페이지 버튼 우측,좌측
+	$BTN 
+	{
+		#ID		CONSIGNMENT_BUY_PAGERIGHT_BTN
+		#POINT 		500 312 35 23
+		#BASICIMAGE 	( 4		887 558 903 574 )
+		#OVERIMAGE	( 4		904 558 920 574 )
+		#PRESSIMAGE 	( 4		921 558 937 574 )
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+	$BTN 
+	{
+		#ID		CONSIGNMENT_BUY_PAGELEFT_BTN
+		#POINT 		376 312 35 23
+		#BASICIMAGE 	( 4		887 575 903 591 )
+		#OVERIMAGE	( 4		904 575 920 591 )
+		#PRESSIMAGE 	( 4		921 575 937 591 )
+		#ALPHA 240
+		#FUNC		ConsignmentDlgFunc
+	}
+
+}

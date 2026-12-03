@@ -1,0 +1,5 @@
+1	system/resource/Boss_Tarintus
+2	system/resource/Boss_kierra
+3	system/resource/Boss_Arach
+4	system/resource/Boss_LeoStein
+5	system/resource/Boss_Dragonian

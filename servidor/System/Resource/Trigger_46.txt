@@ -1,0 +1,290 @@
+/////////////////////////////////////////////////////////////Ω√¿€			
+Trigger, map			
+{			
+	condition		
+	{		
+		range < 5000	
+		range_x = 127	
+		range_z = 127	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [1]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [2]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [3]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [4]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [5]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [6]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [7]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [8]	
+	}		
+	action		
+	{		
+		actionType = createTrigger	
+		name = [9]	
+	}		
+}			
+/////////////////////////////////////////////////////////////1			
+Trigger, [1]			
+{			
+	condition		
+	{		
+		elapsedSecond > 9	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [2]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1386	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 2			
+	}		
+}			
+Trigger, [3]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1387	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 3			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [4]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1387	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 4			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [5]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1386	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 5			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [6]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1392	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 6			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [7]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1392	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 7			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+}			
+Trigger, [8]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1393	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 1			
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 8			
+	}		
+}			
+Trigger, [9]			
+{			
+	condition		
+	{		
+		checkCount = 8	
+		event = kill	
+		victimObjectKind = monster	
+		victimMonsterKind = 1393	
+	}		
+	action		
+	{		
+		actionType = CameraShake	
+		cameraShakeNum = 1	
+		cameraShakeAmp = 2	
+		cameraShakeTimes = 1	
+		target = channelPlayer	
+	}		
+	action		
+	{		
+        actionType = Dungeon_SummonMonsterGroup			
+        groupIndex = 9			
+	}		
+}

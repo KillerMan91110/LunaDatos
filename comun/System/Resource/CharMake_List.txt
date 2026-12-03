@@ -1,0 +1,13 @@
+CharMake_List										
+10 CM_ST_HMFACE	Shinyeyes 0 0	Thoughtful 1 0	Streetcred 2 0	SuddenSmile 3 0	Naughtyboy 4 0	Deepocean 5 0	Goldeneyes 6 0	Rebellious 7 0	Mysticsmile 8 0	InnocentDoe 9 0
+10 CM_ST_HMHAIR	Pointyhair 0 0	Shaggybangs 1 0	Stylinspike 2 0	Surferbangs 3 0	Layered 4 0	Yakuza 5 0	Spitcurl 6 0	Spikedband 7 0	Bowlcut 8 0	Fauxhawk 9 0
+10 CM_ST_HWMFACE	Shinyeyes 0 0	Circled 1 0 	Charmeye 2 0 	Annoyedeyes 3 0	Quirkysmile 4 0	Smartcherry 5 0	Vividbloom 6 0	Innocentred 7 0	Sultryscent 8 0	Poutykitty 9 0
+10 CM_ST_HWMHAIR	Redpigtail 0 0 	Topknot 1 0	Simplebob 2 0	Lowpigtails 3 0	Longhair 4 0	Halftie-up 5 0	Headband 6 0	Elegantcurl 7 0	Simplepony 8 0	MsLuna 9 0
+10 CM_ST_EMFACE	Braveboy 0 0	Simplyhappy 1 0	Gentlesmile 2 0	Cockyeyes 3 0	Provocative 4 0	PureJoy 5 0	Arrogantprince 6 0	Smartpeach 7 0	Coolboyface 8 0	Graypride 9 0
+10 CM_ST_EMHAIR	Short-tail 0 0	Applehair 1 0	Classy 2 0	Regalbangs 3 0	Half-tied 4 0	Discotie 5 0	Lamphair 6 0	Toptie-up 7 0	Natureguard 8 0	Suave 9 0
+10 CM_ST_EWMFACE	Pureeyes 0 0 	Dreamyeyes 1 0 	Redsun 2 0 	Haughtycat 3 0	Innocent 4 0	Sultryeyes 5 0	Icewitch 6 0	Sweetpeach 7 0	Cutekitten 8 0	Shysmile 9 0
+10 CM_ST_EWMHAIR	Ribbonhair 0 0 	Pixiecut 1 0	Doublebun 2 0	Luxurious 3 0	SimplePure 4 0	KnottedPony 5 0	Zigzagtails 6 0	Pipiband 7 0	ShirleyTemp 8 0	Nymphhair 9 0
+10 CM_ST_DMFACE	DemonicRuby 0 0 	Waddup 1 0	MondayMorning 2 0	Revision 3 0	ColdBath 4 0	CopperPupils 5 0	GloomyGold 6 0	Impressionist 7 0	Psych 8 0	Pristine 9 0
+10 CM_ST_DMHAIR	WhiteBraid 0 0	RebelStreak 1 0	SoCool 2 0	Beige-Basic 3 0	MessyCut 4 0	Idol 5 0	Rocker 6 0	Peachy 7 0	GreenPixie 8 0	Foolish 9 0
+10 CM_ST_DWMFACE	DemonicRuby 0 0 	Blunt 1 0 	OnlyOne 2 0 	DeepEmerald 3 0	Angelic 4 0	Cat 5 0	Imbalanced 6 0	Chill 7 0	RainyDay 8 0	Sleepy 9 0
+10 CM_ST_DWMHAIR	White 0 0	SilverBullet 1 0	Gradient 2 0	Buffalo 3 0	Shaggy 4 0	PinotNoir 5 0	TiedUp 6 0	BlueHawaii 7 0	EmoPink 8 0	Chunky 9 0

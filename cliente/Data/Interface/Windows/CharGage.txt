@@ -1,0 +1,219 @@
+$CHARGAGE
+{
+	#POINT 		0 0 218 72
+	#MOVEABLE	1
+	#ACTIVE		1
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	1
+	#ALPHA 255
+	#CAPTIONRECT	0 0 218 72
+	#ID 		CG_GUAGEDLG
+	#FUNC 		CharGuageFunc
+
+	$STATIC @추가 베이직 이미지 1 기본 창
+	{
+		#POINT 		0 0 218 72
+		#BASICIMAGE	( 4	223 469 441 540 ) 
+		#ALPHA 255
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @레벨 표시 중요 오른쪽 맞춤
+	{
+		#ID 		CG_GUAGELEVEL
+		#POINT		64 2 23 16
+		#FGCOLOR	232 224 240
+		#TEXTALIGN	2
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @캐릭터 이름 표시
+	{
+		#ID 		CG_GUAGENAME
+		#POINT		92 4 0 0
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	0
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @생명력 게이지 (바 중간]
+	{
+		#POINT 		130 28 4 10
+		#BASICIMAGE	( 4	674 948 734 959 ) 
+		#ALPHA 255
+
+	}
+	$STATIC @생명력 게이지 [바 끝]
+	{
+		#POINT 		184 28 4 10
+		#BASICIMAGE	( 4	745 948 771 959 ) 
+		#ALPHA 255
+
+	}	
+	$GUAGENE @ 생명력 게이지
+	{
+		#ID			CG_GUAGELIFE
+		#POINT			65 27 4 10	@-->가로 8더하고 세로 5픽셀부터 시작하네요.
+		@#BASICIMAGE		( 0		0 0 0 0 )
+		#GUAGEPIECEIMAGE	( 4		1 153 2 163 )  @--> 713, 714로 해줘야 해요.			
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		143
+		#GUAGEPIECEWIDTH	1
+		#ACTIVE			1	@--> 기본 1로 해 주세요 ^^
+		#GUAGEEFFECTPIECEIMAGE	( 4		1 142 2 152 )	@--> 715, 716으로 해줘야 해요.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1
+		@#GUAGENEVALUE		1	5000
+		#FUNC 		CharGuageFunc
+	}	
+	$STATIC @캐릭터 생명력 수치표시   
+	{
+		#ID		CG_GUAGELIFETEXT
+		#POINT		72 22 129 10
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @마나 게이지 (바 중간]
+	{
+		#POINT 		130 40 4 10
+		#BASICIMAGE	( 4	674 948 734 959 ) 
+		#ALPHA 255
+
+	}
+	$STATIC @마나 게이지 [바 끝]
+	{
+		#POINT 		184 40 4 10
+		#BASICIMAGE	( 4	745 948 771 959 ) 
+		#ALPHA 255
+
+	}	
+	$GUAGENE @ 마나 게이지
+	{
+		#ID			CG_GUAGEMANA
+		#POINT			65 39 129 10	@--> 가로 8 더하고 높이 1픽셀 뺐습니다.
+		@#BASICIMAGE		( 4		0 0 0 0 )
+		#GUAGEPIECEIMAGE	( 4		1 131 2 141 )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 719 720으로 수정합니다.			
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		143
+		#GUAGEPIECEWIDTH	1
+		#GUAGEEFFECTPIECEIMAGE	( 4		1 120 2 130 )@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 715 716으로 수정합니다.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1  @-->높이는 스케일 1입니다.
+		#ACTIVE			1	@-->기본 1로 해 주세요.
+		#GUAGENEVALUE		1	5000
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @캐릭터 mp 수치표시   
+	{
+		#ID		CG_GUAGEMANATEXT
+		#POINT		72 34 129 10
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+		#FUNC 		CharGuageFunc
+	}
+		$STATIC @경험치 게이지 [바 끝]
+	{
+		#POINT 		181 56 4 10
+		#BASICIMAGE	( 4	391 525 420 536 ) 
+		@#ALPHA 255
+	}	
+	$GUAGENE @ 경험치 게이지
+	{
+		#ID			CG_GUAGEEXPPOINT
+		#POINT			66 56 129 10	@--> 가로 +9 세로 -1
+		#BASICIMAGE		( 0		0 0 0 0 )
+		#GUAGEPIECEIMAGE	( 4		1 164 2 173 )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 11 12으로 수정합니다.		
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		127
+		#GUAGEPIECEWIDTH	0.9
+		@#GUAGEEFFECTPIECEIMAGE	( 4		218 143 219 152 )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 14 15으로 수정합니다.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1	@-->높이는 스케일 1입니다.
+		#ACTIVE			1	@--> 기본 1로 해 주세요.
+		#GUAGENEVALUE		1	3000
+		#FUNC 		CharGuageFunc
+	}	
+	$STATIC @캐릭터 마나 수치표시   
+	{
+		#ID		CG_GUAGEMANATEXT
+		#POINT		73 34 142 14
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC @캐릭터 경험치 수치표시
+	{
+		#ID		CG_GUAGEEXPPOINTTEXT
+		#POINT		76 50 128 14
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+		#FUNC 		CharGuageFunc
+	}
+	$STATIC
+	{
+		#ID		CG_ST_HERO_ELF_MAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 4		342 542 400 602 )
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}	
+	$STATIC
+	{
+		#ID		CG_ST_HERO_ELF_WOMAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 4		400 542 458 602 )		
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}
+	$STATIC
+	{
+		#ID		CG_ST_HERO_HUMAN_MAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 4		226 542 284 602 )
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}
+	$STATIC
+	{
+		#ID		CG_ST_HERO_HUMAN_WOMAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 4		284 542 342 602 )		
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}
+	$STATIC
+	{
+		#ID		CG_ST_HERO_DEVIL_MAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 2		152 55 210 115 )
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}	
+	$STATIC
+	{
+		#ID		CG_ST_HERO_DEVIL_WOMAN
+		#POINT		4 6 58 60
+		#ACTIVE		0
+		#BASICIMAGE	( 2		210 55 268 115 )		
+		#FUNC 		CharGuageFunc
+		#ALPHA 255
+	}
+}

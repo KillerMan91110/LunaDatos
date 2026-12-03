@@ -1,0 +1,179 @@
+$FARMANIMALDLG
+{
+	#ID	FARM_ANIMAL_DLG
+	#POSITION 316 100 428 100 556 100
+	#SETWH	160 108
+	#MOVEABLE	1
+	#ACTIVE		0
+	#CAPTIONRECT	0 0 160 34
+	#AUTOCLOSE	1
+
+	$STATIC @상단
+	{
+		#POINT 		0 0 160 34
+		#BASICIMAGE	( 3	0 932 160 966 ) 
+		#ALPHA 240
+	}
+	$STATIC @중단
+	{
+		#POINT 		0 34 167 2
+		#BASICIMAGE	( 3	0 972 160 974 ) 
+		#ALPHA 240
+		#SCALE 1 32
+	}
+	$STATIC @하단
+	{
+		#POINT 		0 98 160 10
+		#BASICIMAGE	( 3	0 988 160 998 ) 
+		#ALPHA 240
+	}
+	$STATIC @숫자박스
+	{
+		#POINT 		14 12 24 16
+		#BASICIMAGE	( 4	638 929 662 945 ) 
+		#ALPHA 240
+	}
+@---------------------------------------------------------------
+//생명력,만족도,등급도는 수확카운트,생명력,등급도 로 용어를 변경합니다.
+	
+	$STATIC @생명력 게이지 박스
+	{
+		#POINT 		45 37 105 11
+		#BASICIMAGE	( 4	288 497 419 508 ) 
+		#ALPHA 255
+		#SCALE 0.8 1
+	}
+	
+	$STATIC @등급도 게이지 박스
+	{
+		#POINT 		45 49 105 11
+		#BASICIMAGE	( 4	288 497 419 508 ) 
+		#ALPHA 255
+		#SCALE 0.8 1
+	}
+	$STATIC @수확카운트 게이지 박스 
+	{
+		#POINT 		45 61 105 11
+		#BASICIMAGE	( 4	288 497 419 508 ) 
+		#ALPHA 255
+		#SCALE 0.8 1
+	}
+	$STATIC @가축 슬롯 넘버
+	{
+		#ID 	FARM_ANIMAL_SLOT_NUM
+		#POINT		16 10 24 17
+		#FGCOLOR	10 10 10
+		#TEXTALIGN	2
+	}
+	$STATIC @가축 이름
+	{
+		#ID	FARM_ANIMAL_NAME
+		#POINT		43 9 107 11
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	0
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+	}
+	$GUAGENE @ 가축 생명력 게이지								
+	{							
+		#ID	FARM_ANIMAL_CONTENTMENT_GUAGE					
+		#POINT			45 37 103 9	@--> 가로 8 더하고 높이 1픽셀 뺐습니다.		
+		#GUAGEPIECEIMAGE	( 4		1 143 2 152 )  @--> 713, 714로 해줘야 해요.			
+		#GUAGEPOS		1	1			
+		#GUAGEWIDTH		103				
+		#GUAGEPIECEWIDTH	1					
+		#ACTIVE			1	@--> 기본 1로 해 주세요 ^^		
+		@#GUAGEEFFECTPIECEIMAGE	( 4		1 143 2 152 )	@--> 715, 716으로 해줘야 해요.		
+		#GUAGEEFFECTPIECEWIDTH	1					
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1						
+	}							
+	$STATIC @예) 생명력 100%							
+	{							
+		#ID	FARM_ANIMAL_CONTENTMENT					
+		#POINT		45 30 105 14				
+		#FGCOLOR	255 255 255					
+		#TEXTALIGN	2					
+		#SHADOW		1				
+		#SHADOWCOLOR	10 10 10					
+		#SHADOWTEXTXY	1 1					
+	}							
+	$GUAGENE @ 가축 등급도
+	{
+		#ID	FARM_ANIMAL_INTEREST_GUAGE
+		#POINT			45 49 103 9	@--> 가로 +9 세로 -1
+		#GUAGEPIECEIMAGE	( 4		1 121 2 130  )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 11 12으로 수정합니다.		
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		103
+		#GUAGEPIECEWIDTH	1
+		@#GUAGEEFFECTPIECEIMAGE	( 4	218 143 219 152  )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 14 15으로 수정합니다.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1	@-->높이는 스케일 1입니다.
+		#ACTIVE			1	@--> 기본 1로 해 주세요.
+	}
+	$STATIC @ 예) 등급도 3/100   
+	{
+		#ID	FARM_ANIMAL_INTEREST
+		#POINT		45 42  105 11
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+	}
+	$GUAGENE @가축 수확카운트 게이지
+	{
+		#ID	FARM_ANIMAL_HP_GUAGE
+		#POINT			45 61 103 9	@-->가로 8더하고 세로 5픽셀부터 시작하네요.
+		#GUAGEPIECEIMAGE	( 4		 1 165 2 174 )	@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 719 720으로 수정합니다.			
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		103
+		#GUAGEPIECEWIDTH	1
+		@#GUAGEEFFECTPIECEIMAGE	( 4	1 121 2 130 )@-->2픽셀은 이미지에서 시작과 끝좌표 입니다. 715 716으로 수정합니다.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1  @-->높이는 스케일 1입니다.
+		#ACTIVE			1	@-->기본 1로 해 주세요.
+	}
+	$STATIC @예) 수확카운트 3/4
+	{
+		#ID	FARM_ANIMAL_HP
+		#POINT		45 55 105 11
+		#FGCOLOR	255 255 255
+		#TEXTALIGN	2
+		#SHADOW		1	
+		#SHADOWCOLOR	10 10 10	
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @가축 이미지 ->가축 이미지는 이미지 하드패스에 등록하여 해당 넘버를 사용한다.
+	{
+		#ID	FARM_ANIMAL_IMAGE
+		#POINT		6 36 36 36
+		#ACTIVE		0
+	}
+	$BTN @수확하기
+	{
+		#ID	FARM_ANIMAL_GET_ITEM_BTN
+		#POINT		4 77 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 6
+		#BTNTEXT        968 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN 	2
+		#ALPHA 240
+		#FUNC	Animal_DlgBtnFunc
+	}
+	$BTN @닫기
+	{
+		#ID	FARM_ANIMAL_CLOSE_BTN
+		#POINT		81 77 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 6
+		#BTNTEXT        117 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN 	2
+		#ALPHA 240
+		#FUNC	Animal_DlgBtnFunc
+	}	
+}

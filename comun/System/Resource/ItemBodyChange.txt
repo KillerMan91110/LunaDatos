@@ -1,0 +1,756 @@
+// 080414 LUJ, 플레이어 외양을 바꾸는 아이템
+//
+// 여기의 내용은 BodyChangeDialog에서 참조된다
+// 해당하는 텍스트를 CharMake_List.bin에서 찾고, 없으면 InterfaceMsg.bin에서 찾는다
+//
+// 주의: 0~9이외의 번호를 넣을 때는 프로그램팀과 상의할 것!
+
+// 미용실 일반 서비스 이용권
+item = 21000321
+{
+	human
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+	}
+
+	elf
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+	}
+	devil
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+			}
+		}
+	}
+}
+// 미용실 프리미엄서비스 이용권
+item = 21000322
+{
+	human
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 943
+				value = 11, text = 944
+				value = 12, text = 945
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+				}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 946
+				value = 11, text = 947
+				value = 12, text = 948
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 949
+				value = 11, text = 950
+				value = 12, text = 951
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 952
+				value = 11, text = 953
+				value = 12, text = 954
+			}
+		}
+	}
+
+	elf
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 955
+				value = 11, text = 956
+				value = 12, text = 957
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 958
+				value = 11, text = 959
+				value = 12, text = 960
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 961
+				value = 11, text = 962
+				value = 12, text = 963
+				value = 13, text = 964
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 965
+				value = 11, text = 966
+				value = 12, text = 967
+			}
+		}
+	}
+	devil
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1477
+				value = 11, text = 1478
+				value = 12, text = 1479
+				value = 13, text = 1480
+				value = 14, text = 1481
+				value = 15, text = 1482
+				value = 16, text = 1483
+				value = 17, text = 1484
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1477
+				value = 11, text = 1478
+				value = 12, text = 1479
+				value = 13, text = 1480
+				value = 14, text = 1481
+				value = 15, text = 1482
+				value = 16, text = 1483
+				value = 17, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1534
+				value = 11, text = 1535
+				value = 12, text = 1536
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1534
+				value = 11, text = 1535
+				value = 12, text = 1536
+			}
+		}
+	}
+}
+// PC방 미용실 프리미엄서비스 이용권
+item = 21001487
+{
+	human
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 943
+				value = 11, text = 944
+				value = 12, text = 945
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 946
+				value = 11, text = 947
+				value = 12, text = 948
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 949
+				value = 11, text = 950
+				value = 12, text = 951
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 952
+				value = 11, text = 953
+				value = 12, text = 954
+			}
+		}
+	}
+
+	elf
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 955
+				value = 11, text = 956
+				value = 12, text = 957
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 958
+				value = 11, text = 959
+				value = 12, text = 960
+				value = 13, text = 1477
+				value = 14, text = 1478
+				value = 15, text = 1479
+				value = 16, text = 1480
+				value = 17, text = 1481
+				value = 18, text = 1482
+				value = 19, text = 1483
+				value = 20, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 961
+				value = 11, text = 962
+				value = 12, text = 963
+				value = 13, text = 964
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 965
+				value = 11, text = 966
+				value = 12, text = 967
+			}
+		}
+	}
+	devil
+	{
+		hair
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1477
+				value = 11, text = 1478
+				value = 12, text = 1479
+				value = 13, text = 1480
+				value = 14, text = 1481
+				value = 15, text = 1482
+				value = 16, text = 1483
+				value = 17, text = 1484
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1477
+				value = 11, text = 1478
+				value = 12, text = 1479
+				value = 13, text = 1480
+				value = 14, text = 1481
+				value = 15, text = 1482
+				value = 16, text = 1483
+				value = 17, text = 1484
+			}
+		}
+
+		face
+		{
+			female
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1534
+				value = 11, text = 1535
+				value = 12, text = 1536
+			}
+
+			male
+			{
+				value = 0, text = 0
+				value = 1, text = 0
+				value = 2, text = 0
+				value = 3, text = 0
+				value = 4, text = 0
+				value = 5, text = 0
+				value = 6, text = 0
+				value = 7, text = 0
+				value = 8, text = 0
+				value = 9, text = 0
+				value = 10, text = 1534
+				value = 11, text = 1535
+				value = 12, text = 1536
+			}
+		}
+	}
+}

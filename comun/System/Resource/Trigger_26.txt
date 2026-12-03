@@ -1,0 +1,134 @@
+//카사스노 설정
+Trigger, map
+{
+	condition
+    {
+        range < 3000
+        range_x = 390
+        range_z = 400	
+		target = channelPlayer		
+    }
+	action
+	{
+		actionType = createTrigger
+		name = [start]		
+	}
+}
+Trigger, [start]
+{	
+	info
+	{
+		loop = true
+	}
+	condition, [SilverGargoyle1]
+	{
+		checkCount = 14
+		event = kill
+		victimMonsterKind = 64
+		random < 10 (100)		
+	}	
+	action
+	{
+		actionType = putNotice
+		text = "Argent Leader Gargoyle Spawned!, Coordinates: 390 x 400"
+		target = condition
+		conditionalias = [SilverGargoyle1]
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [leadergarg]		
+	}	
+}
+Trigger, [leadergarg]
+{	
+	condition
+	{
+		elapsedSecond > 1
+	}		
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 1248
+		pos_x = 390
+		pos_z = 400
+
+	}
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 64		
+		pos_x = 360
+		pos_z = 400
+	}
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 64
+		pos_x = 390
+		pos_z = 405
+	}
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 64
+		pos_x = 390
+		pos_z = 405
+	}
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 64
+		pos_x = 390
+		pos_z = 405
+	}
+	action
+	{	
+		actionType = summonMonster
+		monsterKind = 64
+		pos_x = 390
+		pos_z = 405
+	}
+}
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition
+	{
+		event = kill
+		victimMonsterKind = 1248
+		random < 1 (100)
+	}	
+	action
+	{
+		actionType = createTrigger
+		name = [kasasno]
+		positionType = victimObject
+	}	
+}
+Trigger, [kasasno]
+{	
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1232
+		pos_x = 137
+		pos_z = 295
+	}
+	action
+    	{
+	               	actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		pos_x = 137
+		pos_z = 295
+		effectAddToMap = 1		
+    }
+}

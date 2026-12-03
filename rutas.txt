@@ -1,0 +1,4 @@
+# Carpetas donde "Compilar datos" deja los archivos del juego. Cámbialas si montas el servidor en otra PC.
+servidor = D:\World\Server
+cliente  = D:\World\ClientePrueba
+qol      = D:\World\Build\LunaClient\datos-qol

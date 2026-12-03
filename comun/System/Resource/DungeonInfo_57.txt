@@ -1,0 +1,1629 @@
+#WARP_LIST																	
+// 	Index	MapNum	NPCIdx	Name	rad	curPosX	curPosZ	dstPosX	dstPosZ	InitActive							
+#WARP	1001	57	122	Going^sto^s2F	308	44300	43500	28700	32300	0							
+#WARP	1002	57	122	Going^sto^s1F	308	28000	32300	43500	43500	1							
+#WARP	1003	57	122	Going^sto^s3F	308	44400	35400	31400	18500	0							
+#WARP	1004	57	122	Going^sto^s2F	308	31300	18000	43900	35900	1							
+#WARP	1005	57	122	Going^sto^s1F	308	16400	42800	29200	42200	0							
+#WARP	1006	57	122	Going^sto^scave^sarea	308	30700	42200	43300	13800	0							
+#WARP_LIST_END																	
+																	
+#MONSTER_LIST																	
+	// difficulty	MobIndex	PosX	PosZ	Alias	GroupAlias	InitActive										
+//1_floor갑판 미쳐버린 선원 광분한 싸이클롭스 																	
+#MONSTER	1	677	31000	43500	[crew]	[1_floor1no]	1										
+#MONSTER	1	677	32800	43800	[crew]	[1_floor2no]	1										
+#MONSTER	1	677	33500	42700	[crew]	[1_floor3no]	1										
+#MONSTER	1	677	38100	43600	[crew]	[1_floor4no]	1										
+#MONSTER	1	677	38700	42300	[crew]	[1_floor4no]	1										
+#MONSTER	1	677	40900	44800	[crew]	[1_floor5no]	1										
+#MONSTER	1	677	41500	43500	[crew]	[1_floor6no]	1										
+#MONSTER	1	677	41700	43500	[crew]	[1_floor6no]	1										
+#MONSTER	1	687	31000	43500	[cyclops]	[1_floor1no]	1										
+#MONSTER	1	687	32800	44000	[cyclops]	[1_floor2no]	1										
+#MONSTER	1	687	33600	43000	[cyclops]	[1_floor3no]	1										
+#MONSTER	1	687	38200	44000	[cyclops]	[1_floor4no]	1										
+#MONSTER	1	687	38400	42600	[cyclops]	[1_floor4no]	1										
+#MONSTER	1	687	41100	45000	[cyclops]	[1_floor5no]	1										
+#MONSTER	1	687	41500	43800	[cyclops]	[1_floor6no]	1										
+#MONSTER	1	687	43400	44300	[cyclops]	[1_floor6no]	1										
+#MONSTER	1	687	43400	42600	[cyclops]	[1_floor6no]	1										
+#MONSTER	1	689	41300	42300	[deathlatow]	[1_floor6no]	1										
+#MONSTER	1	677	41400	42100	[crew]	[1_floor6no]	1										
+#MONSTER	1	677	41000	42300	[crew]	[1_floor6no]	1										
+#MONSTER	1	689	41700	43200	[deathlatow]	[1_floor6no]	1										
+#MONSTER	1	688	43500	43500	[basilisk]	[basil2]	1										
+#MONSTER	1	688	43600	43200	[basilisk]	[basil2]	1										
+#MONSTER	1	688	43800	43900	[basilisk]	[basil2]	1										
+#MONSTER	1	677	42200	44400	[crew]	[sticktogether2]	1										
+#MONSTER	1	688	42200	44500	[basilisk]	[sticktogether2]	1										
+#MONSTER	1	677	42400	44500	[crew]	[sticktogether2]	1										
+#MONSTER	1	677	42500	42400	[crew]	[sticktogether3]	1										
+#MONSTER	1	688	42500	42500	[basilisk]	[sticktogether3]	1										
+#MONSTER	1	677	42700	42400	[crew]	[sticktogether3]	1										
+																	
+#MONSTER	1	687	36300	42300	[0]	[sticktogether1]	1										
+#MONSTER	1	677	36400	42200	[crew]	[sticktogether1]	1										
+#MONSTER	1	688	36100	42300	[basilisk]	[sticktogether1]	1										
+#MONSTER	1	689	36300	42600	[0]	[sticktogether1]	1										
+#MONSTER	1	677	36200	44100	[crew]	[sticktogether2]	1										
+#MONSTER	1	677	36500	44400	[crew]	[sticktogether2]	1										
+#MONSTER	1	689	36600	44100	[0]	[sticktogether2]	1										
+#MONSTER	1	689	36300	43800	[0]	[sticktogether2]	1										
+																	
+//2_floor 미쳐버린 선원 죽음의 라토우																	
+#MONSTER	1	677	31600	33400	[crew]	[2_floor4no]	1										
+#MONSTER	1	677	32400	31500	[crew]	[2_floor3no]	1										
+#MONSTER	1	677	33700	30100	[crew]	[2_floor6no]	1										
+#MONSTER	1	677	33700	30400	[crew]	[2_floor6no]	1										
+#MONSTER	1	677	34400	34900	[crew]	[2_floor10no]	1										
+#MONSTER	1	677	37000	33700	[crew]	[2_floor11no]	1										
+#MONSTER	1	677	37000	34000	[crew]	[2_floor11no]	1										
+#MONSTER	1	677	38700	35500	[crew]	[2_floor12no]	1										
+#MONSTER	1	677	40100	34900	[crew]	[2_floor12no]	1										
+#MONSTER	1	677	40100	35100	[crew]	[2_floor10no]	1										
+#MONSTER	1	677	36800	30700	[crew]	[2_floor8no]	1										
+#MONSTER	1	677	40100	30600	[crew]	[2_floor9no]	1										
+#MONSTER	1	689	31700	33700	[latow]	[2_floor12no]	1										
+#MONSTER	1	689	32400	31700	[latow]	[2_floor3no]	1										
+#MONSTER	1	689	32600	31700	[latow]	[2_floor3no]	1										
+#MONSTER	1	689	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	1	689	34300	35300	[latow]	[2_floor10no]	1										
+#MONSTER	1	689	38700	35000	[latow]	[2_floor12no]	1										
+#MONSTER	1	689	36600	31000	[latow]	[2_floor8no]	1										
+#MONSTER	1	689	36600	30700	[latow]	[2_floor8no]	1										
+#MONSTER	1	689	39300	29800	[latow]	[2_floor9no]	1										
+#MONSTER	1	689	39700	30400	[latow]	[2_floor9no]	1										
+#MONSTER	1	689	39500	29800	[latow]	[2_floor9no]	1										
+#MONSTER	1	677	39800	31100	[crew]	[2_floor9no]	1										
+#MONSTER	1	677	35700	30900	[crew]	[2_floor7no]	1										
+#MONSTER	1	677	35100	30400	[crew]	[2_floor7no]	1										
+#MONSTER	1	677	33800	30900	[crew]	[2_floor6no]	1										
+#MONSTER	1	689	33900	31000	[latow]	[2_floor6no]	1										
+#MONSTER	1	689	34000	31300	[latow]	[2_floor6no]	1										
+#MONSTER	1	689	37100	30400	[latow]	[2_floor8no]	1										
+#MONSTER	1	689	35700	30100	[latow]	[2_floor7no]	1										
+#MONSTER	1	689	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	1	689	34300	35100	[latow]	[2_floor10no]	1										
+#MONSTER	1	689	34300	34600	[latow]	[2_floor10no]	1										
+#MONSTER	1	688	32100	33700	[basil]	[2_floor4no]	1										
+#MONSTER	1	688	31900	33800	[basil]	[2_floor4no]	1										
+#MONSTER	1	688	32300	33900	[basil]	[2_floor4no]	1										
+#MONSTER	1	688	32100	31300	[basil]	[2_floor3no]	1										
+#MONSTER	1	677	32100	32100	[crew]	[2_floor3no]	1										
+#MONSTER	1	688	32500	32300	[basil]	[2_floor3no]	1										
+#MONSTER	1	689	33300	32800	[latow]	[2_floor5no]	1										
+#MONSTER	1	677	33700	32800	[crew]	[2_floor5no]	1										
+#MONSTER	1	677	33700	33000	[crew]	[2_floor5no]	1										
+#MONSTER	1	677	33700	32700	[crew]	[2_floor5no]	1										
+#MONSTER	1	688	34000	32800	[basil]	[2_floor5no]	1										
+#MONSTER	1	677	37200	34500	[crew]	[2_floor11no]	1										
+#MONSTER	1	677	37700	34400	[crew]	[2_floor11no]	1										
+#MONSTER	1	689	37500	33900	[latow]	[2_floor11no]	1										
+#MONSTER	1	689	40100	35200	[latow]	[2_floor12no]	1										
+#MONSTER	1	689	40100	34800	[latow]	[2_floor12no]	1										
+#MONSTER	1	677	39600	35100	[crew]	[2_floor12no]	1										
+#MONSTER	1	677	39600	35600	[crew]	[2_floor12no]	1										
+#MONSTER	1	689	28700	34400	[latow]	[2_floor1no]	1										
+#MONSTER	1	689	29000	34500	[latow]	[2_floor1no]	1										
+#MONSTER	1	677	38400	35000	[crew]	[2_floor12no]	1										
+#MONSTER	1	689	30100	30500	[latow]	[2_floor2no]	1										
+#MONSTER	1	677	30400	30700	[crew]	[2_floor2no]	1										
+#MONSTER	1	677	29900	30800	[crew]	[2_floor2no]	1										
+#MONSTER	1	675	42400	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	1	675	42000	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	1	675	41600	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	1	675	41500	33700	[0]	[1_floorwallside1]	1										
+#MONSTER	1	675	41900	33800	[0]	[1_floorwallside1]	1										
+#MONSTER	1	675	42300	33800	[0]	[1_floorwallside1]	1										
+																	
+//3_floor 최하_floor 배지역 부패한 하이엘프 미쳐버린 선원																	
+																	
+#MONSTER	1	677	37600	22900	[crew]	[3_floor5no]	1										
+#MONSTER	1	677	37600	23100	[crew]	[3_floor5no]	1										
+																	
+#MONSTER	1	677	32600	21600	[crew]	[3_floor1no]	1										
+#MONSTER	1	676	32900	21600	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	1	677	32900	20600	[crew]	[3_floor1no]	1										
+#MONSTER	1	676	33200	20800	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	1	677	35600	21900	[crew]	[linkbehind1]	1										
+#MONSTER	1	677	35800	21700	[crew]	[linkbehind1]	1										
+#MONSTER	1	676	35900	22300	[highelf]	[linkbehind1]	1										
+																	
+#MONSTER	1	676	35900	19400	[highelf]	[3_floor3no]	1										
+#MONSTER	1	676	36200	19600	[highelf]	[3_floor3no]	1										
+#MONSTER	1	676	35700	20100	[highelf]	[3_floor3no]	1										
+#MONSTER	1	677	35400	19700	[crew]	[3_floor3no]	1										
+																	
+#MONSTER	1	677	38200	19900	[crew]	[3_floor4no]	1										
+#MONSTER	1	677	38700	19900	[crew]	[3_floor4no]	1										
+#MONSTER	1	687	38900	20300	[cyclops]	[3_floor4no]	1										
+#MONSTER	1	676	39400	19900	[highelf]	[3_floor4no]	1										
+																	
+#MONSTER	1	677	39000	22400	[crew]	[3_floor5no]	1										
+#MONSTER	1	687	39200	22600	[cyclops]	[3_floor5no]	1										
+#MONSTER	1	676	39400	22200	[highelf]	[3_floor5no]	1										
+																	
+#MONSTER	1	677	42800	21300	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	1	687	42400	21600	[cyclops]	[behindcrewlinkage1]	1										
+#MONSTER	1	677	42400	21200	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	1	676	42600	20800	[highelf]	[behindcrewlinkage1]	1										
+#MONSTER	1	676	42900	21100	[highelf]	[behindcrewlinkage1]	1										
+																	
+#MONSTER	1	676	44600	19800	[highelf]	[behindelflinkage1]	1										
+#MONSTER	1	676	44200	19400	[highelf]	[behindelflinkage1]	1										
+#MONSTER	1	677	44600	19300	[crew]	[behindelflinkage1]	1										
+																	
+#MONSTER	1	676	46100	20900	[highelf]	[behindelflinkage1]	1										
+#MONSTER	1	676	45900	21200	[highelf]	[behindelflinkage1]	1										
+#MONSTER	1	676	46100	20500	[highelf]	[behindelflinkage1]	1										
+#MONSTER	1	676	46600	21000	[highelf]	[behindelflinkage1]	1										
+																	
+#MONSTER	1	677	31900	23600	[0]	[leftgroup]	1										
+#MONSTER	1	677	31700	23600	[0]	[leftgroup]	1										
+#MONSTER	1	687	31900	23800	[0]	[leftgroup]	1										
+#MONSTER	1	676	31700	23800	[0]	[leftgroup]	1										
+																	
+#MONSTER	1	677	30700	18900	[0]	[rightgroup]	1										
+#MONSTER	1	677	30500	18800	[0]	[rightgroup]	1										
+#MONSTER	1	687	30600	18700	[0]	[rightgroup]	1										
+#MONSTER	1	676	30800	18800	[0]	[rightgroup]	1										
+																	
+#MONSTER	1	689	34000	20200	[0]	[2_floorwallside1]	1										
+#MONSTER	1	689	34000	22100	[0]	[2_floorwallside1]	1										
+																	
+#MONSTER	1	677	36900	24300	[crew]	[linkbehind1]	1										
+#MONSTER	1	677	37100	24300	[crew]	[linkbehind1]	1										
+#MONSTER	1	677	37100	24500	[crew]	[linkbehind1]	1										
+#MONSTER	1	677	36900	24500	[crew]	[linkbehind1]	1										
+																	
+#MONSTER	1	677	44800	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	1	677	44600	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	1	677	44600	23100	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	1	677	44900	23100	[crew]	[behindcrewlinkage1]	1										
+																	
+//동굴 1지역 아수라 독풍선 미쳐버린선원 독가스																	
+#MONSTER	1	678	43600	9000	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	1	678	43300	8700	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	1	678	44000	8500	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	1	677	43200	9100	[asura]	[cave1_group1]	0										
+#MONSTER	1	677	43600	8200	[asura]	[cave1_group1]	0										
+																	
+#MONSTER	1	675	41100	9800	[asura]	[poison_delete_group1]	0										
+#MONSTER	1	675	40600	10100	[asura]	[poison_delete_group1]	0										
+#MONSTER	1	678	40600	9400	[poison_baloon]	[poison_delete_group1]	0										
+#MONSTER	1	677	40600	8800	[crew]	[poison_delete_group1]	0										
+#MONSTER	1	677	41100	9100	[crew]	[poison_delete_group1]	0										
+																	
+#MONSTER	1	744	39300	9200	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	1	744	40000	9000	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	1	744	39900	9900	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	1	744	39300	10700	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	1	744	39700	11400	[gas_poison]	[poisongas_group1]	0										
+																	
+#MONSTER	1	675	38200	11000	[asura]	[poison_delete_group2]	0										
+#MONSTER	1	675	38200	10300	[asura]	[poison_delete_group2]	0										
+#MONSTER	1	675	38500	10600	[asura]	[poison_delete_group2]	0										
+#MONSTER	1	677	37900	9900	[crew]	[poison_delete_group2]	0										
+#MONSTER	1	677	37500	9800	[crew]	[poison_delete_group2]	0										
+																	
+#MONSTER	1	744	36900	10300	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	1	744	36600	10800	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	1	744	36400	9700	[gas_poison]	[poisongas_group2]	0										
+																	
+#MONSTER	1	678	37000	7700	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	1	678	36600	7800	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	1	678	36500	7500	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	1	675	36700	7200	[asura]	[poison_delete_group3]	0										
+#MONSTER	1	688	37100	7400	[basil]	[poison_delete_group3]											
+																	
+#MONSTER	1	744	35500	7600	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	1	744	36100	8100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	1	744	25900	7100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	1	744	35700	8300	[gas_poison]	[poisongas_group3]	0										
+																	
+#MONSTER	1	675	35400	9900	[asura]	[poison_delete_group4]	0										
+#MONSTER	1	675	35300	10300	[asura]	[poison_delete_group4]	0										
+#MONSTER	1	675	35300	10600	[asura]	[poison_delete_group4]	0										
+#MONSTER	1	678	34900	10500	[poison_baloon]	[poison_delete_group4]	0										
+#MONSTER	1	678	34700	10100	[poison_baloon]	[poison_delete_group4]	0										
+																	
+#MONSTER	1	744	34800	9100	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	1	744	35400	8900	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	1	744	34400	9500	[gas_poison]	[poisongas_group4]	0										
+																	
+#MONSTER	1	675	34700	5800	[asura]	[poison_delete_group5]	0										
+#MONSTER	1	675	34100	5700	[asura]	[poison_delete_group5]	0										
+#MONSTER	1	678	34200	5200	[poison_baloon]	[poison_delete_group5]	0										
+#MONSTER	1	678	34800	5200	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	1	677	36100	10700	[crew]	[poison_delete_group5]	0										
+#MONSTER	1	676	36000	10200	[highelf]	[poison_delete_group5]	0										
+#MONSTER	1	676	35600	10600	[highelf]	[poison_delete_group5]	0										
+#MONSTER	1	678	35400	10300	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	1	675	33400	7600	[asura]	[poison_delete_group5]	0										
+#MONSTER	1	675	32800	7300	[asura]	[poison_delete_group5]	0										
+#MONSTER	1	675	32700	7700	[asura]	[poison_delete_group5]	0										
+#MONSTER	1	675	31900	7300	[asura]	[poison_delete_group5]	0										
+																	
+#MONSTER	1	744	30600	7400	[gas_poison]	[poisongas_group5]	0										
+																	
+//동굴 2지역 독풍선 아수라 부패한 하이엘프																	
+#MONSTER	1	675	26600	8700	[0]	[0]	1										
+#MONSTER	1	676	26900	9000	[0]	[0]	1										
+#MONSTER	1	678	26700	9500	[0]	[0]	1										
+																	
+#MONSTER	1	675	27000	11700	[0]	[0]	1										
+#MONSTER	1	678	26700	11800	[0]	[0]	1										
+																	
+#MONSTER	1	675	13000	7500	[0]	[0]	1										
+#MONSTER	1	678	13200	7300	[0]	[0]	1										
+#MONSTER	1	676	13600	7900	[0]	[0]	1										
+																	
+#MONSTER	1	678	25000	10800	[0]	[0]	1										
+  //소환 몬스터 [독우물소환]																	
+#MONSTER	1	678	26600	10400	[pond_poison]	[poison_summon1]	0										
+#MONSTER	1	678	26100	10600	[pond_poison]	[poison_summon1]	0										
+#MONSTER	1	678	26000	10000	[pond_poison]	[poison_summon1]	0										
+#MONSTER	1	688	26100	10500	[pond_poison]	[poison_summon1]	0										
+#MONSTER	1	688	26000	10200	[pond_poison]	[poison_summon1]	0										
+																	
+#MONSTER	1	678	25600	12100	[pond_poison]	[poison_summon2]	0										
+#MONSTER	1	688	25000	12000	[pond_poison]	[poison_summon2]	0										
+#MONSTER	1	688	25300	11300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	1	675	25200	12300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	1	675	25500	11000	[pond_poison]	[poison_summon2]	0										
+																	
+#MONSTER	1	678	24900	10100	[pond_poison]	[poison_summon3]	0										
+#MONSTER	1	678	24500	10500	[pond_poison]	[poison_summon3]	0										
+#MONSTER	1	678	14599	9800	[pond_poison]	[poison_summon3]	0										
+#MONSTER	1	688	24500	10700	[pond_poison]	[poison_summon3]	0										
+#MONSTER	1	688	14599	10000	[pond_poison]	[poison_summon3]	0										
+																	
+#MONSTER	1	678	23600	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	1	678	23200	11000	[pond_poison]	[poison_summon4]	0										
+#MONSTER	1	688	22700	10700	[pond_poison]	[poison_summon4]	0										
+#MONSTER	1	688	23700	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	1	689	23200	11200	[pond_poison]	[poison_summon4]	0										
+#MONSTER	1	689	22700	10900	[pond_poison]	[poison_summon4]	0										
+																	
+#MONSTER	1	678	22000	10100	[pond_poison]	[poison_summon5]	0										
+#MONSTER	1	678	22000	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	1	688	22600	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	1	688	22000	10300	[pond_poison]	[poison_summon5]	0										
+#MONSTER	1	689	22300	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	1	689	22600	10000	[pond_poison]	[poison_summon5]	0										
+																	
+//동굴 3지역 아수라 미쳐버린 선원 독풍선 부패한 하이엘프																	
+#MONSTER	1	678	11800	14600	[poison_baloon]	[link1]	1										
+#MONSTER	1	677	12000	14600	[crew]	[link1]	1										
+#MONSTER	1	676	11900	14400	[elf]	[link1]	1										
+#MONSTER	1	688	11800	14900	[basil]	[link1]	1										
+#MONSTER	1	678	12900	15200	[poison_baloon]	[link1]	1										
+#MONSTER	1	677	13300	15200	[crew]	[link1]	1										
+#MONSTER	1	676	13200	15000	[elf]	[link1]	1										
+#MONSTER	1	688	13100	15400	[basil]	[link1]	1										
+																	
+#MONSTER	1	678	11800	14600	[poison_baloon]	[summon_link1]	0										
+#MONSTER	1	677	12000	14600	[crew]	[summon_link1]	0										
+#MONSTER	1	676	11900	14400	[elf]	[summon_link1]	0										
+#MONSTER	1	688	11800	14900	[basil]	[summon_link1]	0										
+#MONSTER	1	678	12900	15200	[poison_baloon]	[summon_link1]	0										
+#MONSTER	1	677	13300	15200	[crew]	[summon_link1]	0										
+#MONSTER	1	676	13200	15000	[elf]	[summon_link1]	0										
+#MONSTER	1	688	13100	15400	[basil]	[summon_link1]	0										
+																	
+#MONSTER	1	689	12300	15900	[latow]	[link2]	1										
+#MONSTER	1	689	11600	17000	[latow]	[link2]	1										
+#MONSTER	1	689	12000	17100	[latow]	[link2]	1										
+#MONSTER	1	689	11800	17400	[latow]	[link2]	1										
+#MONSTER	1	689	11900	17100	[latow]	[link2]	1										
+#MONSTER	1	689	10900	17700	[latow]	[link2]	1										
+																	
+#MONSTER	1	689	12300	15900	[latow]	[summon_link2]	0										
+#MONSTER	1	689	11600	17000	[latow]	[summon_link2]	0										
+#MONSTER	1	689	12000	17100	[latow]	[summon_link2]	0										
+#MONSTER	1	689	11800	17400	[latow]	[summon_link2]	0										
+#MONSTER	1	689	11900	17100	[latow]	[summon_link2]	0										
+#MONSTER	1	689	10900	17700	[latow]	[summon_link2]	0										
+																	
+#MONSTER	1	689	12900	15900	[latow]	[link3]	1										
+#MONSTER	1	689	13700	16900	[latow]	[link3]	1										
+#MONSTER	1	689	14100	16900	[latow]	[link3]	1										
+#MONSTER	1	689	14000	16600	[latow]	[link3]	1										
+#MONSTER	1	689	14000	17300	[latow]	[link3]	1										
+																	
+#MONSTER	1	689	12900	15900	[latow]	[summon_link3]	0										
+#MONSTER	1	689	13700	16900	[latow]	[summon_link3]	0										
+#MONSTER	1	689	14100	16900	[latow]	[summon_link3]	0										
+#MONSTER	1	689	14000	16600	[latow]	[summon_link3]	0										
+#MONSTER	1	689	14000	17300	[latow]	[summon_link3]	0										
+																	
+#MONSTER	1	678	15800	18100	[poison_baloon]	[link4]	1										
+#MONSTER	1	675	15800	17700	[asura]	[link4]	1										
+#MONSTER	1	677	16200	17700	[crew]	[link4]	1										
+#MONSTER	1	676	16400	18100	[elf]	[link4]	1										
+#MONSTER	1	678	18100	18800	[poison_baloon]	[link4]	1										
+#MONSTER	1	683	18200	19200	[asura]	[link4]	1										
+#MONSTER	1	677	18500	18700	[crew]	[link4]	1										
+#MONSTER	1	676	18700	19200	[elf]	[link4]	1										
+																	
+#MONSTER	1	678	15800	18100	[poison_baloon]	[summon_link4]	0										
+#MONSTER	1	675	15800	17700	[asura]	[summon_link4]	0										
+#MONSTER	1	677	16200	17700	[crew]	[summon_link4]	0										
+#MONSTER	1	676	16400	18100	[elf]	[summon_link4]	0										
+#MONSTER	1	678	18100	18800	[poison_baloon]	[summon_link4]	0										
+#MONSTER	1	683	18200	19200	[asura]	[summon_link4]	0										
+#MONSTER	1	677	18500	18700	[crew]	[summon_link4]	0										
+#MONSTER	1	676	18700	19200	[elf]	[summon_link4]	0										
+																	
+#MONSTER	1	678	13100	19100	[poison_baloon]	[link5]	1										
+#MONSTER	1	675	12800	18800	[asura]	[link5]	1										
+#MONSTER	1	677	12800	19300	[crew]	[link5]	1										
+#MONSTER	1	676	13200	18800	[elf]	[link5]	1										
+#MONSTER	1	678	11800	19300	[poison_baloon]	[link5]	1										
+#MONSTER	1	675	11800	19700	[asura]	[link5]	1										
+#MONSTER	1	677	11400	19400	[crew]	[link5]	1										
+#MONSTER	1	676	11400	19900	[elf]	[link5]	1										
+																	
+#MONSTER	1	678	13100	19100	[poison_baloon]	[summon_link5]	0										
+#MONSTER	1	675	12800	18800	[asura]	[summon_link5]	0										
+#MONSTER	1	677	12800	19300	[crew]	[summon_link5]	0										
+#MONSTER	1	676	13200	18800	[elf]	[summon_link5]	0										
+#MONSTER	1	678	11800	19300	[poison_baloon]	[summon_link5]	0										
+#MONSTER	1	675	11800	19700	[asura]	[summon_link5]	0										
+#MONSTER	1	677	11400	19400	[crew]	[summon_link5]	0										
+#MONSTER	1	676	11400	19900	[elf]	[summon_link5]	0										
+																	
+#MONSTER	1	678	10600	16700	[poison_baloon]	[link_6]	1										
+#MONSTER	1	675	10600	16400	[asura]	[link_6]	1										
+#MONSTER	1	677	10300	16400	[crew]	[link_6]	1										
+#MONSTER	1	676	10300	16900	[elf]	[link_6]	1										
+#MONSTER	1	688	10500	17300	[basil]	[link_6]	1										
+#MONSTER	1	678	9500	15700	[poison_baloon]	[link_6]	1										
+#MONSTER	1	675	9900	15500	[asura]	[link_6]	1										
+#MONSTER	1	677	9400	15300	[crew]	[link_6]	1										
+#MONSTER	1	676	9000	15600	[elf]	[link_6]	1										
+																	
+#MONSTER	1	678	10600	16700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	1	675	10600	16400	[asura]	[summon_link6]	0										
+#MONSTER	1	677	10300	16400	[crew]	[summon_link6]	0										
+#MONSTER	1	676	10300	16900	[elf]	[summon_link6]	0										
+#MONSTER	1	688	10500	17300	[basil]	[summon_link6]	0										
+#MONSTER	1	678	9500	15700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	1	675	9900	15500	[asura]	[summon_link6]	0										
+#MONSTER	1	677	9400	15300	[crew]	[summon_link6]	0										
+#MONSTER	1	676	9000	15600	[elf]	[summon_link6]	0										
+																	
+//종유동굴 독풍선 부패한 하이엘프																	
+#MONSTER	1	759	7900	24000	[0]	[poison_trap11]	1										
+#MONSTER	1	676	7800	24700	[highelf]	[poison_trap1]	1										
+#MONSTER	1	678	7800	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	1	678	8000	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	1	676	7900	23800	[highelf]	[poison_trap1]	1										
+																	
+#MONSTER	1	759	8000	25000	[0]	[poison_trap22]	1										
+#MONSTER	1	678	7900	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	1	678	8100	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	1	676	7700	25400	[highelf]	[poison_trap2]	1										
+#MONSTER	1	676	8300	25600	[highelf]	[poison_trap2]	1										
+																	
+#MONSTER	1	759	7100	26300	[0]	[poison_trap3]	1										
+#MONSTER	1	759	8100	26900	[0]	[poison_trap4]	1										
+																	
+#MONSTER	1	759	7200	28500	[0]	[poison_trap55]	1										
+#MONSTER	1	676	7200	28600	[highelf]	[poison_trap5]	1										
+#MONSTER	1	676	6800	28400	[highelf]	[poison_trap5]	1										
+#MONSTER	1	678	6900	28900	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	1	678	7300	29000	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	1	676	7000	29400	[highelf]	[poison_trap5]	1										
+																	
+#MONSTER	1	759	6600	29900	[0]	[poison_trap6]	1										
+#MONSTER	1	759	8100	29700	[0]	[poison_trap7]	1										
+																	
+#MONSTER	1	676	7400	27200	[highelf]	[poison_trap8]	1										
+#MONSTER	1	676	7200	26900	[highelf]	[poison_trap8]	1										
+#MONSTER	1	676	7700	27100	[highelf]	[poison_trap8]	1										
+#MONSTER	1	676	7800	27400	[highelf]	[poison_trap8]	1										
+#MONSTER	1	676	7000	27000	[highelf]	[poison_trap8]	1										
+																	
+//수정동굴 아수라(중간 보스)																	
+#MONSTER	1	725	17700	28800	[boss_asura]	[mid_boss]	0										
+																	
+#MONSTER	1	675	16800	30000	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	1	675	16300	29400	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	1	675	18800	29200	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	1	675	18100	29800	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	1	675	19400	27900	[asura]	[mid_bossroom_summon1]	0										
+																	
+#MONSTER	1	678	19400	27500	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	1	678	18400	29700	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	1	678	16800	29800	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	1	678	16500	29400	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	1	678	17200	27700	[poison_baloon]	[mid_bossroom_summon2]	0										
+																	
+#MONSTER	1	689	19400	27500	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	1	689	18400	29700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	1	689	16800	29800	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	1	689	16500	29400	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	1	689	17200	27700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	1	675	16800	30000	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	1	675	16300	29400	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	1	675	18800	29200	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	1	675	18100	29800	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	1	675	19400	27900	[asura]	[mid_bossroom_summon3]	0										
+																	
+//보스방 선장 바르시아(보스)																	
+#MONSTER	1	730	11100	41300	[stoneguard1]	[stoneguard]	0										
+#MONSTER	1	730	11100	44200	[stoneguard2]	[stoneguard]	0										
+#MONSTER	1	730	14600	44200	[stoneguard3]	[stoneguard]	0										
+#MONSTER	1	730	14600	41200	[stoneguard4]	[stoneguard]	0										
+#MONSTER	1	678	14800	41400	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	1	678	14300	41300	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	1	678	14300	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	1	678	14800	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	1	678	14300	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	1	678	14300	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	1	678	14900	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	1	678	14900	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	1	678	11300	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	1	678	11400	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	1	678	10800	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	1	678	10700	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	1	678	11100	41600	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	1	678	11500	41400	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	1	678	11200	41000	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	1	678	10600	41300	[bosssummon]	[bossroom_mob_summon4]	0										
+																	
+#MONSTER	1	747	14800	41400	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	1	678	14300	41300	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	1	687	14300	41600	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	1	688	14800	41600	[boss_baby]	[mini_boss_summon1]	0										
+																	
+#MONSTER	1	748	14800	41400	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	1	678	14300	41300	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	1	687	14300	41600	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	1	688	14800	41600	[boss_baby]	[mini_boss_summon2]	0										
+																	
+#MONSTER	1	749	14300	44300	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	1	678	14300	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	1	687	14900	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	1	688	14900	44300	[boss_baby]	[mini_boss_summon3]	0										
+																	
+#MONSTER	1	750	11300	44000	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	1	678	11400	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	1	687	10800	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	1	688	10700	44000	[boss_baby]	[mini_boss_summon4]	0										
+																	
+#MONSTER	1	747	11100	41600	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	1	748	11500	41400	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	1	749	11200	41000	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	1	750	10600	41300	[boss_baby]	[mini_boss_summon5]	0										
+																	
+#MONSTER	1	675	14300	44300	[monstersummon]	[standard_mob1]	0										
+#MONSTER	1	676	14300	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	1	677	14900	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	1	688	14900	44300	[monstersummon]	[standard_mob1]	0										
+																	
+#MONSTER	1	676	11300	44000	[monstersummon]	[standard_mob2]	0										
+#MONSTER	1	677	11400	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	1	678	10800	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	1	690	10700	44000	[monstersummon]	[standard_mob2]	0										
+																	
+#MONSTER	1	675	11100	41600	[monstersummon]	[standard_mob3]	0										
+#MONSTER	1	676	11500	41400	[monstersummon]	[standard_mob3]	0										
+#MONSTER	1	677	11200	41000	[monstersummon]	[standard_mob3]	0										
+#MONSTER	1	678	10600	41300	[monstersummon]	[standard_mob3]	0										
+																	
+//독우물 지난 통로																	
+#MONSTER	1	689	18900	8100	[latow]	[latowgroup]	0										
+#MONSTER	1	689	18800	7800	[latow]	[latowgroup]	0										
+#MONSTER	1	689	18400	8100	[latow]	[latowgroup]	0										
+#MONSTER	1	689	18300	7800	[latow]	[latowgroup]	0										
+																	
+#MONSTER	1	677	15700	7100	[crew]	[poison_path_group]	0										
+#MONSTER	1	677	16000	7100	[crew]	[poison_path_group]	0										
+#MONSTER	1	688	15800	6700	[basil]	[poison_path_group]	0										
+#MONSTER	1	688	15700	7200	[basil]	[poison_path_group]	0										
+																	
+//수정방 지난 통로																	
+#MONSTER	1	675	12400	30700	[asura]	[poison_path_group]	1										
+#MONSTER	1	675	12700	30400	[asura]	[poison_path_group]	1										
+#MONSTER	1	675	13100	30500	[asura]	[poison_path_group]	1										
+#MONSTER	1	675	13400	30900	[asura]	[poison_path_group]	1										
+																	
+//보스방 가는 길																	
+#MONSTER	1	689	20900	33700	[latow]	[bossroom_path_group]	1										
+#MONSTER	1	689	21100	34300	[latow]	[bossroom_path_group]	1										
+#MONSTER	1	687	21300	33900	[cyclops]	[bossroom_path_group]	1										
+#MONSTER	1	687	20800	34000	[cyclops]	[bossroom_path_group]	1										
+																	
+#MONSTER	1	689	20800	38600	[latow]	[bossroom_path_group2]	1										
+#MONSTER	1	689	21300	38900	[latow]	[bossroom_path_group2]	1										
+#MONSTER	1	687	21200	39400	[cyclops]	[bossroom_path_group2]	1										
+#MONSTER	1	687	20500	39100	[cyclops]	[bossroom_path_group2]	1										
+																	
+//1_floor갑판 미쳐버린 선원 광분한 싸이클롭스 																	
+#MONSTER	2	681	31000	43500	[crew]	[1_floor1no]	1										
+#MONSTER	2	681	32800	43800	[crew]	[1_floor2no]	1										
+#MONSTER	2	681	33500	42700	[crew]	[1_floor3no]	1										
+#MONSTER	2	681	38100	43600	[crew]	[1_floor4no]	1										
+#MONSTER	2	681	38700	42300	[crew]	[1_floor4no]	1										
+#MONSTER	2	681	40900	44800	[crew]	[1_floor5no]	1										
+#MONSTER	2	681	41500	43500	[crew]	[1_floor6no]	1										
+#MONSTER	2	681	41700	43500	[crew]	[1_floor6no]	1										
+#MONSTER	2	690	31000	43500	[cyclops]	[1_floor1no]	1										
+#MONSTER	2	690	32800	44000	[cyclops]	[1_floor2no]	1										
+#MONSTER	2	690	33600	43000	[cyclops]	[1_floor3no]	1										
+#MONSTER	2	690	38200	44000	[cyclops]	[1_floor4no]	1										
+#MONSTER	2	690	38400	42600	[cyclops]	[1_floor4no]	1										
+#MONSTER	2	690	41100	45000	[cyclops]	[1_floor5no]	1										
+#MONSTER	2	690	41500	43800	[cyclops]	[1_floor6no]	1										
+#MONSTER	2	690	43400	44300	[cyclops]	[1_floor6no]	1										
+#MONSTER	2	690	43400	42600	[cyclops]	[1_floor6no]	1										
+#MONSTER	2	692	41300	42300	[deathlatow]	[1_floor6no]	1										
+#MONSTER	2	681	41400	42100	[crew]	[1_floor6no]	1										
+#MONSTER	2	681	41000	42300	[crew]	[1_floor6no]	1										
+#MONSTER	2	692	41700	43200	[deathlatow]	[1_floor6no]	1										
+#MONSTER	2	691	43500	43500	[basilisk]	[basil2]	1										
+#MONSTER	2	691	43600	43200	[basilisk]	[basil2]	1										
+#MONSTER	2	691	43800	43900	[basilisk]	[basil2]	1										
+#MONSTER	2	681	42200	44400	[crew]	[sticktogether2]	1										
+#MONSTER	2	691	42200	44500	[basilisk]	[sticktogether2]	1										
+#MONSTER	2	681	42400	44500	[crew]	[sticktogether2]	1										
+#MONSTER	2	681	42500	42400	[crew]	[sticktogether3]	1										
+#MONSTER	2	691	42500	42500	[basilisk]	[sticktogether3]	1										
+#MONSTER	2	681	42700	42400	[crew]	[sticktogether3]	1										
+																	
+#MONSTER	2	690	36300	42300	[0]	[sticktogether1]	1										
+#MONSTER	2	681	36400	42200	[crew]	[sticktogether1]	1										
+#MONSTER	2	691	36100	42300	[0]	[sticktogether1]	1										
+#MONSTER	2	692	36300	42600	[0]	[sticktogether1]	1										
+#MONSTER	2	681	36200	44100	[crew]	[sticktogether2]	1										
+#MONSTER	2	681	36500	44400	[crew]	[sticktogether2]	1										
+#MONSTER	2	692	36600	44100	[0]	[sticktogether2]	1										
+#MONSTER	2	692	36300	43800	[0]	[sticktogether2]	1										
+																	
+//2_floor 미쳐버린 선원 죽음의 라토우																	
+#MONSTER	2	681	31600	33400	[crew]	[2_floor4no]	1										
+#MONSTER	2	681	32400	31500	[crew]	[2_floor3no]	1										
+#MONSTER	2	681	33700	30100	[crew]	[2_floor6no]	1										
+#MONSTER	2	681	33700	30400	[crew]	[2_floor6no]	1										
+#MONSTER	2	681	34400	34900	[crew]	[2_floor10no]	1										
+#MONSTER	2	681	37000	33700	[crew]	[2_floor11no]	1										
+#MONSTER	2	681	37000	34000	[crew]	[2_floor11no]	1										
+#MONSTER	2	681	38700	35500	[crew]	[2_floor12no]	1										
+#MONSTER	2	681	40100	34900	[crew]	[2_floor12no]	1										
+#MONSTER	2	681	40100	35100	[crew]	[2_floor10no]	1										
+#MONSTER	2	681	36800	30700	[crew]	[2_floor8no]	1										
+#MONSTER	2	681	40100	30600	[crew]	[2_floor9no]	1										
+#MONSTER	2	692	31700	33700	[latow]	[2_floor12no]	1										
+#MONSTER	2	692	32400	31700	[latow]	[2_floor3no]	1										
+#MONSTER	2	692	32600	31700	[latow]	[2_floor3no]	1										
+#MONSTER	2	692	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	2	692	34300	35300	[latow]	[2_floor10no]	1										
+#MONSTER	2	692	38700	35000	[latow]	[2_floor12no]	1										
+#MONSTER	2	692	36600	31000	[latow]	[2_floor8no]	1										
+#MONSTER	2	692	36600	30700	[latow]	[2_floor8no]	1										
+#MONSTER	2	692	39300	29800	[latow]	[2_floor9no]	1										
+#MONSTER	2	692	39700	30400	[latow]	[2_floor9no]	1										
+#MONSTER	2	692	39500	29800	[latow]	[2_floor9no]	1										
+#MONSTER	2	681	39800	31100	[crew]	[2_floor9no]	1										
+#MONSTER	2	681	35700	30900	[crew]	[2_floor7no]	1										
+#MONSTER	2	681	35100	30400	[crew]	[2_floor7no]	1										
+#MONSTER	2	681	33800	30900	[crew]	[2_floor6no]	1										
+#MONSTER	2	692	33900	31000	[latow]	[2_floor6no]	1										
+#MONSTER	2	692	34000	31300	[latow]	[2_floor6no]	1										
+#MONSTER	2	692	37100	30400	[latow]	[2_floor8no]	1										
+#MONSTER	2	692	35700	30100	[latow]	[2_floor7no]	1										
+#MONSTER	2	692	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	2	692	34300	35100	[latow]	[2_floor10no]	1										
+#MONSTER	2	692	34300	34600	[latow]	[2_floor10no]	1										
+#MONSTER	2	691	32100	33700	[basil]	[2_floor4no]	1										
+#MONSTER	2	691	31900	33800	[basil]	[2_floor4no]	1										
+#MONSTER	2	691	32300	33900	[basil]	[2_floor4no]	1										
+#MONSTER	2	691	32100	31300	[basil]	[2_floor3no]	1										
+#MONSTER	2	681	32100	32100	[crew]	[2_floor3no]	1										
+#MONSTER	2	691	32500	32300	[basil]	[2_floor3no]	1										
+#MONSTER	2	692	33300	32800	[latow]	[2_floor5no]	1										
+#MONSTER	2	681	33700	32800	[crew]	[2_floor5no]	1										
+#MONSTER	2	681	33700	33000	[crew]	[2_floor5no]	1										
+#MONSTER	2	681	33700	32700	[crew]	[2_floor5no]	1										
+#MONSTER	2	691	34000	32800	[basil]	[2_floor5no]	1										
+#MONSTER	2	681	37200	34500	[crew]	[2_floor11no]	1										
+#MONSTER	2	681	37700	34400	[crew]	[2_floor11no]	1										
+#MONSTER	2	692	37500	33900	[latow]	[2_floor11no]	1										
+#MONSTER	2	692	40100	35200	[latow]	[2_floor12no]	1										
+#MONSTER	2	692	40100	34800	[latow]	[2_floor12no]	1										
+#MONSTER	2	681	39600	35100	[crew]	[2_floor12no]	1										
+#MONSTER	2	681	39600	35600	[crew]	[2_floor12no]	1										
+#MONSTER	2	692	28700	34400	[latow]	[2_floor1no]	1										
+#MONSTER	2	692	29000	34500	[latow]	[2_floor1no]	1										
+#MONSTER	2	681	38400	35000	[crew]	[2_floor12no]	1										
+#MONSTER	2	692	30100	30500	[latow]	[2_floor2no]	1										
+#MONSTER	2	681	30400	30700	[crew]	[2_floor2no]	1										
+#MONSTER	2	681	29900	30800	[crew]	[2_floor2no]	1										
+#MONSTER	2	679	42400	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	2	679	42000	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	2	679	41600	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	2	679	41500	33700	[0]	[1_floorwallside1]	1										
+#MONSTER	2	679	41900	33800	[0]	[1_floorwallside1]	1										
+#MONSTER	2	679	42300	33800	[0]	[1_floorwallside1]	1										
+																	
+//3_floor 최하_floor 배지역 부패한 하이엘프 미쳐버린 선원																	
+																	
+#MONSTER	2	681	37600	22900	[crew]	[3_floor5no]	1										
+#MONSTER	2	681	37600	23100	[crew]	[3_floor5no]	1										
+																	
+#MONSTER	2	681	32600	21600	[crew]	[3_floor1no]	1										
+#MONSTER	2	680	32900	21600	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	2	681	32900	20600	[crew]	[3_floor1no]	1										
+#MONSTER	2	680	33200	20800	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	2	681	35600	21900	[crew]	[linkbehind1]	1										
+#MONSTER	2	681	35800	21700	[crew]	[linkbehind1]	1										
+#MONSTER	2	680	35900	22300	[highelf]	[linkbehind1]	1										
+																	
+#MONSTER	2	680	35900	19400	[highelf]	[3_floor3no]	1										
+#MONSTER	2	680	36200	19600	[highelf]	[3_floor3no]	1										
+#MONSTER	2	680	35700	20100	[highelf]	[3_floor3no]	1										
+#MONSTER	2	681	35400	19700	[crew]	[3_floor3no]	1										
+																	
+#MONSTER	2	681	38200	19900	[crew]	[3_floor4no]	1										
+#MONSTER	2	681	38700	19900	[crew]	[3_floor4no]	1										
+#MONSTER	2	690	38900	20300	[cyclops]	[3_floor4no]	1										
+#MONSTER	2	680	39400	19900	[highelf]	[3_floor4no]	1										
+																	
+#MONSTER	2	681	39000	22400	[crew]	[3_floor5no]	1										
+#MONSTER	2	690	39200	22600	[cyclops]	[3_floor5no]	1										
+#MONSTER	2	680	39400	22200	[highelf]	[3_floor5no]	1										
+																	
+#MONSTER	2	681	42800	21300	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	2	690	42400	21600	[cyclops]	[behindcrewlinkage1]	1										
+#MONSTER	2	681	42400	21200	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	2	680	42600	20800	[highelf]	[behindcrewlinkage1]	1										
+#MONSTER	2	680	42900	21100	[highelf]	[behindcrewlinkage1]	1										
+																	
+#MONSTER	2	680	44600	19800	[highelf]	[behindelflinkage1]	1										
+#MONSTER	2	680	44200	19400	[highelf]	[behindelflinkage1]	1										
+#MONSTER	2	681	44600	19300	[crew]	[behindelflinkage1]	1										
+																	
+#MONSTER	2	680	46100	20900	[highelf]	[behindelflinkage1]	1										
+#MONSTER	2	680	45900	21200	[highelf]	[behindelflinkage1]	1										
+#MONSTER	2	680	46100	20500	[highelf]	[behindelflinkage1]	1										
+#MONSTER	2	680	46600	21000	[highelf]	[behindelflinkage1]	1										
+																	
+#MONSTER	2	681	31900	23600	[0]	[leftgroup]	1										
+#MONSTER	2	681	31700	23600	[0]	[leftgroup]	1										
+#MONSTER	2	690	31900	23800	[0]	[leftgroup]	1										
+#MONSTER	2	680	31700	23800	[0]	[leftgroup]	1										
+																	
+#MONSTER	2	681	30700	18900	[0]	[rightgroup]	1										
+#MONSTER	2	681	30500	18800	[0]	[rightgroup]	1										
+#MONSTER	2	690	30600	18700	[0]	[rightgroup]	1										
+#MONSTER	2	680	30800	18800	[0]	[rightgroup]	1										
+																	
+#MONSTER	2	692	34000	20200	[0]	[2_floorwallside1]	1										
+#MONSTER	2	692	34000	22100	[0]	[2_floorwallside1]	1										
+																	
+#MONSTER	2	681	36900	24300	[crew]	[linkbehind1]	1										
+#MONSTER	2	681	37100	24300	[crew]	[linkbehind1]	1										
+#MONSTER	2	681	37100	24500	[crew]	[linkbehind1]	1										
+#MONSTER	2	681	36900	24500	[crew]	[linkbehind1]	1										
+																	
+#MONSTER	2	681	44800	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	2	681	44600	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	2	681	44600	23100	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	2	681	44900	23100	[crew]	[behindcrewlinkage1]	1										
+																	
+//동굴 1지역 아수라 독풍선 미쳐버린선원 독가스																	
+#MONSTER	2	682	43600	9000	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	2	682	43300	8700	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	2	682	44000	8500	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	2	681	43200	9100	[asura]	[cave1_group1]	0										
+#MONSTER	2	681	43600	8200	[asura]	[cave1_group1]	0										
+																	
+#MONSTER	2	679	41100	9800	[asura]	[poison_delete_group1]	0										
+#MONSTER	2	679	40600	10100	[asura]	[poison_delete_group1]	0										
+#MONSTER	2	682	40600	9400	[poison_baloon]	[poison_delete_group1]	0										
+#MONSTER	2	681	40600	8800	[crew]	[poison_delete_group1]	0										
+#MONSTER	2	681	41100	9100	[crew]	[poison_delete_group1]	0										
+																	
+#MONSTER	2	745	39300	9200	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	2	745	40000	9000	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	2	745	39900	9900	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	2	745	39300	10700	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	2	745	39700	11400	[gas_poison]	[poisongas_group1]	0										
+																	
+#MONSTER	2	679	38200	11000	[asura]	[poison_delete_group2]	0										
+#MONSTER	2	679	38200	10300	[asura]	[poison_delete_group2]	0										
+#MONSTER	2	679	38500	10600	[asura]	[poison_delete_group2]	0										
+#MONSTER	2	681	37900	9900	[crew]	[poison_delete_group2]	0										
+#MONSTER	2	681	37500	9800	[crew]	[poison_delete_group2]	0										
+																	
+#MONSTER	2	745	36900	10300	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	2	745	36600	10800	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	2	745	36400	9700	[gas_poison]	[poisongas_group2]	0										
+																	
+																	
+#MONSTER	2	682	37000	7700	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	2	682	36600	7800	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	2	682	36500	7500	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	2	679	36700	7200	[asura]	[poison_delete_group3]	0										
+#MONSTER	2	691	37100	7400	[basil]	[poison_delete_group3]	0										
+																	
+#MONSTER	2	745	35500	7600	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	2	745	36100	8100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	2	745	25900	7100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	2	745	35700	8300	[gas_poison]	[poisongas_group3]	0										
+																	
+#MONSTER	2	679	35400	9900	[asura]	[poison_delete_group4]	0										
+#MONSTER	2	679	35300	10300	[asura]	[poison_delete_group4]	0										
+#MONSTER	2	679	35300	10600	[asura]	[poison_delete_group4]	0										
+#MONSTER	2	682	34900	10500	[poison_baloon]	[poison_delete_group4]	0										
+#MONSTER	2	682	34700	10100	[poison_baloon]	[poison_delete_group4]	0										
+																	
+#MONSTER	2	745	34800	9100	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	2	745	35400	8900	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	2	745	34400	9500	[gas_poison]	[poisongas_group4]	0										
+																	
+#MONSTER	2	679	34700	5800	[asura]	[poison_delete_group5]	0										
+#MONSTER	2	679	34100	5700	[asura]	[poison_delete_group5]	0										
+#MONSTER	2	682	34200	5200	[poison_baloon]	[poison_delete_group5]	0										
+#MONSTER	2	682	34800	5200	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	2	745	30600	7400	[gas_poison]	[poisongas_group5]	0										
+																	
+#MONSTER	2	681	36100	10700	[crew]	[poison_delete_group5]	0										
+#MONSTER	2	680	36000	10200	[highelf]	[poison_delete_group5]	0										
+#MONSTER	2	680	35600	10600	[highelf]	[poison_delete_group5]	0										
+#MONSTER	2	682	35400	10300	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	2	679	33400	7600	[asura]	[poison_delete_group5]	0										
+#MONSTER	2	679	32800	7300	[asura]	[poison_delete_group5]	0										
+#MONSTER	2	679	32700	7700	[asura]	[poison_delete_group5]	0										
+#MONSTER	2	679	31900	7300	[asura]	[poison_delete_group5]	0										
+																	
+//동굴 2지역 독풍선 아수라 부패한 하이엘프																	
+#MONSTER	2	679	26600	8700	[0]	[0]	1										
+#MONSTER	2	680	26900	9000	[0]	[0]	1										
+#MONSTER	2	682	26700	9500	[0]	[0]	1										
+																	
+#MONSTER	2	679	27000	11700	[0]	[0]	1										
+#MONSTER	2	682	26700	11800	[0]	[0]	1										
+																	
+#MONSTER	2	679	13000	7500	[0]	[0]	1										
+#MONSTER	2	682	13200	7300	[0]	[0]	1										
+#MONSTER	2	680	13600	7900	[0]	[0]	1										
+																	
+#MONSTER	2	682	25000	10800	[0]	[0]	1										
+  //소환 몬스터 [독우물소환]																	
+#MONSTER	2	682	26600	10400	[pond_poison]	[poison_summon1]	0										
+#MONSTER	2	682	26100	10600	[pond_poison]	[poison_summon1]	0										
+#MONSTER	2	682	26000	10000	[pond_poison]	[poison_summon1]	0										
+#MONSTER	2	691	26100	10500	[pond_poison]	[poison_summon1]	0										
+#MONSTER	2	691	26000	10200	[pond_poison]	[poison_summon1]	0										
+																	
+#MONSTER	2	682	25600	12100	[pond_poison]	[poison_summon2]	0										
+#MONSTER	2	691	25000	12000	[pond_poison]	[poison_summon2]	0										
+#MONSTER	2	691	25300	11300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	2	679	25200	12300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	2	679	25500	11000	[pond_poison]	[poison_summon2]	0										
+																	
+#MONSTER	2	682	24900	10100	[pond_poison]	[poison_summon3]	0										
+#MONSTER	2	682	24500	10500	[pond_poison]	[poison_summon3]	0										
+#MONSTER	2	682	14599	9800	[pond_poison]	[poison_summon3]	0										
+#MONSTER	2	691	24500	10700	[pond_poison]	[poison_summon3]	0										
+#MONSTER	2	691	14599	10000	[pond_poison]	[poison_summon3]	0										
+																	
+#MONSTER	2	682	23600	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	2	682	23200	11000	[pond_poison]	[poison_summon4]	0										
+#MONSTER	2	691	22700	10700	[pond_poison]	[poison_summon4]	0										
+#MONSTER	2	691	23700	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	2	692	23200	11200	[pond_poison]	[poison_summon4]	0										
+#MONSTER	2	692	22700	10900	[pond_poison]	[poison_summon4]	0										
+																	
+#MONSTER	2	682	22000	10100	[pond_poison]	[poison_summon5]	0										
+#MONSTER	2	682	22000	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	2	691	22600	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	2	691	22000	10300	[pond_poison]	[poison_summon5]	0										
+#MONSTER	2	692	22300	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	2	692	22600	10000	[pond_poison]	[poison_summon5]	0										
+																	
+//동굴 3지역 아수라 미쳐버린 선원 독풍선 부패한 하이엘프																	
+#MONSTER	2	682	11800	14600	[poison_baloon]	[link1]	1										
+#MONSTER	2	681	12000	14600	[crew]	[link1]	1										
+#MONSTER	2	680	11900	14400	[elf]	[link1]	1										
+#MONSTER	2	691	11800	14900	[basil]	[link1]	1										
+#MONSTER	2	682	12900	15200	[poison_baloon]	[link1]	1										
+#MONSTER	2	681	13300	15200	[crew]	[link1]	1										
+#MONSTER	2	680	13200	15000	[elf]	[link1]	1										
+#MONSTER	2	691	13100	15400	[basil]	[link1]	1										
+																	
+#MONSTER	2	682	11800	14600	[poison_baloon]	[summon_link1]	0										
+#MONSTER	2	681	12000	14600	[crew]	[summon_link1]	0										
+#MONSTER	2	680	11900	14400	[elf]	[summon_link1]	0										
+#MONSTER	2	691	11800	14900	[basil]	[summon_link1]	0										
+#MONSTER	2	682	12900	15200	[poison_baloon]	[summon_link1]	0										
+#MONSTER	2	681	13300	15200	[crew]	[summon_link1]	0										
+#MONSTER	2	680	13200	15000	[elf]	[summon_link1]	0										
+#MONSTER	2	691	13100	15400	[basil]	[summon_link1]	0										
+																	
+#MONSTER	2	692	12300	15900	[latow]	[link2]	1										
+#MONSTER	2	692	11600	17000	[latow]	[link2]	1										
+#MONSTER	2	692	12000	17100	[latow]	[link2]	1										
+#MONSTER	2	692	11800	17400	[latow]	[link2]	1										
+#MONSTER	2	692	11900	17100	[latow]	[link2]	1										
+#MONSTER	2	692	10900	17700	[latow]	[link2]	1										
+																	
+#MONSTER	2	692	12300	15900	[latow]	[summon_link2]	0										
+#MONSTER	2	692	11600	17000	[latow]	[summon_link2]	0										
+#MONSTER	2	692	12000	17100	[latow]	[summon_link2]	0										
+#MONSTER	2	692	11800	17400	[latow]	[summon_link2]	0										
+#MONSTER	2	692	11900	17100	[latow]	[summon_link2]	0										
+#MONSTER	2	692	10900	17700	[latow]	[summon_link2]	0										
+																	
+#MONSTER	2	692	12900	15900	[latow]	[link3]	1										
+#MONSTER	2	692	13700	16900	[latow]	[link3]	1										
+#MONSTER	2	692	14100	16900	[latow]	[link3]	1										
+#MONSTER	2	692	14000	16600	[latow]	[link3]	1										
+#MONSTER	2	692	14000	17300	[latow]	[link3]	1										
+																	
+#MONSTER	2	692	12900	15900	[latow]	[summon_link3]	0										
+#MONSTER	2	692	13700	16900	[latow]	[summon_link3]	0										
+#MONSTER	2	692	14100	16900	[latow]	[summon_link3]	0										
+#MONSTER	2	692	14000	16600	[latow]	[summon_link3]	0										
+#MONSTER	2	692	14000	17300	[latow]	[summon_link3]	0										
+																	
+#MONSTER	2	682	15800	18100	[poison_baloon]	[link4]	1										
+#MONSTER	2	679	15800	17700	[asura]	[link4]	1										
+#MONSTER	2	681	16200	17700	[crew]	[link4]	1										
+#MONSTER	2	680	16400	18100	[elf]	[link4]	1										
+#MONSTER	2	682	18100	18800	[poison_baloon]	[link4]	1										
+#MONSTER	2	683	18200	19200	[asura]	[link4]	1										
+#MONSTER	2	681	18500	18700	[crew]	[link4]	1										
+#MONSTER	2	680	18700	19200	[elf]	[link4]	1										
+																	
+#MONSTER	2	682	15800	18100	[poison_baloon]	[summon_link4]	0										
+#MONSTER	2	679	15800	17700	[asura]	[summon_link4]	0										
+#MONSTER	2	681	16200	17700	[crew]	[summon_link4]	0										
+#MONSTER	2	680	16400	18100	[elf]	[summon_link4]	0										
+#MONSTER	2	682	18100	18800	[poison_baloon]	[summon_link4]	0										
+#MONSTER	2	683	18200	19200	[asura]	[summon_link4]	0										
+#MONSTER	2	681	18500	18700	[crew]	[summon_link4]	0										
+#MONSTER	2	680	18700	19200	[elf]	[summon_link4]	0										
+																	
+#MONSTER	2	682	13100	19100	[poison_baloon]	[link5]	1										
+#MONSTER	2	679	12800	18800	[asura]	[link5]	1										
+#MONSTER	2	681	12800	19300	[crew]	[link5]	1										
+#MONSTER	2	680	13200	18800	[elf]	[link5]	1										
+#MONSTER	2	682	11800	19300	[poison_baloon]	[link5]	1										
+#MONSTER	2	679	11800	19700	[asura]	[link5]	1										
+#MONSTER	2	681	11400	19400	[crew]	[link5]	1										
+#MONSTER	2	680	11400	19900	[elf]	[link5]	1										
+																	
+#MONSTER	2	682	13100	19100	[poison_baloon]	[summon_link5]	0										
+#MONSTER	2	679	12800	18800	[asura]	[summon_link5]	0										
+#MONSTER	2	681	12800	19300	[crew]	[summon_link5]	0										
+#MONSTER	2	680	13200	18800	[elf]	[summon_link5]	0										
+#MONSTER	2	682	11800	19300	[poison_baloon]	[summon_link5]	0										
+#MONSTER	2	679	11800	19700	[asura]	[summon_link5]	0										
+#MONSTER	2	681	11400	19400	[crew]	[summon_link5]	0										
+#MONSTER	2	680	11400	19900	[elf]	[summon_link5]	0										
+																	
+#MONSTER	2	682	10600	16700	[poison_baloon]	[link_6]	1										
+#MONSTER	2	679	10600	16400	[asura]	[link_6]	1										
+#MONSTER	2	681	10300	16400	[crew]	[link_6]	1										
+#MONSTER	2	680	10300	16900	[elf]	[link_6]	1										
+#MONSTER	2	691	10500	17300	[basil]	[link_6]	1										
+#MONSTER	2	682	9500	15700	[poison_baloon]	[link_6]	1										
+#MONSTER	2	679	9900	15500	[asura]	[link_6]	1										
+#MONSTER	2	681	9400	15300	[crew]	[link_6]	1										
+#MONSTER	2	680	9000	15600	[elf]	[link_6]	1										
+																	
+#MONSTER	2	682	10600	16700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	2	679	10600	16400	[asura]	[summon_link6]	0										
+#MONSTER	2	681	10300	16400	[crew]	[summon_link6]	0										
+#MONSTER	2	680	10300	16900	[elf]	[summon_link6]	0										
+#MONSTER	2	691	10500	17300	[basil]	[summon_link6]	0										
+#MONSTER	2	682	9500	15700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	2	679	9900	15500	[asura]	[summon_link6]	0										
+#MONSTER	2	681	9400	15300	[crew]	[summon_link6]	0										
+#MONSTER	2	680	9000	15600	[elf]	[summon_link6]	0										
+																	
+//종유동굴 독풍선 부패한 하이엘프																	
+#MONSTER	2	760	7900	24000	[0]	[poison_trap11]	1										
+#MONSTER	2	680	7800	24700	[highelf]	[poison_trap1]	1										
+#MONSTER	2	682	7800	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	2	682	8000	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	2	680	7900	23800	[highelf]	[poison_trap1]	1										
+																	
+#MONSTER	2	760	8000	25000	[0]	[poison_trap22]	1										
+#MONSTER	2	682	7900	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	2	682	8100	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	2	680	7700	25400	[highelf]	[poison_trap2]	1										
+#MONSTER	2	680	8300	25600	[highelf]	[poison_trap2]	1										
+																	
+#MONSTER	2	760	7100	26300	[0]	[poison_trap3]	1										
+#MONSTER	2	760	8100	26900	[0]	[poison_trap4]	1										
+																	
+#MONSTER	2	760	7200	28500	[0]	[poison_trap55]	1										
+#MONSTER	2	680	7200	28600	[highelf]	[poison_trap5]	1										
+#MONSTER	2	680	6800	28400	[highelf]	[poison_trap5]	1										
+#MONSTER	2	682	6900	28900	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	2	682	7300	29000	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	2	680	7000	29400	[highelf]	[poison_trap5]	1										
+																	
+#MONSTER	2	760	6600	29900	[0]	[poison_trap6]	1										
+#MONSTER	2	760	8100	29700	[0]	[poison_trap7]	1										
+																	
+#MONSTER	2	680	7400	27200	[highelf]	[poison_trap8]	1										
+#MONSTER	2	680	7200	26900	[highelf]	[poison_trap8]	1										
+#MONSTER	2	680	7700	27100	[highelf]	[poison_trap8]	1										
+#MONSTER	2	680	7800	27400	[highelf]	[poison_trap8]	1										
+#MONSTER	2	680	7000	27000	[highelf]	[poison_trap8]	1										
+																	
+//수정동굴 아수라(중간 보스)																	
+#MONSTER	2	726	17700	28800	[boss_asura]	[mid_boss]	0										
+																	
+#MONSTER	2	679	16800	30000	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	2	679	16300	29400	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	2	679	18800	29200	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	2	679	18100	29800	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	2	679	19400	27900	[asura]	[mid_bossroom_summon1]	0										
+																	
+#MONSTER	2	682	19400	27500	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	2	682	18400	29700	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	2	682	16800	29800	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	2	682	16500	29400	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	2	682	17200	27700	[poison_baloon]	[mid_bossroom_summon2]	0										
+																	
+#MONSTER	2	692	19400	27500	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	2	692	18400	29700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	2	692	16800	29800	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	2	692	16500	29400	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	2	692	17200	27700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	2	679	16800	30000	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	2	679	16300	29400	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	2	679	18800	29200	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	2	679	18100	29800	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	2	679	19400	27900	[asura]	[mid_bossroom_summon3]	0										
+																	
+//보스방 선장 바르시아(보스)																	
+#MONSTER	2	731	11100	41300	[stoneguard1]	[stoneguard]	0										
+#MONSTER	2	731	11100	44200	[stoneguard2]	[stoneguard]	0										
+#MONSTER	2	731	14600	44200	[stoneguard3]	[stoneguard]	0										
+#MONSTER	2	731	14600	41200	[stoneguard4]	[stoneguard]	0										
+#MONSTER	2	682	14800	41400	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	2	682	14300	41300	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	2	682	14300	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	2	682	14800	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	2	682	14300	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	2	682	14300	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	2	682	14900	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	2	682	14900	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	2	682	11300	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	2	682	11400	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	2	682	10800	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	2	682	10700	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	2	682	11100	41600	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	2	682	11500	41400	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	2	682	11200	41000	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	2	682	10600	41300	[bosssummon]	[bossroom_mob_summon4]	0										
+																	
+#MONSTER	2	751	14800	41400	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	2	682	14300	41300	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	2	690	14300	41600	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	2	691	14800	41600	[boss_baby]	[mini_boss_summon1]	0										
+																	
+#MONSTER	2	752	14800	41400	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	2	682	14300	41300	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	2	690	14300	41600	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	2	691	14800	41600	[boss_baby]	[mini_boss_summon2]	0										
+																	
+#MONSTER	2	753	14300	44300	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	2	682	14300	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	2	690	14900	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	2	691	14900	44300	[boss_baby]	[mini_boss_summon3]	0										
+																	
+#MONSTER	2	754	11300	44000	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	2	682	11400	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	2	690	10800	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	2	691	10700	44000	[boss_baby]	[mini_boss_summon4]	0										
+																	
+#MONSTER	2	751	11100	41600	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	2	752	11500	41400	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	2	753	11200	41000	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	2	754	10600	41300	[boss_baby]	[mini_boss_summon5]	0										
+																	
+#MONSTER	2	679	14300	44300	[monstersummon]	[standard_mob1]	0										
+#MONSTER	2	680	14300	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	2	681	14900	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	2	691	14900	44300	[monstersummon]	[standard_mob1]	0										
+																	
+#MONSTER	2	680	11300	44000	[monstersummon]	[standard_mob2]	0										
+#MONSTER	2	681	11400	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	2	682	10800	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	2	690	10700	44000	[monstersummon]	[standard_mob2]	0										
+																	
+#MONSTER	2	679	11100	41600	[monstersummon]	[standard_mob3]	0										
+#MONSTER	2	680	11500	41400	[monstersummon]	[standard_mob3]	0										
+#MONSTER	2	681	11200	41000	[monstersummon]	[standard_mob3]	0										
+#MONSTER	2	682	10600	41300	[monstersummon]	[standard_mob3]	0										
+																	
+//독우물 지난 통로																	
+#MONSTER	2	692	18900	8100	[latow]	[latowgroup]	0										
+#MONSTER	2	692	18800	7800	[latow]	[latowgroup]	0										
+#MONSTER	2	692	18400	8100	[latow]	[latowgroup]	0										
+#MONSTER	2	692	18300	7800	[latow]	[latowgroup]	0										
+																	
+#MONSTER	2	681	15700	7100	[crew]	[poison_path_group]	0										
+#MONSTER	2	681	16000	7100	[crew]	[poison_path_group]	0										
+#MONSTER	2	691	15800	6700	[basil]	[poison_path_group]	0										
+#MONSTER	2	691	15700	7200	[basil]	[poison_path_group]	0										
+																	
+//수정방 지난 통로																	
+#MONSTER	2	679	12400	30700	[asura]	[poison_path_group]	1										
+#MONSTER	2	679	12700	30400	[asura]	[poison_path_group]	1										
+#MONSTER	2	679	13100	30500	[asura]	[poison_path_group]	1										
+#MONSTER	2	679	13400	30900	[asura]	[poison_path_group]	1										
+																	
+//보스방 가는 길																	
+#MONSTER	2	692	20900	33700	[latow]	[bossroom_path_group]	1										
+#MONSTER	2	692	21100	34300	[latow]	[bossroom_path_group]	1										
+#MONSTER	2	690	21300	33900	[cyclops]	[bossroom_path_group]	1										
+#MONSTER	2	690	20800	34000	[cyclops]	[bossroom_path_group]	1										
+																	
+#MONSTER	2	692	20800	38600	[latow]	[bossroom_path_group2]	1										
+#MONSTER	2	692	21300	38900	[latow]	[bossroom_path_group2]	1										
+#MONSTER	2	690	21200	39400	[cyclops]	[bossroom_path_group2]	1										
+#MONSTER	2	690	20500	39100	[cyclops]	[bossroom_path_group2]	1										
+																	
+																	
+//1_floor갑판 미쳐버린 선원 광분한 싸이클롭스 																	
+#MONSTER	3	685	31000	43500	[crew]	[1_floor1no]	1										
+#MONSTER	3	685	32800	43800	[crew]	[1_floor2no]	1										
+#MONSTER	3	685	33500	42700	[crew]	[1_floor3no]	1										
+#MONSTER	3	685	38100	43600	[crew]	[1_floor4no]	1										
+#MONSTER	3	685	38700	42300	[crew]	[1_floor4no]	1										
+#MONSTER	3	685	40900	44800	[crew]	[1_floor5no]	1										
+#MONSTER	3	685	41500	43500	[crew]	[1_floor6no]	1										
+#MONSTER	3	685	41700	43500	[crew]	[1_floor6no]	1										
+#MONSTER	3	693	31000	43500	[cyclops]	[1_floor1no]	1										
+#MONSTER	3	693	32800	44000	[cyclops]	[1_floor2no]	1										
+#MONSTER	3	693	33600	43000	[cyclops]	[1_floor3no]	1										
+#MONSTER	3	693	38200	44000	[cyclops]	[1_floor4no]	1										
+#MONSTER	3	693	38400	42600	[cyclops]	[1_floor4no]	1										
+#MONSTER	3	693	41100	45000	[cyclops]	[1_floor5no]	1										
+#MONSTER	3	693	41500	43800	[cyclops]	[1_floor6no]	1										
+#MONSTER	3	693	43400	44300	[cyclops]	[1_floor6no]	1										
+#MONSTER	3	693	43400	42600	[cyclops]	[1_floor6no]	1										
+#MONSTER	3	695	41300	42300	[deathlatow]	[1_floor6no]	1										
+#MONSTER	3	685	41400	42100	[crew]	[1_floor6no]	1										
+#MONSTER	3	685	41000	42300	[crew]	[1_floor6no]	1										
+#MONSTER	3	695	41700	43200	[deathlatow]	[1_floor6no]	1										
+#MONSTER	3	694	43500	43500	[basilisk]	[basil2]	1										
+#MONSTER	3	694	43600	43200	[basilisk]	[basil2]	1										
+#MONSTER	3	694	43800	43900	[basilisk]	[basil2]	1										
+#MONSTER	3	685	42200	44400	[crew]	[sticktogether2]	1										
+#MONSTER	3	694	42200	44500	[basilisk]	[sticktogether2]	1										
+#MONSTER	3	685	42400	44500	[crew]	[sticktogether2]	1										
+#MONSTER	3	685	42500	42400	[crew]	[sticktogether3]	1										
+#MONSTER	3	694	42500	42500	[basilisk]	[sticktogether3]	1										
+#MONSTER	3	685	42700	42400	[crew]	[sticktogether3]	1										
+																	
+#MONSTER	3	693	36300	42300	[0]	[sticktogether1]	1										
+#MONSTER	3	685	36400	42200	[crew]	[sticktogether1]	1										
+#MONSTER	3	694	36100	42300	[0]	[sticktogether1]	1										
+#MONSTER	3	695	36300	42600	[0]	[sticktogether1]	1										
+#MONSTER	3	685	36200	44100	[crew]	[sticktogether2]	1										
+#MONSTER	3	685	36500	44400	[crew]	[sticktogether2]	1										
+#MONSTER	3	695	36600	44100	[0]	[sticktogether2]	1										
+#MONSTER	3	695	36300	43800	[0]	[sticktogether2]	1										
+																	
+//2_floor 미쳐버린 선원 죽음의 라토우																	
+#MONSTER	3	685	31600	33400	[crew]	[2_floor4no]	1										
+#MONSTER	3	685	32400	31500	[crew]	[2_floor3no]	1										
+#MONSTER	3	685	33700	30100	[crew]	[2_floor6no]	1										
+#MONSTER	3	685	33700	30400	[crew]	[2_floor6no]	1										
+#MONSTER	3	685	34400	34900	[crew]	[2_floor10no]	1										
+#MONSTER	3	685	37000	33700	[crew]	[2_floor11no]	1										
+#MONSTER	3	685	37000	34000	[crew]	[2_floor11no]	1										
+#MONSTER	3	685	38700	35500	[crew]	[2_floor12no]	1										
+#MONSTER	3	685	40100	34900	[crew]	[2_floor12no]	1										
+#MONSTER	3	685	40100	35100	[crew]	[2_floor10no]	1										
+#MONSTER	3	685	36800	30700	[crew]	[2_floor8no]	1										
+#MONSTER	3	685	40100	30600	[crew]	[2_floor9no]	1										
+#MONSTER	3	695	31700	33700	[latow]	[2_floor12no]	1										
+#MONSTER	3	695	32400	31700	[latow]	[2_floor3no]	1										
+#MONSTER	3	695	32600	31700	[latow]	[2_floor3no]	1										
+#MONSTER	3	695	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	3	695	34300	35300	[latow]	[2_floor10no]	1										
+#MONSTER	3	695	38700	35000	[latow]	[2_floor12no]	1										
+#MONSTER	3	695	36600	31000	[latow]	[2_floor8no]	1										
+#MONSTER	3	695	36600	30700	[latow]	[2_floor8no]	1										
+#MONSTER	3	695	39300	29800	[latow]	[2_floor9no]	1										
+#MONSTER	3	695	39700	30400	[latow]	[2_floor9no]	1										
+#MONSTER	3	695	39500	29800	[latow]	[2_floor9no]	1										
+#MONSTER	3	685	39800	31100	[crew]	[2_floor9no]	1										
+#MONSTER	3	685	35700	30900	[crew]	[2_floor7no]	1										
+#MONSTER	3	685	35100	30400	[crew]	[2_floor7no]	1										
+#MONSTER	3	685	33800	30900	[crew]	[2_floor6no]	1										
+#MONSTER	3	695	33900	31000	[latow]	[2_floor6no]	1										
+#MONSTER	3	695	34000	31300	[latow]	[2_floor6no]	1										
+#MONSTER	3	695	37100	30400	[latow]	[2_floor8no]	1										
+#MONSTER	3	695	35700	30100	[latow]	[2_floor7no]	1										
+#MONSTER	3	695	33300	30400	[latow]	[2_floor8no]	1										
+#MONSTER	3	695	34300	35100	[latow]	[2_floor10no]	1										
+#MONSTER	3	695	34300	34600	[latow]	[2_floor10no]	1										
+#MONSTER	3	694	32100	33700	[basil]	[2_floor4no]	1										
+#MONSTER	3	694	31900	33800	[basil]	[2_floor4no]	1										
+#MONSTER	3	694	32300	33900	[basil]	[2_floor4no]	1										
+#MONSTER	3	694	32100	31300	[basil]	[2_floor3no]	1										
+#MONSTER	3	685	32100	32100	[crew]	[2_floor3no]	1										
+#MONSTER	3	694	32500	32300	[basil]	[2_floor3no]	1										
+#MONSTER	3	695	33300	32800	[latow]	[2_floor5no]	1										
+#MONSTER	3	685	33700	32800	[crew]	[2_floor5no]	1										
+#MONSTER	3	685	33700	33000	[crew]	[2_floor5no]	1										
+#MONSTER	3	685	33700	32700	[crew]	[2_floor5no]	1										
+#MONSTER	3	694	34000	32800	[basil]	[2_floor5no]	1										
+#MONSTER	3	685	37200	34500	[crew]	[2_floor11no]	1										
+#MONSTER	3	685	37700	34400	[crew]	[2_floor11no]	1										
+#MONSTER	3	695	37500	33900	[latow]	[2_floor11no]	1										
+#MONSTER	3	695	40100	35200	[latow]	[2_floor12no]	1										
+#MONSTER	3	695	40100	34800	[latow]	[2_floor12no]	1										
+#MONSTER	3	685	39600	35100	[crew]	[2_floor12no]	1										
+#MONSTER	3	685	39600	35600	[crew]	[2_floor12no]	1										
+#MONSTER	3	695	28700	34400	[latow]	[2_floor1no]	1										
+#MONSTER	3	695	29000	34500	[latow]	[2_floor1no]	1										
+#MONSTER	3	685	38400	35000	[crew]	[2_floor12no]	1										
+#MONSTER	3	695	30100	30500	[latow]	[2_floor2no]	1										
+#MONSTER	3	685	30400	30700	[crew]	[2_floor2no]	1										
+#MONSTER	3	685	29900	30800	[crew]	[2_floor2no]	1										
+#MONSTER	3	683	42400	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	3	683	42000	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	3	683	41600	31500	[0]	[1_floorwallside1]	1										
+#MONSTER	3	683	41500	33700	[0]	[1_floorwallside1]	1										
+#MONSTER	3	683	41900	33800	[0]	[1_floorwallside1]	1										
+#MONSTER	3	683	42300	33800	[0]	[1_floorwallside1]	1										
+																	
+//3_floor 최하_floor 배지역 부패한 하이엘프 미쳐버린 선원																	
+																	
+#MONSTER	3	685	37600	22900	[crew]	[3_floor5no]	1										
+#MONSTER	3	685	37600	23100	[crew]	[3_floor5no]	1										
+																	
+#MONSTER	3	685	32600	21600	[crew]	[3_floor1no]	1										
+#MONSTER	3	684	32900	21600	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	3	685	32900	20600	[crew]	[3_floor1no]	1										
+#MONSTER	3	684	33200	20800	[highelf]	[3_floor1no]	1										
+																	
+#MONSTER	3	685	35600	21900	[crew]	[linkbehind1]	1										
+#MONSTER	3	685	35800	21700	[crew]	[linkbehind1]	1										
+#MONSTER	3	684	35900	22300	[highelf]	[linkbehind1]	1										
+																	
+#MONSTER	3	684	35900	19400	[highelf]	[3_floor3no]	1										
+#MONSTER	3	684	36200	19600	[highelf]	[3_floor3no]	1										
+#MONSTER	3	684	35700	20100	[highelf]	[3_floor3no]	1										
+#MONSTER	3	685	35400	19700	[crew]	[3_floor3no]	1										
+																	
+#MONSTER	3	685	38200	19900	[crew]	[3_floor4no]	1										
+#MONSTER	3	685	38700	19900	[crew]	[3_floor4no]	1										
+#MONSTER	3	693	38900	20300	[cyclops]	[3_floor4no]	1										
+#MONSTER	3	684	39400	19900	[highelf]	[3_floor4no]	1										
+																	
+#MONSTER	3	685	39000	22400	[crew]	[3_floor5no]	1										
+#MONSTER	3	693	39200	22600	[cyclops]	[3_floor5no]	1										
+#MONSTER	3	684	39400	22200	[highelf]	[3_floor5no]	1										
+																	
+#MONSTER	3	685	42800	21300	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	3	693	42400	21600	[cyclops]	[behindcrewlinkage1]	1										
+#MONSTER	3	685	42400	21200	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	3	684	42600	20800	[highelf]	[behindcrewlinkage1]	1										
+#MONSTER	3	684	42900	21100	[highelf]	[behindcrewlinkage1]	1										
+																	
+#MONSTER	3	684	44600	19800	[highelf]	[behindelflinkage1]	1										
+#MONSTER	3	684	44200	19400	[highelf]	[behindelflinkage1]	1										
+#MONSTER	3	685	44600	19300	[crew]	[behindelflinkage1]	1										
+																	
+#MONSTER	3	684	46100	20900	[highelf]	[behindelflinkage1]	1										
+#MONSTER	3	684	45900	21200	[highelf]	[behindelflinkage1]	1										
+#MONSTER	3	684	46100	20500	[highelf]	[behindelflinkage1]	1										
+#MONSTER	3	684	46600	21000	[highelf]	[behindelflinkage1]	1										
+																	
+#MONSTER	3	685	31900	23600	[0]	[leftgroup]	1										
+#MONSTER	3	685	31700	23600	[0]	[leftgroup]	1										
+#MONSTER	3	693	31900	23800	[0]	[leftgroup]	1										
+#MONSTER	3	684	31700	23800	[0]	[leftgroup]	1										
+																	
+#MONSTER	3	685	30700	18900	[0]	[rightgroup]	1										
+#MONSTER	3	685	30500	18800	[0]	[rightgroup]	1										
+#MONSTER	3	693	30600	18700	[0]	[rightgroup]	1										
+#MONSTER	3	684	30800	18800	[0]	[rightgroup]	1										
+																	
+#MONSTER	3	695	34000	20200	[0]	[2_floorwallside1]	1										
+#MONSTER	3	695	34000	22100	[0]	[2_floorwallside1]	1										
+																	
+#MONSTER	3	685	36900	24300	[crew]	[linkbehind1]	1										
+#MONSTER	3	685	37100	24300	[crew]	[linkbehind1]	1										
+#MONSTER	3	685	37100	24500	[crew]	[linkbehind1]	1										
+#MONSTER	3	685	36900	24500	[crew]	[linkbehind1]	1										
+																	
+#MONSTER	3	685	44800	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	3	685	44600	22900	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	3	685	44600	23100	[crew]	[behindcrewlinkage1]	1										
+#MONSTER	3	685	44900	23100	[crew]	[behindcrewlinkage1]	1										
+																	
+//동굴 1지역 아수라 독풍선 미쳐버린선원 독가스																	
+#MONSTER	3	686	43600	9000	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	3	686	43300	8700	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	3	686	44000	8500	[poison_baloon]	[cave1_group1]	0										
+#MONSTER	3	685	43200	9100	[asura]	[cave1_group1]	0										
+#MONSTER	3	685	43600	8200	[asura]	[cave1_group1]	0										
+																	
+#MONSTER	3	683	41100	9800	[asura]	[poison_delete_group1]	0										
+#MONSTER	3	683	40600	10100	[asura]	[poison_delete_group1]	0										
+#MONSTER	3	686	40600	9400	[poison_baloon]	[poison_delete_group1]	0										
+#MONSTER	3	685	40600	8800	[crew]	[poison_delete_group1]	0										
+#MONSTER	3	685	41100	9100	[crew]	[poison_delete_group1]	0										
+																	
+#MONSTER	3	746	39300	9200	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	3	746	40000	9000	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	3	746	39900	9900	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	3	746	39300	10700	[gas_poison]	[poisongas_group1]	0										
+#MONSTER	3	746	39700	11400	[gas_poison]	[poisongas_group1]	0										
+																	
+#MONSTER	3	683	38200	11000	[asura]	[poison_delete_group2]	0										
+#MONSTER	3	683	38200	10300	[asura]	[poison_delete_group2]	0										
+#MONSTER	3	683	38500	10600	[asura]	[poison_delete_group2]	0										
+#MONSTER	3	685	37900	9900	[crew]	[poison_delete_group2]	0										
+#MONSTER	3	685	37500	9800	[crew]	[poison_delete_group2]	0										
+																	
+#MONSTER	3	746	36900	10300	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	3	746	36600	10800	[gas_poison]	[poisongas_group2]	0										
+#MONSTER	3	746	36400	9700	[gas_poison]	[poisongas_group2]	0										
+																	
+																	
+#MONSTER	3	686	37000	7700	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	3	686	36600	7800	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	3	686	36500	7500	[poison_baloon]	[poison_delete_group3]	0										
+#MONSTER	3	683	36700	7200	[asura]	[poison_delete_group3]	0										
+#MONSTER	3	694	37100	7400	[basil]	[poison_delete_group3]	0										
+																	
+#MONSTER	3	746	35500	7600	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	3	746	36100	8100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	3	746	25900	7100	[gas_poison]	[poisongas_group3]	0										
+#MONSTER	3	746	35700	8300	[gas_poison]	[poisongas_group3]	0										
+																	
+#MONSTER	3	683	35400	9900	[asura]	[poison_delete_group4]	0										
+#MONSTER	3	683	35300	10300	[asura]	[poison_delete_group4]	0										
+#MONSTER	3	683	35300	10600	[asura]	[poison_delete_group4]	0										
+#MONSTER	3	686	34900	10500	[poison_baloon]	[poison_delete_group4]	0										
+#MONSTER	3	686	34700	10100	[poison_baloon]	[poison_delete_group4]	0										
+																	
+#MONSTER	3	746	34800	9100	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	3	746	35400	8900	[gas_poison]	[poisongas_group4]	0										
+#MONSTER	3	746	34400	9500	[gas_poison]	[poisongas_group4]	0										
+																	
+#MONSTER	3	683	34700	5800	[asura]	[poison_delete_group5]	0										
+#MONSTER	3	683	34100	5700	[asura]	[poison_delete_group5]	0										
+#MONSTER	3	686	34200	5200	[poison_baloon]	[poison_delete_group5]	0										
+#MONSTER	3	686	34800	5200	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	3	746	30600	7400	[gas_poison]	[poisongas_group5]	0										
+																	
+#MONSTER	3	685	36100	10700	[crew]	[poison_delete_group5]	0										
+#MONSTER	3	684	36000	10200	[highelf]	[poison_delete_group5]	0										
+#MONSTER	3	684	35600	10600	[highelf]	[poison_delete_group5]	0										
+#MONSTER	3	686	35400	10300	[poison_baloon]	[poison_delete_group5]	0										
+																	
+#MONSTER	3	683	33400	7600	[asura]	[poison_delete_group5]	0										
+#MONSTER	3	683	32800	7300	[asura]	[poison_delete_group5]	0										
+#MONSTER	3	683	32700	7700	[asura]	[poison_delete_group5]	0										
+#MONSTER	3	683	31900	7300	[asura]	[poison_delete_group5]	0										
+																	
+//동굴 2지역 독풍선 아수라 부패한 하이엘프																	
+#MONSTER	3	683	26600	8700	[0]	[0]	1										
+#MONSTER	3	684	26900	9000	[0]	[0]	1										
+#MONSTER	3	686	26700	9500	[0]	[0]	1										
+																	
+#MONSTER	3	683	27000	11700	[0]	[0]	1										
+#MONSTER	3	686	26700	11800	[0]	[0]	1										
+																	
+#MONSTER	3	683	13000	7500	[0]	[0]	1										
+#MONSTER	3	686	13200	7300	[0]	[0]	1										
+#MONSTER	3	684	13600	7900	[0]	[0]	1										
+																	
+#MONSTER	3	686	25000	10800	[0]	[0]	1										
+  //소환 몬스터 [독우물소환]																	
+#MONSTER	3	686	26600	10400	[pond_poison]	[poison_summon1]	0										
+#MONSTER	3	686	26100	10600	[pond_poison]	[poison_summon1]	0										
+#MONSTER	3	686	26000	10000	[pond_poison]	[poison_summon1]	0										
+#MONSTER	3	694	26100	10500	[pond_poison]	[poison_summon1]	0										
+#MONSTER	3	694	26000	10200	[pond_poison]	[poison_summon1]	0										
+																	
+#MONSTER	3	686	25600	12100	[pond_poison]	[poison_summon2]	0										
+#MONSTER	3	694	25000	12000	[pond_poison]	[poison_summon2]	0										
+#MONSTER	3	694	25300	11300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	3	683	25200	12300	[pond_poison]	[poison_summon2]	0										
+#MONSTER	3	683	25500	11000	[pond_poison]	[poison_summon2]	0										
+																	
+#MONSTER	3	686	24900	10100	[pond_poison]	[poison_summon3]	0										
+#MONSTER	3	686	24500	10500	[pond_poison]	[poison_summon3]	0										
+#MONSTER	3	686	14599	9800	[pond_poison]	[poison_summon3]	0										
+#MONSTER	3	694	24500	10700	[pond_poison]	[poison_summon3]	0										
+#MONSTER	3	694	14599	10000	[pond_poison]	[poison_summon3]	0										
+																	
+#MONSTER	3	686	23600	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	3	686	23200	11000	[pond_poison]	[poison_summon4]	0										
+#MONSTER	3	694	22700	10700	[pond_poison]	[poison_summon4]	0										
+#MONSTER	3	694	23700	10500	[pond_poison]	[poison_summon4]	0										
+#MONSTER	3	695	23200	11200	[pond_poison]	[poison_summon4]	0										
+#MONSTER	3	695	22700	10900	[pond_poison]	[poison_summon4]	0										
+																	
+#MONSTER	3	686	22000	10100	[pond_poison]	[poison_summon5]	0										
+#MONSTER	3	686	22000	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	3	694	22600	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	3	694	22000	10300	[pond_poison]	[poison_summon5]	0										
+#MONSTER	3	695	22300	9600	[pond_poison]	[poison_summon5]	0										
+#MONSTER	3	695	22600	10000	[pond_poison]	[poison_summon5]	0										
+																	
+//동굴 3지역 아수라 미쳐버린 선원 독풍선 부패한 하이엘프																	
+#MONSTER	3	686	11800	14600	[poison_baloon]	[link1]	1										
+#MONSTER	3	685	12000	14600	[crew]	[link1]	1										
+#MONSTER	3	684	11900	14400	[elf]	[link1]	1										
+#MONSTER	3	694	11800	14900	[basil]	[link1]	1										
+#MONSTER	3	686	12900	15200	[poison_baloon]	[link1]	1										
+#MONSTER	3	685	13300	15200	[crew]	[link1]	1										
+#MONSTER	3	684	13200	15000	[elf]	[link1]	1										
+#MONSTER	3	694	13100	15400	[basil]	[link1]	1										
+																	
+#MONSTER	3	686	11800	14600	[poison_baloon]	[summon_link1]	0										
+#MONSTER	3	685	12000	14600	[crew]	[summon_link1]	0										
+#MONSTER	3	684	11900	14400	[elf]	[summon_link1]	0										
+#MONSTER	3	694	11800	14900	[basil]	[summon_link1]	0										
+#MONSTER	3	686	12900	15200	[poison_baloon]	[summon_link1]	0										
+#MONSTER	3	685	13300	15200	[crew]	[summon_link1]	0										
+#MONSTER	3	684	13200	15000	[elf]	[summon_link1]	0										
+#MONSTER	3	694	13100	15400	[basil]	[summon_link1]	0										
+																	
+#MONSTER	3	695	12300	15900	[latow]	[link2]	1										
+#MONSTER	3	695	11600	17000	[latow]	[link2]	1										
+#MONSTER	3	695	12000	17100	[latow]	[link2]	1										
+#MONSTER	3	695	11800	17400	[latow]	[link2]	1										
+#MONSTER	3	695	11900	17100	[latow]	[link2]	1										
+#MONSTER	3	695	10900	17700	[latow]	[link2]	1										
+																	
+#MONSTER	3	695	12300	15900	[latow]	[summon_link2]	0										
+#MONSTER	3	695	11600	17000	[latow]	[summon_link2]	0										
+#MONSTER	3	695	12000	17100	[latow]	[summon_link2]	0										
+#MONSTER	3	695	11800	17400	[latow]	[summon_link2]	0										
+#MONSTER	3	695	11900	17100	[latow]	[summon_link2]	0										
+#MONSTER	3	695	10900	17700	[latow]	[summon_link2]	0										
+																	
+#MONSTER	3	695	12900	15900	[latow]	[link3]	1										
+#MONSTER	3	695	13700	16900	[latow]	[link3]	1										
+#MONSTER	3	695	14100	16900	[latow]	[link3]	1										
+#MONSTER	3	695	14000	16600	[latow]	[link3]	1										
+#MONSTER	3	695	14000	17300	[latow]	[link3]	1										
+																	
+#MONSTER	3	695	12900	15900	[latow]	[summon_link3]	0										
+#MONSTER	3	695	13700	16900	[latow]	[summon_link3]	0										
+#MONSTER	3	695	14100	16900	[latow]	[summon_link3]	0										
+#MONSTER	3	695	14000	16600	[latow]	[summon_link3]	0										
+#MONSTER	3	695	14000	17300	[latow]	[summon_link3]	0										
+																	
+#MONSTER	3	686	15800	18100	[poison_baloon]	[link4]	1										
+#MONSTER	3	683	15800	17700	[asura]	[link4]	1										
+#MONSTER	3	685	16200	17700	[crew]	[link4]	1										
+#MONSTER	3	684	16400	18100	[elf]	[link4]	1										
+#MONSTER	3	686	18100	18800	[poison_baloon]	[link4]	1										
+#MONSTER	3	683	18200	19200	[asura]	[link4]	1										
+#MONSTER	3	685	18500	18700	[crew]	[link4]	1										
+#MONSTER	3	684	18700	19200	[elf]	[link4]	1										
+																	
+#MONSTER	3	686	15800	18100	[poison_baloon]	[summon_link4]	0										
+#MONSTER	3	683	15800	17700	[asura]	[summon_link4]	0										
+#MONSTER	3	685	16200	17700	[crew]	[summon_link4]	0										
+#MONSTER	3	684	16400	18100	[elf]	[summon_link4]	0										
+#MONSTER	3	686	18100	18800	[poison_baloon]	[summon_link4]	0										
+#MONSTER	3	683	18200	19200	[asura]	[summon_link4]	0										
+#MONSTER	3	685	18500	18700	[crew]	[summon_link4]	0										
+#MONSTER	3	684	18700	19200	[elf]	[summon_link4]	0										
+																	
+#MONSTER	3	686	13100	19100	[poison_baloon]	[link5]	1										
+#MONSTER	3	683	12800	18800	[asura]	[link5]	1										
+#MONSTER	3	685	12800	19300	[crew]	[link5]	1										
+#MONSTER	3	684	13200	18800	[elf]	[link5]	1										
+#MONSTER	3	686	11800	19300	[poison_baloon]	[link5]	1										
+#MONSTER	3	683	11800	19700	[asura]	[link5]	1										
+#MONSTER	3	685	11400	19400	[crew]	[link5]	1										
+#MONSTER	3	684	11400	19900	[elf]	[link5]	1										
+																	
+#MONSTER	3	686	13100	19100	[poison_baloon]	[summon_link5]	0										
+#MONSTER	3	683	12800	18800	[asura]	[summon_link5]	0										
+#MONSTER	3	685	12800	19300	[crew]	[summon_link5]	0										
+#MONSTER	3	684	13200	18800	[elf]	[summon_link5]	0										
+#MONSTER	3	686	11800	19300	[poison_baloon]	[summon_link5]	0										
+#MONSTER	3	683	11800	19700	[asura]	[summon_link5]	0										
+#MONSTER	3	685	11400	19400	[crew]	[summon_link5]	0										
+#MONSTER	3	684	11400	19900	[elf]	[summon_link5]	0										
+																	
+#MONSTER	3	686	10600	16700	[poison_baloon]	[link_6]	1										
+#MONSTER	3	683	10600	16400	[asura]	[link_6]	1										
+#MONSTER	3	685	10300	16400	[crew]	[link_6]	1										
+#MONSTER	3	684	10300	16900	[elf]	[link_6]	1										
+#MONSTER	3	694	10500	17300	[basil]	[link_6]	1										
+#MONSTER	3	686	9500	15700	[poison_baloon]	[link_6]	1										
+#MONSTER	3	683	9900	15500	[asura]	[link_6]	1										
+#MONSTER	3	685	9400	15300	[crew]	[link_6]	1										
+#MONSTER	3	684	9000	15600	[elf]	[link_6]	1										
+																	
+#MONSTER	3	686	10600	16700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	3	683	10600	16400	[asura]	[summon_link6]	0										
+#MONSTER	3	685	10300	16400	[crew]	[summon_link6]	0										
+#MONSTER	3	684	10300	16900	[elf]	[summon_link6]	0										
+#MONSTER	3	694	10500	17300	[basil]	[summon_link6]	0										
+#MONSTER	3	686	9500	15700	[poison_baloon]	[summon_link6]	0										
+#MONSTER	3	683	9900	15500	[asura]	[summon_link6]	0										
+#MONSTER	3	685	9400	15300	[crew]	[summon_link6]	0										
+#MONSTER	3	684	9000	15600	[elf]	[summon_link6]	0										
+																	
+//종유동굴 독풍선 부패한 하이엘프																	
+#MONSTER	3	761	7900	24000	[0]	[poison_trap11]	1										
+#MONSTER	3	684	7800	24700	[highelf]	[poison_trap1]	1										
+#MONSTER	3	686	7800	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	3	686	8000	24200	[poison_baloon]	[poison_trap1]	1										
+#MONSTER	3	684	7900	23800	[highelf]	[poison_trap1]	1										
+																	
+#MONSTER	3	761	8000	25000	[0]	[poison_trap22]	1										
+#MONSTER	3	686	7900	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	3	686	8100	25400	[poison_baloon]	[poison_trap2]	1										
+#MONSTER	3	684	7700	25400	[highelf]	[poison_trap2]	1										
+#MONSTER	3	684	8300	25600	[highelf]	[poison_trap2]	1										
+																	
+#MONSTER	3	761	7100	26300	[0]	[poison_trap3]	1										
+#MONSTER	3	761	8100	26900	[0]	[poison_trap4]	1										
+																	
+#MONSTER	3	761	7200	28500	[0]	[poison_trap55]	1										
+#MONSTER	3	684	7200	28600	[highelf]	[poison_trap5]	1										
+#MONSTER	3	684	6800	28400	[highelf]	[poison_trap5]	1										
+#MONSTER	3	686	6900	28900	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	3	686	7300	29000	[poison_baloon]	[poison_trap5]	1										
+#MONSTER	3	684	7000	29400	[highelf]	[poison_trap5]	1										
+																	
+#MONSTER	3	761	6600	29900	[0]	[poison_trap6]	1										
+#MONSTER	3	761	8100	29700	[0]	[poison_trap7]	1										
+																	
+#MONSTER	3	684	7400	27200	[highelf]	[poison_trap8]	1										
+#MONSTER	3	684	7200	26900	[highelf]	[poison_trap8]	1										
+#MONSTER	3	684	7700	27100	[highelf]	[poison_trap8]	1										
+#MONSTER	3	684	7800	27400	[highelf]	[poison_trap8]	1										
+#MONSTER	3	684	7000	27000	[highelf]	[poison_trap8]	1										
+																	
+//수정동굴 아수라(중간 보스)																	
+#MONSTER	3	727	17700	28800	[boss_asura]	[mid_boss]	0										
+																	
+#MONSTER	3	683	16800	30000	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	3	683	16300	29400	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	3	683	18800	29200	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	3	683	18100	29800	[asura]	[mid_bossroom_summon1]	0										
+#MONSTER	3	683	19400	27900	[asura]	[mid_bossroom_summon1]	0										
+																	
+#MONSTER	3	686	19400	27500	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	3	686	18400	29700	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	3	686	16800	29800	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	3	686	16500	29400	[poison_baloon]	[mid_bossroom_summon2]	0										
+#MONSTER	3	686	17200	27700	[poison_baloon]	[mid_bossroom_summon2]	0										
+																	
+#MONSTER	3	695	19400	27500	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	3	695	18400	29700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	3	695	16800	29800	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	3	695	16500	29400	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	3	695	17200	27700	[latow]	[mid_bossroom_summon3]	0										
+#MONSTER	3	683	16800	30000	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	3	683	16300	29400	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	3	683	18800	29200	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	3	683	18100	29800	[asura]	[mid_bossroom_summon3]	0										
+#MONSTER	3	683	19400	27900	[asura]	[mid_bossroom_summon3]	0										
+																	
+//보스방 선장 바르시아(보스)																	
+#MONSTER	3	732	11100	41300	[stoneguard1]	[stoneguard]	0										
+#MONSTER	3	732	11100	44200	[stoneguard2]	[stoneguard]	0										
+#MONSTER	3	732	14600	44200	[stoneguard3]	[stoneguard]	0										
+#MONSTER	3	732	14600	41200	[stoneguard4]	[stoneguard]	0										
+#MONSTER	3	686	14800	41400	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	3	686	14300	41300	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	3	686	14300	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	3	686	14800	41600	[bosssummon]	[bossroom_mob_summon1]	0										
+#MONSTER	3	686	14300	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	3	686	14300	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	3	686	14900	43800	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	3	686	14900	44300	[bosssummon]	[bossroom_mob_summon2]	0										
+#MONSTER	3	686	11300	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	3	686	11400	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	3	686	10800	44500	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	3	686	10700	44000	[bosssummon]	[bossroom_mob_summon3]	0										
+#MONSTER	3	686	11100	41600	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	3	686	11500	41400	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	3	686	11200	41000	[bosssummon]	[bossroom_mob_summon4]	0										
+#MONSTER	3	686	10600	41300	[bosssummon]	[bossroom_mob_summon4]	0										
+																	
+#MONSTER	3	755	14800	41400	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	3	686	14300	41300	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	3	693	14300	41600	[boss_baby]	[mini_boss_summon1]	0										
+#MONSTER	3	694	14800	41600	[boss_baby]	[mini_boss_summon1]	0										
+																	
+#MONSTER	3	756	14800	41400	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	3	686	14300	41300	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	3	693	14300	41600	[boss_baby]	[mini_boss_summon2]	0										
+#MONSTER	3	694	14800	41600	[boss_baby]	[mini_boss_summon2]	0										
+																	
+#MONSTER	3	757	14300	44300	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	3	686	14300	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	3	693	14900	43800	[boss_baby]	[mini_boss_summon3]	0										
+#MONSTER	3	694	14900	44300	[boss_baby]	[mini_boss_summon3]	0										
+																	
+#MONSTER	3	758	11300	44000	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	3	686	11400	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	3	693	10800	44500	[boss_baby]	[mini_boss_summon4]	0										
+#MONSTER	3	694	10700	44000	[boss_baby]	[mini_boss_summon4]	0										
+																	
+#MONSTER	3	755	11100	41600	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	3	756	11500	41400	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	3	757	11200	41000	[boss_baby]	[mini_boss_summon5]	0										
+#MONSTER	3	758	10600	41300	[boss_baby]	[mini_boss_summon5]	0										
+																	
+#MONSTER	3	683	14300	44300	[monstersummon]	[standard_mob1]	0										
+#MONSTER	3	684	14300	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	3	685	14900	43800	[monstersummon]	[standard_mob1]	0										
+#MONSTER	3	694	14900	44300	[monstersummon]	[standard_mob1]	0										
+																	
+#MONSTER	3	684	11300	44000	[monstersummon]	[standard_mob2]	0										
+#MONSTER	3	685	11400	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	3	686	10800	44500	[monstersummon]	[standard_mob2]	0										
+#MONSTER	3	693	10700	44000	[monstersummon]	[standard_mob2]	0										
+																	
+#MONSTER	3	683	11100	41600	[monstersummon]	[standard_mob3]	0										
+#MONSTER	3	684	11500	41400	[monstersummon]	[standard_mob3]	0										
+#MONSTER	3	685	11200	41000	[monstersummon]	[standard_mob3]	0										
+#MONSTER	3	686	10600	41300	[monstersummon]	[standard_mob3]	0										
+																	
+//독우물 지난 통로																	
+#MONSTER	3	695	18900	8100	[latow]	[latowgroup]	0										
+#MONSTER	3	695	18800	7800	[latow]	[latowgroup]	0										
+#MONSTER	3	695	18400	8100	[latow]	[latowgroup]	0										
+#MONSTER	3	695	18300	7800	[latow]	[latowgroup]	0										
+																	
+#MONSTER	3	685	15700	7100	[crew]	[poison_path_group]	0										
+#MONSTER	3	685	16000	7100	[crew]	[poison_path_group]	0										
+#MONSTER	3	694	15800	6700	[basil]	[poison_path_group]	0										
+#MONSTER	3	694	15700	7200	[basil]	[poison_path_group]	0										
+																	
+//수정방 지난 통로																	
+#MONSTER	3	683	12400	30700	[asura]	[poison_path_group]	1										
+#MONSTER	3	683	12700	30400	[asura]	[poison_path_group]	1										
+#MONSTER	3	683	13100	30500	[asura]	[poison_path_group]	1										
+#MONSTER	3	683	13400	30900	[asura]	[poison_path_group]	1										
+																	
+//보스방 가는 길																	
+#MONSTER	3	695	20900	33700	[latow]	[bossroom_path_group]	1										
+#MONSTER	3	695	21100	34300	[latow]	[bossroom_path_group]	1										
+#MONSTER	3	693	21300	33900	[cyclops]	[bossroom_path_group]	1										
+#MONSTER	3	693	20800	34000	[cyclops]	[bossroom_path_group]	1										
+																	
+#MONSTER	3	695	20800	38600	[latow]	[bossroom_path_group2]	1										
+#MONSTER	3	695	21300	38900	[latow]	[bossroom_path_group2]	1										
+#MONSTER	3	693	21200	39400	[cyclops]	[bossroom_path_group2]	1										
+#MONSTER	3	693	20500	39100	[cyclops]	[bossroom_path_group2]	1										
+																	
+#MONSTER_LIST_END																	
+#MONSTER	3	695	21300	38900	[latow]	[bossroom_path_group2]	1										
+#MONSTER	3	693	21200	39400	[cyclops]	[bossroom_path_group2]	1										
+#MONSTER	3	693	20500	39100	[cyclops]	[bossroom_path_group2]	1										
+																	
+#MONSTER_LIST_END

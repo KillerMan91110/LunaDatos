@@ -1,0 +1,1404 @@
+// 081203 LUJ, 스킬 스크립트. 여기에 설정된 버프 스킬은 추가로 확장될 수 있다.
+//		같은 버프 인덱스를 두개 이상 사용할 경우, 나중에 설정한 것이
+//		적용된다
+// bonus 항목 키워드
+//	strength
+//	dexterity
+//	vitality
+//	intelligence
+//	wisdom
+//	physic_attack
+//	magic_attack
+//	physic_defense
+//	magic_defense
+//	accuracy
+//	evade
+//	critical_rate
+//	move_speed
+//
+// buff 항목 키워드
+//	hide		// ok
+//	detect		// ok
+//	block_attack	// ok
+//	slience		// ok
+//	god		// ok
+//	move_stop	// ok
+//	unable_use_item	// ok
+//	unable_buff	// ok	
+
+// 090226 LUJ, 스킬의 유효성 검사를 할지 설정한다. 기본스킬을 지정해줘야한다.
+//		액티브 스킬에만 유효한 설정. 기본값은 false
+// nocheck 항목 키워드
+//	true
+//	false
+
+// 090102 LUJ, skill을 다음 줄에 연속하여 사용하면 하나의 스크립트로 인식합니다
+// 090102 LUJ, 와일드 카드 이용하기
+//		* 	-> 0 ~ 9
+//		**	-> 0 ~ 99
+//		***	-> 0 ~ 999
+//		13000	-> 13000
+//		1300*	-> 13000 ~ 13009
+//		130**	-> 13000 ~ 13009
+//		13*5*	-> 13050 ~ 13059, 13150 ~ 13159 ... 13950 ~ 13959
+
+// 090630 ONS,  skill_group 항목 추가, 특정 스킬그룹을 지정한다.
+//	true
+//	false
+
+// 기본 스킬
+skill = 1000*0*, 100*00*, 7000101, 7000201, 7000202
+{
+	nocheck
+	{
+		true
+	}
+}
+
+// 중독_40 (Poison)
+skill = 119**, 309**, 338**, 801**, 83701
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= -25%
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 마비_41 (Paralysis)
+skill = 204**, 815**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= -100%
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-10 by vitality
+	}
+}
+
+// 스턴_42 (Stun)
+skill = 117**, 122**, 135**, 152**, 202**, 217**, 219**, 239**, 324**, 76801
+skill = 802**, 817**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= -100%
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-10 by vitality
+	}
+}
+
+// 슬립_43 (Sleep)
+skill = 123**, 2280*, 325**, 335**, 339**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= -100%
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-25 by wisdom
+	}
+}
+
+// 결빙_44 (Freezing)
+skill = 307**, 323**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= -5%
+		magic_defense	= +5%
+		accuracy	= 0
+		evade		= -100%
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-10 by vitality
+	}
+}
+
+// 석화_45 (StoneCurse)
+
+// 침묵_46 (Silence)
+skill = 2290*, 825**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-25 by wisdom
+	}
+}
+
+// 공격불가_47 (Unable Physical Attack)
+
+// 무적_48 (Invincible)
+skill = 137**, 316**, 510**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	unable_buff	
+	}
+
+	duration
+	{
+		+13 by wisdom
+	}
+}
+
+// 출혈_50 (Bleeding)
+
+// 화상_51 (Burn)
+
+// 저주_52 (Curse)
+
+// 이동불가_53 (Hold)
+
+// 비중_54 (Lowest Weight)
+
+// 암흑_55 (Blind)
+
+// 커스 위크니스 (Weakness)
+skill = 305**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= -10%
+		evade		= -10%
+		critical_rate	= -100%
+		move_speed	= -50%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-25 by wisdom
+	}
+}
+
+// 토네이도 (Tornado)
+skill = 8050*
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	block_attack
+	slience
+	move_stop
+	}
+
+	duration
+	{
+	}
+}
+
+// 홀리 테이커 (HolyTaker)
+skill = 8052*
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	move_stop
+	}
+
+	duration
+	{
+	}
+}
+
+// 피어플 매서커 (Fearful Massacre)
+skill = 8390*
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= -35%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 룬 크라이 (Rune Cry)
+skill = 133**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= -50%
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 프로텍션 오오라 (Protection Aura)
+skill = 159**
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= +9999%
+		magic_defense	= +9999%
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	unable_buff	
+	}
+
+	duration
+	{
+	}
+}
+
+// 마족 가호계열 스킬버프 그룹(베르제의 가호, 루피아의 가호, 파르세이카의 가호)
+skill= 61032**, 61033**, 61034**, 136***
+{
+	skill_group
+	{
+		true
+	}
+}
+//드래고니안
+skill = 87601, 87801
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-10 by strength
+	}
+}
+skill = 87701, 87901
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+		-10 by intelligence
+	}
+}
+
+// 마나 오로라
+skill = 37001, 37002, 37003
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 5%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 마나 오로라
+skill = 37004, 37005, 37006
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 8%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 마나 오로라
+skill = 37007, 37008, 37009
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 12%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 마나 오로라
+skill = 37010
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 15%
+	}
+
+	buff
+	{
+	}
+
+	duration
+	{
+	}
+}
+
+// 블레싱 파이터
+skill = 17201
+{
+	bonus
+	{
+		dexterity	= 10
+
+	}
+}
+skill = 17202
+{
+	bonus
+	{
+		dexterity	= 20
+
+	}
+}
+skill = 17203
+{
+	bonus
+	{
+		dexterity	= 30
+
+	}
+}
+skill = 17204
+{
+	bonus
+	{
+		dexterity	= 40
+
+	}
+}
+skill = 17205
+{
+	bonus
+	{
+		dexterity	= 50
+
+	}
+}
+skill = 17206
+{
+	bonus
+	{
+		dexterity	= 60
+
+	}
+}
+skill = 17207
+{
+	bonus
+	{
+		dexterity	= 70
+
+	}
+}
+skill = 17208
+{
+	bonus
+	{
+		dexterity	= 80
+
+	}
+}
+skill = 17209
+{
+	bonus
+	{
+		dexterity	= 90
+
+	}
+}
+skill = 17210
+{
+	bonus
+	{
+		dexterity	= 100
+
+	}
+}
+//블레싱 로그
+skill = 252**
+{
+	bonus
+	{
+		critical_rate	= 5%
+
+	}
+}
+//블레싱 메이지
+skill = 373**
+{
+	bonus
+	{
+		move_speed	= 10%
+
+	}
+}
+//샌드 스프레이
+skill = 249**
+{
+	bonus
+	{
+		move_speed	= -20%
+
+	}
+}
+//크리스탈킹 면역
+skill = 5167501, 183501
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	unable_buff	
+	}
+
+	duration
+	{	
+	}
+}
+//홀리 그라운드
+skill = 383**
+{
+	bonus
+	{
+		move_speed	= -20%
+
+	}
+	buff
+	{
+	god
+	}
+}
+
+//홀리그라운드 소환몬스터 설정
+skill = 3503501
+{
+	bonus
+	{
+		castingSkill = 3503801
+	}
+}
+skill = 3503502
+{
+	bonus
+	{
+		castingSkill = 3503802
+	}
+}
+skill = 3503503
+{
+	bonus
+	{
+		castingSkill = 3503803
+	}
+}
+skill = 3503504
+{
+	bonus
+	{
+		castingSkill = 3503804
+	}
+}
+skill = 3503505
+{
+	bonus
+	{
+		castingSkill = 3503805
+	}
+}
+skill = 3503506
+{
+	bonus
+	{
+		castingSkill = 3503806
+	}
+}
+
+//타임로드 소환몬스터 설정
+skill = 3503701
+{
+	bonus
+	{
+		castingSkill = 3503901
+	}
+}
+skill = 3503702
+{
+	bonus
+	{
+		castingSkill = 3503902
+	}
+}
+skill = 3503703
+{
+	bonus
+	{
+		castingSkill = 3503903
+	}
+}
+skill = 3503704
+{
+	bonus
+	{
+		castingSkill = 3503904
+	}
+}
+skill = 3503705
+{
+	bonus
+	{
+		castingSkill = 3503905
+	}
+}
+skill = 3503706
+{
+	bonus
+	{
+		castingSkill = 3503906
+	}
+}
+//무빙샷 소환몬스터 설정
+skill = 2502301
+{
+	bonus
+	{
+		castingSkill = 2502601
+	}
+}
+skill = 2502302
+{
+	bonus
+	{
+		castingSkill = 2502602
+	}
+}
+skill = 2502303
+{
+	bonus
+	{
+		castingSkill = 2502603
+	}
+}
+skill = 2502304
+{
+	bonus
+	{
+		castingSkill = 2502604
+	}
+}
+skill = 2502305
+{
+	bonus
+	{
+		castingSkill = 2502605
+	}
+}
+skill = 2502306
+{
+	bonus
+	{
+		castingSkill = 2502606
+	}
+}
+//봄버드 트랩 설정
+skill = 2502501
+{
+	bonus
+	{
+		castingSkill = 2802801
+	}
+}
+skill = 2502502
+{
+	bonus
+	{
+		castingSkill = 2802802
+	}
+}
+skill = 2502503
+{
+	bonus
+	{
+		castingSkill = 2802803
+	}
+}
+skill = 2502504
+{
+	bonus
+	{
+		castingSkill = 2802804
+	}
+}
+skill = 2502505
+{
+	bonus
+	{
+		castingSkill = 2802805
+	}
+}
+skill = 2502506
+{
+	bonus
+	{
+		castingSkill = 2802806
+	}
+}
+//퍼밀리어 거리 유지 설정
+skill = 3503601
+{
+	bonus
+	{
+		castingSkill = 3504001
+	}
+}
+skill = 3503602
+{
+	bonus
+	{
+		castingSkill = 3504002
+	}
+}
+skill = 3503603
+{
+	bonus
+	{
+		castingSkill = 3504003
+	}
+}
+skill = 3503604
+{
+	bonus
+	{
+		castingSkill = 3504004
+	}
+}
+skill = 3503605
+{
+	bonus
+	{
+		castingSkill = 3504005
+	}
+}
+skill = 3503606
+{
+	bonus
+	{
+		castingSkill = 3504006
+	}
+}
+// 전염 
+skill = 25801
+{
+	bonus
+	{
+		castingSkill = 2502701
+		interval = 2 // 단위 초
+	}
+}
+skill = 25802
+{
+	bonus
+	{
+		castingSkill = 2502702
+		interval = 2 // 단위 초
+	}
+}
+skill = 25803
+{
+	bonus
+	{
+		castingSkill = 2502703
+		interval = 2 // 단위 초
+	}
+}
+skill = 25804
+{
+	bonus
+	{
+		castingSkill = 2502704
+		interval = 2 // 단위 초
+	}
+}
+skill = 25805
+{
+	bonus
+	{
+		castingSkill = 2502705
+		interval = 2 // 단위 초
+	}
+}
+skill = 25806
+{
+	bonus
+	{
+		castingSkill = 2502706
+		interval = 2 // 단위 초
+	}
+}
+// 홀리그라운드 자동시전
+skill = 39101
+{
+	bonus
+	{
+		castingSkill = 5167301
+		interval = 1 // 단위 초
+	}
+}
+skill = 39102
+{
+	bonus
+	{
+		castingSkill = 5167302
+		interval = 1 // 단위 초
+	}
+}
+skill = 39103
+{
+	bonus
+	{
+		castingSkill = 5167303
+		interval = 1 // 단위 초
+	}
+}
+skill = 39104
+{
+	bonus
+	{
+		castingSkill = 5167304
+		interval = 1 // 단위 초
+	}
+}
+skill = 39105
+{
+	bonus
+	{
+		castingSkill = 5167305
+		interval = 1 // 단위 초
+	}
+}
+skill = 39106
+{
+	bonus
+	{
+		castingSkill = 5167306
+		interval = 1 // 단위 초
+	}
+}
+//무빙샷 주인 찾기 간격
+skill = 259**
+{
+	bonus
+	{
+		interval = 1 // 단위 초
+	}
+}
+//토템 삭제 시간 설정
+skill = 6103501
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103502
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103503
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103504
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103505
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103506
+{
+	bonus	
+	{	
+		castingSkill = 6103802
+	}	
+}
+skill = 6103601
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103602
+{
+	bonus	
+	{	
+		castingSkill = 6103901
+	}	
+}
+skill = 6103603
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103604
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103605
+{
+	bonus	
+	{	
+		castingSkill = 6103801
+	}	
+}
+skill = 6103606
+{
+	bonus	
+	{	
+		castingSkill = 6103802
+	}	
+}
+skill = 6103701
+{
+	bonus	
+	{	
+		castingSkill = 6103901
+	}	
+}
+skill = 6103702
+{
+	bonus	
+	{	
+		castingSkill = 6103902
+	}	
+}
+skill = 6103703
+{
+	bonus	
+	{	
+		castingSkill = 6103903
+	}	
+}
+skill = 6103704
+{
+	bonus	
+	{	
+		castingSkill = 6103904
+	}	
+}
+skill = 6103705
+{
+	bonus	
+	{	
+		castingSkill = 6103905
+	}	
+}
+skill = 6103706
+{
+	bonus	
+	{	
+		castingSkill = 6103906
+	}	
+}
+// 파르세이카의 토템 자동시전
+skill = 138001		
+{		
+	bonus	
+	{	
+		castingSkill = 5167201
+		interval = 1 // 단위 초
+	}	
+}		
+skill = 138002		
+{		
+	bonus	
+	{	
+		castingSkill = 5167202
+		interval = 1 // 단위 초
+	}	
+}		
+skill = 138003		
+{		
+	bonus	
+	{	
+		castingSkill = 5167203
+		interval = 1 // 단위 초
+	}	
+}		
+skill = 138004		
+{		
+	bonus	
+	{	
+		castingSkill = 5167204
+		interval = 1 // 단위 초
+	}	
+}		
+skill = 138005		
+{		
+	bonus	
+	{	
+		castingSkill = 5167205
+		interval = 1 // 단위 초
+	}	
+}		
+skill = 138006		
+{		
+	bonus	
+	{	
+		castingSkill = 5167206
+		interval = 1 // 단위 초
+	}	
+}
+// 요리 1레벨
+skill= 4916***,116701,116801,116901,117001,117101,117201,117301,117401,117501
+{
+	skill_group
+	{
+		true
+	}
+}
+// 요리 2레벨
+skill= 4917***,4918***,117601,117701,117801,117901,118001,118101,118201,118301,118401,118501,118601,118701,118801,118901,119001,119101,119201,119301
+{
+	skill_group
+	{
+		true
+	}
+}
+// 요리 3레벨
+skill= 4919***,4920***,119401,119501,119601,119701,119801,119901,120001,120101,120201,120301,120401,120501,120601,120701,120801,120901,121001,121101
+{
+	skill_group
+	{
+		true
+	}
+}
+// 요리 4레벨
+skill= 4921***,121201,121301,121401,121501,121601,121701
+{
+	skill_group
+	{
+		true
+	}
+}
+//하우징 1레벨
+skill= 9006801, 9006901, 9007001, 9007101, 9007201, 9007301, 9007401, 9007501, 176001, 176101, 176201, 176301, 176401, 176501, 176601, 176701
+{
+	skill_group
+	{
+		true
+	}
+}
+//하우징 2레벨
+skill= 9007601, 9007701, 9007801, 9007901, 9008001, 9008101, 9008201, 9008301, 176801, 176901, 177001, 177101, 177201, 177301, 177401, 177501
+{
+	skill_group
+	{
+		true
+	}
+}
+//하우징 3레벨
+skill= 9008401, 9008501, 9008601, 9008701, 9008801, 9008901, 9009001, 9009101, 9009201, 177601, 177701, 177801, 177901, 178001, 178101, 178201, 178301, 178401
+{
+	skill_group
+	{
+		true
+	}
+}
+//하우징 4레벨
+skill= 9009301, 9009401, 9009501, 9009601, 9009701, 9009801, 9009901, 9010001, 9010101, 178501, 178601, 178701, 178801, 178901, 179001, 179101, 179201, 179301
+{
+	skill_group
+	{
+		true
+	}
+}
+//하우징 5레벨
+skill= 9010201, 9010301, 9010401, 9010501, 9010601, 9010701, 9010801, 9010901, 9011001, 9011101, 9011201, 179401, 179501, 179601, 179701, 179801, 179901, 184501, 184601, 184701, 184801, 184901
+{
+	skill_group
+	{
+		true
+	}
+}
+//3주년 이벤트
+skill= 4921601, 4921701, 54101, 54201
+{
+	skill_group
+	{
+		true
+	}
+}
+// 홀리베리어
+skill = 3160*,31610
+{
+	bonus
+	{
+		strength	= 0
+		dexterity	= 0
+		vitality	= 0
+		intelligence	= 0
+		wisdom		= 0
+		physic_attack	= 0
+		magic_attack	= 0
+		physic_defense	= 0
+		magic_defense	= 0
+		accuracy	= 0
+		evade		= 0
+		critical_rate	= 0
+		move_speed	= 0
+	}
+
+	buff
+	{
+	unable_buff	
+	}
+
+	duration
+	{
+	}
+}

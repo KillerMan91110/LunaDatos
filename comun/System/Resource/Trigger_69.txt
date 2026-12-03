@@ -1,0 +1,51 @@
+
+Trigger, map
+{
+	condition
+	{
+		checkCount = 3
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [보스_초급]
+	}
+	action
+	{
+		actionType = Dungeon_SummonMonsterGroup
+		target = groupAlias
+		groupAlias = [히든_초급]
+	}
+}
+
+Trigger, map
+{
+	condition
+	{
+		checkCount = 3
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [보스_중급]
+	}
+	action
+	{
+		actionType = Dungeon_SummonMonsterGroup
+		target = groupAlias
+		groupAlias = [히든_중급]
+	}
+}
+
+Trigger, map
+{
+	condition
+	{
+		checkCount = 3
+		event = kill
+		victimObjectKind = monster
+		victimMonsterGroupAlias = [보스_고급]
+	}
+	action
+	{
+		actionType = Dungeon_SummonMonsterGroup
+		target = groupAlias
+		groupAlias = [히든_고급]
+	}
+}

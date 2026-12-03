@@ -1,0 +1,9 @@
+// Index, Model File Name, 기본 Width, Height, 게임인터페이스 Draw 여부, Filter Action 실행 Index, Ani Motion 실행 순서들 ... 
+1	70_test.chx	800 600	1 //인던:사원
+2	70_test.chx	800 600	1 // 테스트용
+3	70_test.chx	800 600	1 // 테스트용
+4	camerafilter_house.chx 800 600	1
+5	Fadeinout.chx	800 600	1	2	1,2 //인던:죽음의 탑
+6	eff_filter_sandspray.chx	800 600	1 //스킬:샌드스프레이 1차
+7	eff_filter_sandspray.chx	800 600	1 //스킬:샌드스프레이 중첩
+8	eff_slotmachine_pung.chx	800	600	1 //슬롯 머신 당첨 이펙트

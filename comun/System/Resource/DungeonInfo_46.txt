@@ -1,0 +1,10 @@
+										
+#MONSTER_LIST											
+	#REGEN_FILE_EASY Monster_46.bin													
+#MONSTER_LIST_END
+
+#TRIGGER_LIST_START										
+// command, difficulty, Triggerfile										
+	#TRIGGER_FILE	1	Trigger_46.bin							
+						
+#TRIGGER_LIST_END

@@ -1,0 +1,123 @@
+@ÃÖ´ë ÁøÈ­ ´Ü°è
+#MAXGRADE	3
+@ÃÖ´ë ·¹º§
+#MAXLEVEL	100
+@ÁøÈ­ ·¹º§ (ÃÖ´ë ÁøÈ­ ´Ü°è ¼³Á¤µÚ¿¡ ¼³Á¤ÇØ¾ß ÇÏ¸ç, ÁøÈ­ ´Ü°è ¼ö ¸¸Å­ ÀÖ¾î¾ß ÇÑ´Ù.)
+#GRADEUPLEVEL	20 50 80
+@¼ÒÈ¯ °¡´É ÇÃ·¹ÀÌ¾î ·¹º§(ÃÖ´ë ÁøÈ­ ´Ü°è ¼³Á¤µÚ¿¡ ¼³Á¤ÇØ¾ß ÇÏ¸ç, ÁøÈ­ ´Ü°è ¼ö + 1 ¸¸Å­ ÀÖ¾î¾ß ÇÑ´Ù.)
+#SUMMONPLAYERLEVEL	1 20 50 80
+@´Ü°èº° °æÇèÄ¡ (±âº»/1´Ü°è/2´Ü°è/3´Ü°è)
+#EXP	100 200 400 800
+@°æÇèÄ¡¸¦ ¾òÁö ¸øÇÏ´Â ·¹º§ Â÷ÀÌ
+#EXPPENALTYLEVEL	16
+
+@Ä³½ÃÆêÀÇ ±âº» ½ºÅ³ ½½·Ô
+#SHOPPETBASESKILLSLOT	3
+@ÀÏ¹ÝÆêÀÇ ±âº» ½ºÅ³ ½½·Ô ÃÖ¼Ò ÃÖ´ë°ª
+#BASESKILLSLOT	1 3
+@Ãß°¡ ½ºÅ³ ½½·Ô (ÃÖ´ë ÁøÈ­ ´Ü°è ¼³Á¤µÚ¿¡ ¼³Á¤ÇØ¾ß ÇÏ¸ç, ÁøÈ­ ´Ü°è ¼ö ¸¸Å­ ÀÖ¾î¾ß ÇÑ´Ù.)
+#EXTENDEDSKILLSLOT	0 1 1
+@±Ù°Å¸®½ºÅ³
+#CLOSEDSKILL 7000101
+@¿ø°Å¸®½ºÅ³
+#RANGESKILL 7000201
+
+@¸¶½ºÅÍ¿Í ÃÖ´ë ÀÌ°Ý°Å¸® (cm) ¹üÀ§ ÃÊ°ú½Ã ¸¶½ºÅÍ ÁÖº¯À¸·Î ÅÚ·¹Æ÷Æ®
+#MAXDISTANCE	3000
+@¸¶½ºÅÍ ÁÖº¯¿¡ ¸Ó¹«´Â ¿µ¿ª °Å¸® (cm)
+#AREADISTANCE	300
+@°Å¸® Ã¼Å© ½Ã°£ °£°Ý (ms)
+#DISTANCECHECKTIME	1000
+
+@·¾¾÷½Ã ÀÌÆåÆ®
+#LEVELUPEFFECT	3
+@ÁøÈ­½Ã ÀÌÆåÆ®
+#GRADEUPEFFECT	234
+@ÀÌ¸§ Ãâ·Â À§Ä¡ (ÇÃ·¹ÀÌ¾î´Â 180)
+#NAMEHEIGHT 300
+
+@ÀÌÆåÆ®´Â ¸ðµÎ ÀÌÆåÆ® ¹øÈ£¸¦ ±âÀÔ
+@Æê ºÎÈ­ ÀÌÆåÆ® (ÇÃ·¹ÀÌ¾î ¿¬Ãâ)
+#HATCHEFFECT	234
+@Æê ¼ÒÈ¯ ÀÌÆåÆ® (ÇÃ·¹ÀÌ¾î ¿¬Ãâ)
+#SUMMONEFFECT	241
+@Æê ºÀÀÎ ÀÌÆåÆ® (ÇÃ·¹ÀÌ¾î ¿¬Ãâ)
+#SEALEFFECT	254
+@µîÀå ÀÌÆåÆ® (Æê ¿¬Ãâ)
+#APPEAREFFECT	247
+@»ç¶óÁü ÀÌÆåÆ® (Æê ¿¬Ãâ)
+#DISAPPEAREFFECT	48
+
+@ºÎÈ­ Ä³½ºÆÃ µô·¹ÀÌ
+#HATCHDELAY	1000
+@¼ÒÈ¯ Ä³½ºÆÃ µô·¹ÀÌ
+#SUMMONDELAY	2000
+@ºÀÀÎ Ä³½ºÆÃ µô·¹ÀÌ
+#SEALDELAY	2000
+@¼ÒÈ¯ ÆÐ³ÎÆ¼ µô·¹ÀÌ (¼ÒÈ¯ÈÄ ÀÌ ½Ã°£µ¿¾È ºÀÀÎÇÏÁö ¸øÇÔ)
+#SUMMONPENALTYDELAY	30000
+@Àç¼ÒÈ¯ ÆÐ³ÎÆ¼ µô·¹ÀÌ (ºÀÀÎÈÄ ÀÌ ½Ã°£µ¿¾È ¼ÒÈ¯ÇÏÁö ¸øÇÔ)
+#RESUMMONPENALTYDELAY	30000
+
+@Ä£¹Ðµµ °¨¼Ò(ºÐ, %)
+#FRIENDLYREDUCE	5 1
+
+@ÆÖ Ä£¹Ðµµ º° »óÅÂ (fix: ¿ÀÅ¸ ¼öÁ¤ #FRIENTLYSTATE -> #FRIENDLYSTATE)
+@Ã¹¹øÂ° ¼öÄ¡´Â ÇØ´ç Ä£¹Ðµµ
+@µÎ¹øÂ° ¹®ÀÚ¿­Àº Àû¿ë »óÅÂ
+@*SPEECH (´ë»ç ±×·ì) (Àû¿ëÈ®·ü)- ´ë»ç
+@*EMOTICON (ÀÌ¸ðÆ¼ÄÜ ±×·ì) (Àû¿ëÈ®·ü)- ÀÌ¸ðÆ¼ÄÜ
+#FRIENDLYSTATE	90	*SPEACH	1	30
+#FRIENDLYSTATE	90	*EMOTICON	1	30
+#FRIENDLYSTATE	70	*SPEACH	2	100
+#FRIENDLYSTATE	50	*SPEACH	3	100
+#FRIENDLYSTATE	30	*SPEACH	4	100
+#FRIENDLYSTATE	25	*SPEACH	4	100
+#FRIENDLYSTATE	20	*SPEACH	4	100
+#FRIENDLYSTATE	15	*SPEACH	4	100
+#FRIENDLYSTATE	10	*SPEACH	4	100
+#FRIENDLYSTATE	5	*SPEACH	4	100
+
+@´ë»ç ±×·ì (fix: "" Á¦°Å)
+#SPEACH	1
+{	
+§ÚÁÙ¤£¦pÅÜ¦¨¤@°¦¾j¦º½Þºâ¤F,³o¼Ë¹ï§A¨Ó»¡¤]¤ñ¸û§Ö¬¡§a?	
+¥»¨Ó·Q»¡°¸º¸¦Y¬Ý¬Ý¤HÃþ¦Yªº­¹ª«ªº»¡¡Kµ²ªG©Ô¨{¤l¤F 	
+¦pªG§Ú¤]°^Äm¥XÁn­µªº¸Ü´N¥i¥HÀò±oÂù¸}¤F¶Ü? §AÄ±±o«ç¼Ë?	
+¨S¿ù¨S¿ù, ­n¥Î¤ß·ÓÅU§Ú, §Ú¤~·|¦n¦n§V¤O	
+}	
+#SPEACH	2
+{	
+§Ú¬O¤£¬O§Ñ°O¤°»ò¤F?¨{¤l¾j¨ì³£¨S¤°»ò¤O®ð¤F	
+}	
+#SPEACH	3
+{	
+¦pªG¦³¤u·|ªº¸Ü§Ú¥ß¨è´N½}¤u..¯u¬O­Ë·°³z¤F	
+}	
+#SPEACH	4
+{
+§A¨SÅ¥»¡¹L¤`¦Ï¸É¨c¬°®É¤w±ß³o¥y¸Ü¶Ü?«á®¬¤]¨Ó¤£¤Î¤F°Õ
+}	
+
+
+@ÀÌ¸ðÆ¼ÄÜ ±×·ì
+#EMOTICON	1
+{
+51 52 56 58
+}
+
+@Æê Ä£¹Ðµµ¿¡ µû¸¥ ÆÐ³ÎÆ¼ (Ä£¹Ðµµ ÆÐ³ÎÆ¼%)
+#FRIENDLYPENALTY	70 30
+#FRIENDLYPENALTY	50 50
+
+@¾Ö´Ï¸ÞÀÌ¼Ç
+#ANIMATION
+{
+*RUN	7
+*WALK	8
+*IDLE	11
+*ACTION	1 30
+*ACTION 2 15
+*DAMAGE	4
+*DIE	5
+}

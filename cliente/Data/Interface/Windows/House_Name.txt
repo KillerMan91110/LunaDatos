@@ -1,0 +1,120 @@
+$HOUSE_NAMEDLG
+{
+	#POSITION 297 200 426 275 545 376
+	#SETWH	200 150
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 200 39
+	#VALIDXY 	0 0
+	#AUTOCLOSE	1
+	#ID 		HOUSE_NAMEDLG
+	$STATIC
+	{
+		#POINT		0 0 200 39
+		#BASICIMAGE	( 3		161 906 361 945 )
+		#ALPHA 240
+	}
+	$STATIC
+	{
+		#POINT		0 39 200 1
+		#BASICIMAGE	( 3		161 946 361 947 )
+		#SCALE		1 87		
+		#ALPHA 240
+	}
+	$STATIC
+	{
+		#POINT		0 126 200 24
+		#BASICIMAGE	( 3		161 952 361 976 )
+		#ALPHA 240
+
+	}
+	$STATIC  @서브박스 상단(10픽셀)                                      
+        {
+		#POINT 		5 40 150 10                       
+		#BASICIMAGE	( 3		0 902 149 912 ) 
+		#SCALE 1.27 1
+		#ALPHA 150
+	}
+	$STATIC  @서브박스 중단(140픽셀)                                      
+        {
+		#POINT 		5 50 150 2                       
+		#BASICIMAGE	( 3		0 913 149 915 ) 
+		#SCALE 1.27 25
+		#ALPHA 150
+	}
+	$STATIC  @서브박스 하단(10픽셀)                                      
+        {
+		#POINT 		5 100 150 10                       
+		#BASICIMAGE	( 3		0 919 149 929 ) 
+		#SCALE 1.27 1
+		#ALPHA 150
+	}
+	$TEXTAREA @설명
+	{
+		#POINT		10 45 180 30
+		#TEXT		1102
+		#LIMITBYTES	100
+		#TEXTRECT	0 0 180 30
+		#FGCOLOR	255 255 255
+		#ACTIVE		1
+		#READONLY	1
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1		
+	}
+	$STATIC 
+	{
+		#POINT			45 10 0 0 
+		#FGCOLOR		255 255 255
+		#TEXT			1097
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$BTN
+	{
+		#ID CMI_CLOSEBTN
+		#POINT 		168 1 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+	$STATIC @이름text
+	{
+		#ID		HOUSE_NAME
+		#POINT		10 78 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		723
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+	$EDITBOX
+	{
+		#ID		HOUSE_NAME_EDIT
+		#POINT 		73 80 157 21
+		#BASICIMAGE	( 4	94 60 186 78 )
+		#FOCUSIMAGE	( 4	0 60 92 78 )
+		#TEXTXY		5 3
+		#EDITSIZE	167 16
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+		#SCALE 1.25 1
+	}
+	$BTN @확인
+	{
+		#ID 		HOUSE_NAME_OKBTN
+		#POINT 		15 115 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 6
+		#TEXTALIGN 	2
+		#BTNTEXT	1101 255 255 255 255 255 0 255 255 0
+		#FONTIDX	0
+		#FUNC 		HouseNameDlgFunc
+		#ALPHA 240
+	}
+}

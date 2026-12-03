@@ -1,0 +1,51 @@
+//스탈위크 설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [pio]
+	{
+		event = kill
+		checkcount = 5
+		victimMonsterKind = 148
+		random < 5 (1000)
+	}
+	/*action
+	{
+		actionType = putNotice
+		text = "Executed Action1"
+		target = condition
+		conditionAlias = [pio]
+	}*/
+	action
+	{
+		actionType = createTrigger
+		name = [stall]
+		positionType = victimObject
+	}
+}
+Trigger, [stall]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1230
+		pos_x = 367
+		pos_z = 257
+	}
+	action
+    	{	
+      		actionType = addEffect
+      	 	target = channelplayer
+       		effectDescNum = 10212
+       		pos_x = 367
+		pos_z = 257
+		effectAddToMap = 1		
+    }
+}

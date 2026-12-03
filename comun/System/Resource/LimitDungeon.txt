@@ -1,0 +1,329 @@
+/*
+091106 이웅주 만듬. 문의도 만든이에게 해주시길...
+
+특징:
+편리한 저스트인타임 로딩!
+	- 스크립트 파일을 고치면 즉시 게임에 반영됩니다(서버/클라 마찬가지!)
+	- 클라이언트는 GM툴만 해당됩니다
+
+편하게 리젠도 테스트해보자
+	- 리젠 파일을 저장한 후 리밋던젼 스크립트를 저장해보세요
+	- 기존 몬스터가 삭제되고 새로운 설정으로 리젠됩니다
+	- regen ratio를 음수로 설정하면 한번만 리젠되게 할 수 있습니다
+
+편리한 알람 설정
+	- LimitDungeonInfo.bin / LimitDungeonNotice.bin은 필요하지 않습니다
+	- 오픈에 앞서 표시하고 싶은 시간에 음수/양수를 사용하여 표시하세요
+	- 음수를 사용하면 오픈 전에, 양수를 사용하면 오픈 후에 메시지를 표시합니다
+	- 메시지는 모든 사용자에게 표시됩니다
+	- 오픈 후 메시지는 해당 맵에서만 표시 됩니다.
+
+기타
+	- 아이템/레벨을 설정하지 않으면 모든 사용자가 접근됩니다
+*/
+// 인던으로 사용할 맵/채널 번호
+map = 60, 1 //마력의 탑 초급 던전
+{
+	// systemMsg.bin에 정의된 문자열 번호 - 난이도
+	name = 1761
+	// 입장 가능한 레벨 범위
+	level = 1 ~ 50
+
+	// regen ratio를 음수로 주면 한번만 생성되요!
+	// 몬스터 소환에 사용하는 스크립트
+	summon = Monster-limit-1.bin
+
+	// 귀환 지점. 맵(좌표x, 좌표y)
+	home = 13(185, 351)
+
+	// 소요 아이템. 번호(개수)
+	// 최하급 체력 회복제(21000001)
+	//item = 21000001(1)
+	
+	description = 1759
+
+	// 시작 시간. 요일. 시작 시간(유지 시간. 분)
+	open = monday, 21:00(+60)
+	open = tuesday, 21:00(+60)
+	open = wednesday, 21:00(+60)
+	open = thursday, 21:00(+60)
+	open = friday, 21:00(+60)
+	open = saturday, 14:00(+60)
+	open = saturday, 21:30(+60)
+	open = sunday, 14:00(+60)
+	open = sunday, 21:30(+60)
+
+	alarm
+	{
+		minute = -50
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -5
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -1
+		systemMessage = 1745
+	}
+	
+	alarm
+	{
+		minute = 0
+		systemMessage = 1747
+	}
+	alarm
+	{
+		minute = 50
+		systemMessage = 1746
+	}	
+	alarm
+	{
+		minute = 59
+		systemMessage = 1746
+	}
+}
+map = 60, 2 //마력의 탑 중급 던전
+{
+	// systemMsg.bin에 정의된 문자열 번호 - 난이도
+	name = 1762
+	// 입장 가능한 레벨 범위
+	level = 1 ~ 60
+
+	// regen ratio를 음수로 주면 한번만 생성되요!
+	// 몬스터 소환에 사용하는 스크립트
+	summon = Monster-limit-2.bin
+
+	// 귀환 지점. 맵(좌표x, 좌표y)
+	home = 13(185, 351)
+
+	// 소요 아이템. 번호(개수)
+	// 최하급 체력 회복제(21000001)
+	// item = 21000002(2)
+
+	description = 1760
+	
+	// 시작 시간. 요일. 시작 시간(유지 시간. 분)
+	open = monday, 21:00(+60)
+	open = tuesday, 21:00(+60)
+	open = wednesday, 21:00(+60)
+	open = thursday, 21:00(+60)
+	open = friday, 21:00(+60)
+	open = saturday, 14:00(+60)
+	open = saturday, 21:30(+60)
+	open = sunday, 14:00(+60)
+	open = sunday, 21:30(+60)
+}
+map = 60, 3 //마력의 탑 초급 던전
+{
+	// systemMsg.bin에 정의된 문자열 번호 - 난이도
+	name = 1763
+	// 입장 가능한 레벨 범위
+	level = 1 ~ 70
+
+	// regen ratio를 음수로 주면 한번만 생성되요!
+	// 몬스터 소환에 사용하는 스크립트
+	summon = Monster-limit-3.bin
+
+	// 귀환 지점. 맵(좌표x, 좌표y)
+	home = 13(185, 351)
+
+	// 소요 아이템. 번호(개수)
+	// 최하급 체력 회복제(21000001)
+	// item = 21000001(1)
+	
+	description = 1985
+
+	// 시작 시간. 요일. 시작 시간(유지 시간. 분)
+	open = monday, 21:00(+60)
+	open = tuesday, 21:00(+60)
+	open = wednesday, 21:00(+60)
+	open = thursday, 21:00(+60)
+	open = friday, 21:00(+60)
+	open = saturday, 14:00(+60)
+	open = saturday, 21:30(+60)
+	open = sunday, 14:00(+60)
+	open = sunday, 21:30(+60)
+}
+map = 85, 1 // QoL: Distorted Rift
+{
+	name = 1761
+	level = 71 ~ 80
+	summon = Monster-limit-85.bin
+	home = 96(120, 228)
+	description = 1759
+	open = monday, 20:00(+30)
+	open = tuesday, 20:00(+30)
+	open = wednesday, 20:00(+30)
+	open = thursday, 20:00(+30)
+	open = friday, 20:00(+30)
+	open = saturday, 20:00(+30)
+	open = sunday, 20:00(+30)
+	alarm
+	{
+		minute = -50
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -5
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -1
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = 0
+		systemMessage = 1747
+	}
+	alarm
+	{
+		minute = 25
+		systemMessage = 1746
+	}
+	alarm
+	{
+		minute = 29
+		systemMessage = 1746
+	}
+}
+map = 86, 1 // QoL: Distorted Rift II
+{
+	name = 1762
+	level = 81 ~ 90
+	summon = Monster-limit-86.bin
+	home = 96(120, 228)
+	description = 1760
+	open = monday, 20:00(+30)
+	open = tuesday, 20:00(+30)
+	open = wednesday, 20:00(+30)
+	open = thursday, 20:00(+30)
+	open = friday, 20:00(+30)
+	open = saturday, 20:00(+30)
+	open = sunday, 20:00(+30)
+	alarm
+	{
+		minute = -50
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -5
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -1
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = 0
+		systemMessage = 1747
+	}
+	alarm
+	{
+		minute = 25
+		systemMessage = 1746
+	}
+	alarm
+	{
+		minute = 29
+		systemMessage = 1746
+	}
+}
+map = 87, 1 // QoL: Distorted Rift III
+{
+	name = 1763
+	level = 91 ~ 100
+	summon = Monster-limit-87.bin
+	home = 96(120, 228)
+	description = 1760
+	open = monday, 20:00(+30)
+	open = tuesday, 20:00(+30)
+	open = wednesday, 20:00(+30)
+	open = thursday, 20:00(+30)
+	open = friday, 20:00(+30)
+	open = saturday, 20:00(+30)
+	open = sunday, 20:00(+30)
+	alarm
+	{
+		minute = -50
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -5
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -1
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = 0
+		systemMessage = 1747
+	}
+	alarm
+	{
+		minute = 25
+		systemMessage = 1746
+	}
+	alarm
+	{
+		minute = 29
+		systemMessage = 1746
+	}
+}
+map = 88, 1 // QoL: Distorted Rift: Infinite
+{
+	name = 1763
+	level = 101 ~ 125
+	summon = Monster-limit-88.bin
+	home = 96(120, 228)
+	description = 1760
+	open = monday, 20:00(+30)
+	open = tuesday, 20:00(+30)
+	open = wednesday, 20:00(+30)
+	open = thursday, 20:00(+30)
+	open = friday, 20:00(+30)
+	open = saturday, 20:00(+30)
+	open = sunday, 20:00(+30)
+	alarm
+	{
+		minute = -50
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -5
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = -1
+		systemMessage = 1745
+	}
+	alarm
+	{
+		minute = 0
+		systemMessage = 1747
+	}
+	alarm
+	{
+		minute = 25
+		systemMessage = 1746
+	}
+	alarm
+	{
+		minute = 29
+		systemMessage = 1746
+	}
+}

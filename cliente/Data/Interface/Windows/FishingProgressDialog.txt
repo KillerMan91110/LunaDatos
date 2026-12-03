@@ -1,0 +1,54 @@
+@@ ver_081113_JP
+@@
+$FISHINGFROGRESSDIALOG
+{
+	#ID 	FISHINGFROGRESSDIALOG
+	#POSITION 320 200 432 280 560 410
+	#SETWH	141 21
+	#ACTIVE		0
+	#MOVABLE	0
+	$STATIC @상단
+	{
+		#POINT 		0 0 141 21
+		#BASICIMAGE	( 4	1 1 142 22 ) 
+		#ALPHA 240
+	}
+@--------------------------------------------------------------
+	$GUAGENE @ 시간 게이지
+	{
+		#ID	FISHINGTIMEGAUGE
+		#POINT			5 9 130 2	@-->가로 8더하고 세로 5픽셀부터 시작하네요.
+		@#BASICIMAGE		( 4		0 0 0 0 )
+		@#GUAGEPIECEIMAGE	( 4		1 141 2 152 )  @--> 713, 714로 해줘야 해요.			
+		#GUAGEPOS		1	1
+		#GUAGEWIDTH		130
+		#GUAGEPIECEWIDTH	1	
+		#GUAGEEFFECTPIECEIMAGE	( 4		1 171 2 173 )	@--> 715, 716으로 해줘야 해요.
+		#GUAGEEFFECTPIECEWIDTH	1
+		#GUAGEEFFECTPIECEHEIGHTSCALE 1
+		#ACTIVE			1	@--> 기본 1로 해 주세요 ^^
+		#GUAGENEVALUE		0	0
+	}
+	$GUAGEBAR @이동 바
+	{
+		#ID 	FISHINGBAR
+		#POINT 		0 0 130 17
+		#INITGUAGEBAR 	130 0
+		#GUAGEMINVALUE 	0			@임시
+		#GUAGEMAXVALUE 	100			@임시
+		#GUAGECURVALUE 	0			@임시
+		$BTN
+		{
+			#POINT 		4 2 7 17
+			#BASICIMAGE 	( 4	143 3 150 20 )
+			#OVERIMAGE 	( 4	143 3 150 20 )
+			#PRESSIMAGE 	( 4	143 3 150 20 )
+		}
+	}
+	$STATIC @툴팁
+	{
+		#POINT 		18 -48 92 48
+		#BASICIMAGE	( 4	19 125 111 173 ) 
+		#ALPHA 240
+	}
+}

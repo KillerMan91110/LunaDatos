@@ -1,0 +1,176 @@
+// ID	오브젝트 이름군		chx 파일 이름		스케일	이름높이	이름군 표시여부			
+101	울타리Lv1 		01_farm_fence_lv1	1	100		0			
+102	울타리Lv2 		01_farm_fence_lv2	1	100		0			
+103	울타리Lv3 		01_farm_fence_lv3	1	100		0			
+104	울타리Lv4 		01_farm_fence_lv4	1	100		0			
+105	울타리Lv5 		01_farm_fence_lv5	1	100		0			
+106	울타리Lv6 		01_farm_fence_lv6	1	100		0			
+107	울타리Lv7 		01_farm_fence_lv7	1	100		0			
+108	울타리Lv8 		01_farm_fence_lv8	1	100		0			
+										
+201	집Lv1			01_farm_house_lv1	1	100		0		
+202	집Lv2			01_farm_house_lv2	1	100		0		
+203	집Lv3			01_farm_house_lv3	1	100		0		
+204	집Lv4			01_farm_house_lv4	1	100		0		
+205	집Lv5			01_farm_house_lv5	1	100		0		
+206	집Lv6			01_farm_house_lv6	1	100		0		
+207	집Lv7			01_farm_house_lv7	1	100		0		
+208	집Lv8			01_farm_house_lv8	1	100		0		
+										
+301	축사Lv1			01_farm_stable_lv1	1	100		0		
+302	축사Lv2			01_farm_stable_lv2	1	100		0		
+303	축사Lv3			01_farm_stable_lv3	1	100		0		
+304	축사Lv4			01_farm_stable_lv4	1	100		0		
+305	축사Lv5			01_farm_stable_lv5	1	100		0		
+306	축사Lv6			01_farm_stable_lv6	1	100		0		
+307	축사Lv7			01_farm_stable_lv7	1	100		0		
+308	축사Lv8			01_farm_stable_lv8	1	100		0		
+										
+401	창고Lv1			01_farm_warehouse_lv1	1	100		0		
+402	창고Lv2			01_farm_warehouse_lv2	1	100		0		
+403	창고Lv3			01_farm_warehouse_lv3	1	100		0		
+404	창고Lv4			01_farm_warehouse_lv4	1	100		0		
+405	창고Lv5			01_farm_warehouse_lv5	1	100		0		
+406	창고Lv6			01_farm_warehouse_lv6	1	100		0		
+407	창고Lv7			01_farm_warehouse_lv7	1	100		0		
+408	창고Lv8			01_farm_warehouse_lv8	1	100		0		
+										
+501	텃밭흙더미Lv1		01_farm_hill_lv1	1	100		0			
+502	텃밭흙더미Lv2		01_farm_hill_lv2	1	100		0			
+503	텃밭흙더미Lv3		01_farm_hill_lv3	1	100		0			
+504	텃밭흙더미Lv4		01_farm_hill_lv4	1	100		0			
+505	텃밭흙더미Lv5		01_farm_hill_lv5	1	100		0			
+506	텃밭흙더미Lv6		01_farm_hill_lv6	1	100		0			
+507	텃밭흙더미Lv7		01_farm_hill_lv7	1	100		0			
+508	텃밭흙더미Lv8		01_farm_hill_lv8	1	100		0			
+										
+601	기본흙더미		01_farm_hill_lv1	1	50		0			
+701	기본울타리		01_farm_fence		1	100		0		
+801	For^sSALE		01_farm_housepost	1	200		1			
+802	농장^s집사		n020			1	200		1	
+										
+// 농작물의 ID 값이 0901 임. 										
+// 농작물의 종류를 추가하기 위해서는 마지막으로 추가된 농작물의 다음에										
+// 번호 규칙을 맞춰서 추가하면 됨. 										
+// 또한 농작물 이름 파일에 이름 추가시키는 것도~										
+901	생명의꽃떡잎		01_farm_produce_lv2	1	50		0			
+902	생명의꽃묘목		01_farm_Rflower3	1	150		0			
+903	생명의꽃잘자란		01_farm_Rflower4	1	290		0			
+904	생명의꽃다자란		01_farm_Rflower5	1	400		0			
+										
+905	생명의꽃떡잎		01_farm_produce_lv2	1	50		0			
+906	생명의꽃묘목		01_farm_Rflower3	1	150		0			
+907	생명의꽃잘자란		01_farm_Rflower4	1	290		0			
+908	생명의꽃다자란		01_farm_Rflower5	1	400		0			
+										
+1001	정신의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1002	정신의꽃묘목		01_farm_Bflower3	1	150		0			
+1003	정신의꽃잘자란		01_farm_Bflower4	1	290		0			
+1004	정신의꽃다자란		01_farm_Bflower5	1	400		0			
+										
+1005	정신의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1006	정신의꽃묘목		01_farm_Bflower3	1	150		0			
+1007	정신의꽃잘자란		01_farm_Bflower4	1	290		0			
+1008	정신의꽃다자란		01_farm_Bflower5	1	400		0			
+										
+1101	야수의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1102	야수의꽃묘목		01_farm_mu_lv3		1	150		0		
+1103	야수의꽃잘자란		01_farm_mu_lv4		1	290		0		
+1104	야수의꽃다자란		01_farm_mu_lv5		1	400		0		
+										
+1105	야수의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1106	야수의꽃묘목		01_farm_mu_lv3		1	150		0		
+1107	야수의꽃잘자란		01_farm_mu_lv4		1	290		0		
+1108	야수의꽃다자란		01_farm_mu_lv5		1	400		0		
+										
+1201	수정의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1202	수정의꽃묘목		01_farm_Sflower3	1	150		0			
+1203	수정의꽃잘자란		01_farm_Sflower4	1	290		0			
+1204	수정의꽃다자란		01_farm_Sflower5	1	400		0			
+										
+1205	수정의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1206	수정의꽃묘목		01_farm_Sflower3	1	150		0			
+1207	수정의꽃잘자란		01_farm_Sflower4	1	290		0			
+1208	수정의꽃다자란		01_farm_Sflower5	1	400		0			
+										
+1301	마력의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1302	마력의꽃묘목		01_farm_Bflower3	1	150		0			
+1303	마력의꽃잘자란		01_farm_Bflower4	1	290		0			
+1304	마력의꽃다자란		01_farm_Bflower5	1	400		0			
+										
+1305	마력의꽃떡잎		01_farm_produce_lv2	1	50		0			
+1306	마력의꽃묘목		01_farm_Bflower3	1	150		0			
+1307	마력의꽃잘자란		01_farm_Bflower4	1	290		0			
+1308	마력의꽃다자란		01_farm_Bflower5	1	400		0			
+										
+1401	사나운야수의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1402	사나운야수의꽃묘목	01_farm_mu_lv3		1	150		0			
+1403	사나운야수의꽃잘자란	01_farm_mu_lv4		1	290		0			
+1404	사나운야수의꽃다자란	01_farm_mu_lv5		1	400		0			
+										
+1405	사나운야수의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1406	사나운야수의꽃묘목	01_farm_mu_lv3		1	150		0			
+1407	사나운야수의꽃잘자란	01_farm_mu_lv4		1	290		0			
+1408	사나운야수의꽃다자란	01_farm_mu_lv5		1	400		0			
+										
+1501	빛나는수정의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1502	빛나는수정의꽃묘목	01_farm_Sflower3	1	150		0				
+1503	빛나는수정의꽃잘자란	01_farm_Sflower4	1	290		0				
+1504	빛나는수정의꽃다자란	01_farm_Sflower5	1	400		0				
+										
+1505	빛나는수정의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1506	빛나는수정의꽃묘목	01_farm_Sflower3	1	150		0				
+1507	빛나는수정의꽃잘자란	01_farm_Sflower4	1	290		0				
+1508	빛나는수정의꽃다자란	01_farm_Sflower5	1	400		0				
+										
+1601	빛나는마력의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1602	빛나는마력의꽃묘목	01_farm_Rflower3	1	150		0				
+1603	빛나는마력의꽃잘자란	01_farm_Rflower4	1	290		0				
+1604	빛나는마력의꽃다자란	01_farm_Rflower5	1	400		0				
+										
+1605	빛나는마력의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1606	빛나는마력의꽃묘목	01_farm_Rflower3	1	150		0				
+1607	빛나는마력의꽃잘자란	01_farm_Rflower4	1	290		0				
+1608	빛나는마력의꽃다자란	01_farm_Rflower5	1	400		0				
+										
+1701	흉폭한야수의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1702	흉폭한야수의꽃묘목	01_farm_mu_lv3		1	150		0			
+1703	흉폭한야수의꽃잘자란	01_farm_mu_lv4		1	290		0			
+1704	흉폭한야수의꽃다자란	01_farm_mu_lv5		1	400		0			
+										
+1705	흉폭한야수의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1706	흉폭한야수의꽃묘목	01_farm_mu_lv3		1	150		0			
+1707	흉폭한야수의꽃잘자란	01_farm_mu_lv4		1	290		0			
+1708	흉폭한야수의꽃다자란	01_farm_mu_lv5		1	400		0			
+										
+1801	눈부신수정의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1802	눈부신수정의꽃묘목	01_farm_Sflower3	1	150		0				
+1803	눈부신수정의꽃잘자란	01_farm_Sflower4	1	290		0				
+1804	눈부신수정의꽃다자란	01_farm_Sflower5	1	400		0				
+										
+1805	눈부신수정의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1806	눈부신수정의꽃묘목	01_farm_Sflower3	1	150		0				
+1807	눈부신수정의꽃잘자란	01_farm_Sflower4	1	290		0				
+1808	눈부신수정의꽃다자란	01_farm_Sflower5	1	400		0				
+										
+1901	눈부신마력의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1902	눈부신마력의꽃묘목	01_farm_Rflower3	1	150		0				
+1903	눈부신마력의꽃잘자란	01_farm_Rflower4	1	290		0				
+1904	눈부신마력의꽃다자란	01_farm_Rflower5	1	400		0				
+										
+1905	눈부신마력의꽃떡잎	01_farm_produce_lv2	1	50		0				
+1906	눈부신마력의꽃묘목	01_farm_Rflower3	1	150		0				
+1907	눈부신마력의꽃잘자란	01_farm_Rflower4	1	290		0				
+1908	눈부신마력의꽃다자란	01_farm_Rflower5	1	400		0				
+										
+2001	축사슬롯1		eff_stable_01		1	200		0		
+2002	축사슬롯2		eff_stable_01		1	200		0		
+2003	축사슬롯3		eff_stable_01		1	200		0		
+2004	축사슬롯4		eff_stable_01		1	200		0		
+2005	축사슬롯5		eff_stable_01		1	200		0		
+										
+2501	코튼쉽			g001			1	260		0
+2502	픽시드래곤		g002			1	260		0	
+2503	터틀랜트		g003			1	260		0	
+// 끝을 알리는 데이터. 꼭 있어야 함!										
+0	0			0			0	0		0

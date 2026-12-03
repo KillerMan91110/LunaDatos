@@ -1,0 +1,104 @@
+#WARP_LIST										
+// 	Index	MapNum	NPCIdx	Name	rad	curPosX	curPosZ	dstPosX	dstPosZ	InitActive
+//대기방에서 1층 이동										
+#WARP	1001	63	125	죽음의^s탑^s1층	308	8600	28400	4400	4800	0
+//a-boss 방에서 4층 이동										
+#WARP	1002	63	125	죽음의^s탑^s4층	308	4200	23600	4300	30100	0
+//a-boss 방에서 마을										
+#WARP	1003	63	126	죽음의^s탑^s로비	308	4200	20900	10200	28300	0
+//6층에서 b-boss 방으로										
+#WARP	1004	63	125	죽음의^s탑^s제2관문	308	5400	39300	4300	46100	0
+//6층에서 마을로										
+#WARP	1005	63	126	죽음의^s탑^s로비	308	4100	41900	10200	28300	0
+//b-boss 방에서 마을										
+#WARP	1006	63	126	죽음의^s탑^s로비	308	2800	46800	10200	28300	0
+//b-boss 방에서 7층 이동										
+#WARP	1007	63	125	죽음의^s탑^s7층	308	4200	46800	9800	4100	0
+//7층에서 마을										
+#WARP	1008	63	126	죽음의^s탑^s로비	308	10400	3600	10200	28300	0
+//7층에서 8층										
+#WARP	1009	63	125	죽음의^s탑^s8층	308	10300	4700	9800	10200	0
+//8층에서 마을										
+#WARP	1010	63	126	죽음의^s탑^s로비	308	10300	9700	10200	28300	0
+//8층에서 9층										
+#WARP	1011	63	125	죽음의^s탑^s9층	308	10300	10800	9700	16300	0
+//9층에서 마을										
+#WARP	1012	63	126	죽음의^s탑^s로비	308	10300	15800	10200	28300	0
+//9층에서 c-boss										
+#WARP	1013	63	125	죽음의^s탑^s제3관문	308	10300	16900	10500	21600	0
+//c-boss 에서 마을										
+#WARP	1014	63	126	죽음의^s탑^s로비	308	9500	22300	10200	28300	0
+//c-boss 에서 Boss										
+#WARP	1015	63	125	죽음의^s제단	308	10500	23200	18800	3600	0
+//Boss 에서 마을										
+#WARP	1016	63	126	죽음의^s탑^s로비	308	18800	4300	10200	28300	0
+										
+//대기에서 보스1층										
+#WARP	1017	63	125	죽음의^s탑^s제1관문	308	8600	28400	4300	22300	0
+//대기에서 보스2층										
+#WARP	1018	63	125	죽음의^s탑^s제2관문	308	8600	28400	5300	46800	0
+//대기에서 7층										
+#WARP	1019	63	125	죽음의^s탑^s7층	308	8600	28400	9300	4100	0
+//대기에서 8층										
+#WARP	1020	63	125	죽음의^s탑^s8층	308	8600	28400	9300	10200	0
+//대기에서 9층										
+#WARP	1021	63	125	죽음의^s탑^s9층	308	8600	28400	9300	16400	0
+//대기에서 Boss층										
+#WARP	1022	63	125	죽음의^s탑^s제3관문	308	8600	28400	10500	22300	0
+//대기방에서 2층 이동										
+#WARP	1023	63	125	죽음의^s탑^s2층	308	8600	28400	4100	11700	0
+//대기방에서 3층 이동										
+#WARP	1024	63	125	죽음의^s탑^s3층	308	8600	28400	4100	17900	0
+//대기방에서 5층 이동										
+#WARP	1025	63	125	죽음의^s탑^s5층	308	8600	28400	4200	36000	0
+//대기방에서 6층 이동										
+#WARP	1026	63	125	죽음의^s탑^s6층	308	8600	28400	4100	42000	0
+										
+										
+// QoL: portales de la Death Tower de Luna Asia (numero + 5000), los abre la parte de Asia del Trigger_63
+	#WARP	6001	63	125	Death^stower^s1st^sfloor	308	8600	28400	4400	4800	0
+	#WARP	6002	63	125	Death^stower^s2nd^sfloor	308	8600	28400	4100	11700	0
+	#WARP	6003	63	125	Death^stower^sGate^s1	308	8600	28400	4300	22300	0
+	#WARP	6004	63	125	Death^stower^s3rd^sfloor	308	8600	28400	4300	30100	0
+	#WARP	6005	63	125	Death^stower^s4th^sfloor	308	8600	28400	4200	36000	0
+	#WARP	6006	63	125	Death^stower^sGate^s2	308	8600	28400	5300	46800	0
+	#WARP	6007	63	125	Death^stower^s5th^sfloor	308	8600	28400	9300	4100	0
+	#WARP	6008	63	125	Death^stower^s6rd^sfloor	308	8600	28400	9300	10200	0
+	#WARP	6009	63	125	Altar^sof^sdeath	308	8600	28400	18800	4300	0
+	#WARP	7001	63	125	Death^stower^s3rd^sfloor	308	4200	23600	4300	30100	0
+	#WARP	7002	63	125	Secret^sroom^s1	308	5550	22250	4300	17700	0
+	#WARP	7003	63	126	Lounge^sDeath^stower	308	4200	20900	10200	28300	0
+	#WARP	7004	63	126	Death^stower^sGate^s1	308	4100	17900	4300	22300	0
+	#WARP	7005	63	125	Death^stower^s5th^sfloor	308	5600	46800	9300	4100	0
+	#WARP	7006	63	125	Secret^sroom^s2	308	4200	45400	4100	42000	0
+	#WARP	7007	63	126	Lounge^sDeath^stower	308	2800	46800	10200	28300	0
+	#WARP	7008	63	125	Death^stower^sGate^s2	308	4100	42000	5300	46800	0
+	#WARP	7009	63	126	Lounge^sDeath^stower	308	18800	4300	10200	28300	0
+#WARP_LIST_END										
+										
+#MONSTER_LIST										
+	#REGEN_FILE_EASY Monster_63_easy.bin									
+	#REGEN_FILE_NORMAL Monster_63_Normal.bin									
+	#REGEN_FILE_HARD Monster_63_Hard.bin									
+	#REGEN_FILE	4	Monster_63_L01.bin
+	#REGEN_FILE	5	Monster_63_L02.bin
+	#REGEN_FILE	6	Monster_63_L03.bin
+	#REGEN_FILE	7	Monster_63_L04.bin
+	#REGEN_FILE	8	Monster_63_L05.bin
+	#REGEN_FILE	9	Monster_63_L06.bin
+	#REGEN_FILE	10	Monster_63_L07.bin
+	#REGEN_FILE	11	Monster_63_L08.bin
+	#REGEN_FILE	12	Monster_63_L09.bin
+	#REGEN_FILE	13	Monster_63_L10.bin
+	#REGEN_FILE	14	Monster_63_L11.bin
+	#REGEN_FILE	15	Monster_63_L12.bin
+	#REGEN_FILE	16	Monster_63_L13.bin
+	#REGEN_FILE	17	Monster_63_L14.bin
+	#REGEN_FILE	18	Monster_63_L15.bin
+	#REGEN_FILE	19	Monster_63_L16.bin
+	#REGEN_FILE	20	Monster_63_L17.bin
+	#REGEN_FILE	21	Monster_63_L18.bin
+	#REGEN_FILE	22	Monster_63_L19.bin
+	#REGEN_FILE	23	Monster_63_L20.bin
+	#REGEN_FILE	24	Monster_63_L21.bin
+#MONSTER_LIST_END

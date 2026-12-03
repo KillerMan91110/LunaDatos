@@ -1,0 +1,174 @@
+$MONSTERKIND	721				
+{					
+	*REGENTIME	1200	1680	//20시간~28시간
+	*MAXSTATE	15			
+	$STATE 1				
+	{				
+		#LIFELESSTHAN	94		
+		#ACTION_SUMMON	1		
+		#COUNT		2	
+	}				
+	$STATE 2				
+	{				
+		#LIFELESSTHAN	90		
+		#ACTION_SUMMON	1		
+		#COUNT		2	
+	}				
+	$STATE 3				
+	{				
+		#LIFELESSTHAN	80		
+		#ACTION_SUMMON	1		
+		#COUNT		1	
+	}				
+	$STATE 4				
+	{				
+		#LIFELESSTHAN	75		
+		#ACTION_SUMMON	1		
+		#COUNT		2	
+	}				
+	$STATE 5				
+	{				
+		#LIFELESSTHAN	70		
+		#ACTION_RECOVER	25		
+		#COUNT		1	
+	}				
+	$STATE 6				
+	{				
+		#LIFELESSTHAN	65		
+		#ACTION_SUMMON	2		
+		#COUNT		1	
+	}				
+	$STATE 7				
+	{				
+		#LIFELESSTHAN	60		
+		#ACTION_SUMMON	2		
+		#COUNT		2	
+	}				
+	$STATE 8				
+	{				
+		#LIFELESSTHAN	50		
+		#ACTION_SUMMON	2		
+		#COUNT		2	
+	}				
+	$STATE 9				
+	{				
+		#LIFELESSTHAN	40		
+		#ACTION_RECOVER	30		
+		#COUNT		1	
+	}				
+	$STATE 10				
+	{				
+		#LIFELESSTHAN	35		
+		#ACTION_SUMMON	3		
+		#COUNT		2	
+	}				
+	$STATE 11				
+	{				
+		#LIFELESSTHAN	30		
+		#ACTION_SUMMON	3		
+		#COUNT		2	
+	}				
+	$STATE 12				
+	{				
+		#LIFELESSTHAN	20		
+		#ACTION_SUMMON	3		
+		#COUNT		2	
+	}				
+	$STATE 13				
+	{				
+		#LIFELESSTHAN	15		
+		#ACTION_SUMMON	3		
+		#COUNT		2	
+	}				
+	$STATE 14				
+	{				
+		#LIFELESSTHAN	10		
+		#ACTION_RECOVER	25		
+		#COUNT		1	
+	}				
+	$STATE 15				
+	{				
+		#LIFELESSTHAN	5		
+		#ACTION_SUMMON	4		
+		#COUNT		1	
+	}				
+					
+	*FIRSTATTACK	5137701			
+					
+	$ATTACK	5137701			
+	{				
+		#NEXTATTACK	5137701		25
+		#NEXTATTACK	5137702		30
+		#NEXTATTACK	5137703		25
+		#NEXTATTACK	5137704		20
+	}				
+	$ATTACK	5137702			
+	{				
+		#NEXTATTACK	5137705		40
+		#NEXTATTACK	5137706		40
+		#NEXTATTACK	5137710		20
+	}				
+	$ATTACK	5137703			
+	{				
+		#NEXTATTACK	5137713		35
+		#NEXTATTACK	5137708		65
+	}				
+	$ATTACK	5137704			
+	{				
+		#NEXTATTACK	5137709		100
+	}				
+	$ATTACK	5137705			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	$ATTACK	5137706			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	$ATTACK	5137707			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	$ATTACK	5137708			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	$ATTACK	5137709			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	$ATTACK	5137710			
+	{				
+		#NEXTATTACK	5137711		100
+	}				
+	$ATTACK	5137711			
+	{				
+		#NEXTATTACK	5137712		100
+	}				
+	$ATTACK	5137712			
+	{				
+		#NEXTATTACK	5137707		100
+	}				
+	$ATTACK	5137713			
+	{				
+		#NEXTATTACK	5137714		100
+	}				
+	$ATTACK	5137714			
+	{				
+		#NEXTATTACK	5137715		100
+	}				
+	$ATTACK	5137715			
+	{				
+		#NEXTATTACK	5137716		100
+	}				
+	$ATTACK	5137716			
+	{				
+		#NEXTATTACK	5137701		100
+	}				
+	*SUMMONFILENUM	3			
+	*DIESUMMON	5			
+	*UNGIVALUE	1000	1000	0.2	0.1
+	*CHANGETARGETRANGE 700 900				
+	*TARGETINGTYPE	0			
+	*DELETETIME 5				
+}

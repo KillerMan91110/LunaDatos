@@ -1,0 +1,4948 @@
+[
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap110.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap110.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap110.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap13.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap13.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap13.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap14.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap14.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap14.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap15.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap15.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap15.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap16.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap16.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap16.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/minimap169.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/minimap169.bin",
+   "qol:Data/Interface/2DImage/Minimap/minimap169.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap17.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap17.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap17.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/minimap179.txt",
+  "tipo": 24,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/minimap179.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap19.txt",
+  "tipo": 36,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap19.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap19.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap2.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap2.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap2.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap20.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap20.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap20.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap21.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap21.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap21.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap22.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap22.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap22.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap23.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap23.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap23.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap25.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap25.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap25.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap26.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap26.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap26.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap27.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap27.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap27.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap28.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap28.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap28.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap29.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap29.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap29.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap3.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap3.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap3.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap31.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap31.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap31.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap32.txt",
+  "tipo": 39,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap32.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap32.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap33.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap33.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap33.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap34.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap34.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap34.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap41.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap41.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap41.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap42.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap42.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap42.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap51.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap51.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap51.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap52.txt",
+  "tipo": 39,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap52.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap52.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap53.txt",
+  "tipo": 11,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap53.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap53.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap54.txt",
+  "tipo": 34,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap54.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap54.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap55.txt",
+  "tipo": 39,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap55.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap55.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap60.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap60.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap61.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap61.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap62.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap62.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap71.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap71.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap71.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap72.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap72.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap72.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap73.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap73.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap73.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap74.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap74.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap74.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap75.txt",
+  "tipo": 33,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap75.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap75.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap81.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap81.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap82.txt",
+  "tipo": 25,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap82.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap83.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap83.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap84.txt",
+  "tipo": 5,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap84.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap84.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap85.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap85.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap85.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap86.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap86.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap86.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap87.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap87.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap87.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap88.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap88.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap88.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap94.txt",
+  "tipo": 39,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap94.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap94.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap96.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap96.bin",
+   "qol:Data/Interface/2DImage/Minimap/Minimap96.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/Minimap97.txt",
+  "tipo": 22,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/Minimap97.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/2DImage/Minimap/monster_76.txt",
+  "tipo": 4942,
+  "destinos": [
+   "cliente:Data/Interface/2DImage/Minimap/monster_76.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/_ToolTipMsg.txt",
+  "tipo": 21154,
+  "destinos": [
+   "cliente:Data/Interface/Windows/_ToolTipMsg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/AdditionalButtonDlg.txt",
+  "tipo": 774,
+  "destinos": [
+   "cliente:Data/Interface/Windows/AdditionalButtonDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/AllyNote.txt",
+  "tipo": 1012,
+  "destinos": [
+   "cliente:Data/Interface/Windows/AllyNote.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ApplyOptionDialog.txt",
+  "tipo": 1567,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ApplyOptionDialog.bin",
+   "qol:Data/Interface/Windows/ApplyOptionDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/AutoAnswerDlg.txt",
+  "tipo": 1590,
+  "destinos": [
+   "cliente:Data/Interface/Windows/AutoAnswerDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/AutoNoteDlg.txt",
+  "tipo": 1797,
+  "destinos": [
+   "cliente:Data/Interface/Windows/AutoNoteDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Bank.txt",
+  "tipo": 1254,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Bank.bin",
+   "qol:Data/Interface/Windows/Bank.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/BodyChangeDialog.txt",
+  "tipo": 3545,
+  "destinos": [
+   "cliente:Data/Interface/Windows/BodyChangeDialog.bin",
+   "qol:Data/Interface/Windows/BodyChangeDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChallengeZoneClearNo1Dlg.txt",
+  "tipo": 229,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChallengeZoneClearNo1Dlg.bin",
+   "qol:Data/Interface/Windows/ChallengeZoneClearNo1Dlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChallengeZoneListDlg.txt",
+  "tipo": 1728,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChallengeZoneListDlg.bin",
+   "qol:Data/Interface/Windows/ChallengeZoneListDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChangeClass.txt",
+  "tipo": 996,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChangeClass.bin",
+   "qol:Data/Interface/Windows/ChangeClass.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Changejob.txt",
+  "tipo": 225,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Changejob.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChangeNameDlg.txt",
+  "tipo": 154,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChangeNameDlg.bin",
+   "qol:Data/Interface/Windows/ChangeNameDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Channel.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Channel.bin",
+   "qol:Data/Interface/Windows/Channel.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharDel.txt",
+  "tipo": 1055,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharDel.bin",
+   "qol:Data/Interface/Windows/CharDel.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharGage.txt",
+  "tipo": 1463,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharGage.bin",
+   "qol:Data/Interface/Windows/CharGage.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharInfo.txt",
+  "tipo": 11054,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharInfo.bin",
+   "qol:Data/Interface/Windows/CharInfo.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharMake.txt",
+  "tipo": 6335,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharMake.bin",
+   "qol:Data/Interface/Windows/CharMake.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharMakeProfile.txt",
+  "tipo": 644,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharMakeProfile.bin",
+   "qol:Data/Interface/Windows/CharMakeProfile.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CharSelect.txt",
+  "tipo": 2144,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CharSelect.bin",
+   "qol:Data/Interface/Windows/CharSelect.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Chat_FaceList.txt",
+  "tipo": 77,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Chat_FaceList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomCreateDlg.txt",
+  "tipo": 3238,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomCreateDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomCreateDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomDlg.txt",
+  "tipo": 2817,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomGuestListDlg.txt",
+  "tipo": 1977,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomGuestListDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomGuestListDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomJoinDlg.txt",
+  "tipo": 243,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomJoinDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomJoinDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomMainDlg.txt",
+  "tipo": 4932,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomMainDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomMainDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatRoomOptionDlg.txt",
+  "tipo": 5802,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatRoomOptionDlg.bin",
+   "qol:Data/Interface/Windows/ChatRoomOptionDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ChatWindow.txt",
+  "tipo": 5528,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ChatWindow.bin",
+   "qol:Data/Interface/Windows/ChatWindow.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ComposeDialog.txt",
+  "tipo": 2516,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ComposeDialog.bin",
+   "qol:Data/Interface/Windows/ComposeDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Consignment.txt",
+  "tipo": 18468,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Consignment.bin",
+   "qol:Data/Interface/Windows/Consignment.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CookDlg.txt",
+  "tipo": 13252,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CookDlg.bin",
+   "qol:Data/Interface/Windows/CookDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/copyright.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/copyright.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/CristalEmpireBonusDialog.txt",
+  "tipo": 321,
+  "destinos": [
+   "cliente:Data/Interface/Windows/CristalEmpireBonusDialog.bin",
+   "qol:Data/Interface/Windows/CristalEmpireBonusDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/DateMatchingDlg.txt",
+  "tipo": 8724,
+  "destinos": [
+   "cliente:Data/Interface/Windows/DateMatchingDlg.bin",
+   "qol:Data/Interface/Windows/DateMatchingDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/DateZoneListDlg.txt",
+  "tipo": 54,
+  "destinos": [
+   "cliente:Data/Interface/Windows/DateZoneListDlg.bin",
+   "qol:Data/Interface/Windows/DateZoneListDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/DissolveDialog.txt",
+  "tipo": 779,
+  "destinos": [
+   "cliente:Data/Interface/Windows/DissolveDialog.bin",
+   "qol:Data/Interface/Windows/DissolveDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/DivideBox.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/DivideBox.bin",
+   "qol:Data/Interface/Windows/DivideBox.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/EnchantDialog.txt",
+  "tipo": 1176,
+  "destinos": [
+   "cliente:Data/Interface/Windows/EnchantDialog.bin",
+   "qol:Data/Interface/Windows/EnchantDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FadeDlg.txt",
+  "tipo": 48,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FadeDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Family.txt",
+  "tipo": 9041,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Family.bin",
+   "qol:Data/Interface/Windows/Family.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FamilyCreate.txt",
+  "tipo": 2629,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FamilyCreate.bin",
+   "qol:Data/Interface/Windows/FamilyCreate.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FamilyInvite.txt",
+  "tipo": 828,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FamilyInvite.bin",
+   "qol:Data/Interface/Windows/FamilyInvite.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FamilyMark.txt",
+  "tipo": 947,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FamilyMark.bin",
+   "qol:Data/Interface/Windows/FamilyMark.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FamilyNickName.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FamilyNickName.bin",
+   "qol:Data/Interface/Windows/FamilyNickName.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Farm_Get.txt",
+  "tipo": 1830,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Farm_Get.bin",
+   "qol:Data/Interface/Windows/Farm_Get.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Farm_Upgrade.txt",
+  "tipo": 751,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Farm_Upgrade.bin",
+   "qol:Data/Interface/Windows/Farm_Upgrade.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FarmAnimalCageDlg.txt",
+  "tipo": 292,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FarmAnimalCageDlg.bin",
+   "qol:Data/Interface/Windows/FarmAnimalCageDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FarmManage.txt",
+  "tipo": 5656,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FarmManage.bin",
+   "qol:Data/Interface/Windows/FarmManage.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FavorIconDlg.txt",
+  "tipo": 2801,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FavorIconDlg.bin",
+   "qol:Data/Interface/Windows/FavorIconDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FavorItemList.txt",
+  "tipo": 728,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FavorItemList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FishingDlg.txt",
+  "tipo": 688,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FishingDlg.bin",
+   "qol:Data/Interface/Windows/FishingDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FishingPointDlg.txt",
+  "tipo": 867,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FishingPointDlg.bin",
+   "qol:Data/Interface/Windows/FishingPointDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FishingProgressDialog.txt",
+  "tipo": 885,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FishingProgressDialog.bin",
+   "qol:Data/Interface/Windows/FishingProgressDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Friend.txt",
+  "tipo": 7377,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Friend.bin",
+   "qol:Data/Interface/Windows/Friend.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/FriendInvite.txt",
+  "tipo": 39,
+  "destinos": [
+   "cliente:Data/Interface/Windows/FriendInvite.bin",
+   "qol:Data/Interface/Windows/FriendInvite.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GameOut.txt",
+  "tipo": 724,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GameOut.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GFWarDeclare.txt",
+  "tipo": 1926,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GFWarDeclare.bin",
+   "qol:Data/Interface/Windows/GFWarDeclare.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GFWarInfo.txt",
+  "tipo": 2007,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GFWarInfo.bin",
+   "qol:Data/Interface/Windows/GFWarInfo.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GFWarResult.txt",
+  "tipo": 2083,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GFWarResult.bin",
+   "qol:Data/Interface/Windows/GFWarResult.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GradeClassDlg_tu.txt",
+  "tipo": 4523,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GradeClassDlg_tu.bin",
+   "qol:Data/Interface/Windows/GradeClassDlg_tu.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GTBattleTable_16.txt",
+  "tipo": 683,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GTBattleTable_16.bin",
+   "qol:Data/Interface/Windows/GTBattleTable_16.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GTBattleTable_8.txt",
+  "tipo": 4640,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GTBattleTable_8.bin",
+   "qol:Data/Interface/Windows/GTBattleTable_8.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GTEntryEditDlg.txt",
+  "tipo": 110,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GTEntryEditDlg.bin",
+   "qol:Data/Interface/Windows/GTEntryEditDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GTRESULTDLG.txt",
+  "tipo": 3434,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GTRESULTDLG.bin",
+   "qol:Data/Interface/Windows/GTRESULTDLG.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GTScoreTime.txt",
+  "tipo": 898,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GTScoreTime.bin",
+   "qol:Data/Interface/Windows/GTScoreTime.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Guild.txt",
+  "tipo": 13445,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Guild.bin",
+   "qol:Data/Interface/Windows/Guild.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Guildbank.txt",
+  "tipo": 2040,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Guildbank.bin",
+   "qol:Data/Interface/Windows/Guildbank.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildCreate.txt",
+  "tipo": 109,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildCreate.bin",
+   "qol:Data/Interface/Windows/GuildCreate.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildInvite.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildInvite.bin",
+   "qol:Data/Interface/Windows/GuildInvite.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildLevelUp.txt",
+  "tipo": 5706,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildLevelUp.bin",
+   "qol:Data/Interface/Windows/GuildLevelUp.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildMark.txt",
+  "tipo": 293,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildMark.bin",
+   "qol:Data/Interface/Windows/GuildMark.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildNickName.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildNickName.bin",
+   "qol:Data/Interface/Windows/GuildNickName.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildNote.txt",
+  "tipo": 666,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildNote.bin",
+   "qol:Data/Interface/Windows/GuildNote.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildNotice.txt",
+  "tipo": 969,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildNotice.bin",
+   "qol:Data/Interface/Windows/GuildNotice.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildPlusTime.txt",
+  "tipo": 700,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildPlusTime.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildRank.txt",
+  "tipo": 602,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildRank.bin",
+   "qol:Data/Interface/Windows/GuildRank.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildRevival.txt",
+  "tipo": 1042,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildRevival.bin",
+   "qol:Data/Interface/Windows/GuildRevival.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildTrainee.txt",
+  "tipo": 7997,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildTrainee.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildTraineeInfo.txt",
+  "tipo": 3177,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildTraineeInfo.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildUnionCreate.txt",
+  "tipo": 2535,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildUnionCreate.bin",
+   "qol:Data/Interface/Windows/GuildUnionCreate.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildWarehouse.txt",
+  "tipo": 556,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildWarehouse.bin",
+   "qol:Data/Interface/Windows/GuildWarehouse.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildWarInfo.txt",
+  "tipo": 3511,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildWarInfo.bin",
+   "qol:Data/Interface/Windows/GuildWarInfo.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/GuildWHRank.txt",
+  "tipo": 1181,
+  "destinos": [
+   "cliente:Data/Interface/Windows/GuildWHRank.bin",
+   "qol:Data/Interface/Windows/GuildWHRank.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HelpDlg.txt",
+  "tipo": 988,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HelpDlg.bin",
+   "qol:Data/Interface/Windows/HelpDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/House_Action_PopupMenuDlg.txt",
+  "tipo": 1640,
+  "destinos": [
+   "cliente:Data/Interface/Windows/House_Action_PopupMenuDlg.bin",
+   "qol:Data/Interface/Windows/House_Action_PopupMenuDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/House_Name.txt",
+  "tipo": 655,
+  "destinos": [
+   "cliente:Data/Interface/Windows/House_Name.bin",
+   "qol:Data/Interface/Windows/House_Name.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HouseNameDlg.txt",
+  "tipo": 708,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HouseNameDlg.bin",
+   "qol:Data/Interface/Windows/HouseNameDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HouseSearchDlg.txt",
+  "tipo": 1302,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HouseSearchDlg.bin",
+   "qol:Data/Interface/Windows/HouseSearchDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingActionPopupMenuDlg.txt",
+  "tipo": 692,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingActionPopupMenuDlg.bin",
+   "qol:Data/Interface/Windows/HousingActionPopupMenuDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingDecoModeBtDlg.txt",
+  "tipo": 1160,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingDecoModeBtDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingDecoPointBtDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingDecoPointBtDlg.bin",
+   "qol:Data/Interface/Windows/HousingDecoPointBtDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingDecoPointDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingDecoPointDlg.bin",
+   "qol:Data/Interface/Windows/HousingDecoPointDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingMainPointDlg.txt",
+  "tipo": 1618,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingMainPointDlg.bin",
+   "qol:Data/Interface/Windows/HousingMainPointDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingPointDlg.txt",
+  "tipo": 792,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingPointDlg.bin",
+   "qol:Data/Interface/Windows/HousingPointDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingRevolDlg.txt",
+  "tipo": 1232,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingRevolDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingWarehouseButtonDlg.txt",
+  "tipo": 72,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingWarehouseButtonDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingWarehouseDlg.txt",
+  "tipo": 13144,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingWarehouseDlg.bin",
+   "qol:Data/Interface/Windows/HousingWarehouseDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/HousingWebDlg.txt",
+  "tipo": 27,
+  "destinos": [
+   "cliente:Data/Interface/Windows/HousingWebDlg.bin",
+   "qol:Data/Interface/Windows/HousingWebDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/IdentificationDlg.txt",
+  "tipo": 1023,
+  "destinos": [
+   "cliente:Data/Interface/Windows/IdentificationDlg.bin",
+   "qol:Data/Interface/Windows/IdentificationDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/IDPass.txt",
+  "tipo": 2996,
+  "destinos": [
+   "cliente:Data/Interface/Windows/IDPass.bin",
+   "qol:Data/Interface/Windows/IDPass.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_buff_path.txt",
+  "tipo": 12,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_buff_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_favoritem_path.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_favoritem_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_hard_path.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_hard_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_item_path.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_item_path.bin",
+   "qol:Data/Interface/Windows/image_item_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_minimap_path.txt",
+  "tipo": 107,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_minimap_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_path.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_path.bin",
+   "qol:Data/Interface/Windows/image_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/image_skill_path.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/image_skill_path.bin",
+   "qol:Data/Interface/Windows/image_skill_path.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/InitDlg.txt",
+  "tipo": 104,
+  "destinos": [
+   "cliente:Data/Interface/Windows/InitDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/InputNameDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/InputNameDlg.bin",
+   "qol:Data/Interface/Windows/InputNameDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/InterfaceMsg.txt",
+  "tipo": 17841,
+  "destinos": [
+   "cliente:Data/Interface/Windows/InterfaceMsg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Inven.txt",
+  "tipo": 3661,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Inven.bin",
+   "qol:Data/Interface/Windows/Inven.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ItemmallBtnDlg.txt",
+  "tipo": 216,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ItemmallBtnDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ItemMallWarehouse.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ItemMallWarehouse.bin",
+   "qol:Data/Interface/Windows/ItemMallWarehouse.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ItemPopupDlg.txt",
+  "tipo": 14,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ItemPopupDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ItemShopDlg.txt",
+  "tipo": 293,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ItemShopDlg.bin",
+   "qol:Data/Interface/Windows/ItemShopDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/JoinOption.txt",
+  "tipo": 1319,
+  "destinos": [
+   "cliente:Data/Interface/Windows/JoinOption.bin",
+   "qol:Data/Interface/Windows/JoinOption.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/KeySetting.txt",
+  "tipo": 104,
+  "destinos": [
+   "cliente:Data/Interface/Windows/KeySetting.bin",
+   "qol:Data/Interface/Windows/KeySetting.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/LimitDungeonDlg.txt",
+  "tipo": 2309,
+  "destinos": [
+   "cliente:Data/Interface/Windows/LimitDungeonDlg.bin",
+   "qol:Data/Interface/Windows/LimitDungeonDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MainMenu.txt",
+  "tipo": 1925,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MainMenu.bin",
+   "qol:Data/Interface/Windows/MainMenu.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MapMoveScrollDlg.txt",
+  "tipo": 580,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MapMoveScrollDlg.bin",
+   "qol:Data/Interface/Windows/MapMoveScrollDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Menu.txt",
+  "tipo": 9962,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Menu.bin",
+   "qol:Data/Interface/Windows/Menu.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Menu0.txt",
+  "tipo": 9962,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Menu0.bin",
+   "qol:Data/Interface/Windows/Menu0.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MiniMap.txt",
+  "tipo": 3148,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MiniMap.bin",
+   "qol:Data/Interface/Windows/MiniMap.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MixDialog.txt",
+  "tipo": 4950,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MixDialog.bin",
+   "qol:Data/Interface/Windows/MixDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MoneyDivideBox.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MoneyDivideBox.bin",
+   "qol:Data/Interface/Windows/MoneyDivideBox.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MonsterKill.txt",
+  "tipo": 932,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MonsterKill.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/MoveNPC.txt",
+  "tipo": 65,
+  "destinos": [
+   "cliente:Data/Interface/Windows/MoveNPC.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NewLoadDlg.txt",
+  "tipo": 90,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NewLoadDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Note.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Note.bin",
+   "qol:Data/Interface/Windows/Note.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NoteRead.txt",
+  "tipo": 651,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NoteRead.bin",
+   "qol:Data/Interface/Windows/NoteRead.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NoteWrite.txt",
+  "tipo": 924,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NoteWrite.bin",
+   "qol:Data/Interface/Windows/NoteWrite.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NPCChat.txt",
+  "tipo": 5229,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NPCChat.bin",
+   "qol:Data/Interface/Windows/NPCChat.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NpcImage.txt",
+  "tipo": 18,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NpcImage.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NPCNoticeDlg.txt",
+  "tipo": 191,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NPCNoticeDlg.bin",
+   "qol:Data/Interface/Windows/NPCNoticeDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NPCShop.txt",
+  "tipo": 1492,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NPCShop.bin",
+   "qol:Data/Interface/Windows/NPCShop.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/NumberPad.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/NumberPad.bin",
+   "qol:Data/Interface/Windows/NumberPad.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Option.txt",
+  "tipo": 2569,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Option.bin",
+   "qol:Data/Interface/Windows/Option.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Optiondlg.txt",
+  "tipo": 3779,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Optiondlg.bin",
+   "qol:Data/Interface/Windows/Optiondlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyCreate.txt",
+  "tipo": 1944,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyCreate.bin",
+   "qol:Data/Interface/Windows/PartyCreate.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyInfoViewDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyInfoViewDlg.bin",
+   "qol:Data/Interface/Windows/PartyInfoViewDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyInvite.txt",
+  "tipo": 54,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyInvite.bin",
+   "qol:Data/Interface/Windows/PartyInvite.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyMatchingDlg.txt",
+  "tipo": 15725,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyMatchingDlg.bin",
+   "qol:Data/Interface/Windows/PartyMatchingDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember1.txt",
+  "tipo": 225,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember1.bin",
+   "qol:Data/Interface/Windows/partymember1.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember2.txt",
+  "tipo": 818,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember2.bin",
+   "qol:Data/Interface/Windows/partymember2.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember3.txt",
+  "tipo": 825,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember3.bin",
+   "qol:Data/Interface/Windows/partymember3.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember4.txt",
+  "tipo": 123,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember4.bin",
+   "qol:Data/Interface/Windows/partymember4.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember5.txt",
+  "tipo": 1037,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember5.bin",
+   "qol:Data/Interface/Windows/partymember5.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/partymember6.txt",
+  "tipo": 472,
+  "destinos": [
+   "cliente:Data/Interface/Windows/partymember6.bin",
+   "qol:Data/Interface/Windows/partymember6.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyPermissionDlg.txt",
+  "tipo": 7002,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyPermissionDlg.bin",
+   "qol:Data/Interface/Windows/PartyPermissionDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartySeekMemberDlg.txt",
+  "tipo": 2326,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartySeekMemberDlg.bin",
+   "qol:Data/Interface/Windows/PartySeekMemberDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartySet.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartySet.bin",
+   "qol:Data/Interface/Windows/PartySet.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyWarDlg.txt",
+  "tipo": 3397,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyWarDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PartyWarSet.txt",
+  "tipo": 5706,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PartyWarSet.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PetInfo.txt",
+  "tipo": 1309,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PetInfo.bin",
+   "qol:Data/Interface/Windows/PetInfo.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PetresDialog.txt",
+  "tipo": 926,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PetresDialog.bin",
+   "qol:Data/Interface/Windows/PetresDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PetUI.txt",
+  "tipo": 1512,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PetUI.bin",
+   "qol:Data/Interface/Windows/PetUI.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PKLootDlg.txt",
+  "tipo": 461,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PKLootDlg.bin",
+   "qol:Data/Interface/Windows/PKLootDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/PopupMenuDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/PopupMenuDlg.bin",
+   "qol:Data/Interface/Windows/PopupMenuDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ProgressDialog.txt",
+  "tipo": 503,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ProgressDialog.bin",
+   "qol:Data/Interface/Windows/ProgressDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Quest.txt",
+  "tipo": 1734,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Quest.bin",
+   "qol:Data/Interface/Windows/Quest.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/QuestQuickView.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/QuestQuickView.bin",
+   "qol:Data/Interface/Windows/QuestQuickView.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ReinforceDialog.txt",
+  "tipo": 3729,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ReinforceDialog.bin",
+   "qol:Data/Interface/Windows/ReinforceDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ReinforceGuideDescription.txt",
+  "tipo": 307,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ReinforceGuideDescription.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ReinforceGuideDialog.txt",
+  "tipo": 22484,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ReinforceGuideDialog.bin",
+   "qol:Data/Interface/Windows/ReinforceGuideDialog.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Revival.txt",
+  "tipo": 126,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Revival.bin",
+   "qol:Data/Interface/Windows/Revival.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/RideOptionDlg.txt",
+  "tipo": 2554,
+  "destinos": [
+   "cliente:Data/Interface/Windows/RideOptionDlg.bin",
+   "qol:Data/Interface/Windows/RideOptionDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/RidePopupMenuDlg.txt",
+  "tipo": 893,
+  "destinos": [
+   "cliente:Data/Interface/Windows/RidePopupMenuDlg.bin",
+   "qol:Data/Interface/Windows/RidePopupMenuDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ServerSelect.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ServerSelect.bin",
+   "qol:Data/Interface/Windows/ServerSelect.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/SetItemName.txt",
+  "tipo": 5937,
+  "destinos": [
+   "cliente:Data/Interface/Windows/SetItemName.bin",
+   "qol:Data/Interface/Windows/SetItemName.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ShoutDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ShoutDlg.bin",
+   "qol:Data/Interface/Windows/ShoutDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/SiegeWarFlagDlg.txt",
+  "tipo": 1582,
+  "destinos": [
+   "cliente:Data/Interface/Windows/SiegeWarFlagDlg.bin",
+   "qol:Data/Interface/Windows/SiegeWarFlagDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Skill.txt",
+  "tipo": 6084,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Skill.bin",
+   "qol:Data/Interface/Windows/Skill.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/SkillTrn.txt",
+  "tipo": 1100,
+  "destinos": [
+   "cliente:Data/Interface/Windows/SkillTrn.bin",
+   "qol:Data/Interface/Windows/SkillTrn.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/StallBuy.txt",
+  "tipo": 4204,
+  "destinos": [
+   "cliente:Data/Interface/Windows/StallBuy.bin",
+   "qol:Data/Interface/Windows/StallBuy.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/StallBuyList.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/StallBuyList.bin",
+   "qol:Data/Interface/Windows/StallBuyList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/StallOption.txt",
+  "tipo": 1108,
+  "destinos": [
+   "cliente:Data/Interface/Windows/StallOption.bin",
+   "qol:Data/Interface/Windows/StallOption.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/StallSell.txt",
+  "tipo": 194,
+  "destinos": [
+   "cliente:Data/Interface/Windows/StallSell.bin",
+   "qol:Data/Interface/Windows/StallSell.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Storage.txt",
+  "tipo": 4838,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Storage.bin",
+   "qol:Data/Interface/Windows/Storage.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/StoreSearchDlg.txt",
+  "tipo": 1562,
+  "destinos": [
+   "cliente:Data/Interface/Windows/StoreSearchDlg.bin",
+   "qol:Data/Interface/Windows/StoreSearchDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/SystemMsg.txt",
+  "tipo": 70859,
+  "destinos": [
+   "cliente:Data/Interface/Windows/SystemMsg.bin",
+   "qol:Data/Interface/Windows/SystemMsg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TargetBoss.txt",
+  "tipo": 3276,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TargetBoss.bin",
+   "qol:Data/Interface/Windows/TargetBoss.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TargetCharacter.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TargetCharacter.bin",
+   "qol:Data/Interface/Windows/TargetCharacter.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TargetMonster.txt",
+  "tipo": 2640,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TargetMonster.bin",
+   "qol:Data/Interface/Windows/TargetMonster.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/ToolTipMsg.txt",
+  "tipo": 485562,
+  "destinos": [
+   "cliente:Data/Interface/Windows/ToolTipMsg.bin",
+   "qol:Data/Interface/Windows/ToolTipMsg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/Trade.txt",
+  "tipo": 2671,
+  "destinos": [
+   "cliente:Data/Interface/Windows/Trade.bin",
+   "qol:Data/Interface/Windows/Trade.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TriggerTimerDlg.txt",
+  "tipo": 287,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TriggerTimerDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TutorialBtnDlg.txt",
+  "tipo": 504,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TutorialBtnDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/TutorialDlg.txt",
+  "tipo": 714,
+  "destinos": [
+   "cliente:Data/Interface/Windows/TutorialDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/VideoCaptureDlg.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:Data/Interface/Windows/VideoCaptureDlg.bin",
+   "qol:Data/Interface/Windows/VideoCaptureDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/WeatherDlg.txt",
+  "tipo": 157,
+  "destinos": [
+   "cliente:Data/Interface/Windows/WeatherDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/WebLauncherIDPass.txt",
+  "tipo": 5465,
+  "destinos": [
+   "cliente:Data/Interface/Windows/WebLauncherIDPass.bin",
+   "qol:Data/Interface/Windows/WebLauncherIDPass.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/WorldMapDefine.txt",
+  "tipo": 1731,
+  "destinos": [
+   "cliente:Data/Interface/Windows/WorldMapDefine.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Interface/Windows/WorldMapDlg.txt",
+  "tipo": 15812,
+  "destinos": [
+   "cliente:Data/Interface/Windows/WorldMapDlg.bin",
+   "qol:Data/Interface/Windows/WorldMapDlg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Script/NPC/Npc_HyperText.txt",
+  "tipo": 4031,
+  "destinos": [
+   "cliente:Data/Script/NPC/Npc_HyperText.bin",
+   "qol:Data/Script/NPC/Npc_HyperText.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Script/NPC/Npc_Msg.txt",
+  "tipo": 500031,
+  "destinos": [
+   "cliente:Data/Script/NPC/Npc_Msg.bin",
+   "qol:Data/Script/NPC/Npc_Msg.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Script/NPC/Npc_Script.txt",
+  "tipo": 36722,
+  "destinos": [
+   "cliente:Data/Script/NPC/Npc_Script.bin",
+   "qol:Data/Script/NPC/Npc_Script.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Script/Tutorial/Help_Link_List.txt",
+  "tipo": 24,
+  "destinos": [
+   "cliente:Data/Script/Tutorial/Help_Link_List.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/Data/Script/Tutorial/Tutorial_Script.txt",
+  "tipo": 874,
+  "destinos": [
+   "cliente:Data/Script/Tutorial/Tutorial_Script.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/IllusionMaterial.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:IllusionMaterial.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/MapChannel.txt",
+  "tipo": 84,
+  "destinos": [
+   "cliente:System/MapChannel.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/_old_Dealitem.txt",
+  "tipo": 41428,
+  "destinos": [
+   "servidor:System/Resource/_old_Dealitem.bin",
+   "cliente:System/Resource/_old_Dealitem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/AddJobSkillList.txt",
+  "tipo": 1531,
+  "destinos": [
+   "servidor:System/Resource/AddJobSkillList.bin",
+   "cliente:System/Resource/AddJobSkillList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_D_M.txt",
+  "tipo": 11,
+  "destinos": [
+   "servidor:System/Resource/BodyList_D_M.bin",
+   "cliente:System/Resource/BodyList_D_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_D_W.txt",
+  "tipo": 10,
+  "destinos": [
+   "servidor:System/Resource/BodyList_D_W.bin",
+   "cliente:System/Resource/BodyList_D_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_E_M.txt",
+  "tipo": 18,
+  "destinos": [
+   "servidor:System/Resource/BodyList_E_M.bin",
+   "cliente:System/Resource/BodyList_E_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_E_W.txt",
+  "tipo": 18,
+  "destinos": [
+   "servidor:System/Resource/BodyList_E_W.bin",
+   "cliente:System/Resource/BodyList_E_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_H_M.txt",
+  "tipo": 6,
+  "destinos": [
+   "servidor:System/Resource/BodyList_H_M.bin",
+   "cliente:System/Resource/BodyList_H_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BodyList_H_W.txt",
+  "tipo": 6,
+  "destinos": [
+   "servidor:System/Resource/BodyList_H_W.bin",
+   "cliente:System/Resource/BodyList_H_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Boss_Arach.txt",
+  "tipo": 1173,
+  "destinos": [
+   "servidor:System/Resource/Boss_Arach.bin",
+   "cliente:System/Resource/Boss_Arach.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Boss_Dragonian.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Boss_Dragonian.bin",
+   "cliente:System/Resource/Boss_Dragonian.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Boss_kierra.txt",
+  "tipo": 1496,
+  "destinos": [
+   "servidor:System/Resource/Boss_kierra.bin",
+   "cliente:System/Resource/Boss_kierra.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Boss_LeoStein.txt",
+  "tipo": 2420,
+  "destinos": [
+   "servidor:System/Resource/Boss_LeoStein.bin",
+   "cliente:System/Resource/Boss_LeoStein.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Boss_Tarintus.txt",
+  "tipo": 138,
+  "destinos": [
+   "servidor:System/Resource/Boss_Tarintus.bin",
+   "cliente:System/Resource/Boss_Tarintus.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Boss_Tarintus_Raid85.txt",
+  "tipo": 138,
+  "destinos": [
+   "servidor:System/Resource/Boss_Tarintus_Raid85.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Boss_Tarintus_Raid86.txt",
+  "tipo": 138,
+  "destinos": [
+   "servidor:System/Resource/Boss_Tarintus_Raid86.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Boss_Tarintus_Raid87.txt",
+  "tipo": 138,
+  "destinos": [
+   "servidor:System/Resource/Boss_Tarintus_Raid87.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Boss_Tarintus_Raid88.txt",
+  "tipo": 138,
+  "destinos": [
+   "servidor:System/Resource/Boss_Tarintus_Raid88.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/BossMonsterfileList.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/BossMonsterfileList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/BossMonsterfileList.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/BossMonsterfileList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BossReward.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/BossReward.bin",
+   "cliente:System/Resource/BossReward.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BRList.txt",
+  "tipo": 1,
+  "destinos": [
+   "servidor:System/Resource/BRList.bin",
+   "cliente:System/Resource/BRList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/BRTList.txt",
+  "tipo": 2,
+  "destinos": [
+   "servidor:System/Resource/BRTList.bin",
+   "cliente:System/Resource/BRTList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/CameraFilterList.txt",
+  "tipo": 364,
+  "destinos": [
+   "servidor:System/Resource/CameraFilterList.bin",
+   "cliente:System/Resource/CameraFilterList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9101.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9101.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9101.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9102.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9102.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9102.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9103.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9103.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9103.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9104.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9104.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9104.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9105.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9105.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9105.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9106.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9106.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9106.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9201.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9201.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9201.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9202.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9202.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9202.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9203.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9203.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9203.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9204.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9204.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9204.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9205.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9205.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9205.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9206.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9206.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9206.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9301.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9301.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9301.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9302.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9302.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9302.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9303.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9303.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9303.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9304.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9304.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9304.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9305.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9305.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9305.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9306.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9306.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9306.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9701.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9701.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9701.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9702.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9702.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9702.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9703.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9703.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9703.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9704.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9704.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9704.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9705.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9705.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9705.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChallengeZoneMonster9706.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ChallengeZoneMonster9706.bin",
+   "cliente:System/Resource/ChallengeZoneMonster9706.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ChangeItem.txt",
+  "tipo": 125855,
+  "destinos": [
+   "servidor:System/Resource/ChangeItem.bin",
+   "cliente:System/Resource/ChangeItem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/CharacterBaseStatus.txt",
+  "tipo": 31,
+  "destinos": [
+   "servidor:System/Resource/CharacterBaseStatus.bin",
+   "cliente:System/Resource/CharacterBaseStatus.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/CharacterExpPoint.txt",
+  "tipo": 1647,
+  "destinos": [
+   "servidor:System/Resource/CharacterExpPoint.bin",
+   "cliente:System/Resource/characterExpPoint.bin",
+   "qol:System/Resource/characterExpPoint.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/CharMake_List.txt",
+  "tipo": 1119,
+  "destinos": [
+   "servidor:System/Resource/CharMake_List.bin",
+   "cliente:System/Resource/CharMake_List.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ConductList.txt",
+  "tipo": 2102,
+  "destinos": [
+   "servidor:System/Resource/ConductList.bin",
+   "cliente:System/Resource/ConductList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Cooking.txt",
+  "tipo": 4057,
+  "destinos": [
+   "servidor:System/Resource/Cooking.bin",
+   "cliente:System/Resource/Cooking.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/CreateCharacterAbility.txt",
+  "tipo": 629,
+  "destinos": [
+   "servidor:System/Resource/CreateCharacterAbility.bin",
+   "cliente:System/Resource/CreateCharacterAbility.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DateMatching.txt",
+  "tipo": 321,
+  "destinos": [
+   "servidor:System/Resource/DateMatching.bin",
+   "cliente:System/Resource/DateMatching.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Dealitem.txt",
+  "tipo": 22746,
+  "destinos": [
+   "servidor:System/Resource/Dealitem.bin",
+   "cliente:System/Resource/Dealitem.bin",
+   "qol:System/Resource/Dealitem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Default.txt",
+  "tipo": 185,
+  "destinos": [
+   "servidor:System/Resource/Default.bin",
+   "cliente:System/Resource/Default.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_101.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_101.bin",
+   "cliente:System/Resource/DungeonInfo_101.bin",
+   "qol:System/Resource/DungeonInfo_101.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_102.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_102.bin",
+   "cliente:System/Resource/DungeonInfo_102.bin",
+   "qol:System/Resource/DungeonInfo_102.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_103.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_103.bin",
+   "cliente:System/Resource/DungeonInfo_103.bin",
+   "qol:System/Resource/DungeonInfo_103.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_104.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_104.bin",
+   "cliente:System/Resource/DungeonInfo_104.bin",
+   "qol:System/Resource/DungeonInfo_104.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_105.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_105.bin",
+   "cliente:System/Resource/DungeonInfo_105.bin",
+   "qol:System/Resource/DungeonInfo_105.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_106.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_106.bin",
+   "cliente:System/Resource/DungeonInfo_106.bin",
+   "qol:System/Resource/DungeonInfo_106.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_46.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_46.bin",
+   "cliente:System/Resource/DungeonInfo_46.bin",
+   "qol:System/Resource/DungeonInfo_46.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_56.txt",
+  "tipo": 170614,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_56.bin",
+   "cliente:System/Resource/DungeonInfo_56.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_57.txt",
+  "tipo": 33950,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_57.bin",
+   "cliente:System/Resource/DungeonInfo_57.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_63.txt",
+  "tipo": 2470,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_63.bin",
+   "cliente:System/Resource/DungeonInfo_63.bin",
+   "qol:System/Resource/DungeonInfo_63.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_64.txt",
+  "tipo": 106,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_64.bin",
+   "cliente:System/Resource/DungeonInfo_64.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_65.txt",
+  "tipo": 1377,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_65.bin",
+   "cliente:System/Resource/DungeonInfo_65.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_67.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_67.bin",
+   "cliente:System/Resource/DungeonInfo_67.bin",
+   "qol:System/Resource/DungeonInfo_67.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonInfo_69.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/DungeonInfo_69.bin",
+   "cliente:System/Resource/DungeonInfo_69.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/DungeonKeyList.txt",
+  "tipo": 9,
+  "destinos": [
+   "servidor:System/Resource/DungeonKeyList.bin",
+   "cliente:System/Resource/DungeonKeyList.bin",
+   "qol:System/Resource/DungeonKeyList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Emoticon.txt",
+  "tipo": 81,
+  "destinos": [
+   "servidor:System/Resource/Emoticon.bin",
+   "cliente:System/Resource/Emoticon.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Emoticon_Back.txt",
+  "tipo": 13,
+  "destinos": [
+   "servidor:System/Resource/Emoticon_Back.bin",
+   "cliente:System/Resource/Emoticon_Back.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Emoticon_Front.txt",
+  "tipo": 43,
+  "destinos": [
+   "servidor:System/Resource/Emoticon_Front.bin",
+   "cliente:System/Resource/Emoticon_Front.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Event_get_list.txt",
+  "tipo": 1,
+  "destinos": [
+   "servidor:System/Resource/Event_get_list.bin",
+   "cliente:System/Resource/Event_get_list.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceAction.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/FaceAction.bin",
+   "cliente:System/Resource/FaceAction.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_D_M.txt",
+  "tipo": 3,
+  "destinos": [
+   "servidor:System/Resource/FaceList_D_M.bin",
+   "cliente:System/Resource/FaceList_D_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_D_W.txt",
+  "tipo": 5,
+  "destinos": [
+   "servidor:System/Resource/FaceList_D_W.bin",
+   "cliente:System/Resource/FaceList_D_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_E_M.txt",
+  "tipo": 12,
+  "destinos": [
+   "servidor:System/Resource/FaceList_E_M.bin",
+   "cliente:System/Resource/FaceList_E_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_E_W.txt",
+  "tipo": 12,
+  "destinos": [
+   "servidor:System/Resource/FaceList_E_W.bin",
+   "cliente:System/Resource/FaceList_E_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_H_M.txt",
+  "tipo": 12,
+  "destinos": [
+   "servidor:System/Resource/FaceList_H_M.bin",
+   "cliente:System/Resource/FaceList_H_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FaceList_H_W.txt",
+  "tipo": 12,
+  "destinos": [
+   "servidor:System/Resource/FaceList_H_W.bin",
+   "cliente:System/Resource/FaceList_H_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Family.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Family.bin",
+   "cliente:System/Resource/Family.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Farm.txt",
+  "tipo": 7025,
+  "destinos": [
+   "servidor:System/Resource/Farm.bin",
+   "cliente:System/Resource/Farm.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObj.txt",
+  "tipo": 1311,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObj.bin",
+   "cliente:System/Resource/FarmRenderObj.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObj02.txt",
+  "tipo": 1310,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObj02.bin",
+   "cliente:System/Resource/FarmRenderObj02.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObj03.txt",
+  "tipo": 603,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObj03.bin",
+   "cliente:System/Resource/FarmRenderObj03.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObjList.txt",
+  "tipo": 1263,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObjList.bin",
+   "cliente:System/Resource/FarmRenderObjList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObjName.txt",
+  "tipo": 367,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObjName.bin",
+   "cliente:System/Resource/FarmRenderObjName.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObjP.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObjP.bin",
+   "cliente:System/Resource/FarmRenderObjP.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObjP02.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObjP02.bin",
+   "cliente:System/Resource/FarmRenderObjP02.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FarmRenderObjP03.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/FarmRenderObjP03.bin",
+   "cliente:System/Resource/FarmRenderObjP03.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/FieldBossDropItemList.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/FieldBossDropItemList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/FieldBossDropItemList.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/FieldBossDropItemList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FieldBossList.txt",
+  "tipo": 842,
+  "destinos": [
+   "servidor:System/Resource/FieldBossList.bin",
+   "cliente:System/Resource/FieldBossList.bin",
+   "qol:System/Resource/FieldBossList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FilterWord.txt",
+  "tipo": 651,
+  "destinos": [
+   "servidor:System/Resource/FilterWord.bin",
+   "cliente:System/Resource/FilterWord.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Fishing_02.txt",
+  "tipo": 3179,
+  "destinos": [
+   "servidor:System/Resource/Fishing_02.bin",
+   "cliente:System/Resource/Fishing_02.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Fishing_03.txt",
+  "tipo": 6896,
+  "destinos": [
+   "servidor:System/Resource/Fishing_03.bin",
+   "cliente:System/Resource/Fishing_03.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Fishing_13.txt",
+  "tipo": 6873,
+  "destinos": [
+   "servidor:System/Resource/Fishing_13.bin",
+   "cliente:System/Resource/Fishing_13.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Fishing_14.txt",
+  "tipo": 4494,
+  "destinos": [
+   "servidor:System/Resource/Fishing_14.bin",
+   "cliente:System/Resource/Fishing_14.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Fishing_22.txt",
+  "tipo": 3425,
+  "destinos": [
+   "servidor:System/Resource/Fishing_22.bin",
+   "cliente:System/Resource/Fishing_22.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FishingExpPoint.txt",
+  "tipo": 49,
+  "destinos": [
+   "servidor:System/Resource/FishingExpPoint.bin",
+   "cliente:System/Resource/FishingExpPoint.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FishingMissionCode.txt",
+  "tipo": 321,
+  "destinos": [
+   "servidor:System/Resource/FishingMissionCode.bin",
+   "cliente:System/Resource/FishingMissionCode.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/FishingRateDefine.txt",
+  "tipo": 5135,
+  "destinos": [
+   "servidor:System/Resource/FishingRateDefine.bin",
+   "cliente:System/Resource/FishingRateDefine.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Guild_Setting.txt",
+  "tipo": 3611,
+  "destinos": [
+   "servidor:System/Resource/Guild_Setting.bin",
+   "cliente:System/Resource/Guild_Setting.bin",
+   "qol:System/Resource/Guild_Setting.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/GuildTournament.txt",
+  "tipo": 2211,
+  "destinos": [
+   "servidor:System/Resource/GuildTournament.bin",
+   "cliente:System/Resource/GuildTournament.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_D_M.txt",
+  "tipo": 379,
+  "destinos": [
+   "servidor:System/Resource/HairList_D_M.bin",
+   "cliente:System/Resource/HairList_D_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_D_W.txt",
+  "tipo": 61,
+  "destinos": [
+   "servidor:System/Resource/HairList_D_W.bin",
+   "cliente:System/Resource/HairList_D_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_E_M.txt",
+  "tipo": 283,
+  "destinos": [
+   "servidor:System/Resource/HairList_E_M.bin",
+   "cliente:System/Resource/HairList_E_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_E_W.txt",
+  "tipo": 321,
+  "destinos": [
+   "servidor:System/Resource/HairList_E_W.bin",
+   "cliente:System/Resource/HairList_E_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_H_M.txt",
+  "tipo": 196,
+  "destinos": [
+   "servidor:System/Resource/HairList_H_M.bin",
+   "cliente:System/Resource/HairList_H_M.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HairList_H_W.txt",
+  "tipo": 207,
+  "destinos": [
+   "servidor:System/Resource/HairList_H_W.bin",
+   "cliente:System/Resource/HairList_H_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Housing_actionGroupList.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Housing_actionGroupList.bin",
+   "cliente:System/Resource/Housing_actionGroupList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Housing_actionList.txt",
+  "tipo": 571,
+  "destinos": [
+   "servidor:System/Resource/Housing_actionList.bin",
+   "cliente:System/Resource/Housing_actionList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Housing_BonusList.txt",
+  "tipo": 191,
+  "destinos": [
+   "servidor:System/Resource/Housing_BonusList.bin",
+   "cliente:System/Resource/Housing_BonusList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Housing_FunitureList.txt",
+  "tipo": 1186,
+  "destinos": [
+   "servidor:System/Resource/Housing_FunitureList.bin",
+   "cliente:System/Resource/Housing_FunitureList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Housing_Setting.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Housing_Setting.bin",
+   "cliente:System/Resource/Housing_Setting.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/HPMPDetermination.txt",
+  "tipo": 1305,
+  "destinos": [
+   "servidor:System/Resource/HPMPDetermination.bin",
+   "cliente:System/Resource/HPMPDetermination.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemApplyOption.txt",
+  "tipo": 36414,
+  "destinos": [
+   "servidor:System/Resource/ItemApplyOption.bin",
+   "cliente:System/Resource/ItemApplyOption.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemBodyChange.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ItemBodyChange.bin",
+   "cliente:System/Resource/ItemBodyChange.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/itembreak.txt",
+  "tipo": 7447,
+  "destinos": [
+   "servidor:System/Resource/itembreak.bin",
+   "cliente:System/Resource/itembreak.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemCompose.txt",
+  "tipo": 38174,
+  "destinos": [
+   "servidor:System/Resource/ItemCompose.bin",
+   "cliente:System/Resource/ItemCompose.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/itemCoolTime.txt",
+  "tipo": 1591,
+  "destinos": [
+   "servidor:System/Resource/itemCoolTime.bin",
+   "cliente:System/Resource/itemCoolTime.bin",
+   "qol:System/Resource/itemCoolTime.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/itemDissolve.txt",
+  "tipo": 78557,
+  "destinos": [
+   "servidor:System/Resource/itemDissolve.bin",
+   "cliente:System/Resource/itemDissolve.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemDropOption.txt",
+  "tipo": 13711,
+  "destinos": [
+   "servidor:System/Resource/ItemDropOption.bin",
+   "cliente:System/Resource/ItemDropOption.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemEnchant.txt",
+  "tipo": 6046,
+  "destinos": [
+   "servidor:System/Resource/ItemEnchant.bin",
+   "cliente:System/Resource/ItemEnchant.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemList.txt",
+  "tipo": 400203,
+  "destinos": [
+   "servidor:System/Resource/ItemList.bin",
+   "cliente:System/Resource/ItemList.bin",
+   "qol:System/Resource/ItemList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemMix.txt",
+  "tipo": 211868,
+  "destinos": [
+   "servidor:System/Resource/ItemMix.bin",
+   "cliente:System/Resource/ItemMix.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ItemReinforce.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/ItemReinforce.bin",
+   "cliente:System/Resource/ItemReinforce.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/LimitDungeon.txt",
+  "tipo": 960,
+  "destinos": [
+   "servidor:System/Resource/LimitDungeon.bin",
+   "cliente:System/Resource/LimitDungeon.bin",
+   "qol:System/Resource/LimitDungeon.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/LimitDungeonInfo.txt",
+  "tipo": 5572,
+  "destinos": [
+   "servidor:System/Resource/LimitDungeonInfo.bin",
+   "cliente:System/Resource/LimitDungeonInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/LimitDungeonNotice.txt",
+  "tipo": 13,
+  "destinos": [
+   "servidor:System/Resource/LimitDungeonNotice.bin",
+   "cliente:System/Resource/LimitDungeonNotice.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/LoginPoint.txt",
+  "tipo": 141,
+  "destinos": [
+   "servidor:System/Resource/LoginPoint.bin",
+   "cliente:System/Resource/LoginPoint.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MapChange.txt",
+  "tipo": 758,
+  "destinos": [
+   "servidor:System/Resource/MapChange.bin",
+   "cliente:System/Resource/MapChange.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MapMoveList.txt",
+  "tipo": 7708,
+  "destinos": [
+   "servidor:System/Resource/MapMoveList.bin",
+   "cliente:System/Resource/MapMoveList.bin",
+   "qol:System/Resource/MapMoveList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MapMoveScroll.txt",
+  "tipo": 28,
+  "destinos": [
+   "servidor:System/Resource/MapMoveScroll.bin",
+   "cliente:System/Resource/MapMoveScroll.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MapMoveScroll_81.txt",
+  "tipo": 107,
+  "destinos": [
+   "servidor:System/Resource/MapMoveScroll_81.bin",
+   "cliente:System/Resource/MapMoveScroll_81.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MapMoveScroll_83.txt",
+  "tipo": 409,
+  "destinos": [
+   "servidor:System/Resource/MapMoveScroll_83.bin",
+   "cliente:System/Resource/MapMoveScroll_83.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MemorizableMap.txt",
+  "tipo": 43,
+  "destinos": [
+   "servidor:System/Resource/MemorizableMap.bin",
+   "cliente:System/Resource/MemorizableMap.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Mix_Setting.txt",
+  "tipo": 436,
+  "destinos": [
+   "servidor:System/Resource/Mix_Setting.bin",
+   "cliente:System/Resource/Mix_Setting.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_D_M.txt",
+  "tipo": 36747,
+  "destinos": [
+   "servidor:System/Resource/ModList_D_M.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_D_M.txt",
+  "tipo": 36747,
+  "destinos": [
+   "cliente:System/Resource/ModList_D_M.bin",
+   "qol:System/Resource/ModList_D_M.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_D_W.txt",
+  "tipo": 23136,
+  "destinos": [
+   "servidor:System/Resource/ModList_D_W.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_D_W.txt",
+  "tipo": 23136,
+  "destinos": [
+   "cliente:System/Resource/ModList_D_W.bin",
+   "qol:System/Resource/ModList_D_W.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_E_M.txt",
+  "tipo": 8146,
+  "destinos": [
+   "servidor:System/Resource/ModList_E_M.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_E_M.txt",
+  "tipo": 8146,
+  "destinos": [
+   "cliente:System/Resource/ModList_E_M.bin",
+   "qol:System/Resource/ModList_E_M.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_E_W.txt",
+  "tipo": 21751,
+  "destinos": [
+   "servidor:System/Resource/ModList_E_W.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_E_W.txt",
+  "tipo": 21751,
+  "destinos": [
+   "cliente:System/Resource/ModList_E_W.bin",
+   "qol:System/Resource/ModList_E_W.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_H_M.txt",
+  "tipo": 34745,
+  "destinos": [
+   "servidor:System/Resource/ModList_H_M.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_H_M.txt",
+  "tipo": 34745,
+  "destinos": [
+   "cliente:System/Resource/ModList_H_M.bin",
+   "qol:System/Resource/ModList_H_M.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/ModList_H_W.txt",
+  "tipo": 39387,
+  "destinos": [
+   "servidor:System/Resource/ModList_H_W.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/ModList_H_W.txt",
+  "tipo": 39387,
+  "destinos": [
+   "cliente:System/Resource/ModList_H_W.bin",
+   "qol:System/Resource/ModList_H_W.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster-limit-1.txt",
+  "tipo": 2016,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-1.bin",
+   "cliente:System/Resource/Monster-limit-1.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster-limit-2.txt",
+  "tipo": 1308,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-2.bin",
+   "cliente:System/Resource/Monster-limit-2.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster-limit-3.txt",
+  "tipo": 1300,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-3.bin",
+   "cliente:System/Resource/Monster-limit-3.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster-limit-85.txt",
+  "tipo": 2016,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-85.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster-limit-86.txt",
+  "tipo": 2016,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-86.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster-limit-87.txt",
+  "tipo": 2016,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-87.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster-limit-88.txt",
+  "tipo": 2016,
+  "destinos": [
+   "servidor:System/Resource/Monster-limit-88.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_110.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_110.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_13.txt",
+  "tipo": 1688,
+  "destinos": [
+   "servidor:System/Resource/Monster_13.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_13.txt",
+  "tipo": 1688,
+  "destinos": [
+   "cliente:System/Resource/Monster_13.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_14.txt",
+  "tipo": 645,
+  "destinos": [
+   "servidor:System/Resource/Monster_14.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_14.txt",
+  "tipo": 645,
+  "destinos": [
+   "cliente:System/Resource/Monster_14.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_15.txt",
+  "tipo": 7724,
+  "destinos": [
+   "servidor:System/Resource/Monster_15.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_15.txt",
+  "tipo": 7724,
+  "destinos": [
+   "cliente:System/Resource/Monster_15.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_16.txt",
+  "tipo": 9062,
+  "destinos": [
+   "servidor:System/Resource/Monster_16.bin",
+   "cliente:System/Resource/Monster_16.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_17.txt",
+  "tipo": 5601,
+  "destinos": [
+   "servidor:System/Resource/Monster_17.bin",
+   "cliente:System/Resource/Monster_17.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_19.txt",
+  "tipo": 1111,
+  "destinos": [
+   "servidor:System/Resource/Monster_19.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_19.txt",
+  "tipo": 1111,
+  "destinos": [
+   "cliente:System/Resource/Monster_19.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_20.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_20.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_20.txt",
+  "tipo": 2019,
+  "destinos": [
+   "cliente:System/Resource/Monster_20.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_21.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_21.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_21.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_21.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_22.txt",
+  "tipo": 10418,
+  "destinos": [
+   "servidor:System/Resource/Monster_22.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_22.txt",
+  "tipo": 10418,
+  "destinos": [
+   "cliente:System/Resource/Monster_22.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_23.txt",
+  "tipo": 12021,
+  "destinos": [
+   "servidor:System/Resource/Monster_23.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_23.txt",
+  "tipo": 12021,
+  "destinos": [
+   "cliente:System/Resource/Monster_23.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_25.txt",
+  "tipo": 11292,
+  "destinos": [
+   "servidor:System/Resource/Monster_25.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_25.txt",
+  "tipo": 11292,
+  "destinos": [
+   "cliente:System/Resource/Monster_25.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_26.txt",
+  "tipo": 244,
+  "destinos": [
+   "servidor:System/Resource/Monster_26.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_26.txt",
+  "tipo": 244,
+  "destinos": [
+   "cliente:System/Resource/Monster_26.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_27.txt",
+  "tipo": 772,
+  "destinos": [
+   "servidor:System/Resource/Monster_27.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_27.txt",
+  "tipo": 772,
+  "destinos": [
+   "cliente:System/Resource/Monster_27.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_28.txt",
+  "tipo": 6848,
+  "destinos": [
+   "servidor:System/Resource/Monster_28.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_28.txt",
+  "tipo": 6848,
+  "destinos": [
+   "cliente:System/Resource/Monster_28.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_29.txt",
+  "tipo": 54,
+  "destinos": [
+   "servidor:System/Resource/Monster_29.bin",
+   "cliente:System/Resource/Monster_29.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_31.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_31.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_31.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_31.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_32.txt",
+  "tipo": 9469,
+  "destinos": [
+   "servidor:System/Resource/Monster_32.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_32.txt",
+  "tipo": 9469,
+  "destinos": [
+   "cliente:System/Resource/Monster_32.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_33.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_33.bin",
+   "cliente:System/Resource/Monster_33.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_34.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_34.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_34.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_34.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_41.txt",
+  "tipo": 13784,
+  "destinos": [
+   "servidor:System/Resource/Monster_41.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_41.txt",
+  "tipo": 13784,
+  "destinos": [
+   "cliente:System/Resource/Monster_41.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_42.txt",
+  "tipo": 8229,
+  "destinos": [
+   "servidor:System/Resource/Monster_42.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_42.txt",
+  "tipo": 8229,
+  "destinos": [
+   "cliente:System/Resource/Monster_42.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_46.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_46.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_51.txt",
+  "tipo": 9201,
+  "destinos": [
+   "servidor:System/Resource/Monster_51.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_51.txt",
+  "tipo": 9201,
+  "destinos": [
+   "cliente:System/Resource/Monster_51.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_53.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_53.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_53.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_53.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_54.txt",
+  "tipo": 2782,
+  "destinos": [
+   "servidor:System/Resource/Monster_54.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_54.txt",
+  "tipo": 2782,
+  "destinos": [
+   "cliente:System/Resource/Monster_54.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_55.txt",
+  "tipo": 2166,
+  "destinos": [
+   "servidor:System/Resource/Monster_55.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_55.txt",
+  "tipo": 2166,
+  "destinos": [
+   "cliente:System/Resource/Monster_55.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_60.txt",
+  "tipo": 171,
+  "destinos": [
+   "servidor:System/Resource/Monster_60.bin",
+   "cliente:System/Resource/Monster_60.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_61.txt",
+  "tipo": 171,
+  "destinos": [
+   "servidor:System/Resource/Monster_61.bin",
+   "cliente:System/Resource/Monster_61.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_62.txt",
+  "tipo": 171,
+  "destinos": [
+   "servidor:System/Resource/Monster_62.bin",
+   "cliente:System/Resource/Monster_62.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_easy.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_easy.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_63_easy.txt",
+  "tipo": 6188,
+  "destinos": [
+   "cliente:System/Resource/Monster_63_easy.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_Hard.txt",
+  "tipo": 3724,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_63_Hard.txt",
+  "tipo": 3724,
+  "destinos": [
+   "cliente:System/Resource/Monster_63_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L01.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L01.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L02.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L02.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L03.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L03.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L04.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L04.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L05.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L05.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L06.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L06.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L07.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L07.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L08.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L08.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L09.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L09.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L10.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L10.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L11.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L11.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L12.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L12.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L13.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L13.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L14.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L14.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L15.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L15.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L16.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L16.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L17.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L17.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L18.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L18.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L19.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L19.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L20.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L20.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_L21.txt",
+  "tipo": 6188,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_L21.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_63_normal.txt",
+  "tipo": 13906,
+  "destinos": [
+   "servidor:System/Resource/Monster_63_normal.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_63_normal.txt",
+  "tipo": 13906,
+  "destinos": [
+   "cliente:System/Resource/Monster_63_normal.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_64_Easy.txt",
+  "tipo": 115,
+  "destinos": [
+   "servidor:System/Resource/Monster_64_Easy.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_64_Easy.txt",
+  "tipo": 115,
+  "destinos": [
+   "cliente:System/Resource/Monster_64_Easy.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_64_Hard.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_64_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_64_Hard.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_64_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_64_Normal.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_64_Normal.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_64_Normal.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/Monster_64_Normal.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_65.txt",
+  "tipo": 5501,
+  "destinos": [
+   "servidor:System/Resource/Monster_65.bin",
+   "cliente:System/Resource/Monster_65.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_65_Easy.txt",
+  "tipo": 8040,
+  "destinos": [
+   "servidor:System/Resource/Monster_65_Easy.bin",
+   "cliente:System/Resource/Monster_65_Easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_65_Hard.txt",
+  "tipo": 1368,
+  "destinos": [
+   "servidor:System/Resource/Monster_65_Hard.bin",
+   "cliente:System/Resource/Monster_65_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_65_Normal.txt",
+  "tipo": 7407,
+  "destinos": [
+   "servidor:System/Resource/Monster_65_Normal.bin",
+   "cliente:System/Resource/Monster_65_Normal.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_65_PL.txt",
+  "tipo": 1780,
+  "destinos": [
+   "servidor:System/Resource/Monster_65_PL.bin",
+   "cliente:System/Resource/Monster_65_PL.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_67.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_67.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_67_Normal.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_67_Normal.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_69_Easy.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_69_Easy.bin",
+   "cliente:System/Resource/Monster_69_Easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_69_Hard.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_69_Hard.bin",
+   "cliente:System/Resource/Monster_69_Hard.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_69_Normal.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Monster_69_Normal.bin",
+   "cliente:System/Resource/Monster_69_Normal.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_71.txt",
+  "tipo": 2263,
+  "destinos": [
+   "servidor:System/Resource/Monster_71.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_71.txt",
+  "tipo": 2263,
+  "destinos": [
+   "cliente:System/Resource/Monster_71.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_72.txt",
+  "tipo": 3523,
+  "destinos": [
+   "servidor:System/Resource/Monster_72.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_72.txt",
+  "tipo": 3523,
+  "destinos": [
+   "cliente:System/Resource/Monster_72.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_73.txt",
+  "tipo": 3160,
+  "destinos": [
+   "servidor:System/Resource/Monster_73.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_73.txt",
+  "tipo": 3160,
+  "destinos": [
+   "cliente:System/Resource/Monster_73.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_74.txt",
+  "tipo": 2677,
+  "destinos": [
+   "servidor:System/Resource/Monster_74.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_74.txt",
+  "tipo": 2677,
+  "destinos": [
+   "cliente:System/Resource/Monster_74.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_75.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_75.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Monster_75.txt",
+  "tipo": 4182,
+  "destinos": [
+   "cliente:System/Resource/Monster_75.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_76.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_76.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_77.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_77.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Monster_78.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Monster_78.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Monster_84.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/Monster_84.bin",
+   "cliente:System/Resource/Monster_84.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonsterDropItemList.txt",
+  "tipo": 143,
+  "destinos": [
+   "servidor:System/Resource/MonsterDropItemList.bin",
+   "cliente:System/Resource/MonsterDropItemList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonsterList.txt",
+  "tipo": 254274,
+  "destinos": [
+   "servidor:System/Resource/MonsterList.bin",
+   "cliente:System/Resource/MonsterList.bin",
+   "qol:System/Resource/MonsterList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonstermeterReward.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/MonstermeterReward.bin",
+   "cliente:System/Resource/MonstermeterReward.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonsterReward.txt",
+  "tipo": 310,
+  "destinos": [
+   "servidor:System/Resource/MonsterReward.bin",
+   "cliente:System/Resource/MonsterReward.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonsterSpeechInfoList.txt",
+  "tipo": 26501,
+  "destinos": [
+   "servidor:System/Resource/MonsterSpeechInfoList.bin",
+   "cliente:System/Resource/MonsterSpeechInfoList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonsterSpeechList.txt",
+  "tipo": 28179,
+  "destinos": [
+   "servidor:System/Resource/MonsterSpeechList.bin",
+   "cliente:System/Resource/MonsterSpeechList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MonSummonItem.txt",
+  "tipo": 611,
+  "destinos": [
+   "servidor:System/Resource/MonSummonItem.bin",
+   "cliente:System/Resource/MonSummonItem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MotionList.txt",
+  "tipo": 2,
+  "destinos": [
+   "servidor:System/Resource/MotionList.bin",
+   "cliente:System/Resource/MotionList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/MoveNPC.txt",
+  "tipo": 175,
+  "destinos": [
+   "servidor:System/Resource/MoveNPC.bin",
+   "cliente:System/Resource/MoveNPC.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NewbieGuide.txt",
+  "tipo": 1209,
+  "destinos": [
+   "servidor:System/Resource/NewbieGuide.bin",
+   "cliente:System/Resource/NewbieGuide.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcBuffList.txt",
+  "tipo": 193,
+  "destinos": [
+   "servidor:System/Resource/NpcBuffList.bin",
+   "cliente:System/Resource/NpcBuffList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcChxList.txt",
+  "tipo": 394,
+  "destinos": [
+   "servidor:System/Resource/NpcChxList.bin",
+   "cliente:System/Resource/NpcChxList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcImageList.txt",
+  "tipo": 177,
+  "destinos": [
+   "servidor:System/Resource/NpcImageList.bin",
+   "cliente:System/Resource/NpcImageList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcList.txt",
+  "tipo": 5308,
+  "destinos": [
+   "servidor:System/Resource/NpcList.bin",
+   "cliente:System/Resource/NpcList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcRecallInfo.txt",
+  "tipo": 1602,
+  "destinos": [
+   "servidor:System/Resource/NpcRecallInfo.bin",
+   "cliente:System/Resource/NpcRecallInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/NpcSummonItem.txt",
+  "tipo": 61,
+  "destinos": [
+   "servidor:System/Resource/NpcSummonItem.bin",
+   "cliente:System/Resource/NpcSummonItem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PCRoomInfo.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/PCRoomInfo.bin",
+   "cliente:System/Resource/PCRoomInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Pet_Costume.txt",
+  "tipo": 640,
+  "destinos": [
+   "servidor:System/Resource/Pet_Costume.bin",
+   "cliente:System/Resource/Pet_Costume.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PetExpPoint.txt",
+  "tipo": 1216,
+  "destinos": [
+   "servidor:System/Resource/PetExpPoint.bin",
+   "cliente:System/Resource/PetExpPoint.bin",
+   "qol:System/Resource/PetExpPoint.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PetHPMPInfo.txt",
+  "tipo": 13,
+  "destinos": [
+   "servidor:System/Resource/PetHPMPInfo.bin",
+   "cliente:System/Resource/PetHPMPInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Petlist.txt",
+  "tipo": 1216,
+  "destinos": [
+   "servidor:System/Resource/Petlist.bin",
+   "cliente:System/Resource/Petlist.bin",
+   "qol:System/Resource/Petlist.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PetMotion.txt",
+  "tipo": 239,
+  "destinos": [
+   "servidor:System/Resource/PetMotion.bin",
+   "cliente:System/Resource/PetMotion.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PetStatusInfo.txt",
+  "tipo": 1725,
+  "destinos": [
+   "servidor:System/Resource/PetStatusInfo.bin",
+   "cliente:System/Resource/PetStatusInfo.bin",
+   "qol:System/Resource/PetStatusInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PetSystemInfo.txt",
+  "tipo": 63,
+  "destinos": [
+   "servidor:System/Resource/PetSystemInfo.bin",
+   "cliente:System/Resource/PetSystemInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PlayerxMonsterPoint.txt",
+  "tipo": 5313,
+  "destinos": [
+   "servidor:System/Resource/PlayerxMonsterPoint.bin",
+   "cliente:System/Resource/PlayerxMonsterPoint.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PlustimeInfo.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/PlustimeInfo.bin",
+   "cliente:System/Resource/PlustimeInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/PreLoadData.txt",
+  "tipo": 1,
+  "destinos": [
+   "servidor:System/Resource/PreLoadData.bin",
+   "cliente:System/Resource/PreLoadData.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Quest.txt",
+  "tipo": 9777,
+  "destinos": [
+   "servidor:System/Resource/Quest.bin",
+   "cliente:System/Resource/Quest.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/QuestItemList.txt",
+  "tipo": 20921,
+  "destinos": [
+   "servidor:System/Resource/QuestItemList.bin",
+   "cliente:System/Resource/QuestItemList.bin",
+   "qol:System/Resource/QuestItemList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/QuestNpcList.txt",
+  "tipo": 457,
+  "destinos": [
+   "servidor:System/Resource/QuestNpcList.bin",
+   "cliente:System/Resource/QuestNpcList.bin",
+   "qol:System/Resource/QuestNpcList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/QuestRegen.txt",
+  "tipo": 320,
+  "destinos": [
+   "servidor:System/Resource/QuestRegen.bin",
+   "cliente:System/Resource/QuestRegen.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/QuestScript.txt",
+  "tipo": 571099,
+  "destinos": [
+   "servidor:System/Resource/QuestScript.bin",
+   "cliente:System/Resource/QuestScript.bin",
+   "qol:System/Resource/QuestScript.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/QuestString.txt",
+  "tipo": 221027,
+  "destinos": [
+   "servidor:System/Resource/QuestString.bin",
+   "cliente:System/Resource/QuestString.bin",
+   "qol:System/Resource/QuestString.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/ResidentRegist.txt",
+  "tipo": 212,
+  "destinos": [
+   "servidor:System/Resource/ResidentRegist.bin",
+   "cliente:System/Resource/ResidentRegist.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SafetyLoc.txt",
+  "tipo": 580,
+  "destinos": [
+   "servidor:System/Resource/SafetyLoc.bin",
+   "cliente:System/Resource/SafetyLoc.bin",
+   "qol:System/Resource/SafetyLoc.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SetItem.txt",
+  "tipo": 198669,
+  "destinos": [
+   "servidor:System/Resource/SetItem.bin",
+   "cliente:System/Resource/SetItem.bin",
+   "qol:System/Resource/SetItem.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/shadowGhost.txt",
+  "tipo": 203,
+  "destinos": [
+   "servidor:System/Resource/shadowGhost.bin",
+   "cliente:System/Resource/shadowGhost.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeDungeon.txt",
+  "tipo": 56,
+  "destinos": [
+   "servidor:System/Resource/SiegeDungeon.bin",
+   "cliente:System/Resource/SiegeDungeon.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeDungeonPanaltyInfo.txt",
+  "tipo": 38,
+  "destinos": [
+   "servidor:System/Resource/SiegeDungeonPanaltyInfo.bin",
+   "cliente:System/Resource/SiegeDungeonPanaltyInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeRecall.txt",
+  "tipo": 815,
+  "destinos": [
+   "servidor:System/Resource/SiegeRecall.bin",
+   "cliente:System/Resource/SiegeRecall.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeSchedule.txt",
+  "tipo": 120,
+  "destinos": [
+   "servidor:System/Resource/SiegeSchedule.bin",
+   "cliente:System/Resource/SiegeSchedule.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeWarfareFobiddebItemList.txt",
+  "tipo": 188,
+  "destinos": [
+   "servidor:System/Resource/SiegeWarfareFobiddebItemList.bin",
+   "cliente:System/Resource/SiegeWarfareFobiddebItemList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeWarfareFobiddebSkillList.txt",
+  "tipo": 98,
+  "destinos": [
+   "servidor:System/Resource/SiegeWarfareFobiddebSkillList.bin",
+   "cliente:System/Resource/SiegeWarfareFobiddebSkillList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeWarInfo.txt",
+  "tipo": 234,
+  "destinos": [
+   "servidor:System/Resource/SiegeWarInfo.bin",
+   "cliente:System/Resource/SiegeWarInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SiegeWarMapInfo.txt",
+  "tipo": 30,
+  "destinos": [
+   "servidor:System/Resource/SiegeWarMapInfo.bin",
+   "cliente:System/Resource/SiegeWarMapInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Skill_Buff_List.txt",
+  "tipo": 68825,
+  "destinos": [
+   "servidor:System/Resource/Skill_Buff_List.bin",
+   "cliente:System/Resource/Skill_Buff_List.bin",
+   "qol:System/Resource/Skill_Buff_List.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Skill_Buff_Restrict_List.txt",
+  "tipo": 1,
+  "destinos": [
+   "servidor:System/Resource/Skill_Buff_Restrict_List.bin",
+   "cliente:System/Resource/Skill_Buff_Restrict_List.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Skill_Get_List.txt",
+  "tipo": 13538,
+  "destinos": [
+   "servidor:System/Resource/Skill_Get_List.bin",
+   "cliente:System/Resource/Skill_Get_List.bin",
+   "qol:System/Resource/Skill_Get_List.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SkillList.txt",
+  "tipo": 408046,
+  "destinos": [
+   "servidor:System/Resource/SkillList.bin",
+   "cliente:System/Resource/SkillList.bin",
+   "qol:System/Resource/SkillList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SkillMoney.txt",
+  "tipo": 1,
+  "destinos": [
+   "servidor:System/Resource/SkillMoney.bin",
+   "cliente:System/Resource/SkillMoney.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SkillScript.txt",
+  "tipo": 2780,
+  "destinos": [
+   "servidor:System/Resource/SkillScript.bin",
+   "cliente:System/Resource/SkillScript.bin",
+   "qol:System/Resource/skillScript.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SkillTreeList.txt",
+  "tipo": 108,
+  "destinos": [
+   "servidor:System/Resource/SkillTreeList.bin",
+   "cliente:System/Resource/SkillTreeList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/slotMachineScript.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/slotMachineScript.bin",
+   "cliente:System/Resource/slotMachineScript.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/StaticNpc.txt",
+  "tipo": 11265,
+  "destinos": [
+   "servidor:System/Resource/StaticNpc.bin",
+   "cliente:System/Resource/StaticNpc.bin",
+   "qol:System/Resource/StaticNpc.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/StorageListInfo.txt",
+  "tipo": 63,
+  "destinos": [
+   "servidor:System/Resource/StorageListInfo.bin",
+   "cliente:System/Resource/StorageListInfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Summon1.txt",
+  "tipo": 913,
+  "destinos": [
+   "servidor:System/Resource/Summon1.bin",
+   "cliente:System/Resource/Summon1.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Summon2.txt",
+  "tipo": 162,
+  "destinos": [
+   "servidor:System/Resource/Summon2.bin",
+   "cliente:System/Resource/Summon2.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Summon3.txt",
+  "tipo": 768,
+  "destinos": [
+   "servidor:System/Resource/Summon3.bin",
+   "cliente:System/Resource/Summon3.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Summon4.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Summon4.bin",
+   "cliente:System/Resource/Summon4.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Summon7.txt",
+  "tipo": 913,
+  "destinos": [
+   "servidor:System/Resource/Summon7.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Summon8.txt",
+  "tipo": 913,
+  "destinos": [
+   "servidor:System/Resource/Summon8.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Summon9.txt",
+  "tipo": 913,
+  "destinos": [
+   "servidor:System/Resource/Summon9.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/SummonList.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/SummonList.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/SummonList.txt",
+  "tipo": 42,
+  "destinos": [
+   "cliente:System/Resource/SummonList.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/SystemMsg.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/SystemMsg.bin",
+   "cliente:System/Resource/SystemMsg.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Tooltipinfo.txt",
+  "tipo": 6335,
+  "destinos": [
+   "servidor:System/Resource/Tooltipinfo.bin",
+   "cliente:System/Resource/Tooltipinfo.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/TooTipMsg.txt",
+  "tipo": 6335,
+  "destinos": [
+   "servidor:System/Resource/TooTipMsg.bin",
+   "cliente:System/Resource/TooTipMsg.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trade.txt",
+  "tipo": 182,
+  "destinos": [
+   "servidor:System/Resource/Trade.bin",
+   "cliente:System/Resource/Trade.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_13.txt",
+  "tipo": 657,
+  "destinos": [
+   "servidor:System/Resource/Trigger_13.bin",
+   "cliente:System/Resource/Trigger_13.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_15.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Trigger_15.bin",
+   "cliente:System/Resource/Trigger_15.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_19.txt",
+  "tipo": 701,
+  "destinos": [
+   "servidor:System/Resource/Trigger_19.bin",
+   "cliente:System/Resource/Trigger_19.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_21.txt",
+  "tipo": 608,
+  "destinos": [
+   "servidor:System/Resource/Trigger_21.bin",
+   "cliente:System/Resource/Trigger_21.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_23.txt",
+  "tipo": 524,
+  "destinos": [
+   "servidor:System/Resource/Trigger_23.bin",
+   "cliente:System/Resource/Trigger_23.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_26.txt",
+  "tipo": 760,
+  "destinos": [
+   "servidor:System/Resource/Trigger_26.bin",
+   "cliente:System/Resource/Trigger_26.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_31.txt",
+  "tipo": 630,
+  "destinos": [
+   "servidor:System/Resource/Trigger_31.bin",
+   "cliente:System/Resource/Trigger_31.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_32.txt",
+  "tipo": 244,
+  "destinos": [
+   "servidor:System/Resource/Trigger_32.bin",
+   "cliente:System/Resource/Trigger_32.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_41.txt",
+  "tipo": 740,
+  "destinos": [
+   "servidor:System/Resource/Trigger_41.bin",
+   "cliente:System/Resource/Trigger_41.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_42.txt",
+  "tipo": 1062,
+  "destinos": [
+   "servidor:System/Resource/Trigger_42.bin",
+   "cliente:System/Resource/Trigger_42.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Trigger_46.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Trigger_46.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_51.txt",
+  "tipo": 379,
+  "destinos": [
+   "servidor:System/Resource/Trigger_51.bin",
+   "cliente:System/Resource/Trigger_51.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_53.txt",
+  "tipo": 1002,
+  "destinos": [
+   "servidor:System/Resource/Trigger_53.bin",
+   "cliente:System/Resource/Trigger_53.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_54.txt",
+  "tipo": 561,
+  "destinos": [
+   "servidor:System/Resource/Trigger_54.bin",
+   "cliente:System/Resource/Trigger_54.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_55.txt",
+  "tipo": 4123,
+  "destinos": [
+   "servidor:System/Resource/Trigger_55.bin",
+   "cliente:System/Resource/Trigger_55.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_56.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Trigger_56.bin",
+   "cliente:System/Resource/Trigger_56.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_56_easy.txt",
+  "tipo": 50821,
+  "destinos": [
+   "servidor:System/Resource/Trigger_56_easy.bin",
+   "cliente:System/Resource/Trigger_56_easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_56_hard.txt",
+  "tipo": 132076,
+  "destinos": [
+   "servidor:System/Resource/Trigger_56_hard.bin",
+   "cliente:System/Resource/Trigger_56_hard.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_57.txt",
+  "tipo": 42217,
+  "destinos": [
+   "servidor:System/Resource/Trigger_57.bin",
+   "cliente:System/Resource/Trigger_57.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_57_easy.txt",
+  "tipo": 35098,
+  "destinos": [
+   "servidor:System/Resource/Trigger_57_easy.bin",
+   "cliente:System/Resource/Trigger_57_easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_57_hard.txt",
+  "tipo": 34820,
+  "destinos": [
+   "servidor:System/Resource/Trigger_57_hard.bin",
+   "cliente:System/Resource/Trigger_57_hard.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Trigger_63.txt",
+  "tipo": 18468,
+  "destinos": [
+   "servidor:System/Resource/Trigger_63.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Trigger_63.txt",
+  "tipo": 18468,
+  "destinos": [
+   "cliente:System/Resource/Trigger_63.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_63_easy.txt",
+  "tipo": 37542,
+  "destinos": [
+   "servidor:System/Resource/Trigger_63_easy.bin",
+   "cliente:System/Resource/Trigger_63_easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_63_hard.txt",
+  "tipo": 85732,
+  "destinos": [
+   "servidor:System/Resource/Trigger_63_hard.bin",
+   "cliente:System/Resource/Trigger_63_hard.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_63_TOP.txt",
+  "tipo": 85896,
+  "destinos": [
+   "servidor:System/Resource/Trigger_63_TOP.bin",
+   "cliente:System/Resource/Trigger_63_TOP.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_64.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Trigger_64.bin",
+   "cliente:System/Resource/Trigger_64.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_64_easy.txt",
+  "tipo": 9771,
+  "destinos": [
+   "servidor:System/Resource/Trigger_64_easy.bin",
+   "cliente:System/Resource/Trigger_64_easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_64_hard.txt",
+  "tipo": 12953,
+  "destinos": [
+   "servidor:System/Resource/Trigger_64_hard.bin",
+   "cliente:System/Resource/Trigger_64_hard.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Trigger_65.txt",
+  "tipo": 13932,
+  "destinos": [
+   "servidor:System/Resource/Trigger_65.bin"
+  ]
+ },
+ {
+  "fuente": "cliente/System/Resource/Trigger_65.txt",
+  "tipo": 13932,
+  "destinos": [
+   "cliente:System/Resource/Trigger_65.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_65_easy.txt",
+  "tipo": 8325,
+  "destinos": [
+   "servidor:System/Resource/Trigger_65_easy.bin",
+   "cliente:System/Resource/Trigger_65_easy.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_65_hard.txt",
+  "tipo": 41912,
+  "destinos": [
+   "servidor:System/Resource/Trigger_65_hard.bin",
+   "cliente:System/Resource/Trigger_65_hard.bin"
+  ]
+ },
+ {
+  "fuente": "servidor/System/Resource/Trigger_67.txt",
+  "tipo": 4182,
+  "destinos": [
+   "servidor:System/Resource/Trigger_67.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_69.txt",
+  "tipo": 42,
+  "destinos": [
+   "servidor:System/Resource/Trigger_69.bin",
+   "cliente:System/Resource/Trigger_69.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/Trigger_73.txt",
+  "tipo": 1463,
+  "destinos": [
+   "servidor:System/Resource/Trigger_73.bin",
+   "cliente:System/Resource/Trigger_73.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/VehicleScript.txt",
+  "tipo": 95357,
+  "destinos": [
+   "servidor:System/Resource/VehicleScript.bin",
+   "cliente:System/Resource/VehicleScript.bin",
+   "qol:System/Resource/VehicleScript.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/WeatherEffect.txt",
+  "tipo": 1540,
+  "destinos": [
+   "servidor:System/Resource/WeatherEffect.bin",
+   "cliente:System/Resource/WeatherEffect.bin"
+  ]
+ },
+ {
+  "fuente": "comun/System/Resource/weatherEvent.txt",
+  "tipo": 1178,
+  "destinos": [
+   "servidor:System/Resource/weatherEvent.bin",
+   "cliente:System/Resource/weatherEvent.bin"
+  ]
+ },
+ {
+  "fuente": "config/droprate.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/droprate.txt",
+   "cliente:System/Resource/droprate.txt",
+   "qol:System/Resource/droprate.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol.txt",
+   "cliente:System/Resource/qol.txt",
+   "qol:System/Resource/qol.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_cajas.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_cajas.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_coleccion.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_coleccion.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_entrenamiento.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_entrenamiento.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_extras.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_extras.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_font.txt",
+  "tipo": null,
+  "destinos": [
+   "cliente:Data/Interface/Windows/qol_font.txt",
+   "qol:Data/Interface/Windows/qol_font.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_fusion.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_fusion.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_sistemas.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_sistemas.txt"
+  ]
+ },
+ {
+  "fuente": "config/qol_torre.txt",
+  "tipo": null,
+  "destinos": [
+   "servidor:System/Resource/qol_torre.txt"
+  ]
+ }
+]

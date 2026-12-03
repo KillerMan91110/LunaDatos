@@ -1,0 +1,7 @@
+$DLG
+{
+	@#ID		MT_COPYDLG
+	#POINT 		0 630  0 0
+	@#BASICIMAGE	( 25	0 0 1024 128 )
+	#MOVEABLE 	0
+}

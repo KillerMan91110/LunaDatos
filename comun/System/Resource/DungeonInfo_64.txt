@@ -1,0 +1,11 @@
+#WARP_LIST										
+// 	Index	MapNum	NPCIdx	Name	rad	curPosX	curPosZ	dstPosX	dstPosZ	InitActive
+//대기방에서 1층 이동										
+//#WARP	1001	63	122	Going^sto^s1F	308	11935	28540	4300	5474	0
+										
+#WARP_LIST_END										
+										
+#MONSTER_LIST										
+	#REGEN_FILE_EASY Monster_64_Easy.bin									
+	#REGEN_FILE_HARD Monster_64_Hard.bin									
+#MONSTER_LIST_END

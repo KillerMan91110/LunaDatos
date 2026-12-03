@@ -1,0 +1,748 @@
+$CHARINFODLG							
+{							
+	#ID 		CI_CHARDLG				
+	#POSITION 100 72 10 100 20 200						
+	#SETWH	300 35 					
+	#POINT 		270 500 300 430				
+	#CAPTIONRECT	0 0 300 35					
+	#ALPHA		220				
+	#ACTIVE 	0
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	1					
+	#AUTOCLOSE	1					
+	#FUNC		CI_DlgFunc				
+	$STATIC						
+	{						
+		#POINT	0 0 300 430
+		#BASICIMAGE	( 16	0 0 300 430 )
+		#MOVEABLE	1				
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE0			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 4		561 411 616 513 )		
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE1			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 4		613 411 663 516 )		
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE2			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 4 		448 411 503 513 )		
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE3			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 4		505 411 560 513 )		@-->이미지 인덱스 2번으로 잡혔습니다. 0번으로 수정 했음
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE4			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 2		0 0 55 103 )		
+	}
+	$STATIC						
+	{						
+		#ID		CI_CHAR_IMAGE5			
+		#POINT		13 57 55 102			
+		#ACTIVE		0			
+		#BASICIMAGE	( 2		55 0 110 103 )		
+	}
+	$STATIC @캐릭터 정보(C)						
+	{						
+		#POINT	14 10 0 0
+		#TEXT 182					
+		#FGCOLOR	255 255 255				
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @캐릭명						
+	{						
+		#POINT	14 60 50 15
+		#FONTIDX 0					
+		#BTNTEXT 797 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @레벨						
+	{						
+		#POINT	14 78 50 15
+		#FONTIDX 0					
+		#BTNTEXT 184  255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @종족						
+	{						
+		#POINT	14 96 50 15
+		#FONTIDX 0					
+		#BTNTEXT 185  255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @길드						
+	{						
+		#POINT	14 114 50 15
+		#FONTIDX 0					
+		#BTNTEXT 186  255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @패밀리						
+	{						
+		#POINT	14 132 50 15
+		#FONTIDX 0					
+		#BTNTEXT 187  255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @클래스						
+	{						
+		#POINT	14 150 50 15
+		#FONTIDX 0					
+		#BTNTEXT 188  255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FGCOLOR 255 255 255					
+		#SHADOW		1			
+		#SHADOWCOLOR	10 10 10				
+		#SHADOWTEXTXY	1 1				
+	}
+	$BTN @힘						
+	{						
+		#POINT	186 60 36 15
+		#FONTIDX 0					
+		#BTNTEXT 190 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	766				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @민 첩						
+	{						
+		#POINT	186 79 36 15
+		#FONTIDX 0					
+		#BTNTEXT 191 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	767				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @체 력						
+	{						
+		#POINT	186 98 36 15
+		#FONTIDX 0					
+		#BTNTEXT 192 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	768				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @지 능						
+	{						
+		#POINT	186 117 36 15
+		#FONTIDX 0					
+		#BTNTEXT 193 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	769				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @정신						
+	{						
+		#POINT	186 136 36 15
+		#FONTIDX 0					
+		#BTNTEXT 194 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	770				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @물리 공격력						
+	{						
+		#POINT	14 211 120 15
+		#BTNTEXT 198 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FONTIDX 0					
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1167				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @물리 방어력						
+	{						
+		#POINT	14 247 120 15
+		#BTNTEXT 202 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FONTIDX 0					
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1168				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @이속						
+	{						
+		#POINT	14 283 120 15
+		#BTNTEXT 1178 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FONTIDX 0					
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1174				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @마법 공격력						
+	{						
+		#POINT	14 229 120 15
+		#BTNTEXT 203 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FONTIDX 0					
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1390				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$BTN @마법 방어력						
+	{						
+		#POINT	14 265 120 15
+		#BTNTEXT 204 255 255 255 255 255 0 255 255 0					
+		#TEXTXY	0 2
+		#TEXTALIGN	4
+		#FONTIDX 0					
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )				
+		#TOOLTIPMSG 	1391				
+		#TOOLTIPLINESIZE	31				
+		#TOOLTIPCOL 	255 255 255				
+	}
+	$STATIC		@ 이름				
+	{						
+		#ID 		CI_CHANGED_TEXT2			
+		#POINT	70 59 0 0
+		#FONTIDX 0					
+		#FGCOLOR	255 255 255				
+	}
+	$STATIC		@레벨수치				
+	{						
+		#ID 		CI_CHANGED_TEXT0			
+		#POINT	70 77 0 0
+		#FONTIDX 0					
+		#FGCOLOR	255 255 255				
+	}
+	$STATIC						
+	{						
+		#ID		CI_RACIAL			
+		#POINT	70 95 0 0
+		#FGCOLOR	255 255 255				
+		#ACTIVE		1			
+	}
+	$STATIC		@종족				
+	{						
+		#ID 		CI_CHANGED_TEXT0			
+		#POINT	70 95 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 255				
+		#ACTIVE 1					
+	}
+	$STATIC		@PK				
+	{						
+		#ID 		CI_CHANGED_TEXT1			
+		#POINT	60 164 100 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 0 0				
+	}
+	$STATIC		@ 길드명				
+	{						
+		#ID 		CI_CHANGED_TEXT3			
+		#POINT	70 113 0 0
+		#FONTIDX 0					
+		#FGCOLOR	255 255 255				
+	}
+	$STATIC		@패밀리명				
+	{						
+		#ID		CI_FAMILYNAME			
+		#POINT	70 131 0 0
+		#FGCOLOR	255 255 255				
+		#ACTIVE		1			
+	}
+	$STATIC		@ 호칭				
+	{						
+		#ID 		CI_CHANGED_TEXT4			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#FGCOLOR	255 255 255				
+		#ACTIVE 0					
+	}
+	$STATIC		@클래스				
+	{						
+		#ID 		CI_CHANGED_TEXT5			
+		#POINT	70 146 0 0
+		#FONTIDX 0					
+		#FGCOLOR	255 255 255				
+	}
+	$STATIC		@ STR 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT6			
+		#POINT	224 58 46 13
+		#FONTIDX 0					
+		#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ DEX 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT7			
+		#POINT	224 77 46 13
+		#FONTIDX 0					
+		#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ VIT 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT8			
+		#POINT	224 96 46 13
+		#FONTIDX 0					
+		#EXTENDCOLOR	3	255 255 0	255 0 0		0 255 0
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ INT 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT10			
+		#POINT	224 115 46 13
+		#FONTIDX 0					
+		#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ WIS 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT9			
+		#POINT	224 134 46 13
+		#FONTIDX 0					
+		#EXTENDCOLOR	3	255 255 0 	255 0 0		0 255 0
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ POINT 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT11			
+		#POINT	205 162 29 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 230 120
+		@#SHADOW		1			
+		@#SHADOWCOLOR	172 63 142				
+		@#SHADOWTEXTXY	1 1				
+	}
+	$STATIC		@ 물리공격력				
+	{						
+		#ID 		CI_CHANGED_TEXT12			
+		#POINT	138 209 148 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 물리 방어력				
+	{						
+		#ID 		CI_CHANGED_TEXT17			
+		#POINT	138 245 148 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 물리 크리티컬				
+	{						
+		#ID 		CI_CHANGED_TEXT14			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 명중				
+	{						
+		#ID 		CI_CHANGED_TEXT16			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 공속				
+	{						
+		#ID 		CI_CHANGED_TEXT19			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 이속				
+	{						
+		#ID 		CI_CHANGED_TEXT20			
+		#POINT	138 281 148 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 마법 공격력				
+	{						
+		#ID 		CI_CHANGED_TEXT18			
+		#POINT	138 227 148 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 마법 방어력				
+	{						
+		#ID 		CI_CHANGED_TEXT21			
+		#POINT	138 263 148 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 마법 크리티컬				
+	{						
+		#ID 		CI_CHANGED_TEXT24			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 회피				
+	{						
+		#ID 		CI_CHANGED_TEXT15			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@ 캐속				
+	{						
+		#ID 		CI_CHANGED_TEXT23			
+		#POINT	0 0 0 0
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	255 255 0				
+	}
+	$STATIC		@PK				
+	{						
+		#ID 		CI_CHANGED_TEXT1			
+		#POINT	60 164 100 12
+		#FONTIDX 0					
+		#TEXTALIGN	4
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ SP 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT22			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ 사정거리				
+	{						
+		#ID 		CI_CHANGED_TEXT13			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ 토 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT25			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ 풍 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT26			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ 암흑 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT27			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#FGCOLOR	0 0 0				
+	}
+	$STATIC		@ 신성 수치				
+	{						
+		#ID 		CI_CHANGED_TEXT28			
+		#POINT		0 0 0 0			
+		#FONTIDX 0					
+		#TEXTALIGN 2					
+		#ACTIVE 0					
+		#FGCOLOR	0 0 0				
+	}
+	$BTN		@ STR 버튼				
+	{						
+		#ID		CI_STATUS_BTN_0			
+		#POINT	274 61 13 13
+		#BASICIMAGE ( 4		174 40 187 53 )			
+		#OVERIMAGE  ( 4		188 40 201 53 )			
+		#PRESSIMAGE ( 4		202 40 215 53 )			
+		#FUNC		CI_AddExpPoint			
+		#ALPHA 255					
+	}
+	$BTN		@ DEX 버튼				
+	{						
+		#ID		CI_STATUS_BTN_1			
+		#POINT	274 80 13 13
+		#BASICIMAGE ( 4		174 40 187 53 )			
+		#OVERIMAGE  ( 4		188 40 201 53 )			
+		#PRESSIMAGE ( 4		202 40 215 53 )			
+		#FUNC		CI_AddExpPoint			
+		#ALPHA 255					
+	}
+	$BTN		@ VIT 버튼				
+	{						
+		#ID		CI_STATUS_BTN_2			
+		#POINT	274 99 13 13
+		#BASICIMAGE ( 4		174 40 187 53 )			
+		#OVERIMAGE  ( 4		188 40 201 53 )			
+		#PRESSIMAGE ( 4		202 40 215 53 )			
+		#FUNC		CI_AddExpPoint			
+		#ALPHA 255					
+	}
+	$BTN		@ INT 버튼				
+	{						
+		#ID		CI_STATUS_BTN_3			
+		#POINT	274 118 13 13
+		#BASICIMAGE ( 4		174 40 187 53 )			
+		#OVERIMAGE  ( 4		188 40 201 53 )			
+		#PRESSIMAGE ( 4		202 40 215 53 )			
+		#FUNC		CI_AddExpPoint			
+		#ALPHA 255					
+	}
+	$BTN		@ WIS 버튼				
+	{						
+		#ID		CI_STATUS_BTN_4			
+		#POINT	274 137 13 13
+		#BASICIMAGE ( 4		174 40 187 53 )			
+		#OVERIMAGE  ( 4		188 40 201 53 )			
+		#PRESSIMAGE ( 4		202 40 215 53 )			
+		#FUNC		CI_AddExpPoint			
+		#ALPHA 255					
+	}
+	$EDITBOX		@ cantidad de puntos (QoL D:\World)
+	{
+		#POINT	238 166 46 15
+		#BASICIMAGE	( 16	430 210 476 225 )
+		#FOCUSIMAGE	( 16	430 228 476 243 )
+		#EDITSIZE	42 13
+		#LIMITBYTES	3
+		#TEXTCOLOR	255 230 120 255 230 120
+		#TEXTOFFSET	5 0 3
+		#CARETCOLOR	255 230 120
+	}
+	$STATIC						
+	{						
+		#ID		CI_SUB_ITEMS1			
+		#POINT	14 335 120 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_SUB_ITEMS2			
+		#POINT	14 355 120 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_SUB_ITEMS3			
+		#POINT	14 375 120 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_SUB_ITEMS4			
+		#POINT	14 395 120 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_SUB_ITEMS5			
+		#POINT	138 395 148 12
+		#FGCOLOR	255 230 120
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$BTN						
+	{						
+		#ID	CI_CLOSEBTN				
+		#POINT	268 3 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )			
+		#OVERIMAGE	( 4	827 592 855 621 )			
+		#PRESSIMAGE	( 4	856 592 884 621 )			
+		#FUNC		CI_DlgFunc			
+	}
+	$BTN						
+	{						
+		#ID	CI_CLASSTREEBTN				
+		#POINT	120 42 46 16
+		#ACTIVE	1				
+		#FUNC	CI_ActionEventFun				
+		#BTNCLICKSOUND		55			
+		#BASICIMAGE	( 16	310 210 356 226 )
+		#OVERIMAGE	( 16	310 230 356 246 )
+		#PRESSIMAGE	( 16	310 250 356 266 )
+	}
+	$STATIC						
+	{						
+		#ID		CI_TREEBGIMG			
+		#POINT	304 0 170 200
+		#BASICIMAGE	( 16	310 0 480 200 )
+		#ACTIVE		0			
+	}
+	$STATIC						
+	{						
+		#ID		CI_TREEMARK			
+		#POINT	12 314 66 18
+		#BASICIMAGE	( 16	362 210 428 228 )
+		#ACTIVE	1
+	}
+	$STATIC						
+	{						
+		#ID		CI_TREETITLE			
+		#POINT	362 10 0 0
+		#TEXT		909			
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS1_STATIC			
+		#POINT	354 40 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS2_STATIC			
+		#POINT	354 65 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS3_STATIC1			
+		#POINT	354 90 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS3_STATIC2			
+		#POINT	354 115 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS4_STATIC			
+		#POINT	354 140 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS5_STATIC1			
+		#POINT	354 165 110 12
+		#FGCOLOR	255 255 255				
+		#ACTIVE		0			
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS5_STATIC2			
+		#POINT	138 335 148 12
+		#FGCOLOR	255 230 120
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS5_STATIC3			
+		#POINT	138 355 148 12
+		#FGCOLOR	255 230 120
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+	$STATIC						
+	{						
+		#ID		CI_CLASS5_STATIC4			
+		#POINT	138 375 148 12
+		#FGCOLOR	255 230 120
+		#ACTIVE	1
+		#TEXTALIGN	4
+	}
+}

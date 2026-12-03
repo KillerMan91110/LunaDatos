@@ -1,0 +1,24 @@
+$HousingWareHousetButtonDlg
+{
+	#ID		HOUSING_WH_BT_DLG
+	#POSITION 	764 135 988 135 1244 135
+	#SETWH		36 36
+	#ACTIVE 	0
+	#AUTOCLOSE	0
+	#MOVEABLE	0
+	#FUNC		HousingWarehouseButtonDlgFunc	
+
+	$BTN		
+	{
+		#ID		HOUSING_WH_BT
+		#POINT		0 0 36 36
+		#ACTIVE 	0
+		#BASICIMAGE	( 157		0 0 36 36 )
+		#OVERIMAGE	( 157		0 36 36 72 )
+		#PRESSIMAGE	( 157		0 36 36 72 )
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )
+		#TOOLTIPMSG 	1117
+		#TOOLTIPCOL 	255 255 255
+		#FUNC		HousingWarehouseButtonDlgFunc	
+	}
+}

@@ -1,0 +1,649 @@
+$GUILDDLG						
+{						
+	#ID		GD_GUILDDLG			
+	#POSITION 131 107 263 192 379 288					
+	#SETWH	260 410				
+	#ACTIVE		0
+	#AUTOCLOSE	1				
+	#MOVEABLE	1				
+	#CAPTIONRECT	0 0 260 37				
+	#FUNC		GD_DlgFunc			
+	#ALPHA 240					
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	$STATIC @상단					
+	{					
+		#POINT		0 0 260 350		
+		#BASICIMAGE	( 3		261 0 521 350 )	
+		#ALPHA 240				
+	}					
+	$STATIC	@중단				
+	{					
+		#POINT		0 350 260 2		
+		#BASICIMAGE	( 3		261 350 521 352 )	
+		#SCALE 1 25				
+		#ALPHA 240				
+	}					
+	$STATIC	@하단				
+	{					
+		#POINT		0 400 260 10		
+		#BASICIMAGE	( 3		261 350 521 360 )	
+		#ALPHA 240				
+	}					
+	$BTN					
+	{					
+		#ID 		CMI_CLOSEBTN		
+		#POINT 		230 5 28 29		
+		#BASICIMAGE 	( 4	798 592 826 621 )		
+		#OVERIMAGE	( 4	827 592 855 621 )		
+		#PRESSIMAGE	( 4	856 592 884 621 )		
+	}					
+						
+	$STATIC					
+	{ 					
+		#POINT 7 40 246 15				
+		#BASICIMAGE ( 3		573 992 819 1007 )		
+		#ALPHA 170				
+	}					
+	$STATIC					
+	{ 					
+		#POINT 7 55 246 2				
+		#BASICIMAGE ( 3		573 1008 819 1010 )		
+		#SCALE 1 65				
+		#ALPHA 170				
+	}					
+	$STATIC					
+	{ 					
+		#POINT 7 185 246 10				
+		#BASICIMAGE ( 3		573 1014 819 1024 )		
+		#ALPHA 170				
+	} 					
+@---------------------------------------------------------------						
+	$STATIC					
+	{ 					
+		#POINT 7 241 246 15				
+		#BASICIMAGE ( 3		573 992 819 1007 )		
+		#ALPHA 170				
+	}					
+	$STATIC					
+	{ 					
+		#POINT 7 256 246 1				
+		#BASICIMAGE ( 3		573 1008 819 1009 )		
+		#SCALE 1 137				
+		#ALPHA 170				
+	}					
+	$STATIC					
+	{ 					
+		#POINT 7 393 246 10				
+		#BASICIMAGE ( 3		573 1014 819 1024 )		
+		#ALPHA 170				
+	} 					
+	$STATIC 					
+	{					
+		#POINT		15 10 0 0 		
+		#FGCOLOR	255 255 255			
+		#TEXT		456		
+		#SHADOW		1		
+		#SHADOWCOLOR	10 10 10			
+		#SHADOWTEXTXY	1 1			
+	}					
+						
+	$BTN  @캐릭터이름					
+	{					
+		#POINT 10 223 109 18				
+		#BASICIMAGE 	( 4		865 714 974 732 )	
+		#OVERIMAGE 	( 4		865 714 974 732 )	
+		#PRESSIMAGE 	( 4		865 714 974 732 )	
+		#TEXTALIGN	2			
+		#TEXTXY		0 3		
+		#BTNTEXT	300 255 255 255 255 255 255 255 255 255			
+	}					
+	$BTN @직위 정렬					
+	{					
+		#ID 		GD_POSITION		
+		#FUNC		GD_DlgFunc		
+		#POINT 		136 223 50 18		
+		#BASICIMAGE 	( 4		907 674 957 692 )	
+		#OVERIMAGE 	( 4		907 674 957 692 )	
+		#PRESSIMAGE 	( 4		907 674 957 692 )	
+		#TEXTXY		0 3		
+		#TEXTALIGN	2			
+		#BTNTEXT	420 255 255 255 255 255 0 255 255 0			
+	}					
+	$BTN @레벨 정렬					
+	{					
+		#ID 		GD_RANK		
+		#FUNC		GD_DlgFunc		
+	        #POINT 		195 223 50 14			
+		#BASICIMAGE 	( 4		907 674 957 692 )	
+		#OVERIMAGE 	( 4		907 674 957 692 )	
+		#PRESSIMAGE 	( 4		907 674 957 692 )	
+		#TEXTXY		0 3		
+		#TEXTALIGN	2			
+		#BTNTEXT	421 255 255 255 255 255 0 255 255 0			
+	}					
+	#TABNUM 2					
+	$PUSHUPBTN @길드정보					
+	{					
+		#ID		GD_MEMBERINFOPUSHUPBTN		
+		#POINT		10 197 75 23		
+		#BASICIMAGE	( 4		746 853 821 876 )	
+		#OVERIMAGE 	( 4		746 877 821 900 )	
+		#PRESSIMAGE 	( 4		746 901 821 924 )	
+		#TEXTXY		0 6		
+		#BTNTEXT	303 255 255 255 255 255 0 255 255 0			
+		#FUNC           GD_DlgFunc				
+		#SHADOW		1		
+		#SHADOWCOLOR	10 10 10			
+		#SHADOWTEXTXY	1 1			
+		#TEXTALIGN 	2			
+		#ALPHA 240				
+	}					
+	$PUSHUPBTN @길드 기능					
+	{					
+		#ID		GD_GUILFUNCPUSHUPBTN		
+		#POINT		91 197 75 23		
+		#BASICIMAGE	( 4		746 853 821 876 )	
+		#OVERIMAGE 	( 4		746 877 821 900 )	
+		#PRESSIMAGE 	( 4		746 901 821 924 )	
+		#TEXTXY		0 6		
+		#BTNTEXT	418 255 255 255 255 255 0 255 255 0			
+		#FUNC           GD_DlgFunc				
+		#SHADOW		1		
+		#SHADOWCOLOR	10 10 10			
+		#SHADOWTEXTXY	1 1			
+		#TEXTALIGN 	2			
+		#ALPHA 240				
+	}					
+	$DLG	@길드 정보				
+	{					
+		#ID	GUILDDLG_SHEET1			
+		#POINT	0, -7, 200, 200			
+		$STATIC				
+		{				
+			#POINT		15 52 85 18	
+			#ACTIVE		0	
+			#ID		GD_NAMES	
+			#TEXT		295	
+			#TEXTXY		0 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC		@길드 점수		
+		{				
+			#POINT		115 130 0 0	
+			#ACTIVE		0	
+			#ID		GD_SCORE	
+			#FGCOLOR	255 255 255		
+		}				
+		$STATIC				
+		{				
+			#POINT		115 50 0 0	
+			#ACTIVE		0	
+			#ID		GD_NAME	
+			#FGCOLOR	255 255 255		
+		}				
+		$STATIC				
+		{				
+			#POINT		15 72 85 18	
+			#ACTIVE		0	
+			#ID		GD_LEVELS	
+			#TEXT		297	
+			#TEXTXY		7 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC				
+		{				
+			#POINT		115 70 0 0	
+			#ACTIVE		0	
+			#ID		GD_LEVEL	
+			#FGCOLOR	255 255 255		
+		}				
+		$STATIC				
+		{				
+			#POINT		15 92 85 18	
+			#ACTIVE		0	
+			#ID		GD_MASTERS	
+			#TEXT		298	
+			#TEXTXY		7 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC				
+		{				
+			#POINT		115 90 0 0	
+			#ACTIVE		0	
+			#ID		GD_MASTER	
+			#FGCOLOR	255 255 255		
+		}				
+						
+		$STATIC				
+		{				
+			#POINT		15 112 85 18	
+			#ACTIVE		0	
+			#ID		GD_MEMBERNUMS	
+			#TEXT		299	
+			#TEXTXY		7 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC				
+		{				
+			#POINT		115 110 0 0	
+			#ACTIVE		0	
+			#ID		GD_MEMBERNUM	
+			#FGCOLOR	255 255 255		
+		}				
+		$STATIC				
+		{				
+			#POINT		15 132 85 18	
+			#ACTIVE		0	
+			#ID		GD_LOCATIONS	
+			#TEXT		676	
+			#TEXTXY		4 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC				
+		{				
+			@#POINT		115 130 0 0	
+			@#ACTIVE		0	
+			#ID		GD_LOCATION	
+			@#FGCOLOR	100 200 255		
+		}				
+		$STATIC @연합				
+		{				
+			#POINT		15 152 85 18	
+			#ACTIVE		0	
+			#TEXT		774	
+			#TEXTXY		6 4	
+			#BASICIMAGE ( 4		865 694 950 712 )	
+			#FGCOLOR	255 255 255		
+			#TEXTALIGN 	2		
+		}				
+		$STATIC @연합명				
+		{				
+			#POINT		115 150 0 0	
+			#ACTIVE		0	
+			#ID		GD_UNIONNAME	
+			@#ID		GD_UNIONNAMES	
+			#FGCOLOR	150 175 255		
+		}				
+		$BTN @직위부여				
+		{				
+			#ID		GD_GIVEMEMBERRANK	
+			#FUNC		GD_DlgFunc	
+		}				
+		$BTN @창고권한				
+		{				
+			#ID		GD_WAREHOUSE_RANK	
+			#FUNC		GD_DlgFunc	
+		}				
+		$BTN @권한이양				
+		{				
+			#ID		GD_RETIRE_MASTER	
+			#FUNC		GD_DlgFunc	
+		}				
+	}					
+	$DLG	@길드 기능				
+	{					
+		#ID	GUILDDLG_SHEET2			
+		#POINT	0, 0, 200, 200			
+		$BTN @ 문원제명				
+		{				
+			#ID		GD_BANMEMBER	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 44 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT        305 255 255 255 255 255 0 255 255 0			
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+		$BTN @ 호칭부여				
+		{				
+			#ID		GD_GIVEMEMBERNICK	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 44 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT        307 255 255 255 255 255 0 255 255 0			
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+						
+		$BTN @가입권유				
+		{				
+			#ID		GD_INVITEMEMBER	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 44 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	304 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+	@---------------------------------------------------------------------					
+		$BTN @ 문파탈퇴				
+		{				
+			#ID		GD_SECEDE	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 68 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	306 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+		$BTN @문파공지				
+		{				
+			#ID		GD_NOTICE	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 68 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	302 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+						
+		$BTN @동맹권유				
+		{				
+			#ID		GD_INVITEUNION	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 68 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	310 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+@-------------------------------------------------------------------------						
+		$BTN @동맹탈퇴				
+		{				
+			#ID		GD_SECEDEUNION	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 92 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	311 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+		$BTN @동맹제명				
+		{				
+			#ID		GD_REMOVEUNION	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 92 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	312 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+						
+		$BTN @선전포고				
+		{				
+			#ID		GD_DECLARE	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 92 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	313 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+@----------------------------------------------------------------------						
+		$BTN @종전제안				
+		{				
+			#ID		GD_SUGGEST	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 116 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	316 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+		$BTN @항복선언				
+		{				
+			#ID		GD_SURRENDER	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 116 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	317 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+						
+		$BTN @수련생관리				
+		{				
+			#ID		GD_MUNHA	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 116 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	319 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+@--------------------------------------------------------------------						
+		$BTN @길드 버프				
+		{				
+			#ID		GD_PLUSTIME	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 140 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	318 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+						
+		$BTN @연합생성				
+		{				
+			#ID		GD_CREATE_UNION	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 140 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#TEXTALIGN 	2		
+			#BTNTEXT	700 255 255 255 255 255 0 255 255 0		
+			#ALPHA 240			
+		}				
+						
+		$BTN @연합해제				
+		{				
+						
+			#ID		GD_DISBAND_UNION	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 140 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#TEXTALIGN 	2		
+			#BTNTEXT	702 255 255 255 255 255 0 255 255 0		
+			#ALPHA 240			
+		}				
+@--------------------------------------------------------------------------------						
+		$BTN @직위부여				
+		{				
+			#ID		GD_GIVEMEMBERRANK	
+			#FUNC		GD_DlgFunc	
+			#POINT		15 164 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#TEXTALIGN 	2		
+			#BTNTEXT	308 255 255 255 255 255 0 255 255 0		
+			#ALPHA 240			
+		}				
+		$BTN @창고권한				
+		{				
+			#ID		GD_WAREHOUSE_RANK	
+			#FUNC		GD_DlgFunc	
+			#POINT		93 164 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	703 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+		$BTN @권한이양				
+		{				
+			#ID		GD_RETIRE_MASTER	
+			#FUNC		GD_DlgFunc	
+			#POINT		171 164 75 23	
+			#ACTIVE		0	
+			#BASICIMAGE	( 4		746 853 821 876 )
+			#OVERIMAGE 	( 4		746 877 821 900 )
+			#PRESSIMAGE 	( 4		746 901 821 924 )
+			#TEXTXY		0 6	
+			#BTNTEXT	423 255 255 255 255 255 0 255 255 0		
+			#TEXTALIGN 	2		
+			#ALPHA 240			
+		}				
+	}					
+	$BTN	@대외관계 				
+	{					
+		#ID		GD_RELATIONBTN		
+		#POINT		171 197 75 23		
+		#BASICIMAGE	( 4		746 853 821 876 )	
+		#OVERIMAGE 	( 4		746 877 821 900 )	
+		#PRESSIMAGE 	( 4		746 901 821 924 )	
+		#TEXTXY		0 6		
+		#BTNTEXT	419 255 255 255 255 255 0 255 255 0			
+		#FUNC           GD_DlgFunc				
+		#SHADOW		1		
+		#SHADOWCOLOR	10 10 10			
+		#SHADOWTEXTXY	1 1			
+		#TEXTALIGN 	2			
+		#ALPHA 240				
+	}					
+	$LISTDLG   					
+	{					
+		#ID 			GD_MEMBERNAMELIST	
+		#FUNC			GD_DlgFunc	
+		#POINT			10 248 213 160	
+    	                #MIDDLENUM		0			
+		#TEXTRECT 	 	10 0 220 160		
+						
+		#MIDDLENUM		10		
+		#MINMAXMIDDLENUM	0 10			
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 4		0 0 0 0 ) 15
+		#DOWNIMAGE		( 4		0 0 0 0 ) 8
+						
+						
+		#LISTMAXLINE		100		
+		#SHOWSCROLL		1		
+		#AUTOSCROLL		1		
+		#USE_TOPROW_CHANGE	1			
+		#LISTOVERIMAGE		( 4 		716 382 938 399 )
+		$GUAGEBAR				
+		{				
+                        #POINT 		225 0 15 116				
+			#BASICIMAGE	( 3		1009 914 1024 1024 )
+			#INITGUAGEBAR 	116 1		
+			#GUAGEMINVALUE 	0		
+			#GUAGEMAXVALUE 	116		
+			#GUAGECURVALUE 	0		
+			#SCALE	1 1.3		
+			$BTN			
+			{			
+				#POINT 0 16 16 16		
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}			
+		}				
+		$BTN				
+	 	{				
+                        #POINT		225 1 16 16				
+			#BASICIMAGE     ( 4		887 592 903 608 )	
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}				
+		$BTN				
+		{				
+                        #POINT		225 130 16 16				
+			#BASICIMAGE     ( 4		887 609 903 625 )	
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}				
+	}					
+	$LISTDLG   					
+	{					
+		#ID 			GD_MEMBERRANKLIST	
+						
+		#POINT			137 248 0 160	
+                #MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 220 160		
+		#LISTMAXLINE		100		
+	}					
+	$LISTDLG   					
+	{					
+		#ID 			GD_MEMBERLVLIST	
+						
+		#POINT			194 248 0 160	
+                #MIDDLENUM		0				
+		#TEXTRECT 	 	15 0 220 160		
+		#LISTMAXLINE		100		
+	}					
+}

@@ -1,0 +1,17 @@
+530000002	+strength
+530000005	+dexterity
+530000008	+vitality
+530000011	+intelligence
+530000014	+wisdom
+530000017	+physical^sattack
+530000020	+magical^sattack
+530000023	+physical^sdefense
+530000026	+magical^sdefense
+530000029	+critical^schance
+530000032	+strike
+530000035	+evasion
+530000038	+movement^sspeed
+530000041	+HP
+530000044	+MP
+530000047	+HP^srecovery
+530000050	+MP^srecovery

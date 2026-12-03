@@ -1,0 +1,24 @@
+573 318
+1 0 ./image/npc/npc_01_ÀÜÅ©(1±âº»).tif
+1 1 ./image/npc/npc_01_ÀÜÅ©(2±â»Ý).tif
+1 4 ./image/npc/npc_01_ÀÜÅ©(3È­³²).tif
+1 2 ./image/npc/npc_01_ÀÜÅ©(4³î¶÷).tif
+2 0 ./image/npc/npc_02_¿¤·»_(1±âº»).tif
+2 1 ./image/npc/npc_02_¿¤·»_(3±â»Ý).tif
+2 3 ./image/npc/npc_02_¿¤·»_(2½½ÇÄ).tif
+3 0 ./image/npc/npc_02_Å¸»ç¸£Æ¼¾Æ_(1±âº»).tif
+3 1 ./image/npc/npc_02_Å¸»ç¸£Æ¼¾Æ_(2±â»Ý).tif
+3 3 ./image/npc/npc_02_Å¸»ç¸£Æ¼¾Æ_(3½½ÇÄ).tif
+3 2 ./image/npc/npc_02_Å¸»ç¸£Æ¼¾Æ_(4³î¶÷).tif
+6 0 ./image/npc/npc_05_¿¤·»»ç¸£_(1±âº»).tif
+6 1 ./image/npc/npc_05_¿¤·»»ç¸£_(2±â»Ý).tif
+6 4 ./image/npc/npc_05_¿¤·»»ç¸£_(3È­³²).tif
+7 0 ./image/npc/npc_06_ÆÄ·Ï_(1±âº»).tif
+7 1 ./image/npc/npc_06_ÆÄ·Ï_(2±â»Ý).tif
+7 4 ./image/npc/npc_06_ÆÄ·Ï_(3È­³²).tif
+7 5 ./image/npc/npc_06_ÆÄ·Ï_(4³î¶÷).tif
+8 0 ./image/npc/npc_07_ÇÇ¿¤¶õ¼¼¸£_(1±âº»).tif
+8 1 ./image/npc/npc_07_ÇÇ¿¤¶õ¼¼¸£_(2¿ôÀ½).tif
+8 4 ./image/npc/npc_07_ÇÇ¿¤¶õ¼¼¸£_(3È­³²).tif
+8 2 ./image/npc/npc_07_ÇÇ¿¤¶õ¼¼¸£_(4³î¶÷).tif
+8 3 ./image/npc/npc_07_ÇÇ¿¤¶õ¼¼¸£_(5½½ÇÄ).tif

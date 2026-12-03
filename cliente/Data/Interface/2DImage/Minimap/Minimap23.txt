@@ -1,0 +1,4 @@
+mini_23_ful_en.tif
+512 512
+mini_23.tif
+512 512

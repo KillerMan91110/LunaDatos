@@ -1,0 +1,182 @@
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1000					
+	#NPCID		304				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		23500				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	1	21	0	1	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1001					
+	#NPCID		305				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		23700				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	2	21	0	2	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1002					
+	#NPCID		306				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		23900				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	3	21	0	3	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1003					
+	#NPCID		307				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		24100				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	4	21	0	4	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1004					
+	#NPCID		308				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		24300				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	5	21	0	5	22	0
+							
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1005					
+	#NPCID		309				
+	#NPCKIND	87					
+	#RECALLMAP	81					
+	#XPOS		24500				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	6	21	0	6	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1006					
+	#NPCID		310				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		23500				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	1	21	0	1	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1007					
+	#NPCID		311				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		23700				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	2	21	0	2	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1008					
+	#NPCID		312				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		23900				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	3	21	0	3	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1009					
+	#NPCID		313				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		24100				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	4	21	0	4	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1010					
+	#NPCID		314				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		24300				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	5	21	0	5	22	0
+}							
+$SELF_RECALL_NPC							
+{							
+	#NPCRECALLID	1011					
+	#NPCID		315				
+	#NPCKIND	87					
+	#RECALLMAP	83					
+	#XPOS		24500				
+	#ZPOS		14600				
+	#DIR		180				
+	#NAME		詭異老人				
+							
+	#TIMETABLE	6	21	0	6	22	0
+}							
+$MOVEABLE_NPC							
+{							
+	#NPCRECALLID	3					
+	#NPCID		3				
+	#NPCKIND	94					
+	#RECALLMAP	52					
+	#XPOS		38000				
+	#ZPOS		34400				
+	#DIR		0				
+	#NAME		魔法傳送陣				
+	#PARENT_NPCID	130					
+	#PARENT_NPCTYPE	1					
+							
+	#REMAINTIME	300000					
+	#MOVETIME	60000					
+							
+	#MOVEXPOS	100					
+	#MOVEZPOS	100					
+							
+	#CHANGEMAPNUM	82					
+	#CHANGEMAPXPOS	30300					
+	#CHANGEMAPZPOS	44700					
+							
+	#RECALL_FAILED_MSG	1727					
+}

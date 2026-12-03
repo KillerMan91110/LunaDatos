@@ -1,0 +1,613 @@
+@@조합인터페이스 테스트용===========================================================
+$MIXDLG
+{
+	#POSITION 100 100 112 126 240 254
+	#SETWH	536 448
+	#BASICIMAGE 	( 161		0 0 536 462 )
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 500 37
+	#VALIDXY 	0 0
+	#AUTOCLOSE	1
+	#ID 		ITMD_MIXDLG
+	#FUNC		ITMD_DlgFunc
+	#ALPHA 240
+
+
+@텍스트===============================================================================
+
+	$STATIC @아이템 조합
+	{
+		#FONTIDX 	0
+		#POINT		13 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		613
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @조합하고 싶은 아이템을 선택하세요
+	{
+		#FONTIDX 	0
+		#POINT		13 37 0 0 
+		#FGCOLOR	255 255 0
+		#TEXT		1145
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @아이템구분선택
+	{
+		#FONTIDX 	0
+		#POINT		13 67 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1146
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @검색결과리스트
+	{
+		#FONTIDX 	0
+		#POINT		13 197 0 0 
+		#FGCOLOR	255 255 0
+		#TEXT		1202
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @개수
+	{
+		#FONTIDX 	0
+		#POINT		262 366 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1148
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @비용
+	{
+		#FONTIDX 	0
+		#POINT		374 366 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1149
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @소지금액
+	{
+		#FONTIDX 	0
+		#POINT		373 388 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1150
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @1차 카테고리
+	{
+		#FONTIDX 	0
+		#POINT		25 120 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1486
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @2차 카테고리
+	{
+		#FONTIDX 	0
+		#POINT		25 143 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1487
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @레벨범위
+	{
+		#FONTIDX 	0
+		#POINT		25 167 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1187
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWTEXTXY	1 1
+	}
+@버튼=========================================================================
+
+	$BTN @창닫기 버튼
+	{
+		#ID 		CMI_CLOSEBTN
+		#POINT 		499 7 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+	$BTN @ 조합 버튼
+	{
+		#ID 		ITMD_MIXOKBTN
+		#FUNC 		ITMD_DlgFunc
+		#POINT 		352 420 75 23
+		#BASICIMAGE	( 4		746 853 821 877 )
+		#OVERIMAGE 	( 4		746 877 821 901 )
+		#PRESSIMAGE 	( 4		746 901 821 925 )
+		#TEXTXY		0 6
+		#TEXTALIGN	2
+		#BTNTEXT	593 255 255 255 255 255 0 255 255 0
+	}
+	$BTN @ 취소 버튼
+	{
+		#ID 		ITMD_MIXCANCELBTN
+		#FUNC 		ITMD_DlgFunc
+		#POINT 		432 420 75 23
+		#BASICIMAGE	( 4		746 853 821 877 )
+		#OVERIMAGE 	( 4		746 877 821 901 )
+		#PRESSIMAGE 	( 4		746 901 821 925 )
+		#TEXTXY		8 6
+		#TEXTALIGN	0
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+	}
+@검색창(레벨범위)=================================================================
+	$EDITBOX
+	{
+		#ID		ITMD_MIXRESULT_SEARCH_LV_MIN_EDIT
+		#FUNC		ITMD_DlgFunc
+		#POINT		87 169 30 20
+		#EDITSIZE	25 18
+		#TEXTCOLOR	10 10 10 10 10 10
+		#BASICIMAGE	( 4	832 524 859 543 )
+		#FOCUSIMAGE	( 4	832 524 859 543 )
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+	}
+	$EDITBOX
+	{
+		#ID		ITMD_MIXRESULT_SEARCH_LV_MAX_EDIT
+		#FUNC		ITMD_DlgFunc
+		#POINT		126 169 30 20
+		#EDITSIZE	25 18
+		#TEXTCOLOR	10 10 10 10 10 10
+		#BASICIMAGE	( 4	832 524 859 543 )
+		#FOCUSIMAGE	( 4	832 524 859 543 )
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+	}
+@정렬 콤보박스================================================================
+	$STATIC
+	{
+		#POINT		155 199 0 0
+		#BASICIMAGE	( 4	865 694 950 712 )
+		#ALPHA 240
+		#SCALE 1 1
+	}	
+	$COMBOBOX
+	{
+		#ID		ITMD_SORT_TYPE_COMBOBOX		
+		#POINT		157 196 80 19
+		#COMBOTEXTCOLOR	255 255 255
+		@#BASICIMAGE	( 4	907 674 957 692 )
+		#LISTSCALE	1 1
+		#INITCOMBOLIST	96 3 ( 4	3 469 69 487 ) 18 ( 4	3 489 69 507 ) 17 ( 4	3 508 69 527 ) 18 ( 4	3 528 69 546 ) 
+		#SELECTCOMBOINDEX 1		
+		#FUNC		ITMD_DlgFunc
+		$PUSHUPBTN
+		{
+			#POINT 		67 3 13 10
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}
+		#ADDSTRING	1154	255 255 255 	
+		#ADDSTRING	1155	255 255 255
+	}
+	
+	
+@리스트 다이얼로그=================================================================
+	$LISTDLG @카테고리3
+	{
+		#ID			ITMD_MIXCATEGORY3
+		#FUNC 			ITMD_DlgFunc
+		#POINT			25 221 200 100
+		#MIDDLENUM		0
+		#TEXTRECT 	 	4 6 200 160
+		#MIDDLENUM		10
+		#MINMAXMIDDLENUM	0 10
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 4		0 0 0 0 ) 15
+		#DOWNIMAGE		( 4		0 0 0 0 ) 8
+		#SORT_LIST		2
+		#REMAIN_OVERIMAGE	1
+
+		#LISTMAXLINE		2000
+		#AUTOSCROLL		1
+		#SHOWSCROLL		1
+		#LISTOVERIMAGE		( 4		7 235 215 251 )
+		$BTN @위버튼
+	 	{
+			#POINT		199 0 13 11
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}
+		$BTN @아래버튼
+		{			
+			#POINT		199 141 13 11
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$GUAGEBAR @스크롤바
+		{
+		 	#POINT 		199 15 13 126
+			#BASICIMAGE	( 4		1010 0 1023 86 )
+			#INITGUAGEBAR 	126 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	126
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 0 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4 		938 592 954 608 )
+			}
+		}
+	}
+
+
+	$LISTDLG   @카테고리2
+	{
+		#ID			ITMD_MIXCATEGORY2
+		#FUNC 			ITMD_DlgFunc
+		#POINT			110 145 200 60
+		#ACTIVE			1
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	1 8
+		#TEXTRECT 	 	5 3 220 123
+		#LISTMAXLINE		100
+		#TOPIMAGE		( 4	865 714 974 732 ) 0
+		#MIDDELIMAGE	( 4	865 714 974 732 ) 15
+		#DOWNIMAGE		( 0	0 0 0 0 ) 9
+		#LISTOVERIMAGE	( 4	713 976 820 993 )	
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		#ALPHA 255
+		$PUSHUPBTN
+		{
+			#ID		ITMD_MIXCATEGORY2_BTN
+			#FUNC 			ITMD_DlgFunc
+			#POINT	109 0 16 16
+			#BASICIMAGE    	 ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+			#ACTIVE	1
+		}
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		109 1 15 90
+			#BASICIMAGE	( 3		993 917 1008 985 )
+			#SCALE	1 1.75	
+			#INITGUAGEBAR 	107 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	107
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 14 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+		$BTN   @up버튼
+		{
+			#POINT		109 0 13 11
+			#BASICIMAGE    	 ( 4		904 609 920 625 )
+			#OVERIMAGE     	( 4		904 609 920 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		109 103 13 11
+			#BASICIMAGE    	 ( 0	0 0 0 0)
+			#OVERIMAGE     	( 0	0 0 0 0 )
+			#PRESSIMAGE	( 0	0 0 0 0 )
+		}		
+	}
+
+
+
+
+	$LISTDLG   @카테고리1
+	{
+		#ID			ITMD_MIXCATEGORY1
+		#FUNC 			ITMD_DlgFunc
+		#POINT			110 122 120 19
+		#ACTIVE			1
+		#MIDDLENUM		8
+		#MINMAXMIDDLENUM	1 8
+		#TEXTRECT 	 	5 3 220 123
+		#LISTMAXLINE		100
+		#TOPIMAGE		( 4	865 714 974 732 ) 0
+		#MIDDELIMAGE	( 4	865 714 974 732 ) 15
+		#DOWNIMAGE		( 0	0 0 0 0 ) 9
+		#LISTOVERIMAGE	( 4	713 976 820 993 )	
+		#SHOWSCROLL		1
+		#AUTOSCROLL		0
+		#ALPHA 255
+		$PUSHUPBTN
+		{
+			#ID		ITMD_MIXCATEGORY1_BTN
+			#FUNC 			ITMD_DlgFunc
+			#POINT	109 0 16 16
+			#BASICIMAGE    	 ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+			#ACTIVE	1
+		}
+		$GUAGEBAR   @스크롤바
+		{
+			#POINT 		109 1 15 90
+			#BASICIMAGE	( 3		993 917 1008 985 )
+			#SCALE	1 1.75	
+			#INITGUAGEBAR 	107 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	107
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 14 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+		$BTN   @up버튼
+		{
+			#POINT		109 0 13 11
+			#BASICIMAGE    	 ( 4		904 609 920 625 )
+			#OVERIMAGE     	( 4		904 609 920 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$BTN   @down버튼
+		{			
+			#POINT		109 103 13 11
+			#BASICIMAGE    	 ( 0	0 0 0 0)
+			#OVERIMAGE     	( 0	0 0 0 0 )
+			#PRESSIMAGE	( 0	0 0 0 0 )
+		}		
+	}
+
+	
+
+
+	$LISTDLG @카테고리4
+	{
+		#ID			ITMD_MIXCATEGORY4
+		#FUNC 			ITMD_DlgFunc
+		#POINT			25 396 200 70
+		#MIDDLENUM		0
+		#TEXTRECT 	 	4 4 200 50
+		#LISTMAXLINE		100
+		#REMAIN_OVERIMAGE	1
+
+		#MIDDLENUM		4
+		#MINMAXMIDDLENUM	0 8
+		#TOPIMAGE		( 0		0 0 0 0 ) 0
+		#MIDDELIMAGE		( 4		0 0 0 0 ) 15
+		#DOWNIMAGE		( 4		0 0 0 0 ) 8
+
+		#AUTOSCROLL		1
+		#SHOWSCROLL		1
+		#LISTOVERIMAGE		( 4		7 235 215 251 )
+		$BTN @위버튼
+	 	{
+			#POINT		199 -4 13 11
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}
+		$BTN @아래버튼
+		{			
+			#POINT		199 37 13 11
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}		
+		$GUAGEBAR @스크롤바
+		{
+		 	#POINT 		199 12 13 37
+			#BASICIMAGE	( 4		1010 0 1023 86 )
+			#INITGUAGEBAR 	24 1
+			#GUAGEMINVALUE 	0
+			#GUAGEMAXVALUE 	24
+			#GUAGECURVALUE 	0
+			$BTN
+			{
+				#POINT 0 0 13 15
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4 		938 592 954 608 )
+			}
+		}
+	}
+	$LISTDLG @ 조합아이템 리스트
+	{
+		#ID			ITMD_MIXDESCRIPTION
+		#POINT			269 150 250 168
+		#SHOWSCROLL		1
+		#MIDDLENUM		5
+		#MINMAXMIDDLENUM	5 11
+		#TEXTRECT		8 4 250 168
+		#LISTMAXLINE		40
+		#AUTOSCROLL		0
+		$BTN			@채팅창 스크롤바 상단 버튼
+		{
+			#POINT		228 -58 16 16
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+		}
+		$BTN			@채팅창 스크롤바 하단 버튼
+		{
+			#POINT		228 144 16 16
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+		}
+		$GUAGEBAR		1@채팅창 스크롤바 게이지바
+		{
+			#POINT			227 -42 14 186 @수치바꿈 필요
+			#INITGUAGEBAR		186 1
+			#GUAGEMINVALUE		0
+			#GUAGEMAXVALUE		186
+			#GUAGECURVALUE		0
+			$BTN
+			{
+				#POINT		1 0 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+
+@아이콘 호출==============================================================================
+	$ICONDLG	@기본아이템
+	{
+		#ID 			ITMD_MIXICONDLG
+		#POINT			370 100 38 38
+		#ICONCELLNUM		1
+		#ICONCELL		1 1 38 38
+@		#ICONCELL		71 1 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	$ICONGRIDDLG	@재료아아템 호출
+	{
+		#ID 			ITMD_MIXICONGRIDDLG
+		#POINT			273 319 221 38
+		#COLS			6
+		#ROWS			1
+		#INITGRID		-2 1 36 36 4 0
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+
+@조합개수및 금액===========================================================================
+
+	$SPIN
+	{
+		#ID		ITMD_MIXCNTSPIN
+		#TEXTALIGN 	1  
+		#POINT		300 367 35 21
+		#SPINSIZE	35 13
+		#SPINMINMAX	0 9999
+		#TEXTCOLOR	10 10 10 10 10 0
+		#TEXTOFFSET	100 100 100
+		#TEXTXY 5 3
+		#CARETCOLOR	150 150 150
+		#FUNC		ITMD_DlgFunc
+		$BTN
+		{
+			#POINT		45 3 16 8
+			#BASICIMAGE	( 4 	957 591 973 602 )
+			#OVERIMAGE	( 4 	974 591 990 602 )
+			#PRESSIMAGE	( 4 	991 591 1007 602 )
+			#SCALE 1 0.8
+		}
+		$BTN
+		{
+			#POINT		45 12 16 8
+			#BASICIMAGE	( 4 	957 603 973 614 )
+			#OVERIMAGE	( 4 	974 603 990 614 )
+			#PRESSIMAGE	( 4 	991 603 1007 614 )
+			#SCALE 1 0.8
+		}
+	}
+
+	$STATIC @금액 출력
+	{
+		#ID		ITMD_MIX_COST
+		#POINT		465 366 50 21
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @소지 금액출력
+	{
+		#ID		ITMD_INVEN_MONEY
+		#POINT		465 389 50 21
+		#TEXTALIGN	1
+		#FGCOLOR	255 255 200
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+
+
+
+@아이템명 노가다========
+	$STATIC
+	{
+		#POINT	21 90 330 1
+		#BASICIMAGE	( 4	832 524 855 543 ) 
+		#ALPHA 240
+	} 
+	$STATIC
+	{
+		#POINT	44 90 330 1
+		#BASICIMAGE	( 4	838 524 850 543 ) 
+		#ALPHA 240
+		#SCALE 11.1 1
+	} 
+	$STATIC
+	{
+		#POINT	178 90 330 1
+		#BASICIMAGE	( 4	835 524 859 543 ) 
+		#ALPHA 240
+	} 
+
+	$EDITBOX
+	{
+		#ID		ITMD_MIXRESULT_SEARCH_NAME_EDIT
+		#FUNC		ITMD_DlgFunc
+		#POINT		23 90 150 18
+		#EDITSIZE	150 40
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	255 0 255
+	}
+	$BTN @ 검색 버튼
+	{
+		#ID		ITMD_MIXRESULT_SEARCH_BTN
+		#FUNC		ITMD_DlgFunc
+		#POINT 		206 88 34 23
+		#BASICIMAGE	( 4		709 853 743 876 )
+		#OVERIMAGE 	( 4		709 877 743 900 )
+		#PRESSIMAGE 	( 4		709 901 743 924 )
+		#TEXTXY		7 6
+		#TEXTALIGN	0
+		#BTNTEXT	1189 255 255 255 255 255 0 255 255 0
+	}
+
+
+@검색 버튼================================================================
+	$BTN @ 조건 초기화 버튼
+	{
+		#ID		ITMD_MIXRESULT_SEARCH_RESET_BTN
+		#FUNC		ITMD_DlgFunc
+		#POINT 		172 167 64 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE		( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY		1 6
+		#TEXTALIGN	2
+		#BTNTEXT	1197 255 255 255 255 255 0 255 255 0
+	}
+
+
+}

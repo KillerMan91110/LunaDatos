@@ -1,0 +1,57 @@
+// 농작물 이름
+// ..NpcList.bin의 순서 및 ItemList.bin 의 SupplyValue 값 순서대로여야 함.
+
+Flower of life seedling
+Flower of life sprout
+Blooming flower of life
+Fully grown flower of life
+
+Flower of spirit seedling
+Flower of spirit sprout
+Blooming flower of spirit
+Fully grown flower of spirit
+
+Flower of beast seedling
+Flower of beast's sprout
+Blooming flower of beast
+Fully grown flower of beast
+
+Flower of crystal seedling
+Flower of crystal sprout
+Blooming flower of crystal
+Fully grown flower of crystal
+
+Flower of mana seedling
+Flower of manas sprout
+Blooming flower of mana
+Fully grown flower of mana
+
+Flower of Wild Beast seedling
+Flower of Wild Beast sprout
+Blooming Flower of Wild Beast
+Fully Grown Flower of Wild Beast
+
+Luminous Flower of Crystal seedling
+Luminous Flower of Crystal sprout
+Blooming Luminous Flower of Crystal
+Fully Grown Luminous Flower of Crystal
+
+Luminous Flower of Mana seedling
+Luminous Flower of Mana sprout
+Blooming Luminous Flower of Mana
+Fully Grown Luminous Flower of Mana
+
+Flower of Demoniac seedling
+Flower of Demoniac sprout
+Blooming Flower of Demoniac
+Fully Grown Flower of Demoniac
+
+Dazzling Flower of Crystal seedling
+Dazzling Flower of Crystal sprout
+Blooming Dazzling Flower of Crystal
+Fully Grown Dazzling Flower of Crystal
+
+Dazzling Flower of mana seedling
+Dazzling Flower of mana sprout
+Blooming Dazzling Flower of mana
+Fully grown Dazzling Flower of mana

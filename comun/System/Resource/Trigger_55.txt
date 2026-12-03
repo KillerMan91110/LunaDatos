@@ -1,0 +1,366 @@
+//우기아리크  설정
+Trigger, map
+{
+	info
+	{
+		loop = true
+	}
+	condition, [pirat]
+	{
+		event = kill
+		victimMonsterKind =	1284
+		random < 50 (100)
+	}
+	action
+	{
+		actionType = putNotice
+		text = 2513
+		target = condition
+		conditionAlias = [pirat]
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.1]
+		monsterkind = 1242
+		pos_x = 235
+		pos_z = 200
+		target = condition
+		conditionAlias = [pirat]
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.2]
+		monsterkind = 1243
+		pos_x = 235
+		pos_z = 225
+		target = condition
+		conditionAlias = [pirat]
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.3]
+		monsterkind = 1244
+		pos_x = 145
+		pos_z = 235
+		target = condition
+		conditionAlias = [pirat]
+	}
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.4]
+		monsterkind = 1245
+		pos_x = 145
+		pos_z = 210
+		target = condition
+		conditionAlias = [pirat]
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower1delete]			
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower2delete]			
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower3delete]			
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower4delete]			
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [A]			
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [B]			
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [C]			
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [D]			
+	}
+	action
+	{			
+		actionType = createTrigger				
+		name = [final]			
+	}		
+}
+Trigger, [A]
+{	
+	condition, [tower1]
+	{
+		//checkCount = 4
+		event = kill
+		victimMonsterKind =	1242
+		//random < 1 (100)
+	}
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 100
+		target = condition
+		conditionAlias = [tower1]
+    }
+	/*action
+	{
+		actionType = putNotice
+		text = "tower dead"
+		target = condition
+		conditionAlias = [boss]
+	}*/	
+	
+}
+Trigger, [B]
+{	
+	condition, [tower2]
+	{
+		//checkCount = 4
+		event = kill
+		victimMonsterKind =	1243
+		//random < 1 (100)
+	}
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 100
+		target = condition
+		conditionAlias = [tower2]
+    }
+	/*action
+	{
+		actionType = putNotice
+		text = "tower dead"
+		target = condition
+		conditionAlias = [boss]
+	}*/	
+	
+}
+Trigger, [C]
+{
+	condition, [tower3]
+	{
+		//checkCount = 4
+		event = kill
+		victimMonsterKind =	1244
+		//random < 1 (100)
+	}
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 100
+		target = condition
+		conditionAlias = [tower3]
+    }
+	/*action
+	{
+		actionType = putNotice
+		text = "tower dead"
+		target = condition
+		conditionAlias = [boss]
+	}*/	
+	
+}
+Trigger, [D]
+{	
+	condition, [tower4]
+	{
+		//checkCount = 4
+		event = kill
+		victimMonsterKind =	1245
+		//random < 1 (100)
+	}
+	action
+    {
+        actionType = AddFlag
+        name = [killpointsave]
+        value = 100
+    }
+	/*action
+	{
+		actionType = putNotice
+		text = "tower dead"
+		target = condition
+		conditionAlias = [boss]
+	}*/	
+	
+}
+Trigger, [final]
+{			
+	condition, [pop]
+    {
+        RangeFlag = [killpointsave]
+		RangeMin > 300
+        RangeMax < 500
+    }
+	action
+	{
+		actionType = summonMonster
+		groupAlias = [group.5]
+		monsterkind = 1241
+		pos_x = 375
+		pos_z = 280
+		target = condition
+		conditionAlias = [pop]
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212		
+		effectAddToMap = 1
+		pos_x = 375
+		pos_z = 280
+	}	
+}
+Trigger, map
+{		
+	info
+	{
+		loop = true
+	}
+	condition, [bosskill]
+	{
+		//checkCount = 4
+		event = kill
+		victimMonsterKind =	1241
+		//random < 1 (100)
+	}	
+	Action
+	{
+		actionType = AddFlag
+		name = [killpointsave]
+		value = -400
+		target = condition
+		conditionAlias = [bosskill]
+    }
+}
+Trigger, [tower1delete]
+{
+	condition, [chat1]
+	{
+		elapsedSecond > 18000
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower1delete1]		
+	}	
+}	
+Trigger, [tower1delete1]
+{
+	condition, [tower1timer]
+	{
+		objectkind = monster
+		Monsterkind = 1242
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.1]
+	}	
+}
+Trigger, [tower2delete]
+{
+	condition, [chat2]
+	{
+		elapsedSecond > 18000
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower2delete1]		
+	}	
+}	
+Trigger, [tower2delete1]
+{
+	condition, [tower2timer]
+	{
+		objectkind = monster
+		Monsterkind = 1243
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.2]
+	}	
+}
+Trigger, [tower3delete]
+{
+	condition, [chat3]
+	{
+		elapsedSecond > 18000
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower3delete1]		
+	}	
+}	
+Trigger, [tower3delete1]
+{
+	condition, [tower3timer]
+	{
+		objectkind = monster
+		Monsterkind = 1244
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.3]
+	}	
+}
+Trigger, [tower4delete]
+{
+	condition, [chat4]
+	{
+		elapsedSecond > 18000
+	}	
+	action
+	{			
+		actionType = createTrigger				
+		name = [tower4delete1]		
+	}	
+}	
+Trigger, [tower4delete1]
+{
+	condition, [tower4timer]
+	{
+		objectkind = monster
+		Monsterkind = 1245
+		life > 99%
+	}
+	action
+	{
+		actionType = killMonster
+		target = groupAlias
+		groupAlias = [group.4]
+	}	
+}

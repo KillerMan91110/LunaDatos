@@ -1,0 +1,177 @@
+@ 100203 이웅주, 아이템에 옵션을 적용하는 인터페이스 
+@		클래스: CItemDungeonBonusDialog
+@
+@1차 등록: 100203 김정현 추가
+@2차 등록: xxxxxx xxx 추가
+
+$CristalEmpireBonusDialog
+{
+@------------------------BG기본배경-------------------------------
+	#ID	CI_BGSTATIC_0
+	#POSITION 200 100 140 100 160 200
+	#SETWH	260 360 
+	#ACTIVE 	0
+	#AUTOCLOSE	0
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 260 39
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	$STATIC
+	{ 
+		#POINT 0 0  260 39
+		#BASICIMAGE 	( 3		261 0 521 360 )
+		#scale 0 100
+		#ALPHA 240
+	}
+	$STATIC
+	{ 
+		#POINT 0 230  260 39
+	@	#BASICIMAGE 	( 3		261 317 521 360 )
+		#ALPHA 240
+	}
+@----------------------창이름---수정의 힘이 담긴 ----------------------
+	$STATIC 
+	{
+		#POINT		15 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1226
+		#FONTIDX 	0
+		#SHADOW	1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+@-------------------------제국 강화 메시지-------------------------------------
+	$STATIC 
+	{
+		#POINT		93 40 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		1228
+		#SHADOW	1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	
+	$BTN @취소 X 버튼
+	{
+		#ID 		CI_BGSTATIC_5
+		#POINT 		230 5 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+@----------------올려놓는 아이템 설정-------------
+
+	$ICONDLG	@선택 아이템 표시
+	{
+		#ID 			CI_BGSTATIC_2
+		#POINT			68 68 38 38
+		#ICONCELLNUM		3
+		#ICONCELL		0 0 38 38
+		#ICONCELL		40 0 38 38
+		#ICONCELL		80 0 38 38
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+	@-------------------------------최대치 알리는 곳 재료 부분-------------------------
+	$STATIC		@재료리스트
+	{
+		#POINT 		8 145 0 0
+		#BASICIMAGE	( 3	248 361 488 522 )
+		#ALPHA 240
+	}
+	$STATIC		@재료리스트
+	{
+		#POINT 		8 306 0 0
+		#BASICIMAGE	( 3	248 562 488 603 )
+		#ALPHA 240
+	}
+	$ICONDLG	@대상 아이템 표시
+	{
+		#ID 			CI_CIRCLE_IMAGE_0
+		#POINT			14 151 221 176
+		#ICONCELLNUM	30
+		
+		#ICONCELL		0 0 38 38
+		#ICONCELL		39 0 38 38
+		#ICONCELL		78 0 38 38
+		#ICONCELL		117 0 38 38
+		#ICONCELL		156 0 38 38
+		#ICONCELL		196 0 38 38
+		
+		#ICONCELL		0 40 38 38
+		#ICONCELL		39 40 38 38
+		#ICONCELL		78 40 38 38
+		#ICONCELL		117 40 38 38
+		#ICONCELL		156 40 38 38
+		#ICONCELL		195 40 38 38
+		
+		#ICONCELL		0 78 38 38
+		#ICONCELL		39 78 38 38
+		#ICONCELL		78 78 38 38
+		#ICONCELL		117 78 38 38
+		#ICONCELL		156 78 38 38
+		#ICONCELL		196 78 38 38
+		
+		#ICONCELL		0 117 38 38
+		#ICONCELL		39 117 38 38
+		#ICONCELL		78 117 38 38
+		#ICONCELL		117 117 38 38
+		#ICONCELL		156 117 38 38
+		#ICONCELL		196 117 38 38
+		
+		#ICONCELL		0 157 38 38
+		#ICONCELL		39 157 38 38
+		#ICONCELL		78 157 38 38
+		#ICONCELL		117 157 38 38
+		#ICONCELL		156 157 38 38
+		#ICONCELL		196 157 38 38
+		
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+	}
+@----------------상승 최대치 정보 메시지
+	$STATIC 
+	{
+		#POINT 		67 125 0 0
+		#TEXT		1227
+		#FGCOLOR	255 255 255
+		#SHADOW	1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+	$BTN @강화 버튼
+	{
+		#ID 		CI_BGSTATIC_3
+		#POINT 		94 38 64 23
+		#BASICIMAGE 	( 4		512 98 571 127 )
+		#OVERIMAGE	( 4		513 128 571 157 )
+		#PRESSIMAGE 	( 4		513 158 571 186 )
+		#Scale 300 100
+		@#BASICIMAGE 	( 4		798 623 862 646 )
+		@#OVERIMAGE	( 4		798 647 862 670 )
+		@#PRESSIMAGE 	( 4		798 671 862 694 )
+		#BTNTEXT	1551 255 255 255 255 255 0 255 255 0
+		#TEXTXY		0 8
+		#TEXTALIGN 	2
+		@#ALPHA 240
+	}
+	
+	
+	
+	$STATIC @흰색 바탕 메시지 문자열
+	{
+		#ID		CI_BGSTATIC_1
+@		#TEXT		643
+		#TEXTXY		1 1
+		#TEXTALIGN	2
+@		#FGCOLOR	0 0 0
+@		#SHADOW	1
+@		#SHADOWCOLOR	10 10 10
+@		#SHADOWTEXTXY	1 1
+		#POINT 		103 111 38 38
+		@#BASICIMAGE ( 4	126 841 285 855 )
+		#ALPHA 240
+	}
+}

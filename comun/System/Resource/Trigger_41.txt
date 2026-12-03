@@ -1,0 +1,59 @@
+//도크마스 설정
+Trigger, map
+{
+	condition
+	{
+		range < 3000
+		range_x = 140
+		range_z = 280	
+		target = channelPlayer		
+	}
+	action
+	{
+		actionType = createTrigger
+		name = [start]
+	}
+}
+Trigger, [start]
+{	
+	info
+	{
+		loop = true
+	}
+	condition, [start]
+	{
+		event = kill
+		checkcount = 25
+		victimMonsterKind = 255
+		random < 5 (1000)
+	}	
+	action
+	{
+		actionType = createTrigger
+		name = [docmas]
+		positionType = victimObject
+	}	
+}
+Trigger, [docmas]
+{
+	condition
+	{
+		elapsedSecond > 1
+	}
+	action
+	{
+		actionType = summonMonster
+		monsterKind = 1234
+		pos_x = 140
+		pos_z = 280
+	}	
+	action
+	{
+		actionType = addEffect
+		target = channelplayer
+		effectDescNum = 10212
+		pos_x = 140
+		pos_z = 280
+		effectAddToMap = 1
+	}
+}

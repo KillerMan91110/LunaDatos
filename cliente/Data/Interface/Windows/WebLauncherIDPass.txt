@@ -1,0 +1,279 @@
+@$DLG
+$NUMBERPAD_DLG
+{
+	@#POSITION 314 157 425 257 560 398
+	#POSITION 314 157 425 257 560 450
+	#SETWH	150 122
+	#CAPTIONRECT	0 0 201 30                      
+	#MOVEABLE 	0           
+	#ID		MT_LOGINDLG  @NumberPad와 Login창의 통합으로 ID는 Login창의 ID
+	#ACTIVE		0
+    $STATIC  @상단(30픽셀)
+        	{
+		#POINT 		0 0 188 46
+		#BASICIMAGE	( 2		652 346 840 392 ) 
+		#ALPHA		240
+	}	
+	$STATIC  @하단
+        	{
+		#POINT 		0 46 188 122                        
+		#BASICIMAGE	( 2		652 455 840 531 ) 
+		#ALPHA		240
+	}
+@------------------------------------------------------------------	
+	$BTN @접속 버튼
+	{
+		#POINT		12 86 58 29  
+	#BASICIMAGE     ( 4		513 98 571 127 )
+		#OVERIMAGE      ( 4		513 128 571 157 )
+		#PRESSIMAGE	( 4		513 158 571 187 )                      
+		#ID		MT_OKBTN 
+		#FUNC		MT_LogInOkBtnFunc
+		#TEXTXY		13 9
+		#TEXTALIGN	2
+		#BTNTEXT	17 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		53    
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                           
+	}
+	$BTN @취소 버튼
+	{
+		#POINT		123 86 58 29
+        	#BASICIMAGE     ( 4		513 98 571 127 )
+		#OVERIMAGE      ( 4		513 128 571 157 )
+		#PRESSIMAGE	( 4		513 158 571 187 )   
+		#ID		MT_ENDBTN
+		#FUNC		MT_ExitBtnFunc
+		#TEXTXY		15 9
+		#TEXTALIGN	2
+		#BTNTEXT	12 255 255 255 255 255 0 255 255 0
+		@#BTNCLICKSOUND		54
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1   
+	}
+	$EDITBOX
+	{
+		#POINT		0 0 0 0
+		#ID		MT_IDEDITBOX
+		#FUNC		MT_EditReturnFunc
+	}
+	$EDITBOX
+	{
+		#POINT		0 0 0 0
+		#ID		MT_PWDEDITBOX
+		#FUNC		MT_EditReturnFunc
+	}
+	$STATIC
+	{
+		#ID		MT_SECURITYPW
+		#POINT		48 50 100 17
+		#FGCOLOR	10 10 10
+	}
+@------------------------------NumberPad
+    $STATIC  @상단(30픽셀)                                          
+        {
+		#POINT 		15 160 175 199                        
+		#BASICIMAGE	( 3		0 932 160 971 ) 
+		#ALPHA		240	
+	}
+	$STATIC  @중단(2픽셀-78픽셀)                                        
+        {
+		#POINT 		15 199 175 162                       
+		#BASICIMAGE	( 3		0 972 160 974 ) 
+		#SCALE 1 45
+		#ALPHA		240	
+	}
+	$STATIC  @하단(20픽셀)                                         
+        {
+		#POINT 		15 289 175 180                       
+		#BASICIMAGE	( 3		0 978 160 998 ) 
+		#ALPHA		240	
+	}
+	$STATIC @숫자
+	{
+		#POINT		30 168 0 0
+		#TEXT		833
+		#FONTIDX 0
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC  @숫자 출력 창.
+        {
+		#ID		NUMBERPAD_NUMBERBOX
+		#POINT 		29 162 175 180                        
+		#BASICIMAGE	( 4		5 120 116 138 )
+		#FONTIDX 0
+		#FGCOLOR	150 175 255
+		#TEXTALIGN	2
+	}
+	$BTN @7
+	{
+		#POINT		27 200 35 23  
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                  
+		#ID		NUMBERPAD_7
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	7 255 255 255 255 255 0 255 255 0  
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                     
+	}
+	$BTN @8
+	{
+		#POINT		77 200 35 23  
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                       
+		#ID		NUMBERPAD_8
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	8 255 255 255 255 255 0 255 255 0    
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                     
+	}
+	$BTN @9
+	{
+		#POINT		127 200 35 23   
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                    
+		#ID		NUMBERPAD_9
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	9 255 255 255 255 255 0 255 255 0   
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                        
+	}
+	$BTN @4
+	{
+		#POINT		27 225 35 23  
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                    
+		#ID		NUMBERPAD_4
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	4 255 255 255 255 255 0 255 255 0  
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                       
+	}
+	$BTN @5
+	{
+		#POINT		77 225 35 23   
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                     
+		#ID		NUMBERPAD_5
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	5 255 255 255 255 255 0 255 255 0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                         
+	}
+	$BTN @6
+	{
+		#POINT		127 225 35 23  
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                     
+		#ID		NUMBERPAD_6
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	6 255 255 255 255 255 0 255 255 0  
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                           
+	}
+	$BTN @1
+	{
+		#POINT		27 250 35 23   
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                      
+		#ID		NUMBERPAD_1
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	1 255 255 255 255 255 0 255 255 0  
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                        
+	}
+	$BTN @2
+	{
+		#POINT		77 250 35 23  
+ 		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                     
+		#ID		NUMBERPAD_2
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	2 255 255 255 255 255 0 255 255 0
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                           
+	}
+	$BTN @3
+	{
+		#POINT		127 250 35 23  
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                    
+		#ID		NUMBERPAD_3
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	3 255 255 255 255 255 0 255 255 0 
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                            
+	}
+	$BTN @0
+	{
+		#POINT		27 275 85 23 
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )            
+		#ID		NUMBERPAD_0
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	10 255 255 255 255 255 0 255 255 0    
+		#SCALE 1.15 1     
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                  
+	}
+	$BTN @삭제
+	{
+		#POINT		127 275 35 23 
+		#BASICIMAGE  	( 4	709 853 744 876 )
+		#OVERIMAGE  	( 4	709 877 744 900 )
+		#PRESSIMAGE	( 4	709 901 744 924 )                    
+		#ID		NUMBERPAD_BACKSPACE
+		#FUNC		NumberPad_DlgFunc
+		#TEXTXY		13 6
+		#TEXTALIGN	2
+		#BTNTEXT	341 255 255 255 255 255 0 255 255 0 
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1                             
+	}
+}

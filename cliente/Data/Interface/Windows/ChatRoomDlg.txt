@@ -1,0 +1,207 @@
+$CHATROOMDLG
+{
+	#ID		CRD_DLG
+	#POSITION	235 55 350 134 470 267
+	#SETWH		395 435  
+	#CAPTIONRECT	0 0 395 37   
+	#ACTIVE 	0
+	#MOVEABLE	1
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+	$STATIC
+	{
+		#POINT	0 0 396 43
+		#BASICIMAGE	( 4		694 435 1024 475 ) 
+		#ALPHA 240
+		#SCALE 1.2 1
+	}  
+	$STATIC
+	{
+		#POINT	0 40 396 1
+		#BASICIMAGE	( 4		694 478 1024 479 ) 
+		#SCALE 1.2 367
+		#ALPHA 240
+	} 
+	$STATIC       
+	{
+		#POINT	0 407 396 10
+		#BASICIMAGE	( 4		694 481 1024 491 ) 
+		#ALPHA 240
+		#SCALE 1.2 1
+	} 
+@--------------------------------------------------------------------
+	$STATIC
+	{
+		#POINT	7 60 315 30
+		#BASICIMAGE	( 4		317 816 632 846 ) 
+		#ALPHA 240
+		#SCALE 1.2 1
+	}  
+
+	$STATIC
+	{
+		#POINT	7 90 315 120
+		#BASICIMAGE	( 4		317 846 632 966 ) 
+		#ALPHA 240
+		#SCALE 1.2 1.16
+	} 
+	$STATIC
+	{
+		#POINT	7 230 315 140
+		#BASICIMAGE	( 4		317 846 632 986 ) 
+		#ALPHA 240
+		#SCALE 1.2 1
+	} 
+	$STATIC       
+	{
+		#POINT	7 370 315 36
+		#BASICIMAGE	( 4		317 986 632 1022 ) 
+		#ALPHA 240
+		#SCALE 1.2 1
+	}  
+@----------------------------------------------------------------------
+	$STATIC       
+	{
+		#POINT	8 42 118 19
+		#BASICIMAGE	( 4		688 413 806 432 ) 
+		#ALPHA 240
+	}  
+@--------------------------------------------------------------------
+	$STATIC @타이틀
+	{
+		#ID	CRD_STC_ROOMTITLE
+		#POINT	20 10 328 30
+		#TEXT	897
+		#FGCOLOR 255 255 255
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+		#TOOLTIPIMAGE 	( 4            6 222 10 226 )
+		#TOOLTIPCOL 	255 255 255
+	}
+@-------------------------------------------------------------------------
+	$STATIC @텝 타이틀
+	{
+		#POINT	30 42 326 28
+		#TEXT	898
+		#FGCOLOR 255 255 255
+		#SHADOW		1					@ BOOL 변수
+		#SHADOWCOLOR	10 10 10				@ 그림자 RGB값
+		#SHADOWTEXTXY	1 1
+	}
+	$BTN
+	{
+		#ID 		CRD_BTN_CLOSE_DLG
+		#POINT 		365 7 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+		#FUNC		ChatRoomDlg_Func
+	}
+	@ 채팅 리스트
+	$LISTDLG
+	{
+		#ID			CRD_LST_CHATLIST
+		#POINT			10 65 375 305
+		#SHOWSCROLL		1
+		@#TOPIMAGE		( 4		0 213 392 220 ) 7
+		@#MIDDELIMAGE		( 4		0 230 392 245 ) 15
+		@#DOWNIMAGE		( 4		0 230 392 231 ) 1
+		#MIDDLENUM		20
+		#MIDDLEHEIGHT		16
+		#MINMAXMIDDLENUM	20 50
+		#TEXTRECT		10 6 340 320
+		#LISTMAXLINE		50
+		#AUTOSCROLL		0
+		#ACTIVE			1
+		$BTN			 @스크롤바 버튼
+		{
+			#POINT		348 6 16 16
+			#BASICIMAGE     ( 4		887 592 903 608 )
+			#OVERIMAGE     	( 4		887 592 903 608 )
+			#PRESSIMAGE	( 4		904 592 920 608 )
+
+		}
+		$BTN			@채팅창 스크롤바 하단 버튼
+		{
+			#POINT		348 292 16 16
+			#BASICIMAGE     ( 4		887 609 903 625 )
+			#OVERIMAGE     	( 4		887 609 903 625 )
+			#PRESSIMAGE	( 4		904 609 920 625 )
+
+		}
+		$GUAGEBAR		@채팅창 스크롤바 게이지바
+		{
+			#POINT			348 17 14 275
+			#INITGUAGEBAR		275 13
+			#GUAGEMINVALUE		0
+			#GUAGEMAXVALUE		275
+			#GUAGECURVALUE		275
+			$BTN
+			{
+				#POINT		0 3 16 16
+				#BASICIMAGE ( 4  		938 592 954 608 )
+				#OVERIMAGE  ( 4  		938 592 954 608 )
+				#PRESSIMAGE ( 4  		938 592 954 608 )
+			}
+		}
+	}
+
+	@ 채팅 입력 에디트 박스
+	$EDITBOX		
+	{
+		#ID		CRD_EDB_INPUTBOX
+		#POINT		14 380 300 21
+		#EDITSIZE	350 120 
+		@#BASICIMAGE	( 4 	957 603 973 614 )
+		#FOCUSIMAGE	( 4		325  996 624 1014 )
+		#TEXTCOLOR	255 255 255 255 255 255
+		#CARETCOLOR	255 255 255
+		#TEXTOFFSET	3 5 3
+		#ALPHA 80
+		#SCALE 1.2 1
+	}
+
+	@ 채팅 입력 텍스트에어리어
+	@$TEXTAREA		
+	@{
+	@	#ID		CRD_EDB_INPUTBOX
+	@	#POINT		14 380 365 40
+	@	#LIMITLINENUM	25
+	@	#LIMITBYTES	112
+	@	#TEXTRECT 	6 6 365 40
+	@	#FGCOLOR	255 255 255
+	@	#READONLY	1
+	@	#TEXTALIGN	0
+	@	#AUTOSCROLL	1
+	@	#FUNC		ChatRoomDlg_Func
+	@}	
+
+	@ 대화 상대 버튼
+	$BTN
+	{
+		#ID		CRD_BTN_GUESTLIST
+		#POINT		200 37 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 6
+		#BTNTEXT        899 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN 	2
+		#FUNC		ChatRoomDlg_Func
+	}
+
+	@ 옵션 버튼
+	$BTN
+	{
+		#ID		CRD_BTN_OPTION
+		#POINT		290 37 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 6
+		#BTNTEXT        900 255 255 255 255 255 0 255 255 0
+		#TEXTALIGN 	2
+		#FUNC		ChatRoomDlg_Func
+	}
+}

@@ -1,0 +1,80 @@
+// Kind 종류							
+// 	eSkillDlgTab_Active = 0						
+//	eSkillDlgTab_Passive = 1						
+//	eSkillDlgTab_Action = 2						
+//	eSkillDlgTab_Emotiocon = 3						
+//	eSkillDlgTab_Motion = 4						
+// INDEX	툴팁	툴팁INDEX	Kind	Icon위치	Image_Conduct_Path.bin에서의 이미지 Index	MotionIdx	탈것 탑승시 제한 여부
+0	~Attack	0	2	0	0	0	1
+1	~sit/~stand	1	2	1	1	0	1
+2	~FormParty	2	2	2	2	0	1
+3	~Trade	3	2	3	3	0	0
+4	~Booth	4	2	4	4	0	1
+5	~Requestduel	5	2	5	5	0	1
+6	~Greet	9999	4	0	6	201	1
+7	~Happy	9999	4	1	7	202	1
+8	~Upset	9999	4	2	8	203	1
+9	~Agree	9999	4	3	9	204	1
+10	~Deny	9999	4	4	10	205	1
+11	~Victory	9999	4	5	11	206	1
+12	~Loss	9999	4	6	12	207	1
+13	~Smile	9999	4	7	13	208	1
+14	~Love	9999	4	8	14	209	1
+15	~Beg	9999	4	9	15	210	1
+16	~Hi	9999	4	10	16	211	1
+17	~Kisskiss	9999	4	11	17	212	1
+18	~Provoke	9999	4	12	18	213	1
+19	~clap	9999	4	13	19	214	1
+20	~Shy	9999	4	14	20	215	1
+21	~Ashamed	9999	4	15	21	216	1
+22	~Think	9999	4	16	22	217	1
+23	~Tumbling	9999	4	17	23	218	1
+24	~Hula	9999	4	18	24	219	1
+25	~PopStar	9999	4	19	25	220	1
+26	~Ballet	9999	4	20	26	221	1
+27	~Hmm	9999	3	0	27	0	0
+28	~Eek	9999	3	1	28	0	0
+29	~Stinky	9999	3	2	29	0	0
+30	~Aha	9999	3	3	30	0	0
+31	~Heart	9999	3	4	31	0	0
+32	~confused	9999	3	5	32	0	0
+33	~screech	9999	3	6	33	0	0
+34	~Hehe	9999	3	7	34	0	0
+35	~Yipe	9999	3	8	35	0	0
+36	~Shake-Shake	9999	3	9	36	0	0
+37	~Surprised	9999	3	10	37	0	0
+38	~Hey	9999	3	11	38	0	0
+39	~Dandy	9999	3	12	39	0	0
+40	~Dizzy	9999	3	13	40	0	0
+41	~Lovestruck	9999	3	14	41	0	0
+42	~Apologize	9999	3	15	42	0	0
+43	~Eh	9999	3	16	43	0	0
+44	~YeahYeah	9999	3	17	44	0	0
+45	~Wink	9999	3	18	45	0	0
+46	~Mumble	9999	3	19	46	0	0
+47	~Cute	9999	3	20	47	0	0
+48	~Confess	9999	3	21	48	0	0
+49	~Claim	9999	3	22	49	0	0
+50	~Weep	9999	3	23	50	0	0
+51	~SobSob	9999	3	24	51	0	0
+52	~Construct	6	2	6	52	0	1
+53	~Destruct	8	2	8	54	0	1
+54	~Reinforce	7	2	7	53	0	1
+55	~Enchant	9	2	9	53	0	1
+56	~Retrodance	9999	4	21	55	222	1
+57	~Pongdance	9999	4	22	56	223	1
+58	~Twist	9999	4	23	57	224	1
+60	~Bow	9999	4	24	59	225	1
+61	~Confused	9999	4	25	60	226	1
+62	~Defeat	9999	4	26	61	228	1
+63	~Cheer	9999	4	27	62	227	1
+64	~PK	11	2	11	58	0	1
+65	~Searchshop	12	2	10	64	0	0
+66	~Follow	66	2	12	65	0	0
+67	~Fishing	13	2	13	66	0	1
+68	~Cooking	14	2	14	67	0	1
+69	~Moon-Walk	9999	4	28	68	589	1
+70	~Nobody	9999	4	29	69	590	1
+71	~Techtonik	9999	4	30	70	591	1
+72	~BoPeep	9999	4	31	71	619	1
+73	~China	9999	4	32	72	620	1

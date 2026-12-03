@@ -1,0 +1,249 @@
+$MINNOTEDLG
+{
+	#POSITION 265 200 397 274 513 376
+	#SETWH	252 360
+	#ACTIVE 	0
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	1
+	#MOVEABLE	1
+	#CAPTIONRECT	0 0 260 35
+	#VALIDXY 	0 0
+	#AUTOCLOSE	1
+	#ID		NOTE_MINNOTEDLG
+	#ALPHA 240
+	#OPEN_SOUND	112
+	#CLOSE_SOUND	113
+
+//=============백그라운드
+	$STATIC 
+	{	
+		#POINT		0 0 260 37
+		#BASICIMAGE	( 3		261 0 521 360 )
+		#ALPHA 240
+	}
+//==============내부 박스
+	$STATIC //==============내부 박스(상단)
+	{	
+		#POINT		10 45 260 37
+		#BASICIMAGE	( 3		333 661 518 670 )
+		#SCALE 1.3 1
+		#ALPHA 240
+	}
+	$STATIC  //==============내부 박스(중단)
+	{	
+		#POINT		10 54 260 37
+		#BASICIMAGE	( 3		333 671 518 672 )
+		#SCALE 1.3 489
+		#ALPHA 240
+	}
+	$STATIC  //==============내부 박스(하단)
+	{	
+		#POINT		10 299 260 37
+		#BASICIMAGE	( 3		333 673 518 681 )
+		#SCALE 1.3 1
+		#ALPHA 240
+	}
+	$STATIC  //==============아이콘박스
+	{	
+		#POINT		15 263 260 37
+		#BASICIMAGE	( 3		986 585 1023 622 )
+		#ALPHA 240
+	}
+	$STATIC  //==============아이콘박스내부박스이미지
+	{	
+		#POINT		24 274 260 37
+		#BASICIMAGE	( 3		972 716 992 735 )
+		#ALPHA 240
+	}
+	$STATIC  //==============제목쓰기부분
+	{	
+		#POINT		71 51 260 37
+		#BASICIMAGE	( 4	156 449 357 468 )
+		#SCALE 0.85 1
+		#ALPHA 240
+	}
+	$STATIC  //==============받는사람부분
+	{	
+		#POINT		71 73 260 37
+		#BASICIMAGE	( 4	156 449 357 468 )
+		#SCALE 0.85 1
+		#ALPHA 240
+	}
+	$STATIC  //==============텍스트쓰는부분
+	{	
+		#POINT		16 97 260 37
+		#BASICIMAGE	( 3	332 607 490 660 )
+		#SCALE 1.43 3.05
+		#ALPHA 240
+	}
+
+//===================텍스트 박스
+	$STATIC  //==============제목박스
+	{	
+		#POINT		16 52 260 37
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+	$STATIC  //==============날짜박스
+	{	
+		#POINT		16 73 260 37
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+	$STATIC  //==============받은돈 라인
+	{	
+		#POINT		132 263 260 37
+		#BASICIMAGE	( 4		712 976 822 992 )
+		#ALPHA 240
+	}
+	$STATIC  //==============청구금액 라인
+	{	
+		#POINT		132 284 260 37
+		#BASICIMAGE	( 4		712 976 822 992 )
+		#ALPHA 240
+	}
+	$STATIC  //==============달라마크1
+	{	
+		#POINT		125 263 260 37
+		#BASICIMAGE	( 4		392 282 410 299 )
+		#ALPHA 240
+	}
+	$STATIC  //==============달라마크2
+	{	
+		#POINT		125 284 260 37
+		#BASICIMAGE	( 4		392 282 410 299 )
+		#ALPHA 240
+	}
+	$STATIC  //==============받은돈 박스
+	{	
+		#POINT		73 263 260 37
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+	$STATIC  //==============청구금액 박스
+	{	
+		#POINT		73 284 260 37
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+
+
+//================================텍스트
+	$STATIC @편지쓰기
+	{
+		#POINT		15 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT	1409
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @제목
+	{
+		#POINT		26 50 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT	23
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @받는사람
+	{
+		#ID		NOTE_MRECEIVER
+		#POINT		17 71 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT	1408
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+
+	$STATIC @보낼골드
+	{
+		#POINT		73 261 0 0 
+		#FGCOLOR	150 200 230
+		#TEXT	1410
+	}
+	$STATIC @청구금액
+	{
+		#POINT		73 282 0 0 
+		#FGCOLOR	150 200 230
+		#TEXT	1405
+	}
+	$STATIC @업데이트 예정
+	{
+		#POINT		150 281 0 0 
+		#FGCOLOR	150 200 230
+		#TEXT	1406
+	}
+	$STATIC @업데이트 예정
+	{
+		#POINT		150 261 0 0 
+		#FGCOLOR	150 200 230
+		#TEXT	1406
+	}
+	
+
+//===============================기능		
+
+	$BTN //============= 편지보내기버튼
+	{
+		#ID 			NOTE_MSENDOKBTN	
+		#POINT 	185 321 50 23
+		#BASICIMAGE 	( 4		798 623 862 646 )
+		#OVERIMAGE	( 4		798 647 862 670 )
+		#PRESSIMAGE 	( 4		798 671 862 694 )
+		#TEXTXY			0 6
+		#TEXTALIGN 		1
+		#BTNTEXTANI		0 0
+		#BTNTEXT		1411 255 255 255 255 255 0 255 255 0
+		#FONTIDX		0
+		#ALPHA 240
+		#FUNC 			Note_DlgBtnFunc
+	}
+	$BTN @닫기 버튼
+	{
+		#ID CMI_CLOSEBTN
+		#POINT 		222 6 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+
+	$EDITBOX //제목쓰기부분
+	{
+		#ID		NOTE_MWTITLE
+		#POINT 		71 51 280 19
+		#EDITSIZE	170 30
+		#TEXTXY		0 0
+		#TEXTCOLOR	100 50 10 100 50 10
+		#ACTIVE		1
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	0 0 0
+	}
+	$EDITBOX //받는사람쓰기부분
+	{
+		#ID		NOTE_MRECEIVEREDIT
+		#POINT 		71 73 260 19
+		#EDITSIZE	170 30
+		#TEXTXY		0 0
+		#TEXTCOLOR	100 50 10 100 50 10
+		#ACTIVE		1
+		#TEXTOFFSET	3 0 3 
+		#CARETCOLOR	0 0 0
+	}
+
+	$TEXTAREA // 메시지쓰는부분
+	{
+		#ID		NOTE_MWNOTETEXTREA
+		#LIMITLINENUM	10
+		#POINT		16 99 251 300
+		#LIMITBYTES	600
+		#TEXTRECT	4 4 225 300
+		#FGCOLOR	1 1 1
+		#SCALE	1.07 1
+		#ACTIVE		1
+		#ALPHA 100		
+	}
+
+}

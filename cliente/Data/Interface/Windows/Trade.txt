@@ -1,0 +1,282 @@
+$TRADEDLG
+{
+	#ID 		XCI_DIALOG
+	#POSITION 270 100 382 150 446 150
+	#SETWH	260 360 
+	#ACTIVE 	0
+	#SAVE_POSITION	1
+	#SAVE_ACTIVITY	1
+	#MOVEABLE	1	
+	#CAPTIONRECT	0 0 260 37
+	#FUNC		XCI_DlgFunc
+	$STATIC	@메인
+	{	
+		#POINT		0 0 260 360
+		#BASICIMAGE 	( 3		261 0 521 360 )
+		#ALPHA 240
+	}
+	$STATIC 	@교환 타이틀
+	{
+		#POINT		15 10 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		441
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC	@서브1
+	{	
+		#POINT		5 36 260 15
+		#BASICIMAGE	( 3		573 992 817 1007 )
+		#ALPHA 240
+	}
+	$STATIC	@서브3
+	{	
+		#POINT		5 51 260 15
+		#BASICIMAGE	( 3		573 1008 817 1023 )
+		#ALPHA 240
+	}
+	$STATIC	@서브1
+	{	
+		#POINT		5 181 260 15
+		#BASICIMAGE	( 3		573 992 817 1007 )
+		#ALPHA 240
+	}
+	$STATIC	@서브3
+	{	
+		#POINT		5 196 260 15
+		#BASICIMAGE	( 3		573 1008 817 1023 )
+		#ALPHA 240
+	}
+@-----------------------------------
+	$STATIC	@박스1
+	{	
+		#POINT		15 43 260 15
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+	$STATIC	@박스2
+	{	
+		#POINT		15 188 260 15
+		#BASICIMAGE	( 4		907 674 957 692 )
+		#ALPHA 240
+	}
+@-----------------------------------------------------------
+		$STATIC @아이템 부분 배경 - 상단
+	{
+		#POINT   5 67 250 14
+		#BASICIMAGE	( 3		573 992 817 1006 )
+	}
+		$STATIC @아이템 부분 배경 - 중단
+	{
+		#POINT   5 81 250 86
+		#BASICIMAGE	( 3		573 1004 817 1006 )	
+		#SCALE 1 43
+	}
+		$STATIC @아이템 부분 배경 - 하단
+	{
+		#POINT   5 167 250 14
+		#BASICIMAGE	( 3		573 1008 817 1022 )	
+	}
+	$STATIC @아이템 그리드
+	{
+		#POINT   13 71 250 39
+		#BASICIMAGE	( 3		361 904 596 943 )	
+		#ALPHA 240
+	}
+	$STATIC @아이템 그리드
+	{
+		#POINT   13 110 250 39
+		#BASICIMAGE	( 3		361 904 596 943 )	
+		#ALPHA 240
+	}
+@--------------------------------------------------------------
+		$STATIC @아이템 부분 배경 - 상단
+	{
+		#POINT   5 212 250 14
+		#BASICIMAGE	( 3		573 992 817 1006 )
+	}
+		$STATIC @아이템 부분 배경 - 중단
+	{
+		#POINT   5 226 250 86
+		#BASICIMAGE	( 3		573 1004 817 1006 )	
+		#SCALE 1 43
+	}
+		$STATIC @아이템 부분 배경 - 하단
+	{
+		#POINT   5 312 250 14
+		#BASICIMAGE	( 3		573 1008 817 1022 )	
+	}
+	$STATIC @아이템 그리드
+	{
+		#POINT   13 216 250 39
+		#BASICIMAGE	( 3		361 904 596 943 )	
+		#ALPHA 240
+	}
+	$STATIC @아이템 그리드
+	{
+		#POINT   13 255 250 39
+		#BASICIMAGE	( 3		361 904 596 943 )	
+		#ALPHA 240
+	}
+@---------------------------------------------------------
+	$BTN
+	{
+		#ID 		XCI_BTN_CLOSE
+		#FUNC		XCI_DlgFunc
+		#POINT 		230 5 28 29
+		#BASICIMAGE 	( 4	798 592 826 621 )
+		#OVERIMAGE	( 4	827 592 855 621 )
+		#PRESSIMAGE	( 4	856 592 884 621 )
+	}
+	$STATIC @상대방
+	{
+		
+		#POINT		16 41 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		442
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC
+	{
+		#ID 		XCI_INFO1
+		#POINT		66 41 135 12
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC @본인
+	{
+		#POINT		16 186 0 0 
+		#FGCOLOR	255 255 255
+		#TEXT		443
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+	$STATIC
+	{
+		#ID 		XCI_INFO2
+		#POINT		66 186 135 12
+		#FGCOLOR	255 255 255
+		#SHADOW		1
+		#SHADOWCOLOR	10 10 10
+		#SHADOWTEXTXY	1 1
+	}
+@------------------>돈이미지베이스<------------------
+	$STATIC @상대방돈
+	{
+		#POINT   20 154 17 17
+		#BASICIMAGE  ( 4  		393 282 410 299 )
+		#SCALE	1 1 
+	}
+	$STATIC @나돈
+	{
+		#POINT   20 299 17 17
+		#BASICIMAGE  ( 4  		393 282 410 299 )
+		#SCALE	1 1 
+	}
+@---------------------->끝<-------------------------
+	$PUSHUPBTN @락버튼
+	{
+		#ID 		XCI_BTN_LOCK
+		#POINT 		15 328 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 5
+		#TEXTALIGN	2
+		#BTNTEXT	445 255 255 255 255 255 0 255 255 0 
+		#FUNC		XCI_DlgFunc
+		#ALPHA 240
+	}
+	$PUSHUPBTN @확인
+	{
+		#ID 		XCI_BTN_EXCHANGE
+		#POINT 		95 328 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 5
+		#TEXTALIGN	2
+		#BTNTEXT	11 255 255 255 255 255 0 255 255 0
+		#FUNC		XCI_DlgFunc
+		#ALPHA 240
+	}
+	$BTN @나가기버튼
+	{
+		#ID 		XCI_BTN_EXIT
+		#POINT 		172 328 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 5
+		#TEXTALIGN	2
+		#BTNTEXT	348 255 255 255 255 255 0 255 255 0
+		#FUNC		XCI_DlgFunc
+		#ALPHA 240
+	}
+	$BTN @돈넣기버튼
+	{
+		#ID 		XCI_BTN_INPUTMONEY
+		#POINT 		172 297 75 23
+		#BASICIMAGE	( 4		746 853 821 876 )
+		#OVERIMAGE 	( 4		746 877 821 900 )
+		#PRESSIMAGE 	( 4		746 901 821 924 )
+		#TEXTXY		0 5
+		#TEXTALIGN	2
+		#BTNTEXT	346 255 255 255 255 255 0 255 255 0
+		#FUNC		XCI_DlgFunc
+		#ALPHA 240
+	}
+	$EDITBOX @상대방돈텍스트에어리어
+	{
+		#ID 		XCI_EB_OPMONEY
+		#BASICIMAGE	( 3		731 333 854 350 )
+		#POINT		42 154 127 19
+		#EDITSIZE	128 21
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTXY		0 4
+		#LIMITBYTES	16
+		#TEXTOFFSET	6 10 3 
+		#READONLY	1
+		#FUNC 		XCI_DlgFunc
+	}
+	$EDITBOX @내돈텍스트에어리어
+	{
+		#ID 		XCI_EB_MYMONEY
+		#BASICIMAGE	( 3		731 333 854 350 )
+		#POINT		42 299 127 19
+		#EDITSIZE	128 21
+		#TEXTCOLOR	10 10 10 10 10 10
+		#TEXTXY		0 4
+		#TEXTOFFSET	6 10 3 
+		#LIMITBYTES	16
+		#FUNC 		XCI_DlgFunc
+	}
+	$ICONGRIDDLG @상대방 아이템창dlg
+	{
+		#ID		XCI_ICD_OPPOSITE
+		#POINT		13 71 225 90
+		#COLS		6
+		#ROWS		2
+		#INITGRID	0 0 38 38 1 1
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+		#FUNC		XCI_DlgFunc
+	}
+	$ICONGRIDDLG @내 아이템창dlg
+	{
+		#ID		XCI_ICD_MINE
+		#POINT		13 216 225 90
+		#COLS		6
+		#ROWS		2
+		#INITGRID	0 0 38 38 1 1
+		#ICONCELLBGIMAGE	( 3	881 194 919 232 )
+		#DRAGOVERBGIMAGE	( 3	881 233 919 271 )
+		#FUNC		XCI_DlgFunc
+	}
+}
