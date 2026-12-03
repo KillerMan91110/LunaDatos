@@ -55,9 +55,9 @@
 @봉인 캐스팅 딜레이
 #SEALDELAY	2000
 @소환 패널티 딜레이 (소환후 이 시간동안 봉인하지 못함)
-#SUMMONPENALTYDELAY	30000
+#SUMMONPENALTYDELAY	5000
 @재소환 패널티 딜레이 (봉인후 이 시간동안 소환하지 못함)
-#RESUMMONPENALTYDELAY	30000
+#RESUMMONPENALTYDELAY	5000
 
 @친밀도 감소(분, %)
 #FRIENDLYREDUCE	5 1
