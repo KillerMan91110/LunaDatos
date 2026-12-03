@@ -20,6 +20,7 @@ Los `.bin` del juego son texto cifrado. Aquí se guarda ese texto ya descifrado 
 | `Validar.bat` | Solo comprueba los `.txt`, sin tocar el juego. |
 | `Importar del juego.bat` | Trae a los `.txt` lo que se haya cambiado directamente en los archivos del juego. |
 | `Abrir editor de tiendas.bat` | Editor web de tiendas, precios e iconos (http://localhost:8765). Escribe en los `.txt` y compila al guardar. |
+| `Abrir editor de misiones.bat` | Editor web de misiones (http://localhost:8766): requisitos, objetivos, recompensas con % de EXP, textos de la ventana Quest, diálogos de NPC, en qué NPC o tablón aparece, árbol de cadenas y misiones nuevas desde plantillas (cazar, recoger, llevar mensaje, repetible). Vista previa como en el juego, avisos, historial y deshacer. Compila al guardar. |
 | `rutas.txt` | Carpetas del servidor, del cliente y de datos-qol. Cámbialas si montas el servidor en otra PC. |
 
 ## Carpetas
@@ -30,7 +31,7 @@ Los `.bin` del juego son texto cifrado. Aquí se guarda ese texto ya descifrado 
 | `servidor/` | Archivos que solo tiene el servidor o cuya versión del servidor es distinta (spawns `Monster_XX`, torre `Monster_63_LXX`…) | servidor |
 | `cliente/` | Archivos que solo tiene el cliente o cuya versión del cliente es distinta (interfaz, `Npc_Script`, minimapas…) | cliente (+ datos-qol) |
 | `config/` | Configuración en texto plano (`qol_extras.txt`, `qol_torre.txt`, `droprate.txt`…); se copia tal cual | donde corresponda |
-| `herramientas/` | Compilador, validador, importador, editor de tiendas y `mapa.json` | — |
+| `herramientas/` | Compilador, validador, importador, editores de tiendas y misiones y `mapa.json` | — |
 
 `herramientas/mapa.json` dice, para cada `.txt`, su tipo de cifrado y a qué archivos del juego va. Lo crea `python herramientas\importar.py --crear`.
 

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Editor de misiones · Luna</title>
+<style>
+:root{--bg:#160f1e;--panel:#221830;--panel2:#2b2040;--line:#463659;--txt:#e8e0f2;--dim:#9b8db0;--oro:#f5d68c;--ama:#ffe46b;--nar:#ffa040;--ok:#8fe08a;--mal:#ff7b7b;--azul:#8cc8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:13px/1.4 Segoe UI,Tahoma,sans-serif;height:100vh;display:flex;flex-direction:column}
+button{background:#3a2c50;color:var(--txt);border:1px solid var(--line);border-radius:5px;padding:5px 11px;cursor:pointer;font:inherit}
+button:hover{background:#4a3866}button.pri{background:#7a5a1e;border-color:#b08a3a;color:#fff3cf}button.pri:hover{background:#946e26}
+button.peq{padding:2px 7px;font-size:12px}button:disabled{opacity:.45;cursor:default}
+input,select,textarea{background:#140e1c;color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:4px 6px;font:inherit}
+textarea{width:100%;resize:vertical;min-height:54px}input.num{width:90px}
+header{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#1d1528;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:16px;margin:0 10px 0 0;color:var(--oro)}#estado{margin-left:auto;color:var(--dim);font-size:12px}
+main{flex:1;display:flex;min-height:0}
+#izq{width:330px;border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+#lista{overflow:auto;flex:1;padding:4px 0}
+.grupo{color:var(--nar);padding:4px 10px;cursor:pointer;user-select:none;font-weight:600}.grupo span{color:var(--dim);font-weight:400}
+.mis{padding:2px 10px 2px 22px;cursor:pointer;color:var(--ama);display:flex;gap:6px;white-space:nowrap;overflow:hidden}
+.mis:hover{background:#2d2240}.mis.sel{background:#45335e}.mis .n{color:var(--dim);font-size:11px;min-width:34px}.mis .t{overflow:hidden;text-overflow:ellipsis;flex:1}
+.mis .lv{color:var(--dim);font-size:11px}
+.et{font-size:10px;border-radius:3px;padding:0 4px;border:1px solid var(--line);color:var(--dim)}
+.et.repetible,.et.tablon{color:#7fd0ff;border-color:#3f6c8a}.et.diaria{color:#ffb070;border-color:#8a5a2e}.et.cadena{color:#c8a0ff;border-color:#5e4a86}
+#der{flex:1;display:flex;min-width:0}
+#det{flex:1;overflow:auto;padding:12px 16px;min-width:0}
+#prev{width:clamp(340px,34%,540px);border-left:1px solid var(--line);overflow:auto;padding:10px;background:#120c19}
+@media (max-width:1250px){#der{flex-direction:column;overflow:auto}#det{overflow:visible;flex:none}#prev{width:auto;border-left:none;border-top:1px solid var(--line);overflow:visible}#izq{width:270px}}
+.tit{display:flex;align-items:center;gap:10px;margin-bottom:8px}.tit h2{margin:0;font-size:18px;color:var(--oro);flex:1}
+.avisos{background:#3a2a14;border:1px solid #7a5a2a;border-radius:6px;padding:6px 10px;margin-bottom:10px;color:#ffd9a0}
+.avisos div::before{content:"⚠ "}
+.pest{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:10px;flex-wrap:wrap}
+.pest div{padding:6px 12px;cursor:pointer;border:1px solid transparent;border-bottom:none;border-radius:6px 6px 0 0;color:var(--dim)}
+.pest div.on{background:var(--panel);border-color:var(--line);color:var(--oro)}
+.caja{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.caja h3{margin:0 0 8px;font-size:14px;color:var(--ama)}
+.fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0}.fila label{color:var(--dim);min-width:120px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:#33264a;border:1px solid var(--line);border-radius:12px;padding:1px 8px;margin:2px;cursor:pointer}
+.chip b{color:var(--mal);cursor:pointer}
+.dim{color:var(--dim)}.oro{color:var(--oro)}.ok{color:var(--ok)}.mal{color:var(--mal)}
+.trig{border-left:3px solid #5a4678;padding:4px 8px;margin:6px 0;background:#1c1428;border-radius:0 6px 6px 0}
+.trig .k{color:var(--azul);font-weight:600;margin-right:6px}
+.obj{display:flex;align-items:center;gap:8px;margin:4px 0;padding:4px;background:#1c1428;border-radius:6px}
+.obj img,.ico{width:32px;height:32px;border:1px solid var(--line);border-radius:4px;background:#000}
+.res{position:absolute;z-index:20;background:#1d1528;border:1px solid var(--line);border-radius:6px;max-height:280px;overflow:auto;min-width:320px}
+.res div{padding:4px 8px;cursor:pointer;display:flex;gap:6px;align-items:center}.res div:hover{background:#3a2c50}
+.rel{position:relative;display:inline-block}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:flex-start;justify-content:center;z-index:50;overflow:auto;padding:30px}
+.modal>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 20px;width:860px;max-width:100%}
+.arbol div{padding:2px 0;cursor:pointer}.arbol div:hover{color:var(--oro)}
+.dlg{margin:6px 0;padding:6px 8px;background:#1c1428;border-radius:6px}
+/* vista previa estilo ventana del juego */
+.qw{background:#1d1626;border:2px solid #5d4a35;border-radius:6px;padding:8px;font-family:Tahoma,Verdana,sans-serif;font-size:12px}
+.qw .cab{color:#fff;font-weight:600;margin-bottom:6px}
+.qw .cols{display:flex;gap:8px}.qw .marco{background:#0e0a13;border:1px solid #4a3c56;border-radius:4px;padding:6px;flex:1;min-height:120px}
+.qw .lt{color:#fff;background:#3a2d4e;border-radius:3px;padding:1px 6px;display:inline-block;margin-bottom:4px;font-size:11px}
+.qw .g{color:var(--nar)}.qw .y{color:var(--ama)}.qw .w{color:#fff}
+.qw .rw{display:flex;gap:8px;align-items:center;margin-top:6px}.qw .rw .v{background:#e8e0c8;color:#3a2a10;border-radius:3px;padding:0 8px;min-width:90px;text-align:center;font-weight:600}
+.qw .items{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}.qw .items div{position:relative}.qw .items span{position:absolute;right:2px;bottom:0;color:#fff;font-size:11px;text-shadow:0 0 2px #000}
+.cs{color:#ffd24a}
+</style></head><body>
+<header>
+ <h1>Editor de misiones</h1>
+ <input id="buscar" placeholder="Buscar por nombre o número…" style="width:230px">
+ <select id="ftipo"><option value="">Todos los tipos</option><option value="normal">Normal</option><option value="cadena">Cadena</option><option value="repetible">Repetible</option><option value="diaria">Diaria</option><option value="tablon">Tablón</option></select>
+ <input id="fnivel" class="num" placeholder="Para nivel…" title="Muestra solo las que puede aceptar un personaje de ese nivel">
+ <button class="pri" id="bnueva">+ Nueva misión</button>
+ <button id="bdeshacer">Deshacer</button><button id="bhist">Historial</button>
+ <span id="estado"></span>
+</header>
+<main>
+ <div id="izq"><div id="lista"></div></div>
+ <div id="der"><div id="det"><p class="dim">Elige una misión de la lista o crea una nueva.</p></div><div id="prev"></div></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+function h(tag,at,...hijos){const e=document.createElement(tag);for(const[k,v]of Object.entries(at||{})){if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(v!==undefined&&v!==null&&v!==false)e.setAttribute(k,v===true?'':v)}for(const c of hijos.flat(Infinity)){if(c===null||c===undefined||c===false)continue;e.append(c.nodeType?c:document.createTextNode(c))}return e}
+const api=async(u,b)=>{const r=await fetch(u,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const j=await r.json();if(!r.ok||j.error)throw new Error(j.error||r.statusText);return j};
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const limpio=s=>String(s||'').replace(/\^s/g,' ');
+let LISTA=[],REFS=null,MON={},NPC={},QI={},cur=null,ed=null,pest='general',abiertos=new Set(),ITEMS={};
+const TIPOS={normal:'Normal',cadena:'Cadena',repetible:'Repetible',diaria:'Diaria',tablon:'Tablón'};
+const nombreMon=k=>MON[k]?`${MON[k].nombre} (Lv ${MON[k].nivel})`:`Monstruo ${k} (no existe)`;
+const nombreNpc=k=>NPC[k]?`${NPC[k].nombre} · ${REFS.mapas[NPC[k].mapa]||'mapa '+NPC[k].mapa}`:`NPC ${k} (no existe)`;
+const expPct=(exp,nivel)=>{const e=REFS&&REFS.exp[nivel];return e?(100*exp/e):null};
+
+async function cargarObjetos(ids){ids=[...new Set(ids.filter(i=>i&&!(i in ITEMS)))];if(!ids.length)return;Object.assign(ITEMS,await api('/api/objetos?ids='+ids.join(',')))}
+const icono=(id,tam=32)=>{const o=ITEMS[id];return h('img',{class:'ico',style:`width:${tam}px;height:${tam}px`,src:o?`/icono/${o.icono}.png`:'',title:o?`${o.nombre} (${id})`:id,onerror:e=>e.target.style.visibility='hidden'})};
+
+async function inicio(){
+ REFS=await api('/api/refs');MON={};REFS.monstruos.forEach(m=>MON[m.id]=m);NPC={};REFS.npcs.forEach(n=>NPC[n.uid]=n);QI={};REFS.qitems.forEach(q=>QI[q.id]=q);
+ const dl=(id,ops)=>{let d=document.getElementById(id);if(!d){d=h('datalist',{id});document.body.append(d)}d.innerHTML='';ops.forEach(([v,t])=>d.append(h('option',{value:v},t)))};
+ dl('dl-mon',REFS.monstruos.map(m=>[m.id,`${m.nombre} · Lv ${m.nivel}${m.mapas.length?' · '+m.mapas.map(x=>REFS.mapas[x]||x).slice(0,3).join(', '):' · (no aparece)'}`]));
+ dl('dl-npc',REFS.npcs.map(n=>[n.uid,`${n.nombre} · ${REFS.mapas[n.mapa]||'mapa '+n.mapa}${n.tipo==37?' · TABLÓN':''}`]));
+ dl('dl-qi',REFS.qitems.map(q=>[q.id,q.nombre]));
+ await recargarLista();
+ try{const e=await api('/api/estado');$('#estado').textContent=(e.mapas>0?`${e.mapas} servidores de mapa abiertos`:'Servidores cerrados')+(e.cliente?' · cliente abierto':'')+' · reinicia para ver los cambios en el juego'}catch(e){}
+}
+async function recargarLista(){LISTA=await api('/api/lista');dl2();pintarLista()}
+function dl2(){let d=document.getElementById('dl-q');if(!d){d=h('datalist',{id:'dl-q'});document.body.append(d)}d.innerHTML='';LISTA.forEach(q=>d.append(h('option',{value:q.id},q.titulo)))}
+
+function pintarLista(){
+ const t=$('#buscar').value.trim().toLowerCase(),ft=$('#ftipo').value,fn=parseInt($('#fnivel').value);
+ const grupos={};
+ for(const q of LISTA){
+  if(ft&&q.tipo!==ft)continue;
+  if(fn&&q.nivel&&(fn<q.nivel[0]||fn>q.nivel[1]))continue;
+  if(t&&!(String(q.id)===t||q.titulo.toLowerCase().includes(t)||q.npc_nombre.toLowerCase().includes(t)))continue;
+  (grupos[q.mapa_nombre]=grupos[q.mapa_nombre]||[]).push(q)}
+ const L=$('#lista');L.innerHTML='';const filtro=t||ft||fn;
+ for(const g of Object.keys(grupos).sort()){
+  const ab=filtro||abiertos.has(g)||(cur&&grupos[g].some(q=>q.id===cur.id));
+  L.append(h('div',{class:'grupo',onclick:()=>{abiertos.has(g)?abiertos.delete(g):abiertos.add(g);pintarLista()}},(ab?'▾ ':'▸ ')+g+' ',h('span',{},`(${grupos[g].length})`)));
+  if(!ab)continue;
+  for(const q of grupos[g].sort((a,b)=>(a.nivel?a.nivel[0]:0)-(b.nivel?b.nivel[0]:0)||a.id-b.id))
+   L.append(h('div',{class:'mis'+(cur&&cur.id===q.id?' sel':''),onclick:()=>abrir(q.id)},h('span',{class:'n'},q.id),h('span',{class:'t',title:q.titulo},q.titulo||'(sin título)'),q.tipo!=='normal'?h('span',{class:'et '+q.tipo},TIPOS[q.tipo]):null,h('span',{class:'lv'},q.nivel?'Lv '+q.nivel[0]:'')))}
+}
+
+function nuevoEd(){return{campos:{},recompensas:{},nivel:null,previas:null,repetir:null,textos:{},dialogos:{},listas:{agregar:[],quitar:[]},crudo:null}}
+const sucio=()=>ed&&(Object.keys(ed.campos).length||Object.keys(ed.recompensas).length||ed.nivel||ed.previas||ed.repetir!==null||Object.keys(ed.textos).length||Object.keys(ed.dialogos).length||ed.listas.agregar.length||ed.listas.quitar.length||ed.crudo!==null);
+async function abrir(id){
+ if(sucio()&&!confirm('Hay cambios sin guardar en la misión '+cur.id+'. ¿Descartarlos?'))return;
+ cur=await api('/api/mision/'+id);ed=nuevoEd();
+ const ids=[];cur.recompensas.forEach(r=>{r.objetos.forEach(o=>ids.push(o[0]));r.elegir.forEach(o=>ids.push(o[0]))});await cargarObjetos(ids);
+ abiertos.add(cur.mapa_nombre);pintarLista();pintar()}
+
+// ---- valores actuales (con lo editado)
+const val=(l,t)=>{const k=l+':'+t;if(k in ed.campos)return ed.campos[k];const d=cur.disparadores.find(d=>d.linea===l);if(!d)return'';for(const[a,v]of d.args||[])if(a===t)return v;for(const[,vs]of d.acciones||[])for(const[a,v]of vs)if(a===t)return v;return''};
+function grupos(){ // contadores enlazados: *ADDCOUNT s n  <->  @COUNT s n  (y *GIVEQUESTITEM del objeto recogido)
+ const g={};const add=(k,l,t)=>(g[k]=g[k]||[]).push([l,t]);const recoge={};
+ for(const d of cur.disparadores){if(d.clave!=='#TRIGGER')continue;
+  for(const[a,vs]of d.acciones||[]){if(a==='*ADDCOUNT'&&vs.length>=2)add('c'+vs[0][1],d.linea,vs[1][0]);if(a==='*TAKEQUESTITEM'&&vs.length)recoge[vs[0][1]]=d.sub}
+  if(d.evento==='@COUNT'&&d.args.length>=2)add('c'+d.args[0][1],d.linea,d.args[1][0])}
+ for(const d of cur.disparadores)for(const[a,vs]of d.acciones||[])if(a==='*GIVEQUESTITEM'&&vs.length>=2&&recoge[vs[0][1]]!==undefined){const s=recoge[vs[0][1]];add('c'+s,d.linea,vs[1][0])}
+ return g}
+function poner(l,t,v,enlazar=true){
+ const k=l+':'+t;ed.campos[k]=String(v);
+ if(enlazar){const G=grupos();for(const lista of Object.values(G))if(lista.some(([a,b])=>a===l&&b===t))for(const[a,b]of lista)ed.campos[a+':'+b]=String(v)}
+ pintarPrev()}
+
+function pintar(){
+ const D=$('#det');D.innerHTML='';
+ const titulo=(ed.textos[0]&&ed.textos[0].titulo)??(cur.textos[0]&&cur.textos[0].titulo)??'';
+ D.append(h('div',{class:'tit'},h('h2',{},`#${cur.id}  ${titulo}`),h('span',{class:'et '+cur.tipo},TIPOS[cur.tipo]),
+  h('button',{onclick:()=>{if(!sucio()||confirm('¿Descartar los cambios?')){ed=nuevoEd();pintar()}}},'Descartar'),h('button',{class:'pri',id:'bguardar',onclick:guardar},'Guardar')));
+ if(cur.avisos.length)D.append(h('div',{class:'avisos'},cur.avisos.map(a=>h('div',{},a))));
+ const P=[['general','General'],['objetivos','Objetivos'],['recompensa','Recompensa'],['textos','Textos'],['dialogos','Diálogos'],['donde','Dónde aparece'],['cadena','Cadena'],['avanzado','Avanzado']];
+ D.append(h('div',{class:'pest'},P.map(([k,t])=>h('div',{class:pest===k?'on':'',onclick:()=>{pest=k;pintar()}},t))));
+ const C=h('div');D.append(C);
+ ({general:pGeneral,objetivos:pObjetivos,recompensa:pRecompensa,textos:pTextos,dialogos:pDialogos,donde:pDonde,cadena:pCadena,avanzado:pAvanzado})[pest](C);
+ pintarPrev()}
+
+function pGeneral(C){
+ const lim=cur.limites,niv=ed.nivel||lim.nivel||[1,150],prev=ed.previas||lim.previas,rep=ed.repetir??(cur.repetir.startsWith('daily')?'daily':cur.repetir);
+ const lo=h('input',{class:'num',type:'number',value:niv[0],oninput:()=>{ed.nivel=[+lo.value,+hi.value];pintarPrev()}}),hi=h('input',{class:'num',type:'number',value:niv[1],oninput:()=>{ed.nivel=[+lo.value,+hi.value];pintarPrev()}});
+ const add=h('input',{list:'dl-q',placeholder:'número de misión',style:'width:150px'});
+ C.append(h('div',{class:'caja'},h('h3',{},'Quién y dónde'),
+  h('div',{class:'fila'},h('label',{},'NPC que la da'),h('span',{},nombreNpc(cur.npc)),h('span',{class:'dim'},'(para cambiarlo usa Avanzado)')),
+  h('div',{class:'fila'},h('label',{},'Mapa (lista del juego)'),h('span',{},cur.mapa_nombre))),
+ h('div',{class:'caja'},h('h3',{},'Requisitos'),
+  h('div',{class:'fila'},h('label',{},'Nivel'),lo,'a',hi,h('span',{class:'dim'},'el personaje debe estar entre estos niveles para aceptarla')),
+  h('div',{class:'fila'},h('label',{},'Misiones previas'),prev.length?prev.map((p,i)=>h('span',{class:'chip',title:'Abrir'},h('span',{onclick:()=>abrir(p)},`#${p} ${tituloDe(p)}`),h('b',{onclick:()=>{ed.previas=prev.filter((_,j)=>j!==i);pintar()}},'×'))):h('span',{class:'dim'},'ninguna'),
+   add,h('button',{class:'peq',onclick:()=>{const v=parseInt(add.value);if(v){ed.previas=[...prev,v];pintar()}}},'Añadir')),
+  lim.etapa.length?h('div',{class:'fila'},h('label',{},'Clases'),h('span',{},lim.etapa.join(' ')),h('span',{class:'dim'},'(&STAGE: clase·raza·grado·rama; se cambia en Avanzado)')):null,
+  lim.en_curso.length?h('div',{class:'fila'},h('label',{},'Con misión en curso'),h('span',{},lim.en_curso.join(', '))):null),
+ h('div',{class:'caja'},h('h3',{},'Repetición'),
+  h('div',{class:'fila'},h('label',{},'Se puede repetir'),(()=>{const s=h('select',{onchange:()=>{ed.repetir=s.value;pintarPrev()}},h('option',{value:''},'No, una sola vez'),h('option',{value:'repeat'},'Sí, siempre'),h('option',{value:'daily'},'Una vez al día (06:00)'));s.value=rep;return s})())))}
+const tituloDe=id=>(LISTA.find(q=>q.id===id)||{}).titulo||'';
+
+function inputNum(l,t,ancho){const i=h('input',{class:'num',style:ancho?`width:${ancho}px`:'',value:val(l,t),oninput:()=>{poner(l,t,i.value);document.querySelectorAll(`[data-k]`).forEach(x=>{const[a,b]=x.dataset.k.split(':');if(x!==i)x.value=val(+a,+b)})}});i.dataset.k=l+':'+t;return i}
+function pObjetivos(C){
+ const subs=[...new Set(cur.disparadores.map(d=>d.sub))].sort((a,b)=>a-b);
+ for(const s of subs){
+  const ds=cur.disparadores.filter(d=>d.sub===s&&d.clave==='#TRIGGER');if(!ds.length)continue;
+  const tx=textoPaso(s);
+  const caja=h('div',{class:'caja'},h('h3',{},`Paso ${s}: `,h('span',{class:'oro'},tx?tx.titulo:'(sin texto)'),s===0?h('span',{class:'dim'},'  — al aceptar'):null));
+  for(const d of ds){
+   const fila=h('div',{class:'trig'});
+   if(d.evento==='@HUNT'){const[l,t]=[d.linea,d.args[0][0]];const inp=inputNum(l,t,90);inp.setAttribute('list','dl-mon');const nom=h('span',{class:'oro'},nombreMon(val(l,t)));inp.addEventListener('input',()=>nom.textContent=nombreMon(inp.value));
+    fila.append(h('span',{class:'k'},'Cazar'),inp,nom);
+    const m=MON[val(l,t)];if(m)fila.append(h('div',{class:'dim'},'Aparece en: '+(m.mapas.length?m.mapas.map(x=>REFS.mapas[x]||x).join(', '):'ningún mapa')+` · da ${m.exp} EXP`));}
+   else if(d.evento==='@COUNT'){fila.append(h('span',{class:'k'},'Al llegar a'),inputNum(d.linea,d.args[1][0],70),h('span',{class:'dim'},` (contador del paso ${d.args[0][1]})`))}
+   else if(d.evento==='@TALKTONPC'){const inp=inputNum(d.linea,d.args[0][0],90);inp.setAttribute('list','dl-npc');const nom=h('span',{class:'oro'},nombreNpc(val(d.linea,d.args[0][0])));inp.addEventListener('input',()=>nom.textContent=nombreNpc(inp.value));fila.append(h('span',{class:'k'},'Hablar con'),inp,nom)}
+   else fila.append(h('span',{class:'k'},d.evento),h('span',{class:'dim'},d.args.map(a=>a[1]).join(' ')));
+   const acc=h('div',{style:'margin-top:3px'});
+   for(const[a,vs]of d.acciones||[]){
+    if(a==='*ADDCOUNT'&&vs.length>=2)acc.append(h('span',{class:'chip'},'cuenta hasta ',inputNum(d.linea,vs[1][0],60),h('span',{class:'dim'},` (paso ${vs[0][1]})`)));
+    else if(a==='*TAKEQUESTITEM'&&vs.length>=3){const qi=QI[val(d.linea,vs[0][0])];const p=h('input',{class:'num',style:'width:70px',value:(val(d.linea,vs[2][0])/100),oninput:()=>poner(d.linea,vs[2][0],Math.round(parseFloat(p.value||0)*100),false)});
+     acc.append(h('span',{class:'chip'},'suelta ',h('span',{class:'oro'},qi?qi.nombre:'objeto '+vs[0][1]),' con ',p,'% de probabilidad'))}
+    else if(a==='*GIVEQUESTITEM'&&vs.length>=2){const qi=QI[val(d.linea,vs[0][0])];acc.append(h('span',{class:'chip'},'recoge ',inputNum(d.linea,vs[1][0],60),' ',h('span',{class:'oro'},qi?qi.nombre:'objeto '+vs[0][1])))}
+    else if(['*ENDSUB','*STARTSUB','*ENDQUEST','*TAKEMONEY','*TAKEEXP','*TAKEITEM','*SELECTITEM','*TAKEBASICREWARD'].includes(a))continue;
+    else acc.append(h('span',{class:'chip dim'},a+' '+vs.map(v=>v[1]).join(' ')))}
+   if(acc.childNodes.length)fila.append(acc);caja.append(fila)}
+  if(s>0&&ds.some(d=>d.evento==='@HUNT'))caja.append(h('button',{class:'peq',onclick:()=>{regenerarTexto(s);pest='textos';pintar()}},'Actualizar el texto de este paso'));
+  C.append(caja)}
+ C.append(h('p',{class:'dim'},'Los números enlazados (lo que cuenta cada caza y el objetivo del paso) cambian juntos. Para añadir o quitar pasos usa Avanzado.'))}
+function textoPaso(s){return ed.textos[s]||cur.textos[s]}
+function regenerarTexto(s){
+ const ds=cur.disparadores.filter(d=>d.sub===s&&d.evento==='@HUNT');const partes=[];
+ for(const d of ds){const k=val(d.linea,d.args[0][0]),m=MON[k];const add=(d.acciones||[]).find(a=>a[0]==='*ADDCOUNT');const n=add?val(d.linea,add[1][1][0]):'';
+  if(m)partes.push(n?`Defeat ${n} ${m.nombre}${n>1&&!m.nombre.endsWith('s')?'s':''}`:`Hunt ${m.nombre}`)}
+ const t=textoPaso(s)||{titulo:'',desc:[]};const mapa=MON[val(ds[0].linea,ds[0].args[0][0])];
+ ed.textos[s]={titulo:t.titulo,desc:[partes.join(' and ')+(mapa&&mapa.mapas.length?` in ${REFS.mapas[mapa.mapas[0]]}.`:'.')]}}
+
+function recAct(r){return ed.recompensas[r.linea]||{linea:r.linea,dinero:r.dinero,exp:r.exp,objetos:r.objetos.map(o=>[...o]),elegir:r.elegir.map(o=>[...o])}}
+function pRecompensa(C){
+ if(!cur.recompensas.length){C.append(h('p',{class:'dim'},'Esta misión no tiene línea de entrega (*ENDQUEST).'));return}
+ const nivel=(ed.nivel||cur.limites.nivel||[1])[0];
+ cur.recompensas.forEach((r0,ix)=>{
+  const r=recAct(r0);const set=()=>{ed.recompensas[r0.linea]=r;pintarPrev()};
+  const pct=h('span',{class:'dim'});const upd=()=>{const p=expPct(r.exp,nivel);pct.textContent=p!==null?` = ${p.toFixed(1)} % del nivel ${nivel}`:''};
+  const din=h('input',{class:'num',type:'number',value:r.dinero,oninput:()=>{r.dinero=+din.value||0;set()}});
+  const exp=h('input',{class:'num',type:'number',value:r.exp,oninput:()=>{r.exp=+exp.value||0;upd();set()}});upd();
+  const sug=[10,25,50].map(p=>h('button',{class:'peq',onclick:()=>{const e=REFS.exp[nivel];if(e){r.exp=Math.round(e*p/100);exp.value=r.exp;upd();set()}}},p+' %'));
+  const lista=h('div');const pintaObjs=()=>{lista.innerHTML='';r.objetos.forEach((o,i)=>lista.append(h('div',{class:'obj'},icono(o[0]),h('span',{style:'flex:1'},(ITEMS[o[0]]?ITEMS[o[0]].nombre:'¿?')+` (${o[0]})`),'x',
+    (()=>{const c=h('input',{class:'num',style:'width:60px',type:'number',value:o[1],oninput:()=>{o[1]=+c.value||1;set()}});return c})(),
+    h('button',{class:'peq',onclick:()=>{r.objetos.splice(i,1);set();pintaObjs()}},'Quitar'))))};pintaObjs();
+  const listaE=h('div');const pintaE=()=>{listaE.innerHTML='';r.elegir.forEach((o,i)=>listaE.append(h('div',{class:'obj'},icono(o[0]),h('span',{style:'flex:1'},(ITEMS[o[0]]?ITEMS[o[0]].nombre:'¿?')+` (${o[0]})`),'x',
+    (()=>{const c=h('input',{class:'num',style:'width:60px',type:'number',value:o[1],oninput:()=>{o[1]=+c.value||1;set()}});return c})(),
+    h('button',{class:'peq',onclick:()=>{r.elegir.splice(i,1);set();pintaE()}},'Quitar'))))};pintaE();
+  C.append(h('div',{class:'caja'},h('h3',{},cur.recompensas.length>1?`Entrega ${ix+1} (paso ${cur.disparadores.find(d=>d.linea===r0.linea).sub})`:'Al entregar la misión'),
+   h('div',{class:'fila'},h('label',{},'Oro'),din),h('div',{class:'fila'},h('label',{},'EXP'),exp,pct,h('span',{class:'dim'},'sugerir:'),sug),
+   h('h3',{style:'margin-top:10px'},'Objetos que recibe'),lista,buscadorObjetos(id=>{r.objetos.push([id,1,10000]);set();pintaObjs()}),
+   h('h3',{style:'margin-top:10px'},'A elegir uno (opcional)'),listaE,buscadorObjetos(id=>{r.elegir.push([id,1]);set();pintaE()}),
+   r0.otras.length?h('div',{class:'fila dim'},'Además: '+r0.otras.join(' · ')+' (se conserva)'):null,
+   r0.basica?h('div',{class:'dim'},'También da la recompensa básica del juego (*TAKEBASICREWARD).'):null))})}
+function buscadorObjetos(alElegir){
+ const w=h('span',{class:'rel'});const i=h('input',{placeholder:'Añadir objeto: busca por nombre o número',style:'width:330px'});const res=h('div',{class:'res',style:'display:none'});let t0;
+ i.addEventListener('input',()=>{clearTimeout(t0);t0=setTimeout(async()=>{const v=i.value.trim();if(!v){res.style.display='none';return}const r=await api('/api/buscar_objeto?q='+encodeURIComponent(v));r.forEach(o=>ITEMS[o.id]=o);res.innerHTML='';
+  r.forEach(o=>res.append(h('div',{onclick:()=>{res.style.display='none';i.value='';alElegir(o.id)}},icono(o.id,24),`${o.nombre} `,h('span',{class:'dim'},o.id))));res.style.display=r.length?'block':'none'},200)});
+ i.addEventListener('blur',()=>setTimeout(()=>res.style.display='none',200));w.append(i,res);return h('div',{class:'fila'},w)}
+
+function pTextos(C){
+ const subs=[...new Set([...Object.keys(cur.textos).map(Number),...cur.subs])].sort((a,b)=>a-b);
+ for(const s of subs){const t=textoPaso(s);
+  if(!t){C.append(h('div',{class:'caja'},h('h3',{},`Paso ${s}`),h('span',{class:'dim'},'Sin texto (no sale en la ventana de misiones). '),h('button',{class:'peq',onclick:()=>{ed.textos[s]={titulo:'',desc:[]};pintar()}},'Añadir texto')));continue}
+  const ti=h('input',{value:t.titulo,style:'width:100%',oninput:()=>{ed.textos[s]={titulo:ti.value,desc:de.value.split('\n')};pintarPrev()}});
+  const de=h('textarea',{oninput:()=>{ed.textos[s]={titulo:ti.value,desc:de.value.split('\n')};pintarPrev()}});de.value=t.desc.join('\n');
+  C.append(h('div',{class:'caja'},h('h3',{},s===0?'Título de la misión':`Paso ${s}`),ti,s===0?null:h('div',{style:'margin-top:5px'},de)))}}
+
+const TIPO_GUION={1:'al aceptar / entregar',2:'mientras está en progreso'};
+function pDialogos(C){
+ C.append(h('p',{class:'dim'},'Lo que dice el NPC. ',h('span',{class:'cs'},'$cs texto $ce'),' resalta en amarillo en el juego. Si un texto lo usan varias páginas, cambiarlo cambia todas.'));
+ const vistos=new Set();
+ for(const g of cur.guiones){const k=g.npc+':'+g.pagina;if(vistos.has(k))continue;vistos.add(k);
+  const caja=h('div',{class:'caja'},h('h3',{},`${g.npc_nombre} · `,h('span',{class:'dim'},`paso ${g.sub} · ${g.evento==='@DENIAL'?'si rechaza':(g.sub===0?'al aceptar':TIPO_GUION[g.tipo]||'')} · página ${g.pagina}`)));
+  if(!g.paginas.length)caja.append(h('div',{class:'mal'},'Esa página no existe en Npc_Script.'));
+  for(const p of g.paginas){
+   for(const d of p.dialogos){const ta=h('textarea',{oninput:()=>{ed.dialogos[d.id]=ta.value}});ta.value=(ed.dialogos[d.id]??d.texto??'').replace(/\r\n/g,'\n');ta.style.minHeight='70px';
+    caja.append(h('div',{class:'dlg'},h('div',{class:'dim'},`Página ${p.pagina} · texto ${d.id}`+(d.usos>1?` · ⚠ lo usan ${d.usos} páginas`:'')),ta))}
+   for(const e of p.enlaces)caja.append(h('div',{class:'dim',style:'margin-left:8px'},`→ botón "${e[3]}"`+(e[1]===5?` (sigue en la página ${e[2]})`:'')))}
+  C.append(caja)}
+ if(!cur.guiones.length)C.append(h('p',{class:'dim'},'Esta misión no tiene diálogos de NPC.'))}
+
+function pDonde(C){
+ const actuales=cur.listas.filter(l=>!ed.listas.quitar.includes(l.npc));
+ const caja=h('div',{class:'caja'},h('h3',{},'NPC y tablones que ofrecen esta misión'));
+ if(!actuales.length&&!ed.listas.agregar.length)caja.append(h('div',{class:'mal'},'Ninguno: nadie puede aceptarla.'));
+ actuales.forEach(l=>caja.append(h('div',{class:'obj'},h('span',{style:'flex:1'},h('span',{class:'oro'},l.npc_nombre),` · ${REFS.mapas[l.mapa]||''} · botón "${l.texto}"`),h('button',{class:'peq',onclick:()=>{ed.listas.quitar.push(l.npc);pintar()}},'Quitar'))));
+ ed.listas.agregar.forEach(([n,t],i)=>caja.append(h('div',{class:'obj'},h('span',{style:'flex:1'},h('span',{class:'ok'},'+ '+nombreNpc(n)),` · botón "${t}"`),h('button',{class:'peq',onclick:()=>{ed.listas.agregar.splice(i,1);pintar()}},'No añadir'))));
+ const n=h('input',{list:'dl-npc',placeholder:'NPC o tablón',style:'width:200px'}),t=h('input',{style:'width:300px',value:(cur.tipo==='repetible'?'[Repeatable][Quest] ':'[Quest] ')+(textoPaso(0)||{}).titulo});
+ caja.append(h('div',{class:'fila',style:'margin-top:8px'},'Añadir a',n,'con el botón',t,h('button',{class:'peq',onclick:()=>{const v=parseInt(n.value);if(!NPC[v])return alert('Elige un NPC de la lista');ed.listas.agregar.push([v,t.value]);pintar()}},'Añadir')));
+ C.append(caja,h('p',{class:'dim'},'Los Request Board y Hunters Union Board salen en la lista con "TABLÓN".'))}
+
+function pCadena(C){
+ const arbol=(lista,raiz,dir)=>{const hijos=p=>lista.filter(x=>x.de===p);const pinta=(p,niv)=>hijos(p).flatMap(x=>[h('div',{style:`padding-left:${niv*18}px`,onclick:()=>abrir(x.id)},(dir==='arriba'?'↑ ':'↓ ')+`#${x.id} ${x.titulo}`),...pinta(x.id,niv+1)]);return pinta(raiz,0)};
+ C.append(h('div',{class:'caja arbol'},h('h3',{},'Antes hay que completar'),cur.cadena.arriba.length?arbol(cur.cadena.arriba,cur.id,'arriba'):h('span',{class:'dim'},'nada: es el inicio de su cadena')),
+  h('div',{class:'caja arbol'},h('h3',{},'Al completarla se desbloquean'),cur.cadena.abajo.length?arbol(cur.cadena.abajo,cur.id,'abajo'):h('span',{class:'dim'},'nada')))}
+
+function pAvanzado(C){
+ const ta=h('textarea',{style:'min-height:420px;font-family:Consolas,monospace;font-size:12px',oninput:()=>{ed.crudo=ta.value}});ta.value=(ed.crudo??cur.crudo).replace(/\r\n/g,'\n');
+ C.append(h('p',{class:'dim'},'El guion completo de la misión en QuestScript. Si lo cambias aquí, al guardar se usa este texto y se ignoran los cambios de las pestañas General, Objetivos y Recompensa.'),ta)}
+
+// ---- vista previa como la ventana del juego
+function pintarPrev(){
+ const P=$('#prev');P.innerHTML='';if(!cur)return;
+ const t0=textoPaso(0)||{titulo:''};const subs=Object.keys({...cur.textos,...ed.textos}).map(Number).filter(s=>s>0).sort((a,b)=>a-b);
+ const cnt=s=>{const d=cur.disparadores.find(d=>d.sub===s&&d.evento==='@COUNT'&&d.args[0][1]==String(s));return d?val(d.linea,d.args[1][0]):''};
+ const rec=cur.recompensas.length?recAct(cur.recompensas[cur.recompensas.length-1]):null;
+ const det=h('div',{class:'marco'},h('div',{class:'g'},`< ${t0.titulo} >`),h('br'),h('div',{class:'y'},'Requester - '+(NPC[cur.npc]||{nombre:'?'}).nombre),h('div',{class:'y'},'Location - '+cur.mapa_nombre),
+  subs.map(s=>{const t=textoPaso(s);if(!t)return null;const c=cnt(s);return[h('br'),h('div',{class:'y'},t.titulo+(c?`  (${c})`:'')),...t.desc.map(l=>h('div',{class:'w'},l))]}));
+ const items=h('div',{class:'items'});if(rec)[...rec.objetos,...rec.elegir].forEach(o=>items.append(h('div',{},icono(o[0],34),h('span',{},o[1]))));
+ P.append(h('div',{class:'dim',style:'margin-bottom:6px'},'Vista previa (como en la ventana Quest del juego)'),
+  h('div',{class:'qw'},h('div',{class:'cab'},'Quest (Q)'),h('div',{class:'cols'},
+   h('div',{class:'marco',style:'max-width:180px'},h('div',{class:'lt'},'Quest List'),h('div',{class:'g'},'* '+cur.mapa_nombre),h('div',{class:'y'},t0.titulo)),
+   h('div',{style:'flex:1.4;display:flex;flex-direction:column'},h('div',{class:'lt'},'Details'),det)),
+   rec?h('div',{},h('div',{class:'rw'},h('span',{class:'lt'},'Reward'),'💰',h('span',{class:'v'},rec.dinero),h('b',{},'EXP'),h('span',{class:'v'},rec.exp)),items):null));
+ const nivel=(ed.nivel||cur.limites.nivel||[1,150]);const rep=ed.repetir??(cur.repetir.startsWith('daily')?'daily':cur.repetir);
+ P.append(h('div',{class:'caja',style:'margin-top:10px'},h('div',{},'Nivel ',h('b',{},`${nivel[0]} – ${nivel[1]}`)),rep?h('div',{},rep==='daily'?'Una vez al día':'Repetible'):null,
+  rec&&rec.exp&&REFS.exp[nivel[0]]?h('div',{class:'dim'},`EXP = ${(100*rec.exp/REFS.exp[nivel[0]]).toFixed(1)} % del nivel ${nivel[0]}`):null,
+  sucio()?h('div',{class:'oro',style:'margin-top:6px'},'● Cambios sin guardar'):null))}
+
+async function guardar(){
+ if(!sucio())return alert('No hay cambios.');
+ const b=$('#bguardar');b.disabled=true;b.textContent='Guardando…';
+ const d={id:cur.id,desc:'editada'};
+ if(ed.crudo!==null)d.crudo=ed.crudo;else{
+  d.campos=Object.entries(ed.campos).map(([k,v])=>{const[l,t]=k.split(':');return{l:+l,t:+t,v}});
+  d.recompensas=Object.values(ed.recompensas);if(ed.nivel)d.nivel=ed.nivel;if(ed.previas)d.previas=ed.previas;if(ed.repetir!==null)d.repetir=ed.repetir}
+ if(Object.keys(ed.textos).length)d.textos=ed.textos;if(Object.keys(ed.dialogos).length)d.dialogos=ed.dialogos;
+ if(ed.listas.agregar.length||ed.listas.quitar.length)d.listas=ed.listas;
+ try{await api('/api/guardar',d);ed=nuevoEd();const id=cur.id;cur=null;await recargarLista();await abrir(id);aviso('Guardado y copiado al juego. Reinicia los servidores para verlo.')}
+ catch(e){alert(e.message);b.disabled=false;b.textContent='Guardar'}}
+function aviso(t){const a=h('div',{style:'position:fixed;bottom:16px;right:16px;background:#2e4a24;border:1px solid #5a8a3a;padding:10px 14px;border-radius:8px;z-index:60'},t);document.body.append(a);setTimeout(()=>a.remove(),4500)}
+
+// ---- misión nueva
+function nueva(){
+ const st={plantilla:'cazar',objetivos:[{monstruo:'',cantidad:10,prob:50}]};
+ const M=h('div',{class:'modal'});const B=h('div');M.append(B);document.body.append(M);
+ const campo=(lab,el,ayuda)=>h('div',{class:'fila'},h('label',{},lab),el,ayuda?h('span',{class:'dim'},ayuda):null);
+ const titulo=h('input',{style:'width:360px',placeholder:'Goblin Cleanup'}),npc=h('input',{list:'dl-npc',style:'width:120px'}),lo=h('input',{class:'num',type:'number',value:20}),hi=h('input',{class:'num',type:'number',value:150});
+ const previa=h('input',{list:'dl-q',style:'width:120px',placeholder:'opcional'}),lista=h('input',{list:'dl-npc',style:'width:120px',placeholder:'el mismo NPC'}),destino=h('input',{list:'dl-npc',style:'width:120px'});
+ const dinero=h('input',{class:'num',type:'number',value:1000}),exp=h('input',{class:'num',type:'number',value:0}),pct=h('span',{class:'dim'});
+ const updPct=()=>{const p=expPct(+exp.value,+lo.value);pct.textContent=p!==null?` = ${p.toFixed(1)} % del nivel ${lo.value}`:''};exp.oninput=updPct;lo.oninput=updPct;
+ const sug=[10,25,50].map(p=>h('button',{class:'peq',onclick:()=>{const e=REFS.exp[+lo.value];if(e){exp.value=Math.round(e*p/100);updPct()}}},p+' %'));
+ const premios=[];const listaP=h('div');const pintaP=()=>{listaP.innerHTML='';premios.forEach((o,i)=>listaP.append(h('div',{class:'obj'},icono(o[0]),h('span',{style:'flex:1'},ITEMS[o[0]]?ITEMS[o[0]].nombre:o[0]),'x',(()=>{const c=h('input',{class:'num',style:'width:60px',type:'number',value:o[1],oninput:()=>o[1]=+c.value||1});return c})(),h('button',{class:'peq',onclick:()=>{premios.splice(i,1);pintaP()}},'Quitar'))))};
+ const qiSel=h('input',{list:'dl-qi',style:'width:120px',placeholder:'existente'}),qiNuevo=h('input',{style:'width:200px',placeholder:'o nombre de uno nuevo'}),total=h('input',{class:'num',type:'number',value:10});
+ const dlg={aceptar:h('textarea',{},'I need your help. Can you take care of it?'),gracias:h('textarea',{},'Thank you! Come back when you are done.'),progreso:h('textarea',{},'You are not done yet. Keep going!'),completar:h('textarea',{},'Well done! Here is your reward.'),despedida:h('textarea',{},'Take care on your journey.')};
+ const objs=h('div');
+ function pintaObjs(){objs.innerHTML='';st.objetivos.forEach((o,i)=>{const m=h('input',{list:'dl-mon',style:'width:110px',value:o.monstruo,oninput:()=>{o.monstruo=m.value;nm.textContent=m.value?nombreMon(m.value):''}});const nm=h('span',{class:'oro'},o.monstruo?nombreMon(o.monstruo):'');
+  const c=st.plantilla==='recoger'?h('span',{},'suelta con ',(()=>{const p=h('input',{class:'num',style:'width:60px',type:'number',value:o.prob,oninput:()=>o.prob=+p.value});return p})(),' %'):h('span',{},'cantidad ',(()=>{const p=h('input',{class:'num',style:'width:60px',type:'number',value:o.cantidad,oninput:()=>o.cantidad=+p.value});return p})());
+  objs.append(h('div',{class:'obj'},'Monstruo',m,nm,c,h('button',{class:'peq',onclick:()=>{st.objetivos.splice(i,1);pintaObjs()}},'Quitar')))})}
+ function pinta(){
+  B.innerHTML='';const pl=st.plantilla;
+  B.append(h('h2',{class:'oro',style:'margin-top:0'},'Nueva misión'),
+   h('div',{class:'fila'},[['cazar','Cazar monstruos'],['recoger','Recoger objetos'],['hablar','Llevar un mensaje'],['repetible','Repetible de tablón']].map(([k,t])=>h('button',{class:pl===k?'pri':'',onclick:()=>{st.plantilla=k;pinta()}},t))),
+   h('div',{class:'caja'},campo('Título',titulo),campo('NPC que la da',npc,'número o nombre de la lista'),campo('Nivel',h('span',{},lo,' a ',hi)),campo('Misión previa',previa),
+    campo(pl==='repetible'?'Tablón donde sale':'Sale en la lista de',lista,pl==='repetible'?'elige un Request Board':'vacío = el NPC que la da')),
+   pl==='hablar'?h('div',{class:'caja'},h('h3',{},'Llevar el mensaje a'),campo('NPC de destino',destino)):
+   h('div',{class:'caja'},h('h3',{},pl==='recoger'?'Monstruos que sueltan el objeto':'Monstruos a cazar'),objs,h('button',{class:'peq',onclick:()=>{st.objetivos.push({monstruo:'',cantidad:10,prob:50});pintaObjs()}},'+ Añadir monstruo'),
+    pl==='recoger'?h('div',{},campo('Objeto de misión',h('span',{},qiSel,' ',qiNuevo)),campo('Cantidad a recoger',total)):null),
+   h('div',{class:'caja'},h('h3',{},'Recompensa'),campo('Oro',dinero),campo('EXP',h('span',{},exp,pct,' ',...sug)),listaP,buscadorObjetos(id=>{premios.push([id,1]);pintaP()})),
+   h('div',{class:'caja'},h('h3',{},'Diálogos del NPC'),campo('Al ofrecerla',dlg.aceptar),campo('Al aceptar',dlg.gracias),campo('En progreso',dlg.progreso),campo('Al entregarla',dlg.completar),campo('Despedida',dlg.despedida)),
+   h('div',{class:'fila',style:'justify-content:flex-end'},h('button',{onclick:()=>M.remove()},'Cancelar'),h('button',{class:'pri',onclick:crear},'Crear misión')));
+  pintaObjs();pintaP();updPct()}
+ async function crear(){
+  const d={plantilla:st.plantilla,titulo:titulo.value,npc:+npc.value,nivel:[+lo.value,+hi.value],previas:previa.value?[+previa.value]:[],lista_npc:+lista.value||0,
+   objetivos:st.objetivos.map(o=>({monstruo:+o.monstruo,cantidad:+o.cantidad,prob:Math.round((+o.prob||50)*100)})),npc_destino:+destino.value||0,
+   objeto_mision:+qiSel.value||0,objeto_nuevo:qiNuevo.value,cantidad_total:+total.value,recompensa:{dinero:+dinero.value,exp:+exp.value,objetos:premios.map(o=>[o[0],o[1]])},
+   dialogos:Object.fromEntries(Object.entries(dlg).map(([k,v])=>[k,v.value]))};
+  try{const e=await api('/api/nueva',d);M.remove();REFS=null;await inicio();ed=nuevoEd();await abrir(e.mision);aviso('Misión '+e.mision+' creada y copiada al juego.')}catch(e){alert(e.message)}}
+ pinta()}
+
+async function historialVer(){
+ const h0=await api('/api/historial');const M=h('div',{class:'modal',onclick:e=>{if(e.target===M)M.remove()}});
+ M.append(h('div',{},h('h2',{class:'oro',style:'margin-top:0'},'Historial'),h0.length?h0.map(x=>h('div',{class:'obj'},h('span',{class:'dim'},x.hora),h('span',{style:'flex:1'},x.desc),h('span',{class:'dim'},x.archivos.map(a=>a[0].split(/[\\/]/).pop()).join(', ')))):h('p',{class:'dim'},'Sin cambios todavía.'),
+  h('p',{class:'dim'},'Deshacer quita el último cambio. Todo queda también en el historial de git de LunaDatos.'),h('button',{onclick:()=>M.remove()},'Cerrar')));document.body.append(M)}
+
+$('#buscar').oninput=pintarLista;$('#ftipo').onchange=pintarLista;$('#fnivel').oninput=pintarLista;$('#bnueva').onclick=nueva;$('#bhist').onclick=historialVer;
+$('#bdeshacer').onclick=async()=>{if(!confirm('¿Deshacer el último cambio guardado?'))return;try{const e=await api('/api/deshacer',{});aviso('Deshecho: '+e.desc);const id=cur&&cur.id;ed=nuevoEd();cur=null;REFS=null;await inicio();if(id&&LISTA.some(q=>q.id===id))abrir(id);else{$('#det').innerHTML='';$('#prev').innerHTML=''}}catch(e){alert(e.message)}};
+window.addEventListener('beforeunload',e=>{if(sucio()){e.preventDefault();e.returnValue=''}});
+inicio();
+</script></body></html>

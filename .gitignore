@@ -5,3 +5,5 @@
 herramientas/editor-tiendas/historial/
 herramientas/editor-tiendas/cache/
 __pycache__/
+# historial del editor de misiones
+herramientas/editor-misiones/historial/
